@@ -755,15 +755,6 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/hassane-22"><img src="https://avatars.githubusercontent.com/u/251660289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassane-22"><b>Hassane</b></a><br><sub>&#64;hassane-22 · 0 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/Kabandol228"><img src="https://avatars.githubusercontent.com/u/201107828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kabandol228"><b>Pasasaika</b></a><br><sub>&#64;Kabandol228 · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
@@ -772,11 +763,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/delv2000"><img src="https://avatars.githubusercontent.com/u/144553025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delv2000"><b>IAConsult-Labs</b></a><br><sub>&#64;delv2000 · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/hassane-22"><img src="https://avatars.githubusercontent.com/u/251660289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassane-22"><b>Hassane</b></a><br><sub>&#64;hassane-22 · 0 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

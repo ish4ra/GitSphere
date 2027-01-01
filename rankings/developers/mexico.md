@@ -556,31 +556,31 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/c4arl0s"><img src="https://avatars.githubusercontent.com/u/24994818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c4arl0s"><b>Santiago</b></a><br><sub>&#64;c4arl0s</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">228</td>
-<td><sub>México City</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/rulpalacios"><img src="https://avatars.githubusercontent.com/u/12384199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rulpalacios"><b>Raúl Palacios</b></a><br><sub>&#64;rulpalacios</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">75</td>
 <td><sub>México</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domix"><b>Domingo Suarez Torres</b></a><br><sub>&#64;domix</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">276</td>
-<td><sub>Mexico City</sub></td>
+<td align="right">78</td>
+<td><a href="https://github.com/c4arl0s"><img src="https://avatars.githubusercontent.com/u/24994818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c4arl0s"><b>Santiago</b></a><br><sub>&#64;c4arl0s</sub></td>
+<td align="right"><b>359</b></td>
+<td align="right">228</td>
+<td><sub>México City</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/ricalanis"><img src="https://avatars.githubusercontent.com/u/3820751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricalanis"><b>Ricardo Alanis</b></a><br><sub>&#64;ricalanis</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">162</td>
 <td><sub>Monterrey, México</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/domix"><img src="https://avatars.githubusercontent.com/u/21805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domix"><b>Domingo Suarez Torres</b></a><br><sub>&#64;domix</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">276</td>
+<td><sub>Mexico City</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/mig21010"><img src="https://avatars.githubusercontent.com/u/23622784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig21010"><b>Miguel Angel Escamilla</b></a><br><sub>&#64;mig21010</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">20</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/aleepsy"><img src="https://avatars.githubusercontent.com/u/7855169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleepsy"><b>Ale P. Castillo</b></a><br><sub>&#64;aleepsy</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">74</td>
 <td><sub>México, CDMX</sub></td>
 </tr>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [humbertojaimes](https://github.com/humbertojaimes) <sub>&#64;humbertojaimes</sub> | **297** | 118 | <sub>Mexico City</sub> |
-| 102 | [Abimael Martell](https://github.com/abimaelmartell) <sub>&#64;abimaelmartell</sub> | **293** | 104 | <sub>Tijuana, Mexico</sub> |
+| 102 | [Abimael Martell](https://github.com/abimaelmartell) <sub>&#64;abimaelmartell</sub> | **296** | 104 | <sub>Tijuana, Mexico</sub> |
 | 103 | [Amin Espinoza](https://github.com/aminespinoza) <sub>&#64;aminespinoza</sub> | **293** | 50 | <sub>México City</sub> |
 | 104 | [Elizabeth Villalejos](https://github.com/misselliev) <sub>&#64;misselliev</sub> | **292** | 161 | <sub>Mexico</sub> |
 | 105 | [Jocelyn Velarde](https://github.com/JocelynVelarde) <sub>&#64;JocelynVelarde</sub> | **290** | 125 | <sub>Mexico</sub> |
@@ -1218,19 +1218,19 @@
 | 568 | [Carlos Ayrton Lopez Arroyo](https://github.com/Official-Ayrton990) <sub>&#64;Official-Ayrton990</sub> | **74** | 66 | <sub>Guanajuato, Mexico.</sub> |
 | 569 | [Luis Mendoza](https://github.com/luismendozamx) <sub>&#64;luismendozamx</sub> | **74** | 41 | <sub>Mexico City</sub> |
 | 570 | [Shalx](https://github.com/shalxmva) <sub>&#64;shalxmva</sub> | **74** | 31 | <sub>Monclova, Coahuila, Mexico</sub> |
-| 571 | [Alfonso Reyes](https://github.com/ojoanalogo) <sub>&#64;ojoanalogo</sub> | **74** | 30 | <sub>Culiacán, México</sub> |
-| 572 | [deivi](https://github.com/se2510) <sub>&#64;se2510</sub> | **74** | 27 | <sub>Mexico City</sub> |
-| 573 | [Jorge Reyes](https://github.com/imreyesjorge) <sub>&#64;imreyesjorge</sub> | **74** | 23 | <sub>México</sub> |
-| 574 | [Mario Di Vece](https://github.com/mariodivece) <sub>&#64;mariodivece</sub> | **74** | 23 | <sub>Guadalajara, Mexico</sub> |
-| 575 | [Pedro Nuñez Yepiz](https://github.com/pedroyepiz) <sub>&#64;pedroyepiz</sub> | **74** | 16 | <sub>Ensenada Baja California, Mexico</sub> |
-| 576 | [Antonio Campos](https://github.com/glxnull) <sub>&#64;glxnull</sub> | **74** | 12 | <sub>Puebla, Mexico</sub> |
-| 577 | [Jose Morales](https://github.com/josdem) <sub>&#64;josdem</sub> | **73** | 217 | <sub>Mexico City</sub> |
-| 578 | [Carl W. Handlin](https://github.com/cwallaceh) <sub>&#64;cwallaceh</sub> | **73** | 78 | <sub>Mexico City</sub> |
-| 579 | [Sahid Ayala](https://github.com/SahidAyala) <sub>&#64;SahidAyala</sub> | **73** | 76 | <sub>Guadalajara, Mexico</sub> |
-| 580 | [Armando Sosa](https://github.com/soska) <sub>&#64;soska</sub> | **73** | 76 | <sub>Guadalajara, Jal. Mexico</sub> |
-| 581 | [AdanGQ](https://github.com/pixelead0) <sub>&#64;pixelead0</sub> | **73** | 59 | <sub>CDMX, México</sub> |
-| 582 | [Raúl Vázquez](https://github.com/rvazquezglez) <sub>&#64;rvazquezglez</sub> | **73** | 55 | <sub>Mexico City, Mexico</sub> |
-| 583 | [Argenis Leon](https://github.com/argenisleon) <sub>&#64;argenisleon</sub> | **73** | 35 | <sub>Mexico</sub> |
+| 571 | [deivi](https://github.com/se2510) <sub>&#64;se2510</sub> | **74** | 27 | <sub>Mexico City</sub> |
+| 572 | [Jorge Reyes](https://github.com/imreyesjorge) <sub>&#64;imreyesjorge</sub> | **74** | 23 | <sub>México</sub> |
+| 573 | [Mario Di Vece](https://github.com/mariodivece) <sub>&#64;mariodivece</sub> | **74** | 23 | <sub>Guadalajara, Mexico</sub> |
+| 574 | [Pedro Nuñez Yepiz](https://github.com/pedroyepiz) <sub>&#64;pedroyepiz</sub> | **74** | 16 | <sub>Ensenada Baja California, Mexico</sub> |
+| 575 | [Antonio Campos](https://github.com/glxnull) <sub>&#64;glxnull</sub> | **74** | 12 | <sub>Puebla, Mexico</sub> |
+| 576 | [Jose Morales](https://github.com/josdem) <sub>&#64;josdem</sub> | **73** | 217 | <sub>Mexico City</sub> |
+| 577 | [Carl W. Handlin](https://github.com/cwallaceh) <sub>&#64;cwallaceh</sub> | **73** | 78 | <sub>Mexico City</sub> |
+| 578 | [Sahid Ayala](https://github.com/SahidAyala) <sub>&#64;SahidAyala</sub> | **73** | 76 | <sub>Guadalajara, Mexico</sub> |
+| 579 | [Armando Sosa](https://github.com/soska) <sub>&#64;soska</sub> | **73** | 76 | <sub>Guadalajara, Jal. Mexico</sub> |
+| 580 | [AdanGQ](https://github.com/pixelead0) <sub>&#64;pixelead0</sub> | **73** | 59 | <sub>CDMX, México</sub> |
+| 581 | [Raúl Vázquez](https://github.com/rvazquezglez) <sub>&#64;rvazquezglez</sub> | **73** | 55 | <sub>Mexico City, Mexico</sub> |
+| 582 | [Argenis Leon](https://github.com/argenisleon) <sub>&#64;argenisleon</sub> | **73** | 35 | <sub>Mexico</sub> |
+| 583 | [Alfonso Reyes](https://github.com/ojoanalogo) <sub>&#64;ojoanalogo</sub> | **73** | 30 | <sub>Culiacán, México</sub> |
 | 584 | [Cristopher PS](https://github.com/ps-cristopher) <sub>&#64;ps-cristopher</sub> | **73** | 14 | <sub>México</sub> |
 | 585 | [Carlos Rosquillas](https://github.com/disusered) <sub>&#64;disusered</sub> | **73** | 12 | <sub>Tijuana, Mexico</sub> |
 | 586 | [Rodrigo](https://github.com/RodrigoSanPi) <sub>&#64;RodrigoSanPi</sub> | **73** | 3 | <sub>Mexico</sub> |
@@ -1670,13 +1670,13 @@
 | México | 83 | ███ | #3 <a href="https://github.com/jonmircha">&#64;jonmircha</a> |
 | Guadalajara | 31 | █▏ | #11 <a href="https://github.com/sergiornelas">&#64;sergiornelas</a> |
 | CDMX | 28 | █ | #9 <a href="https://github.com/FernandaOchoa">&#64;FernandaOchoa</a> |
-| Monterrey | 22 | ▊ | #80 <a href="https://github.com/ricalanis">&#64;ricalanis</a> |
+| Monterrey | 22 | ▊ | #79 <a href="https://github.com/ricalanis">&#64;ricalanis</a> |
 | Puebla | 18 | ▋ | #216 <a href="https://github.com/lapanquecita">&#64;lapanquecita</a> |
 | Ciudad de México | 14 | ▌ | #1 <a href="https://github.com/LeonidasEsteban">&#64;LeonidasEsteban</a> |
 | Tijuana | 13 | ▌ | #76 <a href="https://github.com/IoTeacher">&#64;IoTeacher</a> |
 | Colima | 11 | ▍ | #112 <a href="https://github.com/mariochavez">&#64;mariochavez</a> |
 | Merida | 6 | ▎ | #47 <a href="https://github.com/hectormenendez">&#64;hectormenendez</a> |
-| México City | 6 | ▎ | #77 <a href="https://github.com/c4arl0s">&#64;c4arl0s</a> |
+| México City | 6 | ▎ | #78 <a href="https://github.com/c4arl0s">&#64;c4arl0s</a> |
 | Mérida | 6 | ▎ | #125 <a href="https://github.com/jerolan">&#64;jerolan</a> |
 | Querétaro | 6 | ▎ | #128 <a href="https://github.com/alexcamachogz">&#64;alexcamachogz</a> |
 | Chihuahua | 6 | ▎ | #155 <a href="https://github.com/jotredev">&#64;jotredev</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/robipresotto"><img src="https://avatars.githubusercontent.com/u/3818948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robipresotto"><b>Robinson Presotto</b></a><br><sub>&#64;robipresotto</sub></td>
+<td><a href="https://github.com/vegarsti"><img src="https://avatars.githubusercontent.com/u/5699893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vegarsti"><b>Vegard Stikbakke</b></a><br><sub>&#64;vegarsti</sub></td>
 <td align="right"><b>346</b></td>
-<td align="right">42</td>
-<td><sub>Oslo, Norway</sub></td>
+<td align="right">79</td>
+<td><sub>Norway</sub></td>
 </tr>
 </tbody>
 </table>
@@ -733,8 +733,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Stein Magnus Jodal](https://github.com/jodal) <sub>&#64;jodal</sub> | **345** | 52 | <sub>Oslo, Norway</sub> |
-| 102 | [Vegard Stikbakke](https://github.com/vegarsti) <sub>&#64;vegarsti</sub> | **344** | 79 | <sub>Norway</sub> |
-| 103 | [Johannes Brodwall](https://github.com/jhannes) <sub>&#64;jhannes</sub> | **343** | 67 | <sub>Oslo, Norway</sub> |
+| 102 | [Johannes Brodwall](https://github.com/jhannes) <sub>&#64;jhannes</sub> | **343** | 67 | <sub>Oslo, Norway</sub> |
+| 103 | [Robinson Presotto](https://github.com/robipresotto) <sub>&#64;robipresotto</sub> | **343** | 42 | <sub>Oslo, Norway</sub> |
 | 104 | [Olle Fredriksson](https://github.com/ollef) <sub>&#64;ollef</sub> | **340** | 80 | <sub>Oslo, Norway</sub> |
 | 105 | [Edvin Syse](https://github.com/edvin) <sub>&#64;edvin</sub> | **340** | 60 | <sub>Tønsberg, Norway</sub> |
 | 106 | [Radovan Bast](https://github.com/bast) <sub>&#64;bast</sub> | **339** | 212 | <sub>Tromsø, Norway</sub> |
@@ -747,7 +747,7 @@
 | 113 | [Kim Joar Bekkelund](https://github.com/kimjoar) <sub>&#64;kimjoar</sub> | **324** | 173 | <sub>Norway</sub> |
 | 114 | [Hassan Abedi](https://github.com/habedi) <sub>&#64;habedi</sub> | **321** | 95 | <sub>Stavanger; Norway</sub> |
 | 115 | [Tommy Nguyen](https://github.com/tido64) <sub>&#64;tido64</sub> | **321** | 53 | <sub>Oslo, Norway</sub> |
-| 116 | [AbdAlMoniem AlHifnawy](https://github.com/abdalmoniem) <sub>&#64;abdalmoniem</sub> | **315** | 64 | <sub>Norway</sub> |
+| 116 | [AbdAlMoniem AlHifnawy](https://github.com/abdalmoniem) <sub>&#64;abdalmoniem</sub> | **316** | 64 | <sub>Norway</sub> |
 | 117 | [Patricia Aas](https://github.com/patricia-gallardo) <sub>&#64;patricia-gallardo</sub> | **315** | 58 | <sub>Oslo, Norway</sub> |
 | 118 | [Cory Arcangel](https://github.com/coryarcangel) <sub>&#64;coryarcangel</sub> | **315** | 36 | <sub>Stavanger, Norway</sub> |
 | 119 | [Erik Smistad](https://github.com/smistad) <sub>&#64;smistad</sub> | **314** | 45 | <sub>Trondheim, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

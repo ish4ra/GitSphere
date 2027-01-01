@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/sone"><b>seanghay/sone</b></a><br><sub>A layout engine for image generation in JavaScript. Compose images like you write components.</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 107 of 174 in round 2.
+- **Location discovery:** term 110 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

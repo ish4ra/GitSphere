@@ -1114,8 +1114,8 @@
 | 270 | [Maxi Hernández](https://github.com/maxiher) <sub>&#64;maxiher</sub> | **197** | 164 | 25 | 0 | 0 |
 | 271 | [Maximiliano Olivera](https://github.com/maxioliverasilva13) <sub>&#64;maxioliverasilva13</sub> | **196** | 194 | 0 | 0 | 0 |
 | 272 | [Bruno Albín](https://github.com/brunoalbin23) <sub>&#64;brunoalbin23</sub> | **195** | 172 | 18 | 0 | 0 |
-| 273 | [Cristian Fernández](https://github.com/Cristian-000) <sub>&#64;Cristian-000</sub> | **194** | 186 | 0 | 0 | 0 |
-| 274 | [Leonardo Piñeyro](https://github.com/leopiney) <sub>&#64;leopiney</sub> | **194** | 150 | 32 | 0 | 0 |
+| 273 | [Leonardo Piñeyro](https://github.com/leopiney) <sub>&#64;leopiney</sub> | **194** | 150 | 32 | 0 | 0 |
+| 274 | [Cristian Fernández](https://github.com/Cristian-000) <sub>&#64;Cristian-000</sub> | **193** | 186 | 0 | 0 | 0 |
 | 275 | [Johny Kidd](https://github.com/kidnixt) <sub>&#64;kidnixt</sub> | **193** | 178 | 1 | 0 | 0 |
 | 276 | [Martín Martínez García (Bluffer)](https://github.com/MartnMartnez14) <sub>&#64;MartnMartnez14</sub> | **191** | 164 | 2 | 0 | 2 |
 | 277 | [Diego-Bonora](https://github.com/Diego-Bonora) <sub>&#64;Diego-Bonora</sub> | **189** | 174 | 7 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,497 discovered developers (1,197 awaiting measurement).
+- **Measured:** 1,300 of 2,492 discovered developers (1,192 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 13 of 80 in round 1.

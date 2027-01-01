@@ -957,22 +957,22 @@
 | 121 | [Rolando Mayorga](https://github.com/Rolando8-03) <sub>&#64;Rolando8-03</sub> | **285** | 263 | 6 | 0 | 0 |
 | 122 | [Samuel Barberena](https://github.com/SamBarFu) <sub>&#64;SamBarFu</sub> | **284** | 259 | 14 | 10 | 1 |
 | 123 | [Jose](https://github.com/jdramos) <sub>&#64;jdramos</sub> | **276** | 268 | 0 | 0 | 0 |
-| 124 | [Juan Sobalvarro](https://github.com/JuanSobalvarro) <sub>&#64;JuanSobalvarro</sub> | **275** | 244 | 10 | 0 | 9 |
-| 125 | [Carlos Andrés Perez Ubeda](https://github.com/cswni) <sub>&#64;cswni</sub> | **271** | 230 | 31 | 0 | 0 |
-| 126 | [juan roman romero mejia](https://github.com/RomanVark) <sub>&#64;RomanVark</sub> | **269** | 218 | 4 | 0 | 0 |
-| 127 | [Adrián David Laínez Hernández](https://github.com/SProtector04) <sub>&#64;SProtector04</sub> | **265** | 235 | 17 | 1 | 0 |
-| 128 | [Jose Salgado](https://github.com/EtherealWeb5167) <sub>&#64;EtherealWeb5167</sub> | **265** | 195 | 60 | 0 | 0 |
-| 129 | [Free 公園](https://github.com/FreeAoi) <sub>&#64;FreeAoi</sub> | **260** | 248 | 4 | 6 | 0 |
-| 130 | [Esmir Roque Castellano](https://github.com/castellano17) <sub>&#64;castellano17</sub> | **260** | 222 | 29 | 0 | 0 |
-| 131 | [Mauro Delgado](https://github.com/masodel) <sub>&#64;masodel</sub> | **254** | 205 | 18 | 0 | 0 |
-| 132 | [Reyes Studio](https://github.com/Waljrg) <sub>&#64;Waljrg</sub> | **253** | 247 | 0 | 0 | 0 |
-| 133 | [Gabriel Guerrero](https://github.com/GuerreroG01) <sub>&#64;GuerreroG01</sub> | **250** | 244 | 0 | 0 | 0 |
-| 134 | [David Antonio Gonzalez](https://github.com/dvg2311a) <sub>&#64;dvg2311a</sub> | **249** | 243 | 1 | 0 | 0 |
-| 135 | [NickTorrez](https://github.com/NickTorrez) <sub>&#64;NickTorrez</sub> | **249** | 241 | 0 | 0 | 0 |
-| 136 | [Cristian Rojas](https://github.com/RojasCristianE) <sub>&#64;RojasCristianE</sub> | **249** | 208 | 3 | 6 | 18 |
-| 137 | [Leonte](https://github.com/l3onte) <sub>&#64;l3onte</sub> | **248** | 208 | 36 | 0 | 0 |
-| 138 | [Everth](https://github.com/EverthSarantes) <sub>&#64;EverthSarantes</sub> | **246** | 235 | 1 | 0 | 8 |
-| 139 | [Oscar](https://github.com/Oscar131-maker) <sub>&#64;Oscar131-maker</sub> | **244** | 223 | 0 | 0 | 0 |
+| 124 | [Oscar](https://github.com/Oscar131-maker) <sub>&#64;Oscar131-maker</sub> | **276** | 251 | 0 | 0 | 0 |
+| 125 | [Juan Sobalvarro](https://github.com/JuanSobalvarro) <sub>&#64;JuanSobalvarro</sub> | **275** | 244 | 10 | 0 | 9 |
+| 126 | [Carlos Andrés Perez Ubeda](https://github.com/cswni) <sub>&#64;cswni</sub> | **271** | 230 | 31 | 0 | 0 |
+| 127 | [juan roman romero mejia](https://github.com/RomanVark) <sub>&#64;RomanVark</sub> | **269** | 218 | 4 | 0 | 0 |
+| 128 | [Adrián David Laínez Hernández](https://github.com/SProtector04) <sub>&#64;SProtector04</sub> | **265** | 235 | 17 | 1 | 0 |
+| 129 | [Jose Salgado](https://github.com/EtherealWeb5167) <sub>&#64;EtherealWeb5167</sub> | **265** | 195 | 60 | 0 | 0 |
+| 130 | [Reyes Studio](https://github.com/Waljrg) <sub>&#64;Waljrg</sub> | **261** | 255 | 0 | 0 | 0 |
+| 131 | [Free 公園](https://github.com/FreeAoi) <sub>&#64;FreeAoi</sub> | **260** | 248 | 4 | 6 | 0 |
+| 132 | [Esmir Roque Castellano](https://github.com/castellano17) <sub>&#64;castellano17</sub> | **260** | 222 | 29 | 0 | 0 |
+| 133 | [Mauro Delgado](https://github.com/masodel) <sub>&#64;masodel</sub> | **254** | 205 | 18 | 0 | 0 |
+| 134 | [Gabriel Guerrero](https://github.com/GuerreroG01) <sub>&#64;GuerreroG01</sub> | **250** | 244 | 0 | 0 | 0 |
+| 135 | [David Antonio Gonzalez](https://github.com/dvg2311a) <sub>&#64;dvg2311a</sub> | **249** | 243 | 1 | 0 | 0 |
+| 136 | [NickTorrez](https://github.com/NickTorrez) <sub>&#64;NickTorrez</sub> | **249** | 241 | 0 | 0 | 0 |
+| 137 | [Cristian Rojas](https://github.com/RojasCristianE) <sub>&#64;RojasCristianE</sub> | **249** | 208 | 3 | 6 | 18 |
+| 138 | [Leonte](https://github.com/l3onte) <sub>&#64;l3onte</sub> | **248** | 208 | 36 | 0 | 0 |
+| 139 | [Everth](https://github.com/EverthSarantes) <sub>&#64;EverthSarantes</sub> | **246** | 235 | 1 | 0 | 8 |
 | 140 | [Francisco Javier Ibarra Valle](https://github.com/56ibarra89) <sub>&#64;56ibarra89</sub> | **244** | 193 | 46 | 0 | 0 |
 | 141 | [atlasfoo](https://github.com/atlasfoo) <sub>&#64;atlasfoo</sub> | **243** | 188 | 42 | 6 | 2 |
 | 142 | [Odvin Rivera](https://github.com/Odvin123) <sub>&#64;Odvin123</sub> | **242** | 236 | 0 | 0 | 0 |

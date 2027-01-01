@@ -827,7 +827,7 @@
 | 193 | [Maciej Mensfeld](https://github.com/mensfeld) <sub>&#64;mensfeld</sub> | **383** | 76 | <sub>Cracow</sub> |
 | 194 | [Marek Wesołowski](https://github.com/wesmar) <sub>&#64;wesmar</sub> | **382** | 37 | <sub>Warszawa</sub> |
 | 195 | [Piotr Karwatka](https://github.com/pkarw) <sub>&#64;pkarw</sub> | **382** | 6 | <sub>Wroclaw</sub> |
-| 196 | [Paweł Kępka](https://github.com/44past4) <sub>&#64;44past4</sub> | **376** | 14 | <sub>Warsaw, Poland</sub> |
+| 196 | [Paweł Kępka](https://github.com/44past4) <sub>&#64;44past4</sub> | **377** | 14 | <sub>Warsaw, Poland</sub> |
 | 197 | [Zef Hemel](https://github.com/zefhemel) <sub>&#64;zefhemel</sub> | **375** | 102 | <sub>Poznań, Poland</sub> |
 | 198 | [Patryk Zawadzki](https://github.com/patrys) <sub>&#64;patrys</sub> | **375** | 77 | <sub>Wrocław, Poland</sub> |
 | 199 | [Marcin Ulikowski](https://github.com/elceef) <sub>&#64;elceef</sub> | **375** | 13 | <sub>Poland</sub> |
@@ -857,23 +857,23 @@
 | 223 | [Piotr Kołaczkowski](https://github.com/pkolaczk) <sub>&#64;pkolaczk</sub> | **347** | 31 | <sub>Warszawa, Poland</sub> |
 | 224 | [Zbyszek Tenerowicz](https://github.com/naugtur) <sub>&#64;naugtur</sub> | **341** | 213 | <sub>Poland</sub> |
 | 225 | [Bartosz Firyn](https://github.com/sarxos) <sub>&#64;sarxos</sub> | **340** | 108 | <sub>Poland</sub> |
-| 226 | [Konrad Malinowski](https://github.com/konradxmalinowski) <sub>&#64;konradxmalinowski</sub> | **340** | 18 | <sub>Łódzkie, Poland</sub> |
-| 227 | [Adam Pietrasiak](https://github.com/pie6k) <sub>&#64;pie6k</sub> | **339** | 83 | <sub>Kraków, Poland</sub> |
-| 228 | [Michał Stęchły](https://github.com/mstechly) <sub>&#64;mstechly</sub> | **339** | 43 | <sub>Bytom (Poland)</sub> |
+| 226 | [Adam Pietrasiak](https://github.com/pie6k) <sub>&#64;pie6k</sub> | **339** | 83 | <sub>Kraków, Poland</sub> |
+| 227 | [Michał Stęchły](https://github.com/mstechly) <sub>&#64;mstechly</sub> | **339** | 43 | <sub>Bytom (Poland)</sub> |
+| 228 | [Konrad Malinowski](https://github.com/konradxmalinowski) <sub>&#64;konradxmalinowski</sub> | **339** | 18 | <sub>Łódzkie, Poland</sub> |
 | 229 | [Michał &quot;phoe&quot; Herda](https://github.com/phoe) <sub>&#64;phoe</sub> | **336** | 42 | <sub>Krakow, Poland</sub> |
-| 230 | [Tomasz Pęczek](https://github.com/tpeczek) <sub>&#64;tpeczek</sub> | **333** | 41 | <sub>Kraków, Poland</sub> |
-| 231 | [Sergey Tihon](https://github.com/sergey-tihon) <sub>&#64;sergey-tihon</sub> | **331** | 174 | <sub>Gdańsk, Poland</sub> |
-| 232 | [Przemyslaw Zaworski](https://github.com/przemyslawzaworski) <sub>&#64;przemyslawzaworski</sub> | **331** | 46 | <sub>Poland - Lodz (Łódź)</sub> |
-| 233 | [Yasio](https://github.com/YasiOnFire) <sub>&#64;YasiOnFire</sub> | **329** | 38 | <sub>Poland</sub> |
-| 234 | [Deweloperuch](https://github.com/deweloperuch) <sub>&#64;deweloperuch</sub> | **328** | 3 | <sub>Poland, plac Trzech Krzyży</sub> |
-| 235 | [Mirosław Folejewski](https://github.com/mfolejewski) <sub>&#64;mfolejewski</sub> | **327** | 22 | <sub>Cracow, POLAND</sub> |
-| 236 | [Tomasz Poradowski](https://github.com/tporadowski) <sub>&#64;tporadowski</sub> | **327** | 18 | <sub>Bielsko-Biała, Poland</sub> |
-| 237 | [Paweł Salawa](https://github.com/pawelsalawa) <sub>&#64;pawelsalawa</sub> | **327** | 14 | <sub>Poland</sub> |
-| 238 | [Marek Siarkowicz](https://github.com/serathius) <sub>&#64;serathius</sub> | **324** | 82 | <sub>Warsaw</sub> |
-| 239 | [Kuba Martin](https://github.com/cube2222) <sub>&#64;cube2222</sub> | **324** | 81 | <sub>Warsaw, Poland</sub> |
-| 240 | [Sergey Protko](https://github.com/fesor) <sub>&#64;fesor</sub> | **323** | 123 | <sub>Poland, Warsaw</sub> |
-| 241 | [dzikoysk](https://github.com/dzikoysk) <sub>&#64;dzikoysk</sub> | **323** | 14 | <sub>Poland, Warsaw</sub> |
-| 242 | [Szymon](https://github.com/fursonek) <sub>&#64;fursonek</sub> | **322** | 8 | <sub>Olsztyn</sub> |
+| 230 | [Szymon](https://github.com/fursonek) <sub>&#64;fursonek</sub> | **336** | 8 | <sub>Olsztyn</sub> |
+| 231 | [Tomasz Pęczek](https://github.com/tpeczek) <sub>&#64;tpeczek</sub> | **333** | 41 | <sub>Kraków, Poland</sub> |
+| 232 | [Sergey Tihon](https://github.com/sergey-tihon) <sub>&#64;sergey-tihon</sub> | **331** | 174 | <sub>Gdańsk, Poland</sub> |
+| 233 | [Przemyslaw Zaworski](https://github.com/przemyslawzaworski) <sub>&#64;przemyslawzaworski</sub> | **331** | 46 | <sub>Poland - Lodz (Łódź)</sub> |
+| 234 | [Yasio](https://github.com/YasiOnFire) <sub>&#64;YasiOnFire</sub> | **329** | 38 | <sub>Poland</sub> |
+| 235 | [Paweł Salawa](https://github.com/pawelsalawa) <sub>&#64;pawelsalawa</sub> | **328** | 14 | <sub>Poland</sub> |
+| 236 | [Deweloperuch](https://github.com/deweloperuch) <sub>&#64;deweloperuch</sub> | **328** | 3 | <sub>Poland, plac Trzech Krzyży</sub> |
+| 237 | [Mirosław Folejewski](https://github.com/mfolejewski) <sub>&#64;mfolejewski</sub> | **327** | 22 | <sub>Cracow, POLAND</sub> |
+| 238 | [Tomasz Poradowski](https://github.com/tporadowski) <sub>&#64;tporadowski</sub> | **327** | 18 | <sub>Bielsko-Biała, Poland</sub> |
+| 239 | [Marek Siarkowicz](https://github.com/serathius) <sub>&#64;serathius</sub> | **324** | 82 | <sub>Warsaw</sub> |
+| 240 | [Kuba Martin](https://github.com/cube2222) <sub>&#64;cube2222</sub> | **324** | 81 | <sub>Warsaw, Poland</sub> |
+| 241 | [Sergey Protko](https://github.com/fesor) <sub>&#64;fesor</sub> | **323** | 123 | <sub>Poland, Warsaw</sub> |
+| 242 | [dzikoysk](https://github.com/dzikoysk) <sub>&#64;dzikoysk</sub> | **323** | 14 | <sub>Poland, Warsaw</sub> |
 | 243 | [Marcos Bérgamo](https://github.com/thebergamo) <sub>&#64;thebergamo</sub> | **321** | 211 | <sub>Gdansk, Poland</sub> |
 | 244 | [Publii](https://github.com/GetPublii) <sub>&#64;GetPublii</sub> | **321** | 5 | <sub>Poland</sub> |
 | 245 | [barteksc](https://github.com/barteksc) <sub>&#64;barteksc</sub> | **320** | 28 | <sub>Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

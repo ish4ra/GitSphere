@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/Felix-Web-Dev"><img src="https://avatars.githubusercontent.com/u/180760153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Felix-Web-Dev"><b>Felix Chen</b></a><br><sub>&#64;Felix-Web-Dev</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">5</td>
 <td><sub>Bruges, Belgium</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:05:59.493Z",
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
-"termIndex": 19,
+"termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Lambayeque","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T05:01:38.816Z","stats":{"pages":1}},
+"active": {"term":"Lima","kind":"users","queue":[{"metric":[25000001,50000000],"created":null,"cursor":null,"page":1},{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T09:54:16.334Z","stats":{"splits":2,"leaves":1,"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":576,"pages":480,"accounts":18477},
-"updatedAt": "2027-01-01T05:01:38.816Z"
+"stats": {"requests":582,"pages":484,"accounts":18544},
+"updatedAt": "2027-01-01T09:54:16.334Z"
 }

@@ -377,19 +377,19 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/ERevere"><img src="https://avatars.githubusercontent.com/u/82168908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ERevere"><b>Elliot</b></a><br><sub>&#64;ERevere · 2 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">36</td>
-<td align="right">12</td>
+<td><a href="https://github.com/shyrz"><img src="https://avatars.githubusercontent.com/u/5728981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shyrz"><b>Shyrz</b></a><br><sub>&#64;shyrz · 126 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">41</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/shyrz"><img src="https://avatars.githubusercontent.com/u/5728981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shyrz"><b>Shyrz</b></a><br><sub>&#64;shyrz · 126 followers</sub></td>
+<td><a href="https://github.com/ERevere"><img src="https://avatars.githubusercontent.com/u/82168908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ERevere"><b>Elliot</b></a><br><sub>&#64;ERevere · 2 followers</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">41</td>
-<td align="right">1</td>
+<td align="right">35</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

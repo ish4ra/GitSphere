@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Good4lien"><img src="https://avatars.githubusercontent.com/u/54048747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Good4lien"><b>Roman</b></a><br><sub>&#64;Good4lien</sub></td>
-<td align="right"><b>1,509</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">17</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -740,8 +740,8 @@
 | 106 | [Alexander](https://github.com/sasha1985y) <sub>&#64;sasha1985y</sub> | **396** | 30 | <sub>Russia, Volgograd</sub> |
 | 107 | [Anna Frolova](https://github.com/anna-dm) <sub>&#64;anna-dm</sub> | **392** | 19 | <sub>Moscow</sub> |
 | 108 | [Maks V. Zaikin](https://github.com/maxzaikin) <sub>&#64;maxzaikin</sub> | **384** | 37 | <sub>Yuzhno-Sakhalinsk, Russia</sub> |
-| 109 | [SHROUK MOHAMED](https://github.com/shroukmohamed5) <sub>&#64;shroukmohamed5</sub> | **378** | 43 | <sub>RUSSIA</sub> |
-| 110 | [Blueberryy](https://github.com/Blueberryy) <sub>&#64;Blueberryy</sub> | **377** | 611 | <sub>Russia</sub> |
+| 109 | [SHROUK MOHAMED](https://github.com/shroukmohamed5) <sub>&#64;shroukmohamed5</sub> | **380** | 43 | <sub>RUSSIA</sub> |
+| 110 | [Blueberryy](https://github.com/Blueberryy) <sub>&#64;Blueberryy</sub> | **378** | 611 | <sub>Russia</sub> |
 | 111 | [Petr Arsentev](https://github.com/peterarsentev) <sub>&#64;peterarsentev</sub> | **377** | 97 | <sub>Russia, Bryansk</sub> |
 | 112 | [Java Online Projects](https://github.com/JavaOPs) <sub>&#64;JavaOPs</sub> | **377** | 21 | <sub>Санкт-Петербург</sub> |
 | 113 | [Ismail Useinov](https://github.com/morphIsmail) <sub>&#64;morphIsmail</sub> | **373** | 66 | <sub>Russia</sub> |
@@ -752,7 +752,7 @@
 | 118 | [Denis Malinochkin](https://github.com/mrmlnc) <sub>&#64;mrmlnc</sub> | **369** | 93 | <sub>Odintsovo, Russia</sub> |
 | 119 | [Almaz](https://github.com/monosans) <sub>&#64;monosans</sub> | **367** | 42 | <sub>Kazan, Russia</sub> |
 | 120 | [Grigorii Lutkov](https://github.com/grigorii-lutkov) <sub>&#64;grigorii-lutkov</sub> | **367** | 1 | <sub>Moscow, Russia</sub> |
-| 121 | [Medical Science Liaison](https://github.com/rolloerro) <sub>&#64;rolloerro</sub> | **363** | 97 | <sub>Moscow</sub> |
+| 121 | [Medical Science Liaison](https://github.com/rolloerro) <sub>&#64;rolloerro</sub> | **364** | 97 | <sub>Moscow</sub> |
 | 122 | [nukeykt](https://github.com/nukeykt) <sub>&#64;nukeykt</sub> | **362** | 48 | <sub>Russia, Yakutsk</sub> |
 | 123 | [Andrey Vlasovskikh](https://github.com/vlasovskikh) <sub>&#64;vlasovskikh</sub> | **355** | 21 | <sub>Saint Petersburg, Russia</sub> |
 | 124 | [VladislavEremeev](https://github.com/VladislavEremeev) <sub>&#64;VladislavEremeev</sub> | **354** | 1 | <sub>Saint Petersburg, Russia</sub> |
@@ -762,9 +762,9 @@
 | 128 | [Anton Nashatyrev](https://github.com/Nashatyrev) <sub>&#64;Nashatyrev</sub> | **340** | 42 | <sub>Saint-Petersburg, Russia</sub> |
 | 129 | [Leonid Evdokimov](https://github.com/darkk) <sub>&#64;darkk</sub> | **339** | 73 | <sub>Saint Petersburg, Russia</sub> |
 | 130 | [Aleksey Vaneev](https://github.com/avaneev) <sub>&#64;avaneev</sub> | **339** | 16 | <sub>Syktyvkar, Komi</sub> |
-| 131 | [Anton Sergeev](https://github.com/Anton-Sergeev-EA) <sub>&#64;Anton-Sergeev-EA</sub> | **338** | 18 | <sub>Russian Federation. Saint-Peter…</sub> |
-| 132 | [Aleksandr Nikitin](https://github.com/nktnlx) <sub>&#64;nktnlx</sub> | **337** | 19 | <sub>St. Petersburg</sub> |
-| 133 | [Egor Rezvyi](https://github.com/Zoomish) <sub>&#64;Zoomish</sub> | **336** | 11 | <sub>Russia</sub> |
+| 131 | [Aleksandr Nikitin](https://github.com/nktnlx) <sub>&#64;nktnlx</sub> | **337** | 19 | <sub>St. Petersburg</sub> |
+| 132 | [Anton Sergeev](https://github.com/Anton-Sergeev-EA) <sub>&#64;Anton-Sergeev-EA</sub> | **335** | 18 | <sub>Russian Federation. Saint-Peter…</sub> |
+| 133 | [Egor Rezvyi](https://github.com/Zoomish) <sub>&#64;Zoomish</sub> | **334** | 11 | <sub>Russia</sub> |
 | 134 | [Dmitry Tsepelev](https://github.com/DmitryTsepelev) <sub>&#64;DmitryTsepelev</sub> | **333** | 41 | <sub>Russia, Vladimir</sub> |
 | 135 | [Maks Korystov](https://github.com/Maks00071) <sub>&#64;Maks00071</sub> | **332** | 15 | <sub>Moscow</sub> |
 | 136 | [Alexander Moiseev](https://github.com/SoberGrim) <sub>&#64;SoberGrim</sub> | **331** | 60 | <sub>Russia, Volgograd</sub> |
@@ -776,10 +776,10 @@
 | 142 | [pyscodes](https://github.com/Pyscodes-pro) <sub>&#64;Pyscodes-pro</sub> | **318** | 8 | <sub>moskow,Russia</sub> |
 | 143 | [Pavel Selivanov](https://github.com/pauljamm) <sub>&#64;pauljamm</sub> | **315** | 20 | <sub>Russia, Moscow</sub> |
 | 144 | [Sergey Zhuk](https://github.com/seregazhuk) <sub>&#64;seregazhuk</sub> | **313** | 55 | <sub>Bryansk, Russia</sub> |
-| 145 | [Kirova Ann](https://github.com/AnnaCVrecruitment) <sub>&#64;AnnaCVrecruitment</sub> | **313** | 15 | <sub>Moscow</sub> |
-| 146 | [Олег Козырев](https://github.com/olezhek28) <sub>&#64;olezhek28</sub> | **313** | 12 | <sub>Санкт-Петербург</sub> |
-| 147 | [olegos](https://github.com/olegos2) <sub>&#64;olegos2</sub> | **313** | 7 | <sub>Dolgoprudny</sub> |
-| 148 | [xreqy-qrays](https://github.com/h4ck3r-loverdark) <sub>&#64;h4ck3r-loverdark</sub> | **313** | 2 | <sub>🇷🇺ı love my githup profil - I…</sub> |
+| 145 | [Олег Козырев](https://github.com/olezhek28) <sub>&#64;olezhek28</sub> | **313** | 12 | <sub>Санкт-Петербург</sub> |
+| 146 | [olegos](https://github.com/olegos2) <sub>&#64;olegos2</sub> | **313** | 7 | <sub>Dolgoprudny</sub> |
+| 147 | [xreqy-qrays](https://github.com/h4ck3r-loverdark) <sub>&#64;h4ck3r-loverdark</sub> | **313** | 2 | <sub>🇷🇺ı love my githup profil - I…</sub> |
+| 148 | [Kirova Ann](https://github.com/AnnaCVrecruitment) <sub>&#64;AnnaCVrecruitment</sub> | **312** | 15 | <sub>Moscow</sub> |
 | 149 | [Denis Demidov](https://github.com/ddemidov) <sub>&#64;ddemidov</sub> | **311** | 52 | <sub>Kazan, Russia</sub> |
 | 150 | [CODeRUS](https://github.com/CODeRUS) <sub>&#64;CODeRUS</sub> | **310** | 171 | <sub>Russia</sub> |
 | 151 | [Marley](https://github.com/webmakaka) <sub>&#64;webmakaka</sub> | **309** | 207 | <sub>Russia, Moscow</sub> |
@@ -999,9 +999,9 @@
 | 357 | [Vasiliy Usov](https://github.com/DobbyWanKenoby) <sub>&#64;DobbyWanKenoby</sub> | **167** | 21 | <sub>Moscow</sub> |
 | 358 | [Ruslan Prokhorov](https://github.com/GnuriaN) <sub>&#64;GnuriaN</sub> | **167** | 15 | <sub>Russia, Nizhniy Novgorod</sub> |
 | 359 | [Максим Понамарев](https://github.com/Bafomet666) <sub>&#64;Bafomet666</sub> | **167** | 6 | <sub>Москва</sub> |
-| 360 | [Igor Starikov](https://github.com/idlesign) <sub>&#64;idlesign</sub> | **166** | 92 | <sub>Russia</sub> |
-| 361 | [Denis Trunov](https://github.com/TDenisM) <sub>&#64;TDenisM</sub> | **166** | 18 | <sub>Moscow, Russia</sub> |
-| 362 | [Ilya Petrash](https://github.com/gil9red) <sub>&#64;gil9red</sub> | **165** | 180 | <sub>Russia</sub> |
+| 360 | [Ilya Petrash](https://github.com/gil9red) <sub>&#64;gil9red</sub> | **166** | 180 | <sub>Russia</sub> |
+| 361 | [Igor Starikov](https://github.com/idlesign) <sub>&#64;idlesign</sub> | **166** | 92 | <sub>Russia</sub> |
+| 362 | [Denis Trunov](https://github.com/TDenisM) <sub>&#64;TDenisM</sub> | **166** | 18 | <sub>Moscow, Russia</sub> |
 | 363 | [Ivan Arkhipov](https://github.com/IvanArkhipov1999) <sub>&#64;IvanArkhipov1999</sub> | **165** | 33 | <sub>St. Petersburg, Russia</sub> |
 | 364 | [Artur Idrisov](https://github.com/RealTheOne) <sub>&#64;RealTheOne</sub> | **165** | 16 | <sub>Ufa</sub> |
 | 365 | [Stanislav Sorochenko](https://github.com/Staks-sor) <sub>&#64;Staks-sor</sub> | **164** | 53 | <sub>мурманск</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

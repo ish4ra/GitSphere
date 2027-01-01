@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>200</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>200</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Popwers"><img src="https://avatars.githubusercontent.com/u/57935732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Popwers"><b>Lionel Bataille</b></a><br><sub>&#64;Popwers · 3 followers</sub></td>
-<td align="right"><b>849</b></td>
-<td align="right">668</td>
-<td align="right">179</td>
+<td align="right"><b>869</b></td>
+<td align="right">676</td>
+<td align="right">191</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -216,9 +216,9 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/John361"><img src="https://avatars.githubusercontent.com/u/20155208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John361"><b>John</b></a><br><sub>&#64;John361 · 4 followers</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>360</b></td>
 <td align="right">270</td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td align="right">0</td>
 <td align="right">31</td>
 </tr>
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/ju-lit-hein"><img src="https://avatars.githubusercontent.com/u/84654883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ju-lit-hein"><b>Julien Ferdinand</b></a><br><sub>&#64;ju-lit-hein · 12 followers</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">125</td>
+<td align="right">92</td>
+<td align="right">115</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/SOYOO974"><img src="https://avatars.githubusercontent.com/u/74067140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SOYOO974"><b>SOYOO</b></a><br><sub>&#64;SOYOO974 · 1 followers</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">338</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/ju-lit-hein"><img src="https://avatars.githubusercontent.com/u/84654883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ju-lit-hein"><b>Julien Ferdinand</b></a><br><sub>&#64;ju-lit-hein · 12 followers</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">118</td>
-<td align="right">91</td>
-<td align="right">115</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -287,19 +287,19 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/slayercode1"><img src="https://avatars.githubusercontent.com/u/86052870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slayercode1"><b>Yann Clain</b></a><br><sub>&#64;slayercode1 · 2 followers</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">279</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Nathan17reunion"><img src="https://avatars.githubusercontent.com/u/186296771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathan17reunion"><b>Rayan ROWER</b></a><br><sub>&#64;Nathan17reunion · 1 followers</sub></td>
+<td align="right"><b>286</b></td>
+<td align="right">282</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Nathan17reunion"><img src="https://avatars.githubusercontent.com/u/186296771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathan17reunion"><b>Rayan ROWER</b></a><br><sub>&#64;Nathan17reunion · 1 followers</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">220</td>
-<td align="right">0</td>
+<td><a href="https://github.com/slayercode1"><img src="https://avatars.githubusercontent.com/u/86052870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slayercode1"><b>Yann Clain</b></a><br><sub>&#64;slayercode1 · 2 followers</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">279</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1047,12 +1047,12 @@
 | 🥇 | [Julien Metral](https://github.com/jubasse) <sub>&#64;jubasse</sub> | **911** | #3 |
 | 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **554** | #1 |
 | 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **297** | #2 |
-| 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **183** | #11 |
-| 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **179** | #8 |
+| 4 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **191** | #8 |
+| 5 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **183** | #11 |
 | 6 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **154** | #4 |
 | 7 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **127** | #21 |
 | 8 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
-| 9 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **91** | #25 |
+| 9 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **92** | #24 |
 | 10 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **89** | #9 |
 
 </details>
@@ -1063,7 +1063,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **266** | #11 |
-| 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **115** | #25 |
+| 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **115** | #24 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **51** | #19 |
 | 4 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **41** | #1 |
 | 5 | [Yochann](https://github.com/YFPM) <sub>&#64;YFPM</sub> | **28** | #43 |

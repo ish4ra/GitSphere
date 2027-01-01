@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann</sub></td>
-<td align="right"><b>11,169</b></td>
+<td align="right"><b>11,184</b></td>
 <td align="right">154</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -150,16 +150,16 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/jamztang"><img src="https://avatars.githubusercontent.com/u/852375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamztang"><b>James Tang</b></a><br><sub>&#64;jamztang</sub></td>
-<td align="right"><b>1,055</b></td>
-<td align="right">105</td>
+<td><a href="https://github.com/robbin"><img src="https://avatars.githubusercontent.com/u/55448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbin"><b>Fan Kai</b></a><br><sub>&#64;robbin</sub></td>
+<td align="right"><b>1,056</b></td>
+<td align="right">18</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/robbin"><img src="https://avatars.githubusercontent.com/u/55448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbin"><b>Fan Kai</b></a><br><sub>&#64;robbin</sub></td>
-<td align="right"><b>1,054</b></td>
-<td align="right">18</td>
+<td><a href="https://github.com/jamztang"><img src="https://avatars.githubusercontent.com/u/852375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamztang"><b>James Tang</b></a><br><sub>&#64;jamztang</sub></td>
+<td align="right"><b>1,055</b></td>
+<td align="right">105</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelmansuy"><b>Raphael MANSUY</b></a><br><sub>&#64;raphaelmansuy</sub></td>
 <td align="right"><b>330</b></td>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><sub>Hong Kong SAR</sub></td>
 </tr>
 <tr>
@@ -735,8 +735,8 @@
 | 101 | [Ilmari Heikkinen](https://github.com/kig) <sub>&#64;kig</sub> | **324** | 116 | <sub>Hong Kong</sub> |
 | 102 | [KINO](https://github.com/HViktorTsoi) <sub>&#64;HViktorTsoi</sub> | **324** | 79 | <sub>Hong Kong</sub> |
 | 103 | [Rui Xu](https://github.com/Xrvitd) <sub>&#64;Xrvitd</sub> | **323** | 40 | <sub>Hong Kong</sub> |
-| 104 | [追马](https://github.com/zhuima) <sub>&#64;zhuima</sub> | **322** | 231 | <sub>Hong Kong</sub> |
-| 105 | [Jiabin Tang](https://github.com/tjb-tech) <sub>&#64;tjb-tech</sub> | **321** | 68 | <sub>Hong Kong</sub> |
+| 104 | [追马](https://github.com/zhuima) <sub>&#64;zhuima</sub> | **322** | 232 | <sub>Hong Kong</sub> |
+| 105 | [Jiabin Tang](https://github.com/tjb-tech) <sub>&#64;tjb-tech</sub> | **322** | 68 | <sub>Hong Kong</sub> |
 | 106 | [Jay Jijie Chen](https://github.com/jijiechen) <sub>&#64;jijiechen</sub> | **320** | 114 | <sub>Hong Kong</sub> |
 | 107 | [Tobias Büschel](https://github.com/tobiasbueschel) <sub>&#64;tobiasbueschel</sub> | **320** | 57 | <sub>Hong Kong</sub> |
 | 108 | [Mike Polinowski](https://github.com/mpolinowski) <sub>&#64;mpolinowski</sub> | **319** | 341 | <sub>Shenzhen/Hongkong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

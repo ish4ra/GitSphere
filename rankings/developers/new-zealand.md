@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/hellodigua"><img src="https://avatars.githubusercontent.com/u/9943164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellodigua"><b>digua</b></a><br><sub>&#64;hellodigua</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">21</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/ndbroadbent"><img src="https://avatars.githubusercontent.com/u/139536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndbroadbent"><b>Nathan Broadbent</b></a><br><sub>&#64;ndbroadbent</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">388</td>
 <td><sub>Paihia, New Zealand</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/hellodigua"><img src="https://avatars.githubusercontent.com/u/9943164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellodigua"><b>digua</b></a><br><sub>&#64;hellodigua</sub></td>
+<td align="right"><b>359</b></td>
+<td align="right">21</td>
+<td><sub>Auckland</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/mosajjal"><img src="https://avatars.githubusercontent.com/u/10158936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mosajjal"><b>Ali</b></a><br><sub>&#64;mosajjal</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">82</td>
 <td><sub>Auckland, Aotearoa</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

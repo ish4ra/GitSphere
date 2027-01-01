@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 397</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 174</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 397</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 177</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>177</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/naurissteins"><img src="https://avatars.githubusercontent.com/u/5653746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naurissteins"><b>Nauris Steins</b></a><br><sub>&#64;naurissteins · 15 followers</sub></td>
+<td align="right"><b>5,344</b></td>
+<td align="right">3,502</td>
+<td align="right">1,806</td>
+<td align="right">9</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jameswol-ai"><b>James Wol</b></a><br><sub>&#64;jameswol-ai · 5 followers</sub></td>
 <td align="right"><b>5,210</b></td>
 <td align="right">5,183</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/naurissteins"><img src="https://avatars.githubusercontent.com/u/5653746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naurissteins"><b>Nauris Steins</b></a><br><sub>&#64;naurissteins · 15 followers</sub></td>
-<td align="right"><b>5,207</b></td>
-<td align="right">3,433</td>
-<td align="right">1,738</td>
-<td align="right">9</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/RshaCuDeVidro"><img src="https://avatars.githubusercontent.com/u/68353146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RshaCuDeVidro"><b>Rsha</b></a><br><sub>&#64;RshaCuDeVidro · 62 followers</sub></td>
-<td align="right"><b>1,672</b></td>
-<td align="right">1,656</td>
+<td align="right"><b>1,707</b></td>
+<td align="right">1,691</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–174
+### Ranks 101–177
 
 <details>
-<summary><b>Ranks 101–174</b></summary>
+<summary><b>Ranks 101–177</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -994,20 +994,23 @@
 | 158 | [Pajwan james](https://github.com/donp7) <sub>&#64;donp7</sub> | **1** | 0 | 0 | 0 | 0 |
 | 159 | [Gano Lual](https://github.com/ganojohn86-oss) <sub>&#64;ganojohn86-oss</sub> | **1** | 0 | 0 | 0 | 0 |
 | 160 | [Garang Dut Akol](https://github.com/garangdut257-hue) <sub>&#64;garangdut257-hue</sub> | **1** | 0 | 0 | 0 | 0 |
-| 161 | [James Aleek Majok Ameret](https://github.com/James-Aleek) <sub>&#64;James-Aleek</sub> | **1** | 0 | 0 | 0 | 0 |
-| 162 | [Jimmy](https://github.com/jimmyboii910-art) <sub>&#64;jimmyboii910-art</sub> | **1** | 0 | 0 | 0 | 0 |
-| 163 | [khamis Simon](https://github.com/khamisjames98-create) <sub>&#64;khamisjames98-create</sub> | **1** | 0 | 0 | 0 | 0 |
-| 164 | [Khor](https://github.com/khorpalboth-cell) <sub>&#64;khorpalboth-cell</sub> | **1** | 0 | 0 | 0 | 0 |
-| 165 | [Lino Manut Mayol Ring Malith](https://github.com/linomanutmayolringmalith12-netizen) <sub>&#64;linomanutmayolringmalith12-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [AstroByte](https://github.com/lowkeyfluxkyzyxurddk) <sub>&#64;lowkeyfluxkyzyxurddk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 167 | [Mading Anyieth Mading](https://github.com/MadingAnyiethMading) <sub>&#64;MadingAnyiethMading</sub> | **1** | 0 | 0 | 0 | 0 |
-| 168 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [Nhial Mawien](https://github.com/NhialMawien) <sub>&#64;NhialMawien</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Pieng Bol](https://github.com/pieng-IT) <sub>&#64;pieng-IT</sub> | **1** | 0 | 0 | 0 | 0 |
-| 172 | [South Sudan People&#39;s Defense Force&#39;s](https://github.com/sspdfpaydesk) <sub>&#64;sspdfpaydesk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 173 | [Victor Tabuley Santino](https://github.com/victortabuley-eng) <sub>&#64;victortabuley-eng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 174 | [William M. Deng](https://github.com/williamdengAI) <sub>&#64;williamdengAI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 161 | [hawkgamez-sc](https://github.com/hawkgamez-sc) <sub>&#64;hawkgamez-sc</sub> | **1** | 0 | 0 | 0 | 0 |
+| 162 | [James Aleek Majok Ameret](https://github.com/James-Aleek) <sub>&#64;James-Aleek</sub> | **1** | 0 | 0 | 0 | 0 |
+| 163 | [Jimmy](https://github.com/jimmyboii910-art) <sub>&#64;jimmyboii910-art</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [JOSEPH ALFRED KUTU](https://github.com/Joseph-Alfred-Kutu) <sub>&#64;Joseph-Alfred-Kutu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 165 | [khamis Simon](https://github.com/khamisjames98-create) <sub>&#64;khamisjames98-create</sub> | **1** | 0 | 0 | 0 | 0 |
+| 166 | [Khor](https://github.com/khorpalboth-cell) <sub>&#64;khorpalboth-cell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [Lino Manut Mayol Ring Malith](https://github.com/linomanutmayolringmalith12-netizen) <sub>&#64;linomanutmayolringmalith12-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [AstroByte](https://github.com/lowkeyfluxkyzyxurddk) <sub>&#64;lowkeyfluxkyzyxurddk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Mading Anyieth Mading](https://github.com/MadingAnyiethMading) <sub>&#64;MadingAnyiethMading</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Marhababookings-hub](https://github.com/marhababookings-hub) <sub>&#64;marhababookings-hub</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 173 | [Nhial Mawien](https://github.com/NhialMawien) <sub>&#64;NhialMawien</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [Pieng Bol](https://github.com/pieng-IT) <sub>&#64;pieng-IT</sub> | **1** | 0 | 0 | 0 | 0 |
+| 175 | [South Sudan People&#39;s Defense Force&#39;s](https://github.com/sspdfpaydesk) <sub>&#64;sspdfpaydesk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 176 | [Victor Tabuley Santino](https://github.com/victortabuley-eng) <sub>&#64;victortabuley-eng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 177 | [William M. Deng](https://github.com/williamdengAI) <sub>&#64;williamdengAI</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1018,13 +1021,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **1,738** | #4 |
+| 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **1,806** | #3 |
 | 🥈 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **177** | #9 |
 | 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **161** | #12 |
 | 4 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **84** | #7 |
 | 5 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #10 |
 | 6 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **27** | #28 |
-| 7 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **16** | #3 |
+| 7 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **16** | #4 |
 | 8 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #23 |
 | 9 | [XaLabs03](https://github.com/bearded7) <sub>&#64;bearded7</sub> | **6** | #26 |
 | 10 | [David Leek](https://github.com/davelee001) <sub>&#64;davelee001</sub> | **4** | #2 |
@@ -1036,7 +1039,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **9** | #4 |
+| 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **9** | #3 |
 | 🥈 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **4** | #10 |
 | 🥉 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **3** | #7 |
 | 4 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **2** | #12 |
@@ -1054,7 +1057,7 @@
 | 🥇 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #7 |
 | 🥈 | [Nhial Cham](https://github.com/nhial-cham) <sub>&#64;nhial-cham</sub> | **18** | #17 |
 | 🥉 | [GUBBBBBBBBBBBBBBBY](https://github.com/chunkyhunky12) <sub>&#64;chunkyhunky12</sub> | **13** | #65 |
-| 4 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **6** | #4 |
+| 4 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **6** | #3 |
 | 5 | [cholthipaul](https://github.com/cholthi) <sub>&#64;cholthi</sub> | **2** | #67 |
 | 6 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **1** | #10 |
 | 7 | [Drago Samuel Jared](https://github.com/Drago-cod) <sub>&#64;Drago-cod</sub> | **1** | #22 |
@@ -1067,8 +1070,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 394 of 397 discovered developers (3 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 397 of 397 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/rmarinho"><img src="https://avatars.githubusercontent.com/u/1235097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmarinho"><b>Rui Marinho</b></a><br><sub>&#64;rmarinho</sub></td>
+<td><a href="https://github.com/methodmissing"><img src="https://avatars.githubusercontent.com/u/379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/methodmissing"><b>Lourens Naudé</b></a><br><sub>&#64;methodmissing</sub></td>
 <td align="right"><b>369</b></td>
-<td align="right">170</td>
-<td><sub>Portugal</sub></td>
+<td align="right">110</td>
+<td><sub>Funchal, Madeira, Portugal</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Lourens Naudé](https://github.com/methodmissing) <sub>&#64;methodmissing</sub> | **369** | 110 | <sub>Funchal, Madeira, Portugal</sub> |
+| 101 | [Rui Marinho](https://github.com/rmarinho) <sub>&#64;rmarinho</sub> | **368** | 170 | <sub>Portugal</sub> |
 | 102 | [Roberto Cortez](https://github.com/radcortez) <sub>&#64;radcortez</sub> | **368** | 149 | <sub>Coimbra, Portugal</sub> |
 | 103 | [Daniil Baida](https://github.com/DaniilBaida) <sub>&#64;DaniilBaida</sub> | **367** | 3 | <sub>Barreiro, Portugal</sub> |
-| 104 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **357** | 127 | <sub>Lisboa, Portugal</sub> |
+| 104 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **358** | 127 | <sub>Lisboa, Portugal</sub> |
 | 105 | [Pedro Dias](https://github.com/apocas) <sub>&#64;apocas</sub> | **355** | 92 | <sub>Portugal</sub> |
 | 106 | [Vitalii Rudnykh](https://github.com/a2u) <sub>&#64;a2u</sub> | **350** | 15 | <sub>Portugal</sub> |
 | 107 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **349** | 77 | <sub>Porto - Portugal</sub> |
@@ -747,7 +747,7 @@
 | 113 | [Diego Arthur](https://github.com/digoarthur) <sub>&#64;digoarthur</sub> | **342** | 77 | <sub>Portugal</sub> |
 | 114 | [João Ribeiro](https://github.com/sys4soft) <sub>&#64;sys4soft</sub> | **341** | 21 | <sub>Portugal</sub> |
 | 115 | [Fabrícia Diniz](https://github.com/FabriciaDiniz) <sub>&#64;FabriciaDiniz</sub> | **339** | 29 | <sub>Fiães</sub> |
-| 116 | [Ani](https://github.com/AniLeo) <sub>&#64;AniLeo</sub> | **336** | 23 | <sub>Portugal</sub> |
+| 116 | [Ani](https://github.com/AniLeo) <sub>&#64;AniLeo</sub> | **337** | 23 | <sub>Portugal</sub> |
 | 117 | [Celso Martinho](https://github.com/celso) <sub>&#64;celso</sub> | **332** | 38 | <sub>Lisbon, Portugal</sub> |
 | 118 | [Daniel Cukier](https://github.com/danicuki) <sub>&#64;danicuki</sub> | **324** | 165 | <sub>Portugal</sub> |
 | 119 | [Francisco Madeira](https://github.com/xiCO2k) <sub>&#64;xiCO2k</sub> | **322** | 145 | <sub>Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

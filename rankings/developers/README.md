@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,588** developers ranked
+**250** countries and territories · **168,589** developers ranked
 
 <sub>🟢 176 published · 🟡 74 provisional</sub>
 
@@ -94,7 +94,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 529 | 1.8k | <sub>&#64;SouleymaneSy7 · 459</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 461 | 1.6k | <sub>&#64;pquentin · 192</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 385 | 1.4k | <sub>&#64;yvan-ngoahitsi · 120</sub> |
-| 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 573 | 1.4k | <sub>&#64;KamoheloKoali · 247</sub> |
+| 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 574 | 1.4k | <sub>&#64;KamoheloKoali · 247</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 80</sub> |
 | 46 | 🇹🇩 [Chad](./chad.md) | 🟢 337 | 928 | <sub>&#64;Helionux · 218</sub> |
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 380 | 818 | <sub>&#64;wandilemawelela · 192</sub> |
@@ -160,7 +160,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟢 1,000 | 7.5k | <sub>&#64;tortuvshin · 1.7k</sub> |
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 6.1k | <sub>&#64;Lienol · 955</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟢 792 | 4.6k | <sub>&#64;kemal-atayev · 246</sub> |
-| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.1k | <sub>&#64;RahimovAbdurahmon · 286</sub> |
+| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.2k | <sub>&#64;RahimovAbdurahmon · 286</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 722</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 209</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 622</sub> |

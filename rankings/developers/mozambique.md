@@ -1027,9 +1027,9 @@
 | 385 | [Anibal&#95;CODE](https://github.com/Anibal-code79) <sub>&#64;Anibal-code79</sub> | **8** | 20 | <sub>Matola</sub> |
 | 386 | [Salmento Chitlango](https://github.com/salmento) <sub>&#64;salmento</sub> | **8** | 19 | <sub>Mozambique</sub> |
 | 387 | [Helio Engrácia Mapupo](https://github.com/Helio023) <sub>&#64;Helio023</sub> | **8** | 17 | <sub>Mozambique</sub> |
-| 388 | [Nilton Matias](https://github.com/nilton-matias) <sub>&#64;nilton-matias</sub> | **8** | 16 | <sub>Moçambique, Maputo Cidade</sub> |
-| 389 | [aasfrancisco](https://github.com/aasfrancisco) <sub>&#64;aasfrancisco</sub> | **8** | 15 | <sub>Maputo</sub> |
-| 390 | [Edilson Hilario](https://github.com/Edilson24) <sub>&#64;Edilson24</sub> | **8** | 15 | <sub>Moçambique</sub> |
+| 388 | [Edilson Hilario](https://github.com/Edilson24) <sub>&#64;Edilson24</sub> | **8** | 16 | <sub>Moçambique</sub> |
+| 389 | [Nilton Matias](https://github.com/nilton-matias) <sub>&#64;nilton-matias</sub> | **8** | 16 | <sub>Moçambique, Maputo Cidade</sub> |
+| 390 | [aasfrancisco](https://github.com/aasfrancisco) <sub>&#64;aasfrancisco</sub> | **8** | 15 | <sub>Maputo</sub> |
 | 391 | [Gilberto Botas Júnior](https://github.com/GilbertoBotas) <sub>&#64;GilbertoBotas</sub> | **8** | 15 | <sub>Maputo</sub> |
 | 392 | [Helénio Lucas](https://github.com/heleniolucas0420) <sub>&#64;heleniolucas0420</sub> | **8** | 14 | <sub>Maputo</sub> |
 | 393 | [Djafta](https://github.com/djafta) <sub>&#64;djafta</sub> | **8** | 12 | <sub>Mozambique</sub> |

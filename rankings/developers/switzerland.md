@@ -862,7 +862,7 @@
 | 228 | [Maximilian Schiller](https://github.com/BetaHuhn) <sub>&#64;BetaHuhn</sub> | **334** | 75 | <sub>Switzerland</sub> |
 | 229 | [Zixiang Zhao](https://github.com/Zhaozixiang1228) <sub>&#64;Zhaozixiang1228</sub> | **334** | 14 | <sub>Zurich, Switzerland</sub> |
 | 230 | [swincacoin](https://github.com/swincacoin) <sub>&#64;swincacoin</sub> | **334** | 8 | <sub>SWITZERLAND, Bahnhofstrasse 10,…</sub> |
-| 231 | [Kevin Mader](https://github.com/kmader) <sub>&#64;kmader</sub> | **330** | 190 | <sub>Zurich, Switzerland</sub> |
+| 231 | [Kevin Mader](https://github.com/kmader) <sub>&#64;kmader</sub> | **331** | 190 | <sub>Zurich, Switzerland</sub> |
 | 232 | [Denys Shabalin](https://github.com/densh) <sub>&#64;densh</sub> | **329** | 20 | <sub>Zurich, Switzerland</sub> |
 | 233 | [David Mignot](https://github.com/idflood) <sub>&#64;idflood</sub> | **328** | 77 | <sub>Fribourg</sub> |
 | 234 | [Pierre-Yves Ritschard](https://github.com/pyr) <sub>&#64;pyr</sub> | **328** | 58 | <sub>Lausanne, Switzerland</sub> |
@@ -1159,9 +1159,9 @@
 | 509 | [Felix Fontein](https://github.com/felixfontein) <sub>&#64;felixfontein</sub> | **165** | 139 | <sub>Switzerland</sub> |
 | 510 | [DataComputerSecurity](https://github.com/DataComputerSecurity) <sub>&#64;DataComputerSecurity</sub> | **165** | 106 | <sub>🇨🇭 Swiss 🇨🇭</sub> |
 | 511 | [Antoine Bosselut](https://github.com/atcbosselut) <sub>&#64;atcbosselut</sub> | **165** | 34 | <sub>Lausanne</sub> |
-| 512 | [Andreas Schempp](https://github.com/aschempp) <sub>&#64;aschempp</sub> | **163** | 117 | <sub>Lyss, Switzerland</sub> |
-| 513 | [Simon Appel](https://github.com/appinho) <sub>&#64;appinho</sub> | **163** | 60 | <sub>Zurich, Switzerland</sub> |
-| 514 | [Marco Sero](https://github.com/MarcoSero) <sub>&#64;MarcoSero</sub> | **163** | 44 | <sub>Zürich, Switzerland</sub> |
+| 512 | [Marco Sero](https://github.com/MarcoSero) <sub>&#64;MarcoSero</sub> | **164** | 44 | <sub>Zürich, Switzerland</sub> |
+| 513 | [Andreas Schempp](https://github.com/aschempp) <sub>&#64;aschempp</sub> | **163** | 117 | <sub>Lyss, Switzerland</sub> |
+| 514 | [Simon Appel](https://github.com/appinho) <sub>&#64;appinho</sub> | **163** | 60 | <sub>Zurich, Switzerland</sub> |
 | 515 | [Jan Hug](https://github.com/dulnan) <sub>&#64;dulnan</sub> | **163** | 40 | <sub>Zürich, Switzerland</sub> |
 | 516 | [Daniel Gasienica](https://github.com/gasi) <sub>&#64;gasi</sub> | **162** | 119 | <sub>Zürich, Switzerland</sub> |
 | 517 | [David Gschwend](https://github.com/dgschwend) <sub>&#64;dgschwend</sub> | **162** | 8 | <sub>Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

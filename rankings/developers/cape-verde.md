@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Jorgegabrielsantos"><img src="https://avatars.githubusercontent.com/u/214547348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorgegabrielsantos"><b>Jorge Gabriel</b></a><br><sub>&#64;Jorgegabrielsantos</sub></td>
-<td align="right"><b>356</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">56</td>
 <td><sub>Cape Verde,Praia</sub></td>
 </tr>
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">7</td>
-<td><sub>Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/bdbergeron"><img src="https://avatars.githubusercontent.com/u/4922613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdbergeron"><b>Brad Bergeron</b></a><br><sub>&#64;bdbergeron</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">16</td>
 <td><sub>SF, CA</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/Mell-B2"><img src="https://avatars.githubusercontent.com/u/304657841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mell-B2"><b>Melissa Baptista</b></a><br><sub>&#64;Mell-B2</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">7</td>
+<td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>

@@ -134,6 +134,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/fijianblood"><img src="https://avatars.githubusercontent.com/u/118872841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fijianblood"><b>Josese Sahib</b></a><br><sub>&#64;fijianblood · 0 followers</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">140</td>
+<td align="right">105</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/rudrprasad05"><img src="https://avatars.githubusercontent.com/u/84302015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rudrprasad05"><b>Rudr Prasad</b></a><br><sub>&#64;rudrprasad05 · 23 followers</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">200</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/grey0758"><img src="https://avatars.githubusercontent.com/u/110289906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grey0758"><b>徐业辉</b></a><br><sub>&#64;grey0758 · 2 followers</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">177</td>
@@ -142,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><a href="https://github.com/ArmancTeam"><img src="https://avatars.githubusercontent.com/u/283519513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmancTeam"><b>ALKR</b></a><br><sub>&#64;ArmancTeam · 0 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">202</td>
@@ -151,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
 <td><a href="https://github.com/codeshareman"><img src="https://avatars.githubusercontent.com/u/8360377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeshareman"><b>mrzzz</b></a><br><sub>&#64;codeshareman · 20 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">211</td>
@@ -160,31 +178,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Alia-124"><img src="https://avatars.githubusercontent.com/u/298633273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alia-124"><b>Nancy Salaiau</b></a><br><sub>&#64;Alia-124 · 0 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">205</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/fijianblood"><img src="https://avatars.githubusercontent.com/u/118872841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fijianblood"><b>Josese Sahib</b></a><br><sub>&#64;fijianblood · 0 followers</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">122</td>
-<td align="right">82</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/rudrprasad05"><img src="https://avatars.githubusercontent.com/u/84302015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rudrprasad05"><b>Rudr Prasad</b></a><br><sub>&#64;rudrprasad05 · 23 followers</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">181</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1245,8 +1245,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lueilwit](https://github.com/188867052) <sub>&#64;188867052</sub> | **527** | #2 |
-| 🥈 | [Pew](https://github.com/Geekmaxxer) <sub>&#64;Geekmaxxer</sub> | **89** | #4 |
-| 🥉 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **82** | #17 |
+| 🥈 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **105** | #13 |
+| 🥉 | [Pew](https://github.com/Geekmaxxer) <sub>&#64;Geekmaxxer</sub> | **89** | #4 |
 | 4 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #32 |
 | 5 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #6 |
 | 6 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **44** | #26 |

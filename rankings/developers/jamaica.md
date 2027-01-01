@@ -269,16 +269,16 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/FikraDev"><img src="https://avatars.githubusercontent.com/u/64227756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FikraDev"><b>Ryan Campbell</b></a><br><sub>&#64;FikraDev</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">26</td>
+<td><a href="https://github.com/David-Donaldson"><img src="https://avatars.githubusercontent.com/u/20446545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Donaldson"><b>David D.</b></a><br><sub>&#64;David-Donaldson</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">8</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/David-Donaldson"><img src="https://avatars.githubusercontent.com/u/20446545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Donaldson"><b>David D.</b></a><br><sub>&#64;David-Donaldson</sub></td>
+<td><a href="https://github.com/FikraDev"><img src="https://avatars.githubusercontent.com/u/64227756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FikraDev"><b>Ryan Campbell</b></a><br><sub>&#64;FikraDev</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">8</td>
+<td align="right">26</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
@@ -755,7 +755,7 @@
 | 121 | [Andre Piper](https://github.com/andrepiper) <sub>&#64;andrepiper</sub> | **14** | 48 | <sub>Jamaica</sub> |
 | 122 | [Chester Johnson](https://github.com/ceejayps) <sub>&#64;ceejayps</sub> | **14** | 46 | <sub>montego bay, jamaica</sub> |
 | 123 | [Tyrese Morgan](https://github.com/The-Azure-Coder) <sub>&#64;The-Azure-Coder</sub> | **14** | 37 | <sub>Jamaica</sub> |
-| 124 | [Yerodin](https://github.com/yerodin) <sub>&#64;yerodin</sub> | **14** | 33 | <sub>Jamaica</sub> |
+| 124 | [Yerodin](https://github.com/yerodin) <sub>&#64;yerodin</sub> | **14** | 34 | <sub>Jamaica</sub> |
 | 125 | [Gary Roberts](https://github.com/GaryRoberts) <sub>&#64;GaryRoberts</sub> | **14** | 24 | <sub>Jamaica</sub> |
 | 126 | [Dinito Thompson](https://github.com/DinitoThompson) <sub>&#64;DinitoThompson</sub> | **14** | 23 | <sub>Jamaica</sub> |
 | 127 | [Lance Cameron](https://github.com/vishtany) <sub>&#64;vishtany</sub> | **14** | 18 | <sub>Jamaica</sub> |

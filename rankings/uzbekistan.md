@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/FROWNINGdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FROWNINGdev/orm-lens"><b>FROWNINGdev/orm-lens</b></a><br><sub>ER diagrams, N+1 detection, schema drift &amp; migration-risk linting for Django, SQLAlchemy, Prisma, Drizzle, Rails, EF Co…</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">83</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/gbtb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbtb/nix-stable-diffusion"><b>gbtb/nix-stable-diffusion</b></a><br><sub>Flake for running SD on NixOS</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">25</td>
 <td>Nix</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/FROWNINGdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FROWNINGdev/orm-lens"><b>FROWNINGdev/orm-lens</b></a><br><sub>ER diagrams, N+1 detection, schema drift &amp; migration-risk linting for Django, SQLAlchemy, Prisma, Drizzle, Rails, EF Co…</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">79</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>

@@ -278,21 +278,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/Replica17"><img src="https://avatars.githubusercontent.com/u/12565909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Replica17"><b>Replica17</b></a><br><sub>&#64;Replica17 · 0 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/rowellfortune"><img src="https://avatars.githubusercontent.com/u/14199186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rowellfortune"><b>rowellfortune</b></a><br><sub>&#64;rowellfortune · 4 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">28</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/Replica17"><img src="https://avatars.githubusercontent.com/u/12565909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Replica17"><b>Replica17</b></a><br><sub>&#64;Replica17 · 0 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -332,15 +332,6 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/BeefyDrewy"><img src="https://avatars.githubusercontent.com/u/113204351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeefyDrewy"><b>Andrew Atmonadi</b></a><br><sub>&#64;BeefyDrewy · 3 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">28</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/TaufiqSultan"><img src="https://avatars.githubusercontent.com/u/35384280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaufiqSultan"><b>Taufiq Sultan</b></a><br><sub>&#64;TaufiqSultan · 4 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">28</td>
@@ -349,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karel95"><b>Karel Hernández</b></a><br><sub>&#64;Karel95 · 33 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">26</td>
@@ -358,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/BeVeeVee"><img src="https://avatars.githubusercontent.com/u/90844787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeVeeVee"><b>Shae</b></a><br><sub>&#64;BeVeeVee · 2 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
@@ -367,10 +358,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/rico-hub"><img src="https://avatars.githubusercontent.com/u/178321984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rico-hub"><b>rwico</b></a><br><sub>&#64;rico-hub · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/BeefyDrewy"><img src="https://avatars.githubusercontent.com/u/113204351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeefyDrewy"><b>Andrew Atmonadi</b></a><br><sub>&#64;BeefyDrewy · 3 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -914,7 +914,7 @@
 | 7 | [Giovanni Sidoel](https://github.com/gsidoel) <sub>&#64;gsidoel</sub> | **8** | #25 |
 | 8 | [Keith Atmodimedjo](https://github.com/keithatmo) <sub>&#64;keithatmo</sub> | **8** | #33 |
 | 9 | [Karel Donk](https://github.com/kareldonk) <sub>&#64;kareldonk</sub> | **7** | #56 |
-| 10 | [Replica17](https://github.com/Replica17) <sub>&#64;Replica17</sub> | **6** | #30 |
+| 10 | [Replica17](https://github.com/Replica17) <sub>&#64;Replica17</sub> | **6** | #29 |
 
 </details>
 

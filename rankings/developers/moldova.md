@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/messsimo"><img src="https://avatars.githubusercontent.com/u/163902601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/messsimo"><b>Daniel Mihai</b></a><br><sub>&#64;messsimo</sub></td>
-<td align="right"><b>350</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">33</td>
 <td><sub>Republic of Moldova</sub></td>
 </tr>
@@ -1650,12 +1650,12 @@
 | 992 | [Lena](https://github.com/elenacozlov) <sub>&#64;elenacozlov</sub> | **3** | 3 | <sub>Moldova</sub> |
 | 993 | [Hyngwarus](https://github.com/Hyngwarus) <sub>&#64;Hyngwarus</sub> | **3** | 3 | <sub>Chisinau, Moldova</sub> |
 | 994 | [Evgheni Cerneavschi](https://github.com/light4everyone) <sub>&#64;light4everyone</sub> | **3** | 3 | <sub>Moldova, Chișinău</sub> |
-| 995 | [Sebastian](https://github.com/sebsti5) <sub>&#64;sebsti5</sub> | **3** | 3 | <sub>Moldova 🇲🇩</sub> |
-| 996 | [Sergiu Sorocean](https://github.com/SermailtQ) <sub>&#64;SermailtQ</sub> | **3** | 3 | <sub>Moldova</sub> |
-| 997 | [ziGihouse](https://github.com/ziGihouse) <sub>&#64;ziGihouse</sub> | **3** | 3 | <sub>Moldova</sub> |
-| 998 | [Pavaleanu Adrian](https://github.com/AdrianNextMD) <sub>&#64;AdrianNextMD</sub> | **3** | 2 | <sub>Chisinau/Moldova</sub> |
-| 999 | [Alexmunt](https://github.com/alexmnt57) <sub>&#64;alexmnt57</sub> | **3** | 2 | <sub>Moldova</sub> |
-| 1000 | [Augustin Ursu](https://github.com/augustin32) <sub>&#64;augustin32</sub> | **3** | 2 | <sub>Moldova</sub> |
+| 995 | [Mihail Marțenco](https://github.com/Mihail-pro) <sub>&#64;Mihail-pro</sub> | **3** | 3 | <sub>Chișinău</sub> |
+| 996 | [Sebastian](https://github.com/sebsti5) <sub>&#64;sebsti5</sub> | **3** | 3 | <sub>Moldova 🇲🇩</sub> |
+| 997 | [Sergiu Sorocean](https://github.com/SermailtQ) <sub>&#64;SermailtQ</sub> | **3** | 3 | <sub>Moldova</sub> |
+| 998 | [ziGihouse](https://github.com/ziGihouse) <sub>&#64;ziGihouse</sub> | **3** | 3 | <sub>Moldova</sub> |
+| 999 | [Pavaleanu Adrian](https://github.com/AdrianNextMD) <sub>&#64;AdrianNextMD</sub> | **3** | 2 | <sub>Chisinau/Moldova</sub> |
+| 1000 | [Alexmunt](https://github.com/alexmnt57) <sub>&#64;alexmnt57</sub> | **3** | 2 | <sub>Moldova</sub> |
 
 </details>
 
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Chisinau | 251 | ████████ | #5 <a href="https://github.com/nickmessing">&#64;nickmessing</a> |
-| Chișinău | 96 | ███ | #15 <a href="https://github.com/vova07">&#64;vova07</a> |
+| Chișinău | 97 | ███▏ | #15 <a href="https://github.com/vova07">&#64;vova07</a> |
 | Tiraspol | 25 | ▊ | #10 <a href="https://github.com/Eclips4">&#64;Eclips4</a> |
 | Balti | 9 | ▎ | #104 <a href="https://github.com/evgeniycheban">&#64;evgeniycheban</a> |
 | Moldova Chisinau | 5 | ▏ | #14 <a href="https://github.com/Ywxig">&#64;Ywxig</a> |

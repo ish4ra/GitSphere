@@ -145,28 +145,28 @@
 <td align="right">18</td>
 <td><a href="https://github.com/0x15BA88FF"><img src="https://avatars.githubusercontent.com/u/86390213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a><br><sub>&#64;0x15BA88FF</sub></td>
 <td align="right"><b>334</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Manasseh-Ankrah"><img src="https://avatars.githubusercontent.com/u/66146297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manasseh-Ankrah"><b>Mandev🤓💻❤🔥</b></a><br><sub>&#64;Manasseh-Ankrah</sub></td>
-<td align="right"><b>330</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">142</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Mmabiaa"><img src="https://avatars.githubusercontent.com/u/163312213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mmabiaa"><b>Boateng Prince Agyenim</b></a><br><sub>&#64;Mmabiaa</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">59</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/sedegah"><img src="https://avatars.githubusercontent.com/u/171694895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sedegah"><b>Kimathi Sedegah</b></a><br><sub>&#64;sedegah</sub></td>
-<td align="right"><b>311</b></td>
-<td align="right">102</td>
+<td align="right"><b>310</b></td>
+<td align="right">103</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 16 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

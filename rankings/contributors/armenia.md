@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/OV111"><img src="https://avatars.githubusercontent.com/u/115527223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OV111"><b>Vahe Ohanyan</b></a><br><sub>&#64;OV111 · 364 followers</sub></td>
+<td><a href="https://github.com/OV111"><img src="https://avatars.githubusercontent.com/u/115527223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OV111"><b>Vahe Ohanyan</b></a><br><sub>&#64;OV111 · 363 followers</sub></td>
 <td align="right"><b>1,169</b></td>
 <td align="right">1,101</td>
 <td align="right">35</td>
@@ -1034,20 +1034,20 @@
 | 198 | [David Malkhassyan](https://github.com/DavidMalkhasyan) <sub>&#64;DavidMalkhasyan</sub> | **340** | 268 | 60 | 2 | 0 |
 | 199 | [Levi](https://github.com/darthLeviN) <sub>&#64;darthLeviN</sub> | **335** | 303 | 22 | 0 | 2 |
 | 200 | [Vlad Serebrennikov](https://github.com/Endilll) <sub>&#64;Endilll</sub> | **335** | 113 | 38 | 140 | 41 |
-| 201 | [Tigran Yavroyan](https://github.com/TigranYavroyan) <sub>&#64;TigranYavroyan</sub> | **334** | 327 | 3 | 0 | 0 |
-| 202 | [Pavel Bragin](https://github.com/pabragin) <sub>&#64;pabragin</sub> | **334** | 318 | 5 | 0 | 1 |
-| 203 | [Nikita Muromtsev](https://github.com/nikmedoed) <sub>&#64;nikmedoed</sub> | **334** | 316 | 4 | 0 | 0 |
-| 204 | [Sona Mansuryan](https://github.com/sonamansuryan) <sub>&#64;sonamansuryan</sub> | **329** | 283 | 30 | 0 | 0 |
-| 205 | [Գարիկ Մարտիկյան](https://github.com/GarikMartikyan) <sub>&#64;GarikMartikyan</sub> | **328** | 322 | 0 | 0 | 0 |
-| 206 | [Asatur Meltonyan](https://github.com/ameltonyan) <sub>&#64;ameltonyan</sub> | **328** | 270 | 56 | 0 | 0 |
-| 207 | [Hrant Khachatrian](https://github.com/Hrant-Khachatrian) <sub>&#64;Hrant-Khachatrian</sub> | **326** | 311 | 9 | 0 | 1 |
-| 208 | [Aram](https://github.com/decoder10) <sub>&#64;decoder10</sub> | **325** | 321 | 2 | 0 | 0 |
-| 209 | [Vatche Tavitian](https://github.com/VatcheTavitian) <sub>&#64;VatcheTavitian</sub> | **322** | 259 | 37 | 19 | 4 |
-| 210 | [Kirill Krasnoschekov](https://github.com/krvkir) <sub>&#64;krvkir</sub> | **313** | 297 | 2 | 0 | 3 |
-| 211 | [Ivan Shamaev](https://github.com/ivanshamaev) <sub>&#64;ivanshamaev</sub> | **312** | 294 | 0 | 0 | 0 |
-| 212 | [Armen Gabrielyan](https://github.com/armgabrielyan) <sub>&#64;armgabrielyan</sub> | **312** | 265 | 27 | 5 | 5 |
-| 213 | [Harold Velez Castaño](https://github.com/HaroldVelez13) <sub>&#64;HaroldVelez13</sub> | **311** | 301 | 0 | 0 | 0 |
-| 214 | [Sergei](https://github.com/semenidov) <sub>&#64;semenidov</sub> | **311** | 133 | 87 | 8 | 80 |
+| 201 | [Pavel Bragin](https://github.com/pabragin) <sub>&#64;pabragin</sub> | **334** | 318 | 5 | 0 | 1 |
+| 202 | [Nikita Muromtsev](https://github.com/nikmedoed) <sub>&#64;nikmedoed</sub> | **334** | 316 | 4 | 0 | 0 |
+| 203 | [Sona Mansuryan](https://github.com/sonamansuryan) <sub>&#64;sonamansuryan</sub> | **329** | 283 | 30 | 0 | 0 |
+| 204 | [Գարիկ Մարտիկյան](https://github.com/GarikMartikyan) <sub>&#64;GarikMartikyan</sub> | **328** | 322 | 0 | 0 | 0 |
+| 205 | [Asatur Meltonyan](https://github.com/ameltonyan) <sub>&#64;ameltonyan</sub> | **328** | 270 | 56 | 0 | 0 |
+| 206 | [Hrant Khachatrian](https://github.com/Hrant-Khachatrian) <sub>&#64;Hrant-Khachatrian</sub> | **326** | 311 | 9 | 0 | 1 |
+| 207 | [Aram](https://github.com/decoder10) <sub>&#64;decoder10</sub> | **325** | 321 | 2 | 0 | 0 |
+| 208 | [Vatche Tavitian](https://github.com/VatcheTavitian) <sub>&#64;VatcheTavitian</sub> | **322** | 259 | 37 | 19 | 4 |
+| 209 | [Kirill Krasnoschekov](https://github.com/krvkir) <sub>&#64;krvkir</sub> | **313** | 297 | 2 | 0 | 3 |
+| 210 | [Ivan Shamaev](https://github.com/ivanshamaev) <sub>&#64;ivanshamaev</sub> | **312** | 294 | 0 | 0 | 0 |
+| 211 | [Armen Gabrielyan](https://github.com/armgabrielyan) <sub>&#64;armgabrielyan</sub> | **312** | 265 | 27 | 5 | 5 |
+| 212 | [Harold Velez Castaño](https://github.com/HaroldVelez13) <sub>&#64;HaroldVelez13</sub> | **311** | 301 | 0 | 0 | 0 |
+| 213 | [Sergei](https://github.com/semenidov) <sub>&#64;semenidov</sub> | **311** | 133 | 87 | 8 | 80 |
+| 214 | [Tigran Yavroyan](https://github.com/TigranYavroyan) <sub>&#64;TigranYavroyan</sub> | **310** | 304 | 3 | 0 | 0 |
 | 215 | [Georgii Shchennikov](https://github.com/Tuchnyak) <sub>&#64;Tuchnyak</sub> | **309** | 282 | 21 | 0 | 0 |
 | 216 | [Ashot Pahlevanyan](https://github.com/ashotpahlevanyan) <sub>&#64;ashotpahlevanyan</sub> | **306** | 289 | 4 | 0 | 0 |
 | 217 | [Anthony Moutafian](https://github.com/AnthonyMoutafian) <sub>&#64;AnthonyMoutafian</sub> | **304** | 281 | 4 | 1 | 0 |
@@ -1670,194 +1670,194 @@
 | 810 | [Erik](https://github.com/HErikH) <sub>&#64;HErikH</sub> | **23** | 21 | 0 | 0 | 0 |
 | 811 | [David Galstyan](https://github.com/DavGal42) <sub>&#64;DavGal42</sub> | **23** | 20 | 0 | 0 | 0 |
 | 812 | [funkvay-star](https://github.com/funkvay-star) <sub>&#64;funkvay-star</sub> | **23** | 20 | 2 | 0 | 0 |
-| 813 | [Nick Rimer](https://github.com/NickRimer03) <sub>&#64;NickRimer03</sub> | **23** | 18 | 0 | 0 | 4 |
-| 814 | [Varsik](https://github.com/varsikn) <sub>&#64;varsikn</sub> | **22** | 21 | 0 | 0 | 0 |
-| 815 | [Vadim Rusakov](https://github.com/DarkSquirrelComes) <sub>&#64;DarkSquirrelComes</sub> | **22** | 19 | 0 | 0 | 0 |
-| 816 | [Khach Karapetyan](https://github.com/khachikkar) <sub>&#64;khachikkar</sub> | **22** | 17 | 1 | 0 | 0 |
-| 817 | [Garik](https://github.com/gariktepanosian) <sub>&#64;gariktepanosian</sub> | **22** | 17 | 0 | 0 | 0 |
-| 818 | [Ruben Sargsyan](https://github.com/RubSar) <sub>&#64;RubSar</sub> | **22** | 17 | 0 | 0 | 4 |
-| 819 | [David Vardanyan](https://github.com/DaveSVard) <sub>&#64;DaveSVard</sub> | **22** | 17 | 4 | 0 | 0 |
-| 820 | [George Zargaryan](https://github.com/GeorgeZargaryan) <sub>&#64;GeorgeZargaryan</sub> | **22** | 15 | 0 | 0 | 0 |
-| 821 | [Selvana](https://github.com/Selvana-Sh) <sub>&#64;Selvana-Sh</sub> | **22** | 13 | 4 | 0 | 0 |
-| 822 | [Ararat Asatryan](https://github.com/ar-asatryan) <sub>&#64;ar-asatryan</sub> | **22** | 13 | 5 | 0 | 0 |
-| 823 | [Ivan](https://github.com/i-vainn) <sub>&#64;i-vainn</sub> | **22** | 12 | 7 | 2 | 0 |
-| 824 | [Lilit](https://github.com/LIL19-IT) <sub>&#64;LIL19-IT</sub> | **22** | 11 | 0 | 0 | 0 |
-| 825 | [Andrey Nikiforov](https://github.com/adnikiforov) <sub>&#64;adnikiforov</sub> | **22** | 7 | 8 | 4 | 1 |
-| 826 | [Vladimir Beliaev](https://github.com/vvbeliaev) <sub>&#64;vvbeliaev</sub> | **22** | 0 | 0 | 0 | 0 |
-| 827 | [Egor Grigoryev](https://github.com/0sektor0) <sub>&#64;0sektor0</sub> | **21** | 21 | 0 | 0 | 0 |
-| 828 | [Simon Karapetyan](https://github.com/simonK605) <sub>&#64;simonK605</sub> | **21** | 21 | 0 | 0 | 0 |
-| 829 | [Artem Shibakov](https://github.com/saionaro) <sub>&#64;saionaro</sub> | **21** | 18 | 1 | 1 | 0 |
-| 830 | [Mariam](https://github.com/manoukyanmari) <sub>&#64;manoukyanmari</sub> | **21** | 18 | 0 | 0 | 0 |
-| 831 | [Kave Bahraman](https://github.com/BerserkerMother) <sub>&#64;BerserkerMother</sub> | **21** | 17 | 0 | 0 | 0 |
-| 832 | [ManuTeMaia](https://github.com/ManuTeMaia) <sub>&#64;ManuTeMaia</sub> | **21** | 17 | 1 | 0 | 0 |
-| 833 | [Hasmik](https://github.com/hunanyanhasmik) <sub>&#64;hunanyanhasmik</sub> | **21** | 16 | 2 | 0 | 0 |
-| 834 | [Aref Soheili](https://github.com/arefsoheili) <sub>&#64;arefsoheili</sub> | **21** | 16 | 0 | 0 | 0 |
-| 835 | [David Kocharyan](https://github.com/david-kocharyan) <sub>&#64;david-kocharyan</sub> | **21** | 14 | 4 | 0 | 0 |
-| 836 | [Sergey Petrosyan](https://github.com/petrosyanSerg) <sub>&#64;petrosyanSerg</sub> | **21** | 14 | 4 | 0 | 0 |
-| 837 | [Narek Meliksetyan](https://github.com/Narek-013) <sub>&#64;Narek-013</sub> | **21** | 11 | 8 | 0 | 0 |
-| 838 | [Simon Lazarev](https://github.com/ss-web) <sub>&#64;ss-web</sub> | **21** | 10 | 1 | 0 | 2 |
-| 839 | [Koryun](https://github.com/Koryun13) <sub>&#64;Koryun13</sub> | **21** | 7 | 7 | 0 | 0 |
-| 840 | [Aram Zhamkochyan](https://github.com/aramzham) <sub>&#64;aramzham</sub> | **20** | 19 | 0 | 0 | 0 |
-| 841 | [Ilya Sumbatyants](https://github.com/sumboid) <sub>&#64;sumboid</sub> | **20** | 19 | 0 | 0 | 0 |
-| 842 | [Alen Abrahamyan](https://github.com/AlenAbrahamyan) <sub>&#64;AlenAbrahamyan</sub> | **20** | 18 | 0 | 0 | 0 |
-| 843 | [Artak](https://github.com/artakvg) <sub>&#64;artakvg</sub> | **20** | 17 | 1 | 0 | 0 |
-| 844 | [Raffi Poghosyan](https://github.com/raffipoghosya) <sub>&#64;raffipoghosya</sub> | **20** | 17 | 0 | 0 | 0 |
-| 845 | [Frogleim](https://github.com/Frogleim) <sub>&#64;Frogleim</sub> | **20** | 16 | 0 | 0 | 1 |
-| 846 | [dmartiro](https://github.com/davitMartirosyan) <sub>&#64;davitMartirosyan</sub> | **20** | 15 | 0 | 0 | 0 |
-| 847 | [Spartak](https://github.com/bugdaryan) <sub>&#64;bugdaryan</sub> | **20** | 13 | 4 | 1 | 1 |
-| 848 | [Hayk](https://github.com/hayart20) <sub>&#64;hayart20</sub> | **20** | 10 | 4 | 0 | 0 |
-| 849 | [Ashot Janibekyan](https://github.com/ashotjanibekyan) <sub>&#64;ashotjanibekyan</sub> | **19** | 18 | 0 | 0 | 0 |
-| 850 | [Artur Gevorgyan](https://github.com/Artur93gev) <sub>&#64;Artur93gev</sub> | **19** | 17 | 2 | 0 | 0 |
-| 851 | [Alexander N. Sedelnikov](https://github.com/AlekNS) <sub>&#64;AlekNS</sub> | **19** | 17 | 1 | 0 | 0 |
-| 852 | [Yervand](https://github.com/YervandAleksanyan) <sub>&#64;YervandAleksanyan</sub> | **19** | 17 | 1 | 0 | 0 |
-| 853 | [Arsen Babajanyan](https://github.com/rikarsen) <sub>&#64;rikarsen</sub> | **19** | 17 | 0 | 0 | 0 |
-| 854 | [Kirill Kiryanov](https://github.com/KiryanovKD) <sub>&#64;KiryanovKD</sub> | **19** | 16 | 3 | 0 | 0 |
-| 855 | [Jose Manuel Quintero Ferreira](https://github.com/manolo03cali) <sub>&#64;manolo03cali</sub> | **19** | 13 | 0 | 0 | 0 |
-| 856 | [Tigran Soghomonyan](https://github.com/tigran-sn) <sub>&#64;tigran-sn</sub> | **19** | 11 | 4 | 0 | 0 |
-| 857 | [Arsen](https://github.com/arsdever) <sub>&#64;arsdever</sub> | **19** | 10 | 0 | 0 | 8 |
-| 858 | [Egor Kulev](https://github.com/wgos) <sub>&#64;wgos</sub> | **19** | 10 | 2 | 0 | 1 |
-| 859 | [Edgar](https://github.com/emarukyan) <sub>&#64;emarukyan</sub> | **18** | 17 | 0 | 0 | 0 |
-| 860 | [Areg-Abgaryan](https://github.com/Areg-Abgaryan) <sub>&#64;Areg-Abgaryan</sub> | **18** | 17 | 0 | 0 | 0 |
-| 861 | [Levon Oganyan](https://github.com/LeMarwin) <sub>&#64;LeMarwin</sub> | **18** | 15 | 1 | 0 | 0 |
-| 862 | [Aren Hovsepyan](https://github.com/Cartman720) <sub>&#64;Cartman720</sub> | **18** | 14 | 3 | 0 | 0 |
-| 863 | [Davit Mayilyan](https://github.com/dmayilyan) <sub>&#64;dmayilyan</sub> | **18** | 11 | 2 | 0 | 1 |
-| 864 | [Arsen](https://github.com/ar53n) <sub>&#64;ar53n</sub> | **18** | 10 | 2 | 0 | 2 |
-| 865 | [Narek&#95;Boshyan](https://github.com/narekboshyan) <sub>&#64;narekboshyan</sub> | **18** | 8 | 2 | 0 | 0 |
-| 866 | [Antranig Vartanian](https://github.com/antranigv) <sub>&#64;antranigv</sub> | **18** | 1 | 6 | 0 | 1 |
-| 867 | [Dmitry Shebaldin](https://github.com/syxme) <sub>&#64;syxme</sub> | **17** | 17 | 0 | 0 | 0 |
-| 868 | [Victoria](https://github.com/HugaidaS) <sub>&#64;HugaidaS</sub> | **17** | 16 | 0 | 0 | 0 |
-| 869 | [Alexey Shil](https://github.com/ashl1) <sub>&#64;ashl1</sub> | **17** | 16 | 0 | 0 | 0 |
-| 870 | [Nazareth Keshishian](https://github.com/nazarethk) <sub>&#64;nazarethk</sub> | **17** | 15 | 0 | 0 | 0 |
-| 871 | [Maksim Zimaliev](https://github.com/cryogenian) <sub>&#64;cryogenian</sub> | **17** | 14 | 2 | 0 | 0 |
-| 872 | [ArmCyber](https://github.com/ArmCyber) <sub>&#64;ArmCyber</sub> | **17** | 14 | 0 | 0 | 0 |
-| 873 | [Nic Weiss](https://github.com/NicWeiss) <sub>&#64;NicWeiss</sub> | **17** | 13 | 0 | 0 | 0 |
-| 874 | [Anri Abrahamyan](https://github.com/anryabrahamyan) <sub>&#64;anryabrahamyan</sub> | **17** | 13 | 0 | 0 | 0 |
-| 875 | [Hayk Harutyunyan](https://github.com/hayart) <sub>&#64;hayart</sub> | **17** | 13 | 0 | 0 | 0 |
-| 876 | [Nikolay](https://github.com/Nikolay-Yakushev) <sub>&#64;Nikolay-Yakushev</sub> | **17** | 11 | 5 | 0 | 0 |
-| 877 | [Davit Asryan](https://github.com/davoasrn) <sub>&#64;davoasrn</sub> | **17** | 9 | 4 | 0 | 0 |
-| 878 | [Anushavan](https://github.com/Anushavan95) <sub>&#64;Anushavan95</sub> | **17** | 8 | 2 | 0 | 0 |
-| 879 | [Spartak Gareginyan](https://github.com/Spartak95) <sub>&#64;Spartak95</sub> | **17** | 8 | 1 | 0 | 0 |
-| 880 | [Trdat Mkrtchyan](https://github.com/zefirka) <sub>&#64;zefirka</sub> | **16** | 15 | 0 | 0 | 0 |
-| 881 | [Tigran](https://github.com/Tigranhambardzumyan) <sub>&#64;Tigranhambardzumyan</sub> | **16** | 15 | 0 | 0 | 0 |
-| 882 | [Arsen](https://github.com/arsenhovhannisyan) <sub>&#64;arsenhovhannisyan</sub> | **16** | 14 | 1 | 0 | 0 |
-| 883 | [Leo](https://github.com/Leo-tumo) <sub>&#64;Leo-tumo</sub> | **16** | 14 | 0 | 0 | 0 |
-| 884 | [Gayane Kasparova](https://github.com/GayaneKasparova) <sub>&#64;GayaneKasparova</sub> | **16** | 14 | 0 | 0 | 0 |
-| 885 | [Hrach](https://github.com/hovhrachya93) <sub>&#64;hovhrachya93</sub> | **16** | 14 | 0 | 0 | 0 |
-| 886 | [Armen Vardanyan](https://github.com/armsoftdeveloper) <sub>&#64;armsoftdeveloper</sub> | **16** | 13 | 0 | 0 | 0 |
-| 887 | [sako bulghurjian](https://github.com/sakobulghurjian) <sub>&#64;sakobulghurjian</sub> | **16** | 12 | 0 | 0 | 0 |
-| 888 | [Vanush Ghamaryan](https://github.com/vanushwashere) <sub>&#64;vanushwashere</sub> | **16** | 11 | 2 | 0 | 2 |
-| 889 | [Maksim Victorovich Fomin](https://github.com/Maksim2498) <sub>&#64;Maksim2498</sub> | **16** | 11 | 2 | 0 | 1 |
-| 890 | [Tatev Badalian](https://github.com/tatevikb) <sub>&#64;tatevikb</sub> | **16** | 11 | 3 | 0 | 0 |
-| 891 | [Avik Aghajanyan](https://github.com/ptuchik) <sub>&#64;ptuchik</sub> | **16** | 8 | 3 | 0 | 2 |
-| 892 | [Mikhail Morshinin](https://github.com/morshinin) <sub>&#64;morshinin</sub> | **16** | 7 | 2 | 0 | 0 |
-| 893 | [Gagik Aproyan](https://github.com/8RockStar8) <sub>&#64;8RockStar8</sub> | **15** | 13 | 0 | 0 | 0 |
-| 894 | [Hrant](https://github.com/Hrant3) <sub>&#64;Hrant3</sub> | **15** | 13 | 1 | 0 | 0 |
-| 895 | [Shogher Petrosian](https://github.com/Shoxer90) <sub>&#64;Shoxer90</sub> | **15** | 13 | 1 | 0 | 0 |
-| 896 | [Vahan](https://github.com/VahanMargaryan) <sub>&#64;VahanMargaryan</sub> | **15** | 12 | 0 | 0 | 0 |
-| 897 | [Evgeny Afanasyev](https://github.com/afonyaa) <sub>&#64;afonyaa</sub> | **15** | 12 | 0 | 0 | 0 |
-| 898 | [Garri](https://github.com/GarriManasaryan) <sub>&#64;GarriManasaryan</sub> | **15** | 11 | 1 | 0 | 0 |
-| 899 | [Hrant](https://github.com/Hades3110) <sub>&#64;Hades3110</sub> | **15** | 8 | 1 | 0 | 0 |
-| 900 | [Tigran Apoyan](https://github.com/apoyan) <sub>&#64;apoyan</sub> | **15** | 5 | 9 | 0 | 0 |
-| 901 | [Evgeny Samsonov](https://github.com/Dihlofos) <sub>&#64;Dihlofos</sub> | **15** | 2 | 0 | 2 | 0 |
-| 902 | [Kourken Kasbarian](https://github.com/KKasbarian) <sub>&#64;KKasbarian</sub> | **14** | 13 | 0 | 0 | 0 |
-| 903 | [Vardan Hayrapetyan](https://github.com/Va54) <sub>&#64;Va54</sub> | **14** | 13 | 0 | 0 | 0 |
-| 904 | [Gor Sharoyan](https://github.com/GorSharoyan) <sub>&#64;GorSharoyan</sub> | **14** | 13 | 0 | 0 | 0 |
-| 905 | [Mihran](https://github.com/MihranHakobyan) <sub>&#64;MihranHakobyan</sub> | **14** | 13 | 0 | 0 | 0 |
-| 906 | [Irek Nazmiev](https://github.com/Nagellan) <sub>&#64;Nagellan</sub> | **14** | 11 | 0 | 0 | 0 |
-| 907 | [Narek Vardzelyan](https://github.com/narekcat) <sub>&#64;narekcat</sub> | **14** | 11 | 1 | 0 | 0 |
-| 908 | [Harutyun Mardirossian](https://github.com/crusty0gphr) <sub>&#64;crusty0gphr</sub> | **14** | 11 | 1 | 0 | 0 |
-| 909 | [Aharon Smbatyan](https://github.com/asmbaty) <sub>&#64;asmbaty</sub> | **14** | 11 | 1 | 0 | 0 |
-| 910 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **14** | 10 | 1 | 0 | 1 |
-| 911 | [Karen Javadyan](https://github.com/kajarenc) <sub>&#64;kajarenc</sub> | **14** | 9 | 0 | 0 | 1 |
-| 912 | [radiksadik](https://github.com/radik-ggnebudet) <sub>&#64;radik-ggnebudet</sub> | **14** | 9 | 0 | 0 | 0 |
-| 913 | [Ashot Tadevosyan](https://github.com/AshotTadevosyan) <sub>&#64;AshotTadevosyan</sub> | **14** | 9 | 0 | 0 | 0 |
-| 914 | [Satik](https://github.com/SatikGhazaryan) <sub>&#64;SatikGhazaryan</sub> | **14** | 8 | 0 | 0 | 0 |
-| 915 | [Khachik Astoyan](https://github.com/KhachikAstoyan) <sub>&#64;KhachikAstoyan</sub> | **14** | 8 | 2 | 0 | 0 |
-| 916 | [HarutDokhoyan](https://github.com/HARUTDOKHOYAN) <sub>&#64;HARUTDOKHOYAN</sub> | **14** | 5 | 0 | 0 | 4 |
-| 917 | [Navid Safavi](https://github.com/navidsafavi) <sub>&#64;navidsafavi</sub> | **14** | 5 | 0 | 0 | 0 |
-| 918 | [VrejHambardzumyan](https://github.com/VrejHambardzumyan) <sub>&#64;VrejHambardzumyan</sub> | **14** | 5 | 3 | 3 | 0 |
-| 919 | [Vahe Karmirshalyan](https://github.com/vahe1525) <sub>&#64;vahe1525</sub> | **14** | 2 | 7 | 0 | 0 |
-| 920 | [Andrei Menshikov](https://github.com/Drimodaren) <sub>&#64;Drimodaren</sub> | **14** | 0 | 0 | 0 | 12 |
-| 921 | [Valentina Danilova](https://github.com/dvalentina) <sub>&#64;dvalentina</sub> | **13** | 13 | 0 | 0 | 0 |
-| 922 | [Nikita Kolosov](https://github.com/Nikita-Kolosov) <sub>&#64;Nikita-Kolosov</sub> | **13** | 12 | 0 | 0 | 0 |
-| 923 | [edapess](https://github.com/edapess) <sub>&#64;edapess</sub> | **13** | 11 | 1 | 0 | 0 |
-| 924 | [Mnatsakan Manukyan](https://github.com/mnacakan007) <sub>&#64;mnacakan007</sub> | **13** | 11 | 0 | 0 | 0 |
-| 925 | [Amalya Ghazaryan](https://github.com/AmalyaG95) <sub>&#64;AmalyaG95</sub> | **13** | 11 | 0 | 0 | 0 |
-| 926 | [Mikayel Badalyan](https://github.com/mikbadalyan) <sub>&#64;mikbadalyan</sub> | **13** | 11 | 0 | 0 | 0 |
-| 927 | [Narek Hakobyan](https://github.com/narekatsy) <sub>&#64;narekatsy</sub> | **13** | 11 | 0 | 0 | 0 |
-| 928 | [Alexey](https://github.com/alkhachatryan) <sub>&#64;alkhachatryan</sub> | **13** | 8 | 2 | 0 | 1 |
-| 929 | [Milena](https://github.com/aghabekyanmilena) <sub>&#64;aghabekyanmilena</sub> | **13** | 8 | 0 | 0 | 0 |
-| 930 | [Kirill Kovtun](https://github.com/cyr-kov) <sub>&#64;cyr-kov</sub> | **13** | 7 | 0 | 0 | 0 |
-| 931 | [HiveBeats](https://github.com/HiveBeats) <sub>&#64;HiveBeats</sub> | **13** | 6 | 1 | 0 | 0 |
-| 932 | [Yervand Aghababyan](https://github.com/dnavre) <sub>&#64;dnavre</sub> | **13** | 5 | 5 | 1 | 2 |
-| 933 | [Tigran Vardanyan](https://github.com/TigranVardanyan) <sub>&#64;TigranVardanyan</sub> | **13** | 5 | 6 | 0 | 1 |
-| 934 | [Alex-Frontdeveloper2026](https://github.com/Alex-Frontdeveloper2026) <sub>&#64;Alex-Frontdeveloper2026</sub> | **13** | 3 | 0 | 0 | 0 |
-| 935 | [Tigran Margaryan](https://github.com/tmargary) <sub>&#64;tmargary</sub> | **12** | 11 | 0 | 0 | 0 |
-| 936 | [Tom](https://github.com/TovmasPetrosyan) <sub>&#64;TovmasPetrosyan</sub> | **12** | 11 | 0 | 0 | 0 |
-| 937 | [Roodabe](https://github.com/roodabeashoorpouri) <sub>&#64;roodabeashoorpouri</sub> | **12** | 10 | 1 | 0 | 0 |
-| 938 | [Narek](https://github.com/17N71) <sub>&#64;17N71</sub> | **12** | 9 | 0 | 0 | 0 |
-| 939 | [Gagik](https://github.com/babayan777) <sub>&#64;babayan777</sub> | **12** | 9 | 0 | 0 | 0 |
-| 940 | [Vasilisa Kashcheeva](https://github.com/VasilisaKasheeva) <sub>&#64;VasilisaKasheeva</sub> | **12** | 9 | 0 | 0 | 0 |
-| 941 | [Arshak Tsarukyan](https://github.com/tsarukyana) <sub>&#64;tsarukyana</sub> | **12** | 8 | 3 | 0 | 0 |
-| 942 | [Dmitry Ravilov](https://github.com/dmitryravilov) <sub>&#64;dmitryravilov</sub> | **12** | 7 | 0 | 0 | 0 |
-| 943 | [Sergei Parshukov](https://github.com/jBugman) <sub>&#64;jBugman</sub> | **12** | 7 | 1 | 0 | 3 |
-| 944 | [Milad Mahmoodi](https://github.com/miladmahmoodi) <sub>&#64;miladmahmoodi</sub> | **12** | 5 | 2 | 0 | 2 |
-| 945 | [Yury Takzhanov](https://github.com/takzhanov) <sub>&#64;takzhanov</sub> | **12** | 4 | 3 | 0 | 0 |
-| 946 | [Gevorg Aghajanyan](https://github.com/gevaghajanyan) <sub>&#64;gevaghajanyan</sub> | **12** | 3 | 0 | 0 | 0 |
-| 947 | [Artyom Hovsepyan](https://github.com/tyomll) <sub>&#64;tyomll</sub> | **11** | 11 | 0 | 0 | 0 |
-| 948 | [Mark Akritas](https://github.com/markakritas) <sub>&#64;markakritas</sub> | **11** | 11 | 0 | 0 | 0 |
-| 949 | [Max Nikitin](https://github.com/4u) <sub>&#64;4u</sub> | **11** | 10 | 0 | 0 | 0 |
-| 950 | [Aleksandr Lagutenko](https://github.com/lag-aa) <sub>&#64;lag-aa</sub> | **11** | 10 | 0 | 0 | 0 |
-| 951 | [Vadim Kuznetsov](https://github.com/vimusov) <sub>&#64;vimusov</sub> | **11** | 9 | 0 | 1 | 0 |
-| 952 | [senzpo](https://github.com/senzpo) <sub>&#64;senzpo</sub> | **11** | 9 | 1 | 0 | 0 |
-| 953 | [Hrayr](https://github.com/hrayr-s) <sub>&#64;hrayr-s</sub> | **11** | 8 | 0 | 0 | 0 |
-| 954 | [Tigran](https://github.com/TigranMets) <sub>&#64;TigranMets</sub> | **11** | 8 | 0 | 0 | 0 |
-| 955 | [Arthur Sahakyan](https://github.com/ASahak) <sub>&#64;ASahak</sub> | **11** | 8 | 0 | 0 | 0 |
-| 956 | [Oleg Golubev](https://github.com/golubevdev) <sub>&#64;golubevdev</sub> | **11** | 4 | 0 | 0 | 4 |
-| 957 | [Hayk Simonyan](https://github.com/HaykSim1) <sub>&#64;HaykSim1</sub> | **11** | 4 | 2 | 0 | 0 |
-| 958 | [Tim](https://github.com/kuzminT) <sub>&#64;kuzminT</sub> | **11** | 2 | 7 | 0 | 1 |
-| 959 | [Mikhail Kraev](https://github.com/gelugu) <sub>&#64;gelugu</sub> | **11** | 0 | 9 | 0 | 0 |
-| 960 | [Aida](https://github.com/avetisyanaida) <sub>&#64;avetisyanaida</sub> | **11** | 0 | 0 | 0 | 0 |
-| 961 | [Hovo](https://github.com/Hovhannes99) <sub>&#64;Hovhannes99</sub> | **10** | 10 | 0 | 0 | 0 |
-| 962 | [Artem Borzilov](https://github.com/uppi) <sub>&#64;uppi</sub> | **10** | 10 | 0 | 0 | 0 |
-| 963 | [DavMovsesyan2002](https://github.com/DavMovsesyan2002) <sub>&#64;DavMovsesyan2002</sub> | **10** | 9 | 0 | 0 | 0 |
-| 964 | [Areg Mkrtchyan](https://github.com/aregmkr) <sub>&#64;aregmkr</sub> | **10** | 9 | 0 | 0 | 0 |
-| 965 | [Artur Chilingaryan](https://github.com/chartur) <sub>&#64;chartur</sub> | **10** | 9 | 0 | 0 | 0 |
-| 966 | [Sophia Shashova](https://github.com/sonkashash) <sub>&#64;sonkashash</sub> | **10** | 9 | 0 | 0 | 0 |
-| 967 | [Andrew](https://github.com/sunnydesign) <sub>&#64;sunnydesign</sub> | **10** | 8 | 0 | 0 | 1 |
-| 968 | [Levon Khachatryan](https://github.com/khlevon) <sub>&#64;khlevon</sub> | **10** | 6 | 0 | 0 | 0 |
-| 969 | [Martin Hakobyan](https://github.com/Martinhak7655) <sub>&#64;Martinhak7655</sub> | **10** | 6 | 0 | 0 | 0 |
-| 970 | [Karen Harutyunyan](https://github.com/Kar-Harutyunyan) <sub>&#64;Kar-Harutyunyan</sub> | **10** | 6 | 1 | 0 | 0 |
-| 971 | [Sebastian Grisales](https://github.com/heysebas) <sub>&#64;heysebas</sub> | **9** | 8 | 0 | 0 | 1 |
-| 972 | [Andrey Arakelyan](https://github.com/andryush) <sub>&#64;andryush</sub> | **9** | 8 | 0 | 0 | 0 |
-| 973 | [Wladimir Kaminski](https://github.com/rtql) <sub>&#64;rtql</sub> | **9** | 8 | 0 | 0 | 0 |
-| 974 | [Tigran Ghazaryan](https://github.com/ARM-TigRRR) <sub>&#64;ARM-TigRRR</sub> | **9** | 8 | 0 | 0 | 0 |
-| 975 | [David Sargsyan](https://github.com/sargsiann) <sub>&#64;sargsiann</sub> | **9** | 7 | 1 | 0 | 0 |
-| 976 | [amirkhanyan11](https://github.com/amirkhanyan11) <sub>&#64;amirkhanyan11</sub> | **9** | 7 | 0 | 0 | 0 |
-| 977 | [Dmitry Petrov](https://github.com/dmitrypetrov-dev) <sub>&#64;dmitrypetrov-dev</sub> | **9** | 7 | 0 | 0 | 0 |
-| 978 | [Levon Sargsyan](https://github.com/levonsargsyan1990) <sub>&#64;levonsargsyan1990</sub> | **9** | 7 | 0 | 0 | 0 |
-| 979 | [Grigor](https://github.com/Grigor159) <sub>&#64;Grigor159</sub> | **9** | 7 | 0 | 0 | 0 |
-| 980 | [KarenDanielyan](https://github.com/KarenDanielyan) <sub>&#64;KarenDanielyan</sub> | **9** | 6 | 0 | 0 | 1 |
-| 981 | [Artur Harutyunyan](https://github.com/ArturHarutyunyan1) <sub>&#64;ArturHarutyunyan1</sub> | **9** | 6 | 0 | 0 | 0 |
-| 982 | [Arman Mesropyan](https://github.com/armanmesropyan) <sub>&#64;armanmesropyan</sub> | **9** | 6 | 0 | 0 | 0 |
-| 983 | [creator](https://github.com/aregchatalyan) <sub>&#64;aregchatalyan</sub> | **9** | 6 | 1 | 0 | 0 |
-| 984 | [Artyom Hayrapetyan](https://github.com/Artyom7577) <sub>&#64;Artyom7577</sub> | **9** | 6 | 0 | 0 | 0 |
-| 985 | [David Arakelyan](https://github.com/barigisherdzez) <sub>&#64;barigisherdzez</sub> | **9** | 5 | 0 | 0 | 0 |
-| 986 | [Violeta Azatyan](https://github.com/azatyanviola) <sub>&#64;azatyanviola</sub> | **9** | 5 | 0 | 0 | 0 |
-| 987 | [Hakob Hakobyan](https://github.com/hakobhn) <sub>&#64;hakobhn</sub> | **9** | 5 | 2 | 0 | 0 |
-| 988 | [Levon Harutyunyan](https://github.com/Levon930) <sub>&#64;Levon930</sub> | **9** | 5 | 0 | 0 | 0 |
-| 989 | [Mher](https://github.com/MherAnanyan) <sub>&#64;MherAnanyan</sub> | **9** | 5 | 0 | 0 | 0 |
-| 990 | [melontron](https://github.com/melontron) <sub>&#64;melontron</sub> | **9** | 4 | 2 | 0 | 1 |
-| 991 | [lisp3r](https://github.com/lisp3r) <sub>&#64;lisp3r</sub> | **9** | 3 | 1 | 0 | 1 |
-| 992 | [Avetisyan Danila](https://github.com/Avetisyan-Danila) <sub>&#64;Avetisyan-Danila</sub> | **9** | 1 | 0 | 0 | 0 |
-| 993 | [Arman Sujoyan](https://github.com/armansujoyan) <sub>&#64;armansujoyan</sub> | **8** | 7 | 1 | 0 | 0 |
-| 994 | [Shagen A.](https://github.com/jeegurda) <sub>&#64;jeegurda</sub> | **8** | 7 | 1 | 0 | 0 |
-| 995 | [Nerlin~](https://github.com/Nerlin) <sub>&#64;Nerlin</sub> | **8** | 7 | 0 | 0 | 0 |
-| 996 | [Varuzhan](https://github.com/varickge) <sub>&#64;varickge</sub> | **8** | 7 | 0 | 0 | 0 |
-| 997 | [Vladimir Kuznetsov](https://github.com/mistakster) <sub>&#64;mistakster</sub> | **8** | 6 | 0 | 0 | 0 |
-| 998 | [Arshak](https://github.com/pointguard0) <sub>&#64;pointguard0</sub> | **8** | 6 | 2 | 0 | 0 |
-| 999 | [Lilya Hovhannisyan](https://github.com/L-Kh-Hovhannisyan) <sub>&#64;L-Kh-Hovhannisyan</sub> | **8** | 6 | 0 | 0 | 0 |
-| 1000 | [David Bejanyan](https://github.com/David-DB88) <sub>&#64;David-DB88</sub> | **8** | 6 | 0 | 0 | 0 |
+| 813 | [Maksim Pestov](https://github.com/massenziop) <sub>&#64;massenziop</sub> | **23** | 20 | 0 | 0 | 0 |
+| 814 | [Nick Rimer](https://github.com/NickRimer03) <sub>&#64;NickRimer03</sub> | **23** | 18 | 0 | 0 | 4 |
+| 815 | [Varsik](https://github.com/varsikn) <sub>&#64;varsikn</sub> | **22** | 21 | 0 | 0 | 0 |
+| 816 | [Vadim Rusakov](https://github.com/DarkSquirrelComes) <sub>&#64;DarkSquirrelComes</sub> | **22** | 19 | 0 | 0 | 0 |
+| 817 | [Khach Karapetyan](https://github.com/khachikkar) <sub>&#64;khachikkar</sub> | **22** | 17 | 1 | 0 | 0 |
+| 818 | [Garik](https://github.com/gariktepanosian) <sub>&#64;gariktepanosian</sub> | **22** | 17 | 0 | 0 | 0 |
+| 819 | [Ruben Sargsyan](https://github.com/RubSar) <sub>&#64;RubSar</sub> | **22** | 17 | 0 | 0 | 4 |
+| 820 | [David Vardanyan](https://github.com/DaveSVard) <sub>&#64;DaveSVard</sub> | **22** | 17 | 4 | 0 | 0 |
+| 821 | [George Zargaryan](https://github.com/GeorgeZargaryan) <sub>&#64;GeorgeZargaryan</sub> | **22** | 15 | 0 | 0 | 0 |
+| 822 | [Selvana](https://github.com/Selvana-Sh) <sub>&#64;Selvana-Sh</sub> | **22** | 13 | 4 | 0 | 0 |
+| 823 | [Ararat Asatryan](https://github.com/ar-asatryan) <sub>&#64;ar-asatryan</sub> | **22** | 13 | 5 | 0 | 0 |
+| 824 | [Ivan](https://github.com/i-vainn) <sub>&#64;i-vainn</sub> | **22** | 12 | 7 | 2 | 0 |
+| 825 | [Lilit](https://github.com/LIL19-IT) <sub>&#64;LIL19-IT</sub> | **22** | 11 | 0 | 0 | 0 |
+| 826 | [Andrey Nikiforov](https://github.com/adnikiforov) <sub>&#64;adnikiforov</sub> | **22** | 7 | 8 | 4 | 1 |
+| 827 | [Vladimir Beliaev](https://github.com/vvbeliaev) <sub>&#64;vvbeliaev</sub> | **22** | 0 | 0 | 0 | 0 |
+| 828 | [Egor Grigoryev](https://github.com/0sektor0) <sub>&#64;0sektor0</sub> | **21** | 21 | 0 | 0 | 0 |
+| 829 | [Simon Karapetyan](https://github.com/simonK605) <sub>&#64;simonK605</sub> | **21** | 21 | 0 | 0 | 0 |
+| 830 | [Artem Shibakov](https://github.com/saionaro) <sub>&#64;saionaro</sub> | **21** | 18 | 1 | 1 | 0 |
+| 831 | [Mariam](https://github.com/manoukyanmari) <sub>&#64;manoukyanmari</sub> | **21** | 18 | 0 | 0 | 0 |
+| 832 | [Kave Bahraman](https://github.com/BerserkerMother) <sub>&#64;BerserkerMother</sub> | **21** | 17 | 0 | 0 | 0 |
+| 833 | [ManuTeMaia](https://github.com/ManuTeMaia) <sub>&#64;ManuTeMaia</sub> | **21** | 17 | 1 | 0 | 0 |
+| 834 | [Hasmik](https://github.com/hunanyanhasmik) <sub>&#64;hunanyanhasmik</sub> | **21** | 16 | 2 | 0 | 0 |
+| 835 | [Aref Soheili](https://github.com/arefsoheili) <sub>&#64;arefsoheili</sub> | **21** | 16 | 0 | 0 | 0 |
+| 836 | [David Kocharyan](https://github.com/david-kocharyan) <sub>&#64;david-kocharyan</sub> | **21** | 14 | 4 | 0 | 0 |
+| 837 | [Sergey Petrosyan](https://github.com/petrosyanSerg) <sub>&#64;petrosyanSerg</sub> | **21** | 14 | 4 | 0 | 0 |
+| 838 | [Narek Meliksetyan](https://github.com/Narek-013) <sub>&#64;Narek-013</sub> | **21** | 11 | 8 | 0 | 0 |
+| 839 | [Simon Lazarev](https://github.com/ss-web) <sub>&#64;ss-web</sub> | **21** | 10 | 1 | 0 | 2 |
+| 840 | [Koryun](https://github.com/Koryun13) <sub>&#64;Koryun13</sub> | **21** | 7 | 7 | 0 | 0 |
+| 841 | [Aram Zhamkochyan](https://github.com/aramzham) <sub>&#64;aramzham</sub> | **20** | 19 | 0 | 0 | 0 |
+| 842 | [Ilya Sumbatyants](https://github.com/sumboid) <sub>&#64;sumboid</sub> | **20** | 19 | 0 | 0 | 0 |
+| 843 | [Alen Abrahamyan](https://github.com/AlenAbrahamyan) <sub>&#64;AlenAbrahamyan</sub> | **20** | 18 | 0 | 0 | 0 |
+| 844 | [Artak](https://github.com/artakvg) <sub>&#64;artakvg</sub> | **20** | 17 | 1 | 0 | 0 |
+| 845 | [Raffi Poghosyan](https://github.com/raffipoghosya) <sub>&#64;raffipoghosya</sub> | **20** | 17 | 0 | 0 | 0 |
+| 846 | [Frogleim](https://github.com/Frogleim) <sub>&#64;Frogleim</sub> | **20** | 16 | 0 | 0 | 1 |
+| 847 | [dmartiro](https://github.com/davitMartirosyan) <sub>&#64;davitMartirosyan</sub> | **20** | 15 | 0 | 0 | 0 |
+| 848 | [Spartak](https://github.com/bugdaryan) <sub>&#64;bugdaryan</sub> | **20** | 13 | 4 | 1 | 1 |
+| 849 | [Hayk](https://github.com/hayart20) <sub>&#64;hayart20</sub> | **20** | 10 | 4 | 0 | 0 |
+| 850 | [Ashot Janibekyan](https://github.com/ashotjanibekyan) <sub>&#64;ashotjanibekyan</sub> | **19** | 18 | 0 | 0 | 0 |
+| 851 | [Artur Gevorgyan](https://github.com/Artur93gev) <sub>&#64;Artur93gev</sub> | **19** | 17 | 2 | 0 | 0 |
+| 852 | [Alexander N. Sedelnikov](https://github.com/AlekNS) <sub>&#64;AlekNS</sub> | **19** | 17 | 1 | 0 | 0 |
+| 853 | [Yervand](https://github.com/YervandAleksanyan) <sub>&#64;YervandAleksanyan</sub> | **19** | 17 | 1 | 0 | 0 |
+| 854 | [Arsen Babajanyan](https://github.com/rikarsen) <sub>&#64;rikarsen</sub> | **19** | 17 | 0 | 0 | 0 |
+| 855 | [Kirill Kiryanov](https://github.com/KiryanovKD) <sub>&#64;KiryanovKD</sub> | **19** | 16 | 3 | 0 | 0 |
+| 856 | [Jose Manuel Quintero Ferreira](https://github.com/manolo03cali) <sub>&#64;manolo03cali</sub> | **19** | 13 | 0 | 0 | 0 |
+| 857 | [Tigran Soghomonyan](https://github.com/tigran-sn) <sub>&#64;tigran-sn</sub> | **19** | 11 | 4 | 0 | 0 |
+| 858 | [Arsen](https://github.com/arsdever) <sub>&#64;arsdever</sub> | **19** | 10 | 0 | 0 | 8 |
+| 859 | [Egor Kulev](https://github.com/wgos) <sub>&#64;wgos</sub> | **19** | 10 | 2 | 0 | 1 |
+| 860 | [Edgar](https://github.com/emarukyan) <sub>&#64;emarukyan</sub> | **18** | 17 | 0 | 0 | 0 |
+| 861 | [Areg-Abgaryan](https://github.com/Areg-Abgaryan) <sub>&#64;Areg-Abgaryan</sub> | **18** | 17 | 0 | 0 | 0 |
+| 862 | [Levon Oganyan](https://github.com/LeMarwin) <sub>&#64;LeMarwin</sub> | **18** | 15 | 1 | 0 | 0 |
+| 863 | [Aren Hovsepyan](https://github.com/Cartman720) <sub>&#64;Cartman720</sub> | **18** | 14 | 3 | 0 | 0 |
+| 864 | [Davit Mayilyan](https://github.com/dmayilyan) <sub>&#64;dmayilyan</sub> | **18** | 11 | 2 | 0 | 1 |
+| 865 | [Arsen](https://github.com/ar53n) <sub>&#64;ar53n</sub> | **18** | 10 | 2 | 0 | 2 |
+| 866 | [Narek&#95;Boshyan](https://github.com/narekboshyan) <sub>&#64;narekboshyan</sub> | **18** | 8 | 2 | 0 | 0 |
+| 867 | [Antranig Vartanian](https://github.com/antranigv) <sub>&#64;antranigv</sub> | **18** | 1 | 6 | 0 | 1 |
+| 868 | [Dmitry Shebaldin](https://github.com/syxme) <sub>&#64;syxme</sub> | **17** | 17 | 0 | 0 | 0 |
+| 869 | [Victoria](https://github.com/HugaidaS) <sub>&#64;HugaidaS</sub> | **17** | 16 | 0 | 0 | 0 |
+| 870 | [Alexey Shil](https://github.com/ashl1) <sub>&#64;ashl1</sub> | **17** | 16 | 0 | 0 | 0 |
+| 871 | [Nazareth Keshishian](https://github.com/nazarethk) <sub>&#64;nazarethk</sub> | **17** | 15 | 0 | 0 | 0 |
+| 872 | [Maksim Zimaliev](https://github.com/cryogenian) <sub>&#64;cryogenian</sub> | **17** | 14 | 2 | 0 | 0 |
+| 873 | [ArmCyber](https://github.com/ArmCyber) <sub>&#64;ArmCyber</sub> | **17** | 14 | 0 | 0 | 0 |
+| 874 | [Nic Weiss](https://github.com/NicWeiss) <sub>&#64;NicWeiss</sub> | **17** | 13 | 0 | 0 | 0 |
+| 875 | [Anri Abrahamyan](https://github.com/anryabrahamyan) <sub>&#64;anryabrahamyan</sub> | **17** | 13 | 0 | 0 | 0 |
+| 876 | [Hayk Harutyunyan](https://github.com/hayart) <sub>&#64;hayart</sub> | **17** | 13 | 0 | 0 | 0 |
+| 877 | [Nikolay](https://github.com/Nikolay-Yakushev) <sub>&#64;Nikolay-Yakushev</sub> | **17** | 11 | 5 | 0 | 0 |
+| 878 | [Davit Asryan](https://github.com/davoasrn) <sub>&#64;davoasrn</sub> | **17** | 9 | 4 | 0 | 0 |
+| 879 | [Anushavan](https://github.com/Anushavan95) <sub>&#64;Anushavan95</sub> | **17** | 8 | 2 | 0 | 0 |
+| 880 | [Spartak Gareginyan](https://github.com/Spartak95) <sub>&#64;Spartak95</sub> | **17** | 8 | 1 | 0 | 0 |
+| 881 | [Trdat Mkrtchyan](https://github.com/zefirka) <sub>&#64;zefirka</sub> | **16** | 15 | 0 | 0 | 0 |
+| 882 | [Tigran](https://github.com/Tigranhambardzumyan) <sub>&#64;Tigranhambardzumyan</sub> | **16** | 15 | 0 | 0 | 0 |
+| 883 | [Arsen](https://github.com/arsenhovhannisyan) <sub>&#64;arsenhovhannisyan</sub> | **16** | 14 | 1 | 0 | 0 |
+| 884 | [Leo](https://github.com/Leo-tumo) <sub>&#64;Leo-tumo</sub> | **16** | 14 | 0 | 0 | 0 |
+| 885 | [Gayane Kasparova](https://github.com/GayaneKasparova) <sub>&#64;GayaneKasparova</sub> | **16** | 14 | 0 | 0 | 0 |
+| 886 | [Hrach](https://github.com/hovhrachya93) <sub>&#64;hovhrachya93</sub> | **16** | 14 | 0 | 0 | 0 |
+| 887 | [Armen Vardanyan](https://github.com/armsoftdeveloper) <sub>&#64;armsoftdeveloper</sub> | **16** | 13 | 0 | 0 | 0 |
+| 888 | [sako bulghurjian](https://github.com/sakobulghurjian) <sub>&#64;sakobulghurjian</sub> | **16** | 12 | 0 | 0 | 0 |
+| 889 | [Vanush Ghamaryan](https://github.com/vanushwashere) <sub>&#64;vanushwashere</sub> | **16** | 11 | 2 | 0 | 2 |
+| 890 | [Maksim Victorovich Fomin](https://github.com/Maksim2498) <sub>&#64;Maksim2498</sub> | **16** | 11 | 2 | 0 | 1 |
+| 891 | [Tatev Badalian](https://github.com/tatevikb) <sub>&#64;tatevikb</sub> | **16** | 11 | 3 | 0 | 0 |
+| 892 | [Avik Aghajanyan](https://github.com/ptuchik) <sub>&#64;ptuchik</sub> | **16** | 8 | 3 | 0 | 2 |
+| 893 | [Mikhail Morshinin](https://github.com/morshinin) <sub>&#64;morshinin</sub> | **16** | 7 | 2 | 0 | 0 |
+| 894 | [Gagik Aproyan](https://github.com/8RockStar8) <sub>&#64;8RockStar8</sub> | **15** | 13 | 0 | 0 | 0 |
+| 895 | [Hrant](https://github.com/Hrant3) <sub>&#64;Hrant3</sub> | **15** | 13 | 1 | 0 | 0 |
+| 896 | [Shogher Petrosian](https://github.com/Shoxer90) <sub>&#64;Shoxer90</sub> | **15** | 13 | 1 | 0 | 0 |
+| 897 | [Vahan](https://github.com/VahanMargaryan) <sub>&#64;VahanMargaryan</sub> | **15** | 12 | 0 | 0 | 0 |
+| 898 | [Evgeny Afanasyev](https://github.com/afonyaa) <sub>&#64;afonyaa</sub> | **15** | 12 | 0 | 0 | 0 |
+| 899 | [Garri](https://github.com/GarriManasaryan) <sub>&#64;GarriManasaryan</sub> | **15** | 11 | 1 | 0 | 0 |
+| 900 | [Hrant](https://github.com/Hades3110) <sub>&#64;Hades3110</sub> | **15** | 8 | 1 | 0 | 0 |
+| 901 | [Tigran Apoyan](https://github.com/apoyan) <sub>&#64;apoyan</sub> | **15** | 5 | 9 | 0 | 0 |
+| 902 | [Evgeny Samsonov](https://github.com/Dihlofos) <sub>&#64;Dihlofos</sub> | **15** | 2 | 0 | 2 | 0 |
+| 903 | [Kourken Kasbarian](https://github.com/KKasbarian) <sub>&#64;KKasbarian</sub> | **14** | 13 | 0 | 0 | 0 |
+| 904 | [Vardan Hayrapetyan](https://github.com/Va54) <sub>&#64;Va54</sub> | **14** | 13 | 0 | 0 | 0 |
+| 905 | [Gor Sharoyan](https://github.com/GorSharoyan) <sub>&#64;GorSharoyan</sub> | **14** | 13 | 0 | 0 | 0 |
+| 906 | [Mihran](https://github.com/MihranHakobyan) <sub>&#64;MihranHakobyan</sub> | **14** | 13 | 0 | 0 | 0 |
+| 907 | [Irek Nazmiev](https://github.com/Nagellan) <sub>&#64;Nagellan</sub> | **14** | 11 | 0 | 0 | 0 |
+| 908 | [Narek Vardzelyan](https://github.com/narekcat) <sub>&#64;narekcat</sub> | **14** | 11 | 1 | 0 | 0 |
+| 909 | [Harutyun Mardirossian](https://github.com/crusty0gphr) <sub>&#64;crusty0gphr</sub> | **14** | 11 | 1 | 0 | 0 |
+| 910 | [Aharon Smbatyan](https://github.com/asmbaty) <sub>&#64;asmbaty</sub> | **14** | 11 | 1 | 0 | 0 |
+| 911 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **14** | 10 | 1 | 0 | 1 |
+| 912 | [Karen Javadyan](https://github.com/kajarenc) <sub>&#64;kajarenc</sub> | **14** | 9 | 0 | 0 | 1 |
+| 913 | [radiksadik](https://github.com/radik-ggnebudet) <sub>&#64;radik-ggnebudet</sub> | **14** | 9 | 0 | 0 | 0 |
+| 914 | [Ashot Tadevosyan](https://github.com/AshotTadevosyan) <sub>&#64;AshotTadevosyan</sub> | **14** | 9 | 0 | 0 | 0 |
+| 915 | [Satik](https://github.com/SatikGhazaryan) <sub>&#64;SatikGhazaryan</sub> | **14** | 8 | 0 | 0 | 0 |
+| 916 | [Khachik Astoyan](https://github.com/KhachikAstoyan) <sub>&#64;KhachikAstoyan</sub> | **14** | 8 | 2 | 0 | 0 |
+| 917 | [HarutDokhoyan](https://github.com/HARUTDOKHOYAN) <sub>&#64;HARUTDOKHOYAN</sub> | **14** | 5 | 0 | 0 | 4 |
+| 918 | [Navid Safavi](https://github.com/navidsafavi) <sub>&#64;navidsafavi</sub> | **14** | 5 | 0 | 0 | 0 |
+| 919 | [VrejHambardzumyan](https://github.com/VrejHambardzumyan) <sub>&#64;VrejHambardzumyan</sub> | **14** | 5 | 3 | 3 | 0 |
+| 920 | [Vahe Karmirshalyan](https://github.com/vahe1525) <sub>&#64;vahe1525</sub> | **14** | 2 | 7 | 0 | 0 |
+| 921 | [Andrei Menshikov](https://github.com/Drimodaren) <sub>&#64;Drimodaren</sub> | **14** | 0 | 0 | 0 | 12 |
+| 922 | [Valentina Danilova](https://github.com/dvalentina) <sub>&#64;dvalentina</sub> | **13** | 13 | 0 | 0 | 0 |
+| 923 | [Nikita Kolosov](https://github.com/Nikita-Kolosov) <sub>&#64;Nikita-Kolosov</sub> | **13** | 12 | 0 | 0 | 0 |
+| 924 | [edapess](https://github.com/edapess) <sub>&#64;edapess</sub> | **13** | 11 | 1 | 0 | 0 |
+| 925 | [Mnatsakan Manukyan](https://github.com/mnacakan007) <sub>&#64;mnacakan007</sub> | **13** | 11 | 0 | 0 | 0 |
+| 926 | [Amalya Ghazaryan](https://github.com/AmalyaG95) <sub>&#64;AmalyaG95</sub> | **13** | 11 | 0 | 0 | 0 |
+| 927 | [Mikayel Badalyan](https://github.com/mikbadalyan) <sub>&#64;mikbadalyan</sub> | **13** | 11 | 0 | 0 | 0 |
+| 928 | [Narek Hakobyan](https://github.com/narekatsy) <sub>&#64;narekatsy</sub> | **13** | 11 | 0 | 0 | 0 |
+| 929 | [Alexey](https://github.com/alkhachatryan) <sub>&#64;alkhachatryan</sub> | **13** | 8 | 2 | 0 | 1 |
+| 930 | [Milena](https://github.com/aghabekyanmilena) <sub>&#64;aghabekyanmilena</sub> | **13** | 8 | 0 | 0 | 0 |
+| 931 | [Kirill Kovtun](https://github.com/cyr-kov) <sub>&#64;cyr-kov</sub> | **13** | 7 | 0 | 0 | 0 |
+| 932 | [HiveBeats](https://github.com/HiveBeats) <sub>&#64;HiveBeats</sub> | **13** | 6 | 1 | 0 | 0 |
+| 933 | [Yervand Aghababyan](https://github.com/dnavre) <sub>&#64;dnavre</sub> | **13** | 5 | 5 | 1 | 2 |
+| 934 | [Tigran Vardanyan](https://github.com/TigranVardanyan) <sub>&#64;TigranVardanyan</sub> | **13** | 5 | 6 | 0 | 1 |
+| 935 | [Alex-Frontdeveloper2026](https://github.com/Alex-Frontdeveloper2026) <sub>&#64;Alex-Frontdeveloper2026</sub> | **13** | 3 | 0 | 0 | 0 |
+| 936 | [Tigran Margaryan](https://github.com/tmargary) <sub>&#64;tmargary</sub> | **12** | 11 | 0 | 0 | 0 |
+| 937 | [Tom](https://github.com/TovmasPetrosyan) <sub>&#64;TovmasPetrosyan</sub> | **12** | 11 | 0 | 0 | 0 |
+| 938 | [Roodabe](https://github.com/roodabeashoorpouri) <sub>&#64;roodabeashoorpouri</sub> | **12** | 10 | 1 | 0 | 0 |
+| 939 | [Narek](https://github.com/17N71) <sub>&#64;17N71</sub> | **12** | 9 | 0 | 0 | 0 |
+| 940 | [Gagik](https://github.com/babayan777) <sub>&#64;babayan777</sub> | **12** | 9 | 0 | 0 | 0 |
+| 941 | [Vasilisa Kashcheeva](https://github.com/VasilisaKasheeva) <sub>&#64;VasilisaKasheeva</sub> | **12** | 9 | 0 | 0 | 0 |
+| 942 | [Arshak Tsarukyan](https://github.com/tsarukyana) <sub>&#64;tsarukyana</sub> | **12** | 8 | 3 | 0 | 0 |
+| 943 | [Dmitry Ravilov](https://github.com/dmitryravilov) <sub>&#64;dmitryravilov</sub> | **12** | 7 | 0 | 0 | 0 |
+| 944 | [Sergei Parshukov](https://github.com/jBugman) <sub>&#64;jBugman</sub> | **12** | 7 | 1 | 0 | 3 |
+| 945 | [Milad Mahmoodi](https://github.com/miladmahmoodi) <sub>&#64;miladmahmoodi</sub> | **12** | 5 | 2 | 0 | 2 |
+| 946 | [Yury Takzhanov](https://github.com/takzhanov) <sub>&#64;takzhanov</sub> | **12** | 4 | 3 | 0 | 0 |
+| 947 | [Gevorg Aghajanyan](https://github.com/gevaghajanyan) <sub>&#64;gevaghajanyan</sub> | **12** | 3 | 0 | 0 | 0 |
+| 948 | [Artyom Hovsepyan](https://github.com/tyomll) <sub>&#64;tyomll</sub> | **11** | 11 | 0 | 0 | 0 |
+| 949 | [Mark Akritas](https://github.com/markakritas) <sub>&#64;markakritas</sub> | **11** | 11 | 0 | 0 | 0 |
+| 950 | [Max Nikitin](https://github.com/4u) <sub>&#64;4u</sub> | **11** | 10 | 0 | 0 | 0 |
+| 951 | [Aleksandr Lagutenko](https://github.com/lag-aa) <sub>&#64;lag-aa</sub> | **11** | 10 | 0 | 0 | 0 |
+| 952 | [Vadim Kuznetsov](https://github.com/vimusov) <sub>&#64;vimusov</sub> | **11** | 9 | 0 | 1 | 0 |
+| 953 | [senzpo](https://github.com/senzpo) <sub>&#64;senzpo</sub> | **11** | 9 | 1 | 0 | 0 |
+| 954 | [Hrayr](https://github.com/hrayr-s) <sub>&#64;hrayr-s</sub> | **11** | 8 | 0 | 0 | 0 |
+| 955 | [Tigran](https://github.com/TigranMets) <sub>&#64;TigranMets</sub> | **11** | 8 | 0 | 0 | 0 |
+| 956 | [Arthur Sahakyan](https://github.com/ASahak) <sub>&#64;ASahak</sub> | **11** | 8 | 0 | 0 | 0 |
+| 957 | [Oleg Golubev](https://github.com/golubevdev) <sub>&#64;golubevdev</sub> | **11** | 4 | 0 | 0 | 4 |
+| 958 | [Hayk Simonyan](https://github.com/HaykSim1) <sub>&#64;HaykSim1</sub> | **11** | 4 | 2 | 0 | 0 |
+| 959 | [Tim](https://github.com/kuzminT) <sub>&#64;kuzminT</sub> | **11** | 2 | 7 | 0 | 1 |
+| 960 | [Mikhail Kraev](https://github.com/gelugu) <sub>&#64;gelugu</sub> | **11** | 0 | 9 | 0 | 0 |
+| 961 | [Aida](https://github.com/avetisyanaida) <sub>&#64;avetisyanaida</sub> | **11** | 0 | 0 | 0 | 0 |
+| 962 | [Hovo](https://github.com/Hovhannes99) <sub>&#64;Hovhannes99</sub> | **10** | 10 | 0 | 0 | 0 |
+| 963 | [Artem Borzilov](https://github.com/uppi) <sub>&#64;uppi</sub> | **10** | 10 | 0 | 0 | 0 |
+| 964 | [DavMovsesyan2002](https://github.com/DavMovsesyan2002) <sub>&#64;DavMovsesyan2002</sub> | **10** | 9 | 0 | 0 | 0 |
+| 965 | [Areg Mkrtchyan](https://github.com/aregmkr) <sub>&#64;aregmkr</sub> | **10** | 9 | 0 | 0 | 0 |
+| 966 | [Artur Chilingaryan](https://github.com/chartur) <sub>&#64;chartur</sub> | **10** | 9 | 0 | 0 | 0 |
+| 967 | [Sophia Shashova](https://github.com/sonkashash) <sub>&#64;sonkashash</sub> | **10** | 9 | 0 | 0 | 0 |
+| 968 | [Andrew](https://github.com/sunnydesign) <sub>&#64;sunnydesign</sub> | **10** | 8 | 0 | 0 | 1 |
+| 969 | [Levon Khachatryan](https://github.com/khlevon) <sub>&#64;khlevon</sub> | **10** | 6 | 0 | 0 | 0 |
+| 970 | [Martin Hakobyan](https://github.com/Martinhak7655) <sub>&#64;Martinhak7655</sub> | **10** | 6 | 0 | 0 | 0 |
+| 971 | [Karen Harutyunyan](https://github.com/Kar-Harutyunyan) <sub>&#64;Kar-Harutyunyan</sub> | **10** | 6 | 1 | 0 | 0 |
+| 972 | [Sebastian Grisales](https://github.com/heysebas) <sub>&#64;heysebas</sub> | **9** | 8 | 0 | 0 | 1 |
+| 973 | [Andrey Arakelyan](https://github.com/andryush) <sub>&#64;andryush</sub> | **9** | 8 | 0 | 0 | 0 |
+| 974 | [Wladimir Kaminski](https://github.com/rtql) <sub>&#64;rtql</sub> | **9** | 8 | 0 | 0 | 0 |
+| 975 | [Tigran Ghazaryan](https://github.com/ARM-TigRRR) <sub>&#64;ARM-TigRRR</sub> | **9** | 8 | 0 | 0 | 0 |
+| 976 | [David Sargsyan](https://github.com/sargsiann) <sub>&#64;sargsiann</sub> | **9** | 7 | 1 | 0 | 0 |
+| 977 | [amirkhanyan11](https://github.com/amirkhanyan11) <sub>&#64;amirkhanyan11</sub> | **9** | 7 | 0 | 0 | 0 |
+| 978 | [Dmitry Petrov](https://github.com/dmitrypetrov-dev) <sub>&#64;dmitrypetrov-dev</sub> | **9** | 7 | 0 | 0 | 0 |
+| 979 | [Levon Sargsyan](https://github.com/levonsargsyan1990) <sub>&#64;levonsargsyan1990</sub> | **9** | 7 | 0 | 0 | 0 |
+| 980 | [Grigor](https://github.com/Grigor159) <sub>&#64;Grigor159</sub> | **9** | 7 | 0 | 0 | 0 |
+| 981 | [KarenDanielyan](https://github.com/KarenDanielyan) <sub>&#64;KarenDanielyan</sub> | **9** | 6 | 0 | 0 | 1 |
+| 982 | [Artur Harutyunyan](https://github.com/ArturHarutyunyan1) <sub>&#64;ArturHarutyunyan1</sub> | **9** | 6 | 0 | 0 | 0 |
+| 983 | [Arman Mesropyan](https://github.com/armanmesropyan) <sub>&#64;armanmesropyan</sub> | **9** | 6 | 0 | 0 | 0 |
+| 984 | [creator](https://github.com/aregchatalyan) <sub>&#64;aregchatalyan</sub> | **9** | 6 | 1 | 0 | 0 |
+| 985 | [Artyom Hayrapetyan](https://github.com/Artyom7577) <sub>&#64;Artyom7577</sub> | **9** | 6 | 0 | 0 | 0 |
+| 986 | [David Arakelyan](https://github.com/barigisherdzez) <sub>&#64;barigisherdzez</sub> | **9** | 5 | 0 | 0 | 0 |
+| 987 | [Violeta Azatyan](https://github.com/azatyanviola) <sub>&#64;azatyanviola</sub> | **9** | 5 | 0 | 0 | 0 |
+| 988 | [Hakob Hakobyan](https://github.com/hakobhn) <sub>&#64;hakobhn</sub> | **9** | 5 | 2 | 0 | 0 |
+| 989 | [Levon Harutyunyan](https://github.com/Levon930) <sub>&#64;Levon930</sub> | **9** | 5 | 0 | 0 | 0 |
+| 990 | [Mher](https://github.com/MherAnanyan) <sub>&#64;MherAnanyan</sub> | **9** | 5 | 0 | 0 | 0 |
+| 991 | [melontron](https://github.com/melontron) <sub>&#64;melontron</sub> | **9** | 4 | 2 | 0 | 1 |
+| 992 | [lisp3r](https://github.com/lisp3r) <sub>&#64;lisp3r</sub> | **9** | 3 | 1 | 0 | 1 |
+| 993 | [Avetisyan Danila](https://github.com/Avetisyan-Danila) <sub>&#64;Avetisyan-Danila</sub> | **9** | 1 | 0 | 0 | 0 |
+| 994 | [Arman Sujoyan](https://github.com/armansujoyan) <sub>&#64;armansujoyan</sub> | **8** | 7 | 1 | 0 | 0 |
+| 995 | [Shagen A.](https://github.com/jeegurda) <sub>&#64;jeegurda</sub> | **8** | 7 | 1 | 0 | 0 |
+| 996 | [Nerlin~](https://github.com/Nerlin) <sub>&#64;Nerlin</sub> | **8** | 7 | 0 | 0 | 0 |
+| 997 | [Varuzhan](https://github.com/varickge) <sub>&#64;varickge</sub> | **8** | 7 | 0 | 0 | 0 |
+| 998 | [Vladimir Kuznetsov](https://github.com/mistakster) <sub>&#64;mistakster</sub> | **8** | 6 | 0 | 0 | 0 |
+| 999 | [Arshak](https://github.com/pointguard0) <sub>&#64;pointguard0</sub> | **8** | 6 | 2 | 0 | 0 |
+| 1000 | [Lilya Hovhannisyan](https://github.com/L-Kh-Hovhannisyan) <sub>&#64;L-Kh-Hovhannisyan</sub> | **8** | 6 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,462 of 2,427 discovered developers (965 awaiting measurement).
+- **Measured:** 1,462 of 2,422 discovered developers (960 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 102 of 135 in round 1.

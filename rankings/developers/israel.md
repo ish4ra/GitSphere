@@ -430,22 +430,22 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennypowers"><b>Benny Powers</b></a><br><sub>&#64;bennypowers</sub></td>
+<td align="right"><b>334</b></td>
+<td align="right">398</td>
+<td><sub>Jerusalem</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/tontinton"><img src="https://avatars.githubusercontent.com/u/19514176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tontinton"><b>Tony Solomonik</b></a><br><sub>&#64;tontinton</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">80</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennypowers"><b>Benny Powers</b></a><br><sub>&#64;bennypowers</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">398</td>
-<td><sub>Jerusalem</sub></td>
-</tr>
-<tr>
 <td align="right">61</td>
 <td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">49</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Tel Aviv | 194 | ████████ | #3 <a href="https://github.com/elie222">&#64;elie222</a> |
 | Tel-Aviv | 31 | █▎ | #20 <a href="https://github.com/eladb">&#64;eladb</a> |
-| Jerusalem | 27 | █▏ | #60 <a href="https://github.com/bennypowers">&#64;bennypowers</a> |
+| Jerusalem | 27 | █▏ | #59 <a href="https://github.com/bennypowers">&#64;bennypowers</a> |
 | Haifa | 24 | █ | #128 <a href="https://github.com/Randl">&#64;Randl</a> |
 | Rehovot | 5 | ▎ | #405 <a href="https://github.com/alexcohn">&#64;alexcohn</a> |
 | Kfar Saba | 4 | ▏ | #29 <a href="https://github.com/goldshtn">&#64;goldshtn</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/trixie.apk"><b>DesktopECHO/trixie.apk</b></a><br><sub>Debian 13 (Trixie) Server/Desktop container for rooted Android 5.0+ devices</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">5</td>
 <td>C</td>
 </tr>
@@ -738,7 +738,7 @@
 | Shell | 8 | ████▉ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #4 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
-| C | 5 | ███▏ | 627 | #5 <a href="https://github.com/404name/winter">404name/winter</a> |
+| C | 5 | ███▏ | 629 | #5 <a href="https://github.com/404name/winter">404name/winter</a> |
 | Java | 5 | ███▏ | 448 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
 | C++ | 5 | ███▏ | 322 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
 | R | 5 | ███▏ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |

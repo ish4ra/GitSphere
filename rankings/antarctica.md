@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/SevenworksDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SevenworksDev/proxy-list"><b>SevenworksDev/proxy-list</b></a><br><sub>🚀 &#91;UPDATES EVERY 15 MINUTES&#93; The best collection of HTTP(s), SOCKS4, SOCKS5 on GitHub!</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>

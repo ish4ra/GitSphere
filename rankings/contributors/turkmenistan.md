@@ -261,14 +261,23 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/Jemsit0300"><img src="https://avatars.githubusercontent.com/u/214248884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jemsit0300"><b>Jemşit BAHADUROW</b></a><br><sub>&#64;Jemsit0300 · 9 followers</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">212</td>
+<td align="right"><b>259</b></td>
+<td align="right">235</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Abdyrahmandeveloper"><img src="https://avatars.githubusercontent.com/u/334112753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdyrahmandeveloper"><b>Abdyrahman Döwletgulyýew</b></a><br><sub>&#64;Abdyrahmandeveloper · 0 followers</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">229</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richxcame"><b>Baygeldi Cholukov</b></a><br><sub>&#64;richxcame · 86 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">230</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berdimyradov"><b>Berdimyradov Kerim</b></a><br><sub>&#64;berdimyradov · 24 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">226</td>
@@ -286,20 +295,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/mali-ab"><img src="https://avatars.githubusercontent.com/u/98815112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mali-ab"><b>Muhammetali Ashyrmuhammedov</b></a><br><sub>&#64;mali-ab · 7 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">195</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Abdyrahmandeveloper"><img src="https://avatars.githubusercontent.com/u/334112753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdyrahmandeveloper"><b>Abdyrahman Döwletgulyýew</b></a><br><sub>&#64;Abdyrahmandeveloper · 0 followers</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">194</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/lightRain0629"><img src="https://avatars.githubusercontent.com/u/135526131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lightRain0629"><b>Umyt</b></a><br><sub>&#64;lightRain0629 · 11 followers</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">122</td>
+<td align="right"><b>190</b></td>
+<td align="right">120</td>
 <td align="right">47</td>
 <td align="right">0</td>
 <td align="right">22</td>
@@ -387,11 +387,11 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/safeswing"><img src="https://avatars.githubusercontent.com/u/183538260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safeswing"><b>safe</b></a><br><sub>&#64;safeswing · 0 followers</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">151</td>
+<td align="right">3</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -449,19 +449,19 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/EmranP"><img src="https://avatars.githubusercontent.com/u/91694053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmranP"><b>Emran</b></a><br><sub>&#64;EmranP · 10 followers</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">78</td>
-<td align="right">51</td>
+<td><a href="https://github.com/babon55"><img src="https://avatars.githubusercontent.com/u/227883330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babon55"><b>babon55</b></a><br><sub>&#64;babon55 · 3 followers</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">126</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/babon55"><img src="https://avatars.githubusercontent.com/u/227883330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babon55"><b>babon55</b></a><br><sub>&#64;babon55 · 3 followers</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">126</td>
-<td align="right">0</td>
+<td><a href="https://github.com/EmranP"><img src="https://avatars.githubusercontent.com/u/91694053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmranP"><b>Emran</b></a><br><sub>&#64;EmranP · 10 followers</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">76</td>
+<td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1282,7 +1282,7 @@
 | 6 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **83** | #13 |
 | 7 | [Yuri (W1ns)](https://github.com/yuri-w1ns) <sub>&#64;yuri-w1ns</sub> | **81** | #16 |
 | 8 | [Rasul Jumaniyazov](https://github.com/rjeyDev) <sub>&#64;rjeyDev</sub> | **52** | #15 |
-| 9 | [Emran](https://github.com/EmranP) <sub>&#64;EmranP</sub> | **51** | #48 |
+| 9 | [Emran](https://github.com/EmranP) <sub>&#64;EmranP</sub> | **49** | #49 |
 | 10 | [Umyt](https://github.com/lightRain0629) <sub>&#64;lightRain0629</sub> | **47** | #33 |
 
 </details>

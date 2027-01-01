@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/gennaro-16"><img src="https://avatars.githubusercontent.com/u/126257599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gennaro-16"><b>Nessal Zakaria Rachid</b></a><br><sub>&#64;gennaro-16</sub></td>
-<td align="right"><b>339</b></td>
+<td align="right"><b>338</b></td>
 <td align="right">6</td>
 <td><sub>Sidi moussa , Algiers, algeria</sub></td>
 </tr>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/WALID1618Y"><img src="https://avatars.githubusercontent.com/u/94389801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WALID1618Y"><b>dedsec</b></a><br><sub>&#64;WALID1618Y</sub></td>
-<td align="right"><b>323</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">15</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Meriem1551"><img src="https://avatars.githubusercontent.com/u/127052650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meriem1551"><b>BOUSSAID MERIEM</b></a><br><sub>&#64;Meriem1551</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">141</td>
 <td><sub>Algiers-Algeria</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 47 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

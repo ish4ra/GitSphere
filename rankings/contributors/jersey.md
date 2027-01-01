@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/JettHiggins"><img src="https://avatars.githubusercontent.com/u/181753252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JettHiggins"><b>Jett Higgins</b></a><br><sub>&#64;JettHiggins · 3 followers</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">382</td>
+<td align="right"><b>388</b></td>
+<td align="right">364</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -296,12 +296,12 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/dhruvesh131199"><img src="https://avatars.githubusercontent.com/u/46418145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhruvesh131199"><b>Dhruvesh Chauhan</b></a><br><sub>&#64;dhruvesh131199 · 0 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">132</td>
-<td align="right">7</td>
+<td><a href="https://github.com/JoshCollis"><img src="https://avatars.githubusercontent.com/u/9379778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshCollis"><b>Josh Collis</b></a><br><sub>&#64;JoshCollis · 4 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">114</td>
+<td align="right">19</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/JoshCollis"><img src="https://avatars.githubusercontent.com/u/9379778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshCollis"><b>Josh Collis</b></a><br><sub>&#64;JoshCollis · 4 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">112</td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/mrjaytv"><img src="https://avatars.githubusercontent.com/u/95326008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrjaytv"><b>Jacob TV</b></a><br><sub>&#64;mrjaytv · 1 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">140</td>
@@ -331,11 +322,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Patels711"><img src="https://avatars.githubusercontent.com/u/216420359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patels711"><b>Sahya Patel</b></a><br><sub>&#64;Patels711 · 0 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">135</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/dhruvesh131199"><img src="https://avatars.githubusercontent.com/u/46418145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhruvesh131199"><b>Dhruvesh Chauhan</b></a><br><sub>&#64;dhruvesh131199 · 0 followers</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">127</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

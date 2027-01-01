@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/penberg"><img src="https://avatars.githubusercontent.com/u/81939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/penberg"><b>Pekka Enberg</b></a><br><sub>&#64;penberg</sub></td>
-<td align="right"><b>2,070</b></td>
+<td align="right"><b>2,072</b></td>
 <td align="right">47</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/PetteriAimonen"><img src="https://avatars.githubusercontent.com/u/922265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetteriAimonen"><b>Petteri Aimonen</b></a><br><sub>&#64;PetteriAimonen</sub></td>
 <td align="right"><b>375</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><sub>Jyväskylä, Finland</sub></td>
 </tr>
 <tr>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/SomeoneToIgnore"><img src="https://avatars.githubusercontent.com/u/2690773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SomeoneToIgnore"><b>Kirill Bulatov</b></a><br><sub>&#64;SomeoneToIgnore</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">15</td>
-<td><sub>Turku, Finland</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/bapspatil"><img src="https://avatars.githubusercontent.com/u/16699418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bapspatil"><b>Bapusaheb Patil</b></a><br><sub>&#64;bapspatil</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">116</td>
 <td><sub>Helsinki, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/SomeoneToIgnore"><img src="https://avatars.githubusercontent.com/u/2690773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SomeoneToIgnore"><b>Kirill Bulatov</b></a><br><sub>&#64;SomeoneToIgnore</sub></td>
+<td align="right"><b>319</b></td>
+<td align="right">15</td>
+<td><sub>Turku, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -717,9 +717,9 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/pazi88"><img src="https://avatars.githubusercontent.com/u/48950874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pazi88"><b>Pasi Kemppainen</b></a><br><sub>&#64;pazi88</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">25</td>
+<td><a href="https://github.com/Gruffyy"><img src="https://avatars.githubusercontent.com/u/94645876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gruffyy"><b>Marko Niiranen</b></a><br><sub>&#64;Gruffyy</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">6</td>
 <td><sub>Finland</sub></td>
 </tr>
 </tbody>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Marko Niiranen](https://github.com/Gruffyy) <sub>&#64;Gruffyy</sub> | **305** | 6 | <sub>Finland</sub> |
+| 101 | [Pasi Kemppainen](https://github.com/pazi88) <sub>&#64;pazi88</sub> | **306** | 25 | <sub>Finland</sub> |
 | 102 | [Jarno Rantanen](https://github.com/jareware) <sub>&#64;jareware</sub> | **302** | 70 | <sub>Helsinki, Finland</sub> |
 | 103 | [Jose Lado](https://github.com/joselado) <sub>&#64;joselado</sub> | **300** | 35 | <sub>Finland</sub> |
 | 104 | [Krister Kari](https://github.com/kristerkari) <sub>&#64;kristerkari</sub> | **296** | 132 | <sub>Helsinki, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/sithuaung"><img src="https://avatars.githubusercontent.com/u/5352704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sithuaung"><b>Si Thu Aung</b></a><br><sub>&#64;sithuaung</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">40</td>
+<td><sub>Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/tingmai"><img src="https://avatars.githubusercontent.com/u/29680330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tingmai"><b>tin mai zaw</b></a><br><sub>&#64;tingmai</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">136</td>
 <td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/sithuaung"><img src="https://avatars.githubusercontent.com/u/5352704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sithuaung"><b>Si Thu Aung</b></a><br><sub>&#64;sithuaung</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">40</td>
-<td><sub>Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,296 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 124 of 161 in round 1.
+- **Location discovery:** term 127 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

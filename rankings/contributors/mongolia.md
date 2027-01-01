@@ -985,13 +985,13 @@
 | 149 | [Javkhlan](https://github.com/javkhlan33) <sub>&#64;javkhlan33</sub> | **145** | 94 | 21 | 8 | 1 |
 | 150 | [Bataa Boldbaatar](https://github.com/BATUCHKA) <sub>&#64;BATUCHKA</sub> | **143** | 131 | 5 | 1 | 0 |
 | 151 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **142** | 138 | 3 | 0 | 0 |
-| 152 | [J3sus](https://github.com/j3sus-code) <sub>&#64;j3sus-code</sub> | **142** | 106 | 12 | 5 | 0 |
-| 153 | [Temuulen Munkhbold](https://github.com/TroYzBoY) <sub>&#64;TroYzBoY</sub> | **141** | 128 | 1 | 0 | 0 |
-| 154 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 123 | 3 | 0 | 6 |
-| 155 | [scharkuwitz](https://github.com/scharkuwitz) <sub>&#64;scharkuwitz</sub> | **140** | 75 | 35 | 0 | 23 |
-| 156 | [IhzayaB](https://github.com/IhzayaB) <sub>&#64;IhzayaB</sub> | **138** | 137 | 0 | 0 | 0 |
-| 157 | [arden3](https://github.com/arden3) <sub>&#64;arden3</sub> | **138** | 136 | 0 | 0 | 0 |
-| 158 | [Malina](https://github.com/Tuya-369) <sub>&#64;Tuya-369</sub> | **138** | 134 | 0 | 0 | 0 |
+| 152 | [Malina](https://github.com/Tuya-369) <sub>&#64;Tuya-369</sub> | **142** | 138 | 0 | 0 | 0 |
+| 153 | [J3sus](https://github.com/j3sus-code) <sub>&#64;j3sus-code</sub> | **142** | 106 | 12 | 5 | 0 |
+| 154 | [Temuulen Munkhbold](https://github.com/TroYzBoY) <sub>&#64;TroYzBoY</sub> | **141** | 128 | 1 | 0 | 0 |
+| 155 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 123 | 3 | 0 | 6 |
+| 156 | [scharkuwitz](https://github.com/scharkuwitz) <sub>&#64;scharkuwitz</sub> | **140** | 75 | 35 | 0 | 23 |
+| 157 | [IhzayaB](https://github.com/IhzayaB) <sub>&#64;IhzayaB</sub> | **138** | 137 | 0 | 0 | 0 |
+| 158 | [arden3](https://github.com/arden3) <sub>&#64;arden3</sub> | **138** | 136 | 0 | 0 | 0 |
 | 159 | [Munh So](https://github.com/munhso-sys) <sub>&#64;munhso-sys</sub> | **138** | 125 | 2 | 0 | 0 |
 | 160 | [sharavsambuu](https://github.com/sharavsambuu) <sub>&#64;sharavsambuu</sub> | **137** | 125 | 0 | 0 | 0 |
 | 161 | [uadiya1012-cyber](https://github.com/uadiya1012-cyber) <sub>&#64;uadiya1012-cyber</sub> | **133** | 129 | 0 | 0 | 0 |
@@ -1762,7 +1762,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,389 of 1,617 discovered developers (228 awaiting measurement).
+- **Measured:** 1,392 of 1,614 discovered developers (222 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

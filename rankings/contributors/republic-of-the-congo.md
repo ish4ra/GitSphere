@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/hassanpakou"><img src="https://avatars.githubusercontent.com/u/150437379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanpakou"><b>Nestor phaku</b></a><br><sub>&#64;hassanpakou · 2 followers</sub></td>
-<td align="right"><b>720</b></td>
-<td align="right">715</td>
+<td align="right"><b>666</b></td>
+<td align="right">661</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Benicia264"><img src="https://avatars.githubusercontent.com/u/211259777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benicia264"><b>Dorcasse Benicia MOUSSANA</b></a><br><sub>&#64;Benicia264 · 5 followers</sub></td>
-<td align="right"><b>614</b></td>
-<td align="right">388</td>
-<td align="right">162</td>
+<td align="right"><b>622</b></td>
+<td align="right">395</td>
+<td align="right">163</td>
 <td align="right">27</td>
 <td align="right">12</td>
 </tr>
@@ -206,6 +206,15 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/dzeko003"><img src="https://avatars.githubusercontent.com/u/120338735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzeko003"><b>Berenis MASSAMBA</b></a><br><sub>&#64;dzeko003 · 5 followers</sub></td>
+<td align="right"><b>443</b></td>
+<td align="right">264</td>
+<td align="right">116</td>
+<td align="right">34</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/SnackeyesD"><img src="https://avatars.githubusercontent.com/u/155698693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SnackeyesD"><b>SAYI Gloire</b></a><br><sub>&#64;SnackeyesD · 8 followers</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">377</td>
@@ -214,22 +223,13 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/hervinhio"><img src="https://avatars.githubusercontent.com/u/6167879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hervinhio"><b>Hervé Kyle MUTOMBO MATANDA</b></a><br><sub>&#64;hervinhio · 15 followers</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">304</td>
 <td align="right">47</td>
 <td align="right">30</td>
 <td align="right">44</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/dzeko003"><img src="https://avatars.githubusercontent.com/u/120338735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzeko003"><b>Berenis MASSAMBA</b></a><br><sub>&#64;dzeko003 · 5 followers</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">243</td>
-<td align="right">106</td>
-<td align="right">32</td>
-<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -1414,10 +1414,10 @@
 | 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **269** | #6 |
 | 5 | [Potter](https://github.com/yannick20) <sub>&#64;yannick20</sub> | **249** | #17 |
 | 6 | [Christoffert Moussounda](https://github.com/chrismoussounda) <sub>&#64;chrismoussounda</sub> | **247** | #3 |
-| 7 | [Valéry](https://github.com/ipanga) <sub>&#64;ipanga</sub> | **163** | #41 |
-| 8 | [Dorcasse Benicia MOUSSANA](https://github.com/Benicia264) <sub>&#64;Benicia264</sub> | **162** | #14 |
+| 7 | [Dorcasse Benicia MOUSSANA](https://github.com/Benicia264) <sub>&#64;Benicia264</sub> | **163** | #14 |
+| 8 | [Valéry](https://github.com/ipanga) <sub>&#64;ipanga</sub> | **163** | #41 |
 | 9 | [DrSmoke](https://github.com/BlackAngel242) <sub>&#64;BlackAngel242</sub> | **122** | #11 |
-| 10 | [Slaega](https://github.com/SedeoLeos) <sub>&#64;SedeoLeos</sub> | **115** | #20 |
+| 10 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **116** | #21 |
 
 </details>
 
@@ -1429,11 +1429,11 @@
 | 🥇 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **267** | #6 |
 | 🥈 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **66** | #1 |
 | 🥉 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #49 |
-| 4 | [HIRWA Jean Baptiste](https://github.com/JBixx) <sub>&#64;JBixx</sub> | **33** | #50 |
-| 5 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **32** | #23 |
+| 4 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **34** | #21 |
+| 5 | [HIRWA Jean Baptiste](https://github.com/JBixx) <sub>&#64;JBixx</sub> | **33** | #50 |
 | 6 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **31** | #4 |
 | 7 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **30** | #15 |
-| 8 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **30** | #22 |
+| 8 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **30** | #23 |
 | 9 | [Dorcasse Benicia MOUSSANA](https://github.com/Benicia264) <sub>&#64;Benicia264</sub> | **27** | #14 |
 | 10 | [Flamme Du Ciel WASS](https://github.com/Flammeduciel) <sub>&#64;Flammeduciel</sub> | **16** | #16 |
 
@@ -1448,7 +1448,7 @@
 | 🥈 | [Josue Kouka](https://github.com/josuebrunel) <sub>&#64;josuebrunel</sub> | **377** | #7 |
 | 🥉 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **294** | #4 |
 | 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **261** | #6 |
-| 5 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **44** | #22 |
+| 5 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **44** | #23 |
 | 6 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **42** | #30 |
 | 7 | [Flamme Du Ciel WASS](https://github.com/Flammeduciel) <sub>&#64;Flammeduciel</sub> | **28** | #16 |
 | 8 | [MACK LAFOND De Boumas](https://github.com/lafondcodeur) <sub>&#64;lafondcodeur</sub> | **27** | #47 |

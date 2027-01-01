@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/mfcaicedo"><img src="https://avatars.githubusercontent.com/u/67482617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfcaicedo"><b>Milthon Caicedo</b></a><br><sub>&#64;mfcaicedo</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">52</td>
-<td><sub>Popayán Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/alexyslozada"><img src="https://avatars.githubusercontent.com/u/2720556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexyslozada"><b>Alexys Lozada</b></a><br><sub>&#64;alexyslozada</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">51</td>
 <td><sub>Bogotá, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/mfcaicedo"><img src="https://avatars.githubusercontent.com/u/67482617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfcaicedo"><b>Milthon Caicedo</b></a><br><sub>&#64;mfcaicedo</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">52</td>
+<td><sub>Popayán Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/edwin1113"><img src="https://avatars.githubusercontent.com/u/175374632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwin1113"><b>Edwin Ardila</b></a><br><sub>&#64;edwin1113</sub></td>
-<td align="right"><b>341</b></td>
-<td align="right">2</td>
-<td><sub>Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/germanescobar"><b>German Escobar</b></a><br><sub>&#64;germanescobar</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">253</td>
 <td><sub>Medellín, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/edwin1113"><img src="https://avatars.githubusercontent.com/u/175374632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwin1113"><b>Edwin Ardila</b></a><br><sub>&#64;edwin1113</sub></td>
+<td align="right"><b>340</b></td>
+<td align="right">2</td>
+<td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/edsadr"><img src="https://avatars.githubusercontent.com/u/1189785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsadr"><b>Adrián Estrada</b></a><br><sub>&#64;edsadr</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">68</td>
 <td><sub>Medellin, Colombia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

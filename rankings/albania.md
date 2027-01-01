@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/edenkollcinaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenkollcinaku/ExpressiveUI"><b>edenkollcinaku/ExpressiveUI</b></a><br><sub>Material 3 Expressive components for SwiftUI</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">6</td>
 <td>Swift</td>
 </tr>
@@ -743,7 +743,7 @@
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
 | C# | 3 | █▍ | 85 | #83 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
 | C++ | 2 | █ | 711 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
-| Swift | 2 | █ | 604 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
+| Swift | 2 | █ | 605 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | C | 2 | █ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
 | Java | 2 | █ | 115 | #41 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
 | Makefile | 2 | █ | 79 | #61 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |

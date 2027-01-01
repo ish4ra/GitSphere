@@ -1044,10 +1044,10 @@
 | 208 | [Brutiv](https://github.com/brutiv) <sub>&#64;brutiv</sub> | **55** | 50 | 0 | 0 | 0 |
 | 209 | [Etnik Beqiri](https://github.com/etnikbeqiri1) <sub>&#64;etnikbeqiri1</sub> | **55** | 50 | 2 | 0 | 1 |
 | 210 | [fatlum bajrami](https://github.com/fatlumib) <sub>&#64;fatlumib</sub> | **55** | 46 | 5 | 1 | 0 |
-| 211 | [bardhideveloper](https://github.com/bardhideveloper) <sub>&#64;bardhideveloper</sub> | **54** | 52 | 0 | 0 | 0 |
-| 212 | [Adrian Mehaj](https://github.com/adrianmehaj) <sub>&#64;adrianmehaj</sub> | **54** | 51 | 0 | 0 | 0 |
-| 213 | [Geart Bojaj](https://github.com/geartt01) <sub>&#64;geartt01</sub> | **54** | 46 | 0 | 0 | 0 |
-| 214 | [27collective](https://github.com/Arian-c27) <sub>&#64;Arian-c27</sub> | **53** | 52 | 0 | 0 | 0 |
+| 211 | [27collective](https://github.com/Arian-c27) <sub>&#64;Arian-c27</sub> | **54** | 53 | 0 | 0 | 0 |
+| 212 | [bardhideveloper](https://github.com/bardhideveloper) <sub>&#64;bardhideveloper</sub> | **54** | 52 | 0 | 0 | 0 |
+| 213 | [Adrian Mehaj](https://github.com/adrianmehaj) <sub>&#64;adrianmehaj</sub> | **54** | 51 | 0 | 0 | 0 |
+| 214 | [Geart Bojaj](https://github.com/geartt01) <sub>&#64;geartt01</sub> | **54** | 46 | 0 | 0 | 0 |
 | 215 | [Besiana Dauti](https://github.com/BesianaDauti) <sub>&#64;BesianaDauti</sub> | **53** | 40 | 5 | 0 | 0 |
 | 216 | [Ergin K](https://github.com/ergini) <sub>&#64;ergini</sub> | **53** | 39 | 3 | 0 | 2 |
 | 217 | [Arianit](https://github.com/arianit) <sub>&#64;arianit</sub> | **53** | 22 | 21 | 0 | 3 |
@@ -1215,15 +1215,15 @@
 | 371 | [Mentori](https://github.com/MentorAliu) <sub>&#64;MentorAliu</sub> | **20** | 12 | 2 | 4 | 0 |
 | 372 | [Jon Klinaku](https://github.com/jklinaku) <sub>&#64;jklinaku</sub> | **19** | 19 | 0 | 0 | 0 |
 | 373 | [Enes Ahmeti](https://github.com/KryeKuzhinieri) <sub>&#64;KryeKuzhinieri</sub> | **19** | 17 | 0 | 0 | 0 |
-| 374 | [Mal Klinaku](https://github.com/lamziii) <sub>&#64;lamziii</sub> | **19** | 16 | 0 | 0 | 0 |
-| 375 | [Elion Agushi](https://github.com/elionagushi-CE) <sub>&#64;elionagushi-CE</sub> | **19** | 16 | 0 | 0 | 0 |
-| 376 | [Limon](https://github.com/limonmorina) <sub>&#64;limonmorina</sub> | **19** | 15 | 1 | 0 | 0 |
-| 377 | [Gjethe](https://github.com/gjethe) <sub>&#64;gjethe</sub> | **19** | 14 | 0 | 0 | 0 |
-| 378 | [Leotrim Vojvoda](https://github.com/leotrimvojvoda) <sub>&#64;leotrimvojvoda</sub> | **19** | 13 | 0 | 0 | 0 |
-| 379 | [Valton Gara](https://github.com/valtonngara) <sub>&#64;valtonngara</sub> | **19** | 9 | 0 | 0 | 7 |
-| 380 | [Agon Gashi](https://github.com/agonmagic) <sub>&#64;agonmagic</sub> | **18** | 18 | 0 | 0 | 0 |
-| 381 | [Ilija Stojanović](https://github.com/Sailybro72) <sub>&#64;Sailybro72</sub> | **18** | 17 | 0 | 0 | 0 |
-| 382 | [Fortan Pireva](https://github.com/FortanPireva) <sub>&#64;FortanPireva</sub> | **18** | 15 | 0 | 0 | 0 |
+| 374 | [Elion Agushi](https://github.com/elionagushi-CE) <sub>&#64;elionagushi-CE</sub> | **19** | 16 | 0 | 0 | 0 |
+| 375 | [Limon](https://github.com/limonmorina) <sub>&#64;limonmorina</sub> | **19** | 15 | 1 | 0 | 0 |
+| 376 | [Gjethe](https://github.com/gjethe) <sub>&#64;gjethe</sub> | **19** | 14 | 0 | 0 | 0 |
+| 377 | [Leotrim Vojvoda](https://github.com/leotrimvojvoda) <sub>&#64;leotrimvojvoda</sub> | **19** | 13 | 0 | 0 | 0 |
+| 378 | [Valton Gara](https://github.com/valtonngara) <sub>&#64;valtonngara</sub> | **19** | 9 | 0 | 0 | 7 |
+| 379 | [Agon Gashi](https://github.com/agonmagic) <sub>&#64;agonmagic</sub> | **18** | 18 | 0 | 0 | 0 |
+| 380 | [Ilija Stojanović](https://github.com/Sailybro72) <sub>&#64;Sailybro72</sub> | **18** | 17 | 0 | 0 | 0 |
+| 381 | [Fortan Pireva](https://github.com/FortanPireva) <sub>&#64;FortanPireva</sub> | **18** | 15 | 0 | 0 | 0 |
+| 382 | [Mal Klinaku](https://github.com/lamziii) <sub>&#64;lamziii</sub> | **18** | 15 | 0 | 0 | 0 |
 | 383 | [BLND](https://github.com/blendsylqevci) <sub>&#64;blendsylqevci</sub> | **18** | 15 | 0 | 0 | 0 |
 | 384 | [Altin Sadiku](https://github.com/altinsadiku33) <sub>&#64;altinsadiku33</sub> | **18** | 12 | 0 | 0 | 0 |
 | 385 | [Yakup Yildirim](https://github.com/yakup-yildirim) <sub>&#64;yakup-yildirim</sub> | **18** | 12 | 0 | 0 | 0 |

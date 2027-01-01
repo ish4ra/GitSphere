@@ -458,21 +458,21 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/YourLocalAndroidNerd"><img src="https://avatars.githubusercontent.com/u/323506655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YourLocalAndroidNerd"><b>M1</b></a><br><sub>&#64;YourLocalAndroidNerd · 0 followers</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/dixie-normus1"><img src="https://avatars.githubusercontent.com/u/203909749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dixie-normus1"><b>Dixie Normus</b></a><br><sub>&#64;dixie-normus1 · 0 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/YourLocalAndroidNerd"><img src="https://avatars.githubusercontent.com/u/323506655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YourLocalAndroidNerd"><b>M1</b></a><br><sub>&#64;YourLocalAndroidNerd · 0 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1084,7 +1084,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [M1](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **19** | #50 |
+| 🥇 | [M1](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **20** | #49 |
 | 🥈 | [BlurryRect](https://github.com/blurryrect) <sub>&#64;blurryrect</sub> | **9** | #21 |
 | 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #54 |
 | 4 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **7** | #73 |

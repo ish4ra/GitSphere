@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/ZahraShahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZahraShahid/MyRealEstateWebsite"><b>ZahraShahid/MyRealEstateWebsite</b></a><br><sub>Final Year Project of building a Real Estate Website using MERN Stack.</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 12 | ████ | 904 | #13 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
 | C++ | 9 | ███ | 2.0k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
 | Jupyter Notebook | 8 | ██▋ | 740 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
-| JavaScript | 6 | ██ | 617 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
+| JavaScript | 6 | ██ | 616 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
 | HTML | 6 | ██ | 535 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
 | No language detected | 6 | ██ | 356 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
 | R | 5 | █▋ | 398 | #19 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |

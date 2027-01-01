@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/okcid92"><img src="https://avatars.githubusercontent.com/u/146594511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okcid92"><b>Alou Dicko</b></a><br><sub>&#64;okcid92 · 8 followers</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">263</td>
+<td align="right"><b>313</b></td>
+<td align="right">286</td>
 <td align="right">0</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -441,7 +441,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/francisyaro"><img src="https://avatars.githubusercontent.com/u/39999945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisyaro"><b>Francis YARO</b></a><br><sub>&#64;francisyaro · 1 followers</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">236</td>
 <td align="right">2</td>
 <td align="right">0</td>

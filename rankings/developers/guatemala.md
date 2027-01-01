@@ -951,7 +951,7 @@
 | 309 | [Tito Alvarez](https://github.com/jatitoam) <sub>&#64;jatitoam</sub> | **17** | 76 | <sub>Guatemala</sub> |
 | 310 | [Nery Alexis Orellana Cuy](https://github.com/norellanac) <sub>&#64;norellanac</sub> | **17** | 76 | <sub>Guatemala</sub> |
 | 311 | [Diana de León](https://github.com/dianaxime) <sub>&#64;dianaxime</sub> | **17** | 73 | <sub>Guatemala</sub> |
-| 312 | [Carlos Soto](https://github.com/Desconocido502) <sub>&#64;Desconocido502</sub> | **17** | 64 | <sub>Guatemala City, Guatemala</sub> |
+| 312 | [Carlos Soto](https://github.com/Desconocido502) <sub>&#64;Desconocido502</sub> | **17** | 67 | <sub>Guatemala City, Guatemala</sub> |
 | 313 | [Roberto SLopez](https://github.com/roberto-slopez) <sub>&#64;roberto-slopez</sub> | **17** | 63 | <sub>Guatemala</sub> |
 | 314 | [Ruldin Ayala](https://github.com/ruldin) <sub>&#64;ruldin</sub> | **17** | 63 | <sub>Guatemala</sub> |
 | 315 | [Enner Mendizabal](https://github.com/ennero) <sub>&#64;ennero</sub> | **17** | 55 | <sub>Guatemala, Guatemala city</sub> |

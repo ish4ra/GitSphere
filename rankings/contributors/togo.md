@@ -1196,10 +1196,10 @@
 | 352 | [Fulbert-ASKY-Ingénierie](https://github.com/FulbertIngenierie) <sub>&#64;FulbertIngenierie</sub> | **39** | 34 | 2 | 0 | 0 |
 | 353 | [Yawo](https://github.com/Can-Bill) <sub>&#64;Can-Bill</sub> | **39** | 33 | 0 | 0 | 0 |
 | 354 | [Mawunyo Gracia ETOH](https://github.com/Agraaa0006) <sub>&#64;Agraaa0006</sub> | **39** | 31 | 6 | 0 | 0 |
-| 355 | [Wona York Jean-Fabre](https://github.com/Yorkay11) <sub>&#64;Yorkay11</sub> | **38** | 38 | 0 | 0 | 0 |
-| 356 | [DJAGLI Joseph Bénoît](https://github.com/djoespark) <sub>&#64;djoespark</sub> | **38** | 34 | 0 | 0 | 0 |
-| 357 | [urbain BALOGOU](https://github.com/urbainBalogou) <sub>&#64;urbainBalogou</sub> | **38** | 32 | 1 | 0 | 0 |
-| 358 | [TCHALLA k. Thomas](https://github.com/Thomas7149) <sub>&#64;Thomas7149</sub> | **38** | 31 | 0 | 0 | 0 |
+| 355 | [DJAGLI Joseph Bénoît](https://github.com/djoespark) <sub>&#64;djoespark</sub> | **38** | 34 | 0 | 0 | 0 |
+| 356 | [urbain BALOGOU](https://github.com/urbainBalogou) <sub>&#64;urbainBalogou</sub> | **38** | 32 | 1 | 0 | 0 |
+| 357 | [TCHALLA k. Thomas](https://github.com/Thomas7149) <sub>&#64;Thomas7149</sub> | **38** | 31 | 0 | 0 | 0 |
+| 358 | [Wona York Jean-Fabre](https://github.com/Yorkay11) <sub>&#64;Yorkay11</sub> | **37** | 37 | 0 | 0 | 0 |
 | 359 | [Léna AGBEGNINOU](https://github.com/lenaagbegninou) <sub>&#64;lenaagbegninou</sub> | **37** | 37 | 0 | 0 | 0 |
 | 360 | [𝕾𝕸𝕶](https://github.com/sylvioSMK) <sub>&#64;sylvioSMK</sub> | **37** | 35 | 0 | 0 | 0 |
 | 361 | [Gilbert](https://github.com/GilbertTG228) <sub>&#64;GilbertTG228</sub> | **37** | 34 | 0 | 0 | 0 |

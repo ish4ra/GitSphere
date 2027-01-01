@@ -413,15 +413,6 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/ssturay"><img src="https://avatars.githubusercontent.com/u/127793300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssturay"><b>Simeon Stevenson TURAY (PhD)</b></a><br><sub>&#64;ssturay · 1 followers</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">152</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/KobiJames18"><img src="https://avatars.githubusercontent.com/u/187228608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KobiJames18"><b>Kobi James Robert</b></a><br><sub>&#64;KobiJames18 · 3 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">150</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Dennis2340"><img src="https://avatars.githubusercontent.com/u/113228672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dennis2340"><b>Dennis Stephen Kamara</b></a><br><sub>&#64;Dennis2340 · 14 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">149</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/CodeWithSawi"><img src="https://avatars.githubusercontent.com/u/190853878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeWithSawi"><b>Momoh Sawi</b></a><br><sub>&#64;CodeWithSawi · 0 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">109</td>
@@ -448,10 +439,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/samurameshella38956-spec"><img src="https://avatars.githubusercontent.com/u/279318411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samurameshella38956-spec"><b>Meshella Samura</b></a><br><sub>&#64;samurameshella38956-spec · 0 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">143</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/ssturay"><img src="https://avatars.githubusercontent.com/u/127793300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssturay"><b>Simeon Stevenson TURAY (PhD)</b></a><br><sub>&#64;ssturay · 1 followers</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">137</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -647,18 +647,18 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/daramyibrahimsorie6-bot"><img src="https://avatars.githubusercontent.com/u/296643666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daramyibrahimsorie6-bot"><b>Ibrahim Sorie Daramy</b></a><br><sub>&#64;daramyibrahimsorie6-bot · 0 followers</sub></td>
+<td><a href="https://github.com/KELUZ358-art"><img src="https://avatars.githubusercontent.com/u/330860226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KELUZ358-art"><b>KELUZ WEBSITE</b></a><br><sub>&#64;KELUZ358-art · 0 followers</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">56</td>
+<td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/KELUZ358-art"><img src="https://avatars.githubusercontent.com/u/330860226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KELUZ358-art"><b>KELUZ WEBSITE</b></a><br><sub>&#64;KELUZ358-art · 0 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">73</td>
+<td><a href="https://github.com/daramyibrahimsorie6-bot"><img src="https://avatars.githubusercontent.com/u/296643666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daramyibrahimsorie6-bot"><b>Ibrahim Sorie Daramy</b></a><br><sub>&#64;daramyibrahimsorie6-bot · 0 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">56</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

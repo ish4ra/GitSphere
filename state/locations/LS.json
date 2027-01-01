@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-17T15:18:33.487Z",
 "terms": {"count":47,"fingerprint":"47:fd98a999"},
-"termIndex": 10,
-"specIndex": 1,
-"active": null,
+"termIndex": 11,
+"specIndex": 0,
+"active": {"term":"Maseru","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T09:51:43.851Z","stats":{"pages":5}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T12:45:37.343Z","completedAt":"2026-12-17T15:18:33.487Z","terms":47,"unresolved":0}
 ],
-"stats": {"requests":139,"pages":139,"accounts":1375},
-"updatedAt": "2027-01-01T04:59:13.153Z"
+"stats": {"requests":145,"pages":145,"accounts":1625},
+"updatedAt": "2027-01-01T09:51:43.851Z"
 }

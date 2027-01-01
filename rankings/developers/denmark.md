@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/bytewreck"><img src="https://avatars.githubusercontent.com/u/11381503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytewreck"><b>Valdemar Carøe</b></a><br><sub>&#64;bytewreck</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">8</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/jonasfj"><img src="https://avatars.githubusercontent.com/u/149732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonasfj"><b>Jonas Finnemann Jensen</b></a><br><sub>&#64;jonasfj</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">166</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/simonklee"><img src="https://avatars.githubusercontent.com/u/52795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonklee"><b>Simon Klee</b></a><br><sub>&#64;simonklee</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">119</td>
 <td><sub>Copenhagen</sub></td>
 </tr>
@@ -733,9 +733,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Henrik Kramselund](https://github.com/kramse) <sub>&#64;kramse</sub> | **326** | 3 | <sub>Hundested, Denmark</sub> |
-| 102 | [Diego F. Aranha](https://github.com/dfaranha) <sub>&#64;dfaranha</sub> | **324** | 54 | <sub>Aarhus, Denmark</sub> |
-| 103 | [Asger Hautop Drewsen](https://github.com/tyilo) <sub>&#64;tyilo</sub> | **323** | 340 | <sub>Aarhus, Denmark</sub> |
-| 104 | [Simon Strandgaard](https://github.com/neoneye) <sub>&#64;neoneye</sub> | **323** | 242 | <sub>Copenhagen - Denmark</sub> |
+| 102 | [Simon Strandgaard](https://github.com/neoneye) <sub>&#64;neoneye</sub> | **325** | 242 | <sub>Copenhagen - Denmark</sub> |
+| 103 | [Diego F. Aranha](https://github.com/dfaranha) <sub>&#64;dfaranha</sub> | **324** | 55 | <sub>Aarhus, Denmark</sub> |
+| 104 | [Asger Hautop Drewsen](https://github.com/tyilo) <sub>&#64;tyilo</sub> | **323** | 340 | <sub>Aarhus, Denmark</sub> |
 | 105 | [Benny Tordrup](https://github.com/bstordrup) <sub>&#64;bstordrup</sub> | **322** | 137 | <sub>Copenhagen</sub> |
 | 106 | [Kristoffer Strube](https://github.com/KristofferStrube) <sub>&#64;KristofferStrube</sub> | **319** | 86 | <sub>Aarhus, Denmark</sub> |
 | 107 | [Søren Fuglede Jørgensen](https://github.com/fuglede) <sub>&#64;fuglede</sub> | **317** | 27 | <sub>Denmark</sub> |
@@ -1101,13 +1101,13 @@
 | 459 | [Jørgen Ibsen](https://github.com/jibsen) <sub>&#64;jibsen</sub> | **88** | 70 | <sub>Denmark</sub> |
 | 460 | [Tobias Løfgren](https://github.com/tobloef) <sub>&#64;tobloef</sub> | **88** | 46 | <sub>Denmark</sub> |
 | 461 | [Martynas Jusevičius](https://github.com/namedgraph) <sub>&#64;namedgraph</sub> | **88** | 21 | <sub>Copenhagen, Denmark</sub> |
-| 462 | [Anders Bjerner](https://github.com/abjerner) <sub>&#64;abjerner</sub> | **87** | 116 | <sub>Horsens, Denmark</sub> |
-| 463 | [Thomas Steen Rasmussen](https://github.com/tykling) <sub>&#64;tykling</sub> | **87** | 95 | <sub>Udkants, Denmark</sub> |
-| 464 | [Claudia Zendejas-Morales](https://github.com/clausia) <sub>&#64;clausia</sub> | **87** | 87 | <sub>Copenhagen, Denmark</sub> |
-| 465 | [Nadia Holmquist Pedersen](https://github.com/nadiaholmquist) <sub>&#64;nadiaholmquist</sub> | **87** | 43 | <sub>Denmark</sub> |
-| 466 | [Jacob Bom Madsen](https://github.com/BomMadsen) <sub>&#64;BomMadsen</sub> | **87** | 14 | <sub>Odense, Denmark</sub> |
-| 467 | [Sylvester Damgaard](https://github.com/sylvesterdamgaard) <sub>&#64;sylvesterdamgaard</sub> | **87** | 11 | <sub>Denmark</sub> |
-| 468 | [Zheng-Hua Tan](https://github.com/zhenghuatan) <sub>&#64;zhenghuatan</sub> | **87** | 10 | <sub>Aalborg, Denmark</sub> |
+| 462 | [Zheng-Hua Tan](https://github.com/zhenghuatan) <sub>&#64;zhenghuatan</sub> | **88** | 10 | <sub>Aalborg, Denmark</sub> |
+| 463 | [Anders Bjerner](https://github.com/abjerner) <sub>&#64;abjerner</sub> | **87** | 116 | <sub>Horsens, Denmark</sub> |
+| 464 | [Thomas Steen Rasmussen](https://github.com/tykling) <sub>&#64;tykling</sub> | **87** | 95 | <sub>Udkants, Denmark</sub> |
+| 465 | [Claudia Zendejas-Morales](https://github.com/clausia) <sub>&#64;clausia</sub> | **87** | 87 | <sub>Copenhagen, Denmark</sub> |
+| 466 | [Nadia Holmquist Pedersen](https://github.com/nadiaholmquist) <sub>&#64;nadiaholmquist</sub> | **87** | 43 | <sub>Denmark</sub> |
+| 467 | [Jacob Bom Madsen](https://github.com/BomMadsen) <sub>&#64;BomMadsen</sub> | **87** | 14 | <sub>Odense, Denmark</sub> |
+| 468 | [Sylvester Damgaard](https://github.com/sylvesterdamgaard) <sub>&#64;sylvesterdamgaard</sub> | **87** | 11 | <sub>Denmark</sub> |
 | 469 | [Christian Helle](https://github.com/christianhelle) <sub>&#64;christianhelle</sub> | **86** | 154 | <sub>Copenhagen, Denmark</sub> |
 | 470 | [Frederik Bosch](https://github.com/fbosch) <sub>&#64;fbosch</sub> | **86** | 86 | <sub>Copenhagen, Denmark</sub> |
 | 471 | [Anders Thøgersen](https://github.com/aklt) <sub>&#64;aklt</sub> | **86** | 77 | <sub>Copenhagen</sub> |
@@ -1671,7 +1671,7 @@
 | Aalborg | 20 | ▍ | #27 <a href="https://github.com/sepandhaghighi">&#64;sepandhaghighi</a> |
 | Odense | 20 | ▍ | #167 <a href="https://github.com/SimonLarsen">&#64;SimonLarsen</a> |
 | København | 8 | ▏ | #6 <a href="https://github.com/yoshuawuyts">&#64;yoshuawuyts</a> |
-| Copenhagen - Denmark | 5 | ▏ | #104 <a href="https://github.com/neoneye">&#64;neoneye</a> |
+| Copenhagen - Denmark | 5 | ▏ | #102 <a href="https://github.com/neoneye">&#64;neoneye</a> |
 | Roskilde | 5 | ▏ | #211 <a href="https://github.com/kraenhansen">&#64;kraenhansen</a> |
 | Kolding | 4 | ▏ | #134 <a href="https://github.com/nachogentile">&#64;nachogentile</a> |
 | Horsens | 4 | ▏ | #173 <a href="https://github.com/mookid8000">&#64;mookid8000</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

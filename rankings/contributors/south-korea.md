@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/easyhooon"><img src="https://avatars.githubusercontent.com/u/51016231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/easyhooon"><b>JI HUN LEE</b></a><br><sub>&#64;easyhooon · 312 followers</sub></td>
+<td><a href="https://github.com/easyhooon"><img src="https://avatars.githubusercontent.com/u/51016231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/easyhooon"><b>JI HUN LEE</b></a><br><sub>&#64;easyhooon · 311 followers</sub></td>
 <td align="right"><b>4,320</b></td>
 <td align="right">3,232</td>
 <td align="right">756</td>
@@ -937,9 +937,9 @@
 | 101 | [Subin Kim](https://github.com/sudosubin) <sub>&#64;sudosubin</sub> | **3,716** | 2,853 | 639 | 167 | 28 |
 | 102 | [Sungyu Kang](https://github.com/gronxb) <sub>&#64;gronxb</sub> | **3,682** | 2,043 | 1,348 | 148 | 116 |
 | 103 | [Hyo](https://github.com/hyochan) <sub>&#64;hyochan</sub> | **3,612** | 2,354 | 923 | 236 | 72 |
-| 104 | [Global Young](https://github.com/YoungHaKim7) <sub>&#64;YoungHaKim7</sub> | **3,541** | 3,473 | 0 | 0 | 3 |
-| 105 | [Junoh Moon](https://github.com/junoh-moon) <sub>&#64;junoh-moon</sub> | **3,519** | 3,464 | 30 | 1 | 7 |
-| 106 | [Gyeonglok Kim](https://github.com/Rok93) <sub>&#64;Rok93</sub> | **3,491** | 3,445 | 1 | 41 | 0 |
+| 104 | [Gyeonglok Kim](https://github.com/Rok93) <sub>&#64;Rok93</sub> | **3,542** | 3,494 | 1 | 41 | 0 |
+| 105 | [Global Young](https://github.com/YoungHaKim7) <sub>&#64;YoungHaKim7</sub> | **3,541** | 3,473 | 0 | 0 | 3 |
+| 106 | [Junoh Moon](https://github.com/junoh-moon) <sub>&#64;junoh-moon</sub> | **3,519** | 3,464 | 30 | 1 | 7 |
 | 107 | [Changoh Seo](https://github.com/coseo12) <sub>&#64;coseo12</sub> | **3,446** | 1,466 | 1,175 | 5 | 791 |
 | 108 | [Wonsuk Choi](https://github.com/sukvvon) <sub>&#64;sukvvon</sub> | **3,440** | 1,593 | 1,717 | 74 | 45 |
 | 109 | [taek](https://github.com/leekt) <sub>&#64;leekt</sub> | **3,371** | 2,411 | 711 | 2 | 222 |
@@ -1293,15 +1293,15 @@
 | 449 | [Hyogeun Oh (오효근)](https://github.com/Zerohertz) <sub>&#64;Zerohertz</sub> | **445** | 404 | 15 | 5 | 20 |
 | 450 | [Roeniss Moon](https://github.com/roeniss) <sub>&#64;roeniss</sub> | **444** | 229 | 147 | 9 | 51 |
 | 451 | [Ayush Patel](https://github.com/Ayush21298) <sub>&#64;Ayush21298</sub> | **443** | 439 | 0 | 0 | 0 |
-| 452 | [Jun Jeong](https://github.com/jjunier) <sub>&#64;jjunier</sub> | **442** | 347 | 70 | 0 | 0 |
-| 453 | [Jack J. Woehr](https://github.com/jwoehr) <sub>&#64;jwoehr</sub> | **442** | 326 | 36 | 6 | 42 |
-| 454 | [Iha Shin (신의하)](https://github.com/XiNiHa) <sub>&#64;XiNiHa</sub> | **441** | 292 | 68 | 10 | 59 |
-| 455 | [Wonhyeok Kim (Project&#95;IO)](https://github.com/devproje) <sub>&#64;devproje</sub> | **440** | 360 | 78 | 0 | 0 |
-| 456 | [byunghoo.yu](https://github.com/goyusia) <sub>&#64;goyusia</sub> | **437** | 432 | 0 | 0 | 1 |
-| 457 | [Vitu Mafeni](https://github.com/vitu-mafeni) <sub>&#64;vitu-mafeni</sub> | **437** | 385 | 38 | 0 | 0 |
-| 458 | [Jihoon Seo](https://github.com/jihoon-seo) <sub>&#64;jihoon-seo</sub> | **436** | 227 | 74 | 56 | 65 |
-| 459 | [Arc-Jung](https://github.com/Arc-Jung) <sub>&#64;Arc-Jung</sub> | **433** | 320 | 101 | 0 | 0 |
-| 460 | [Joon Soo Jeong / Ph.D](https://github.com/JSJeong-me) <sub>&#64;JSJeong-me</sub> | **430** | 426 | 0 | 0 | 0 |
+| 452 | [Joon Soo Jeong / Ph.D](https://github.com/JSJeong-me) <sub>&#64;JSJeong-me</sub> | **442** | 438 | 0 | 0 | 0 |
+| 453 | [Jun Jeong](https://github.com/jjunier) <sub>&#64;jjunier</sub> | **442** | 347 | 70 | 0 | 0 |
+| 454 | [Jack J. Woehr](https://github.com/jwoehr) <sub>&#64;jwoehr</sub> | **442** | 326 | 36 | 6 | 42 |
+| 455 | [Iha Shin (신의하)](https://github.com/XiNiHa) <sub>&#64;XiNiHa</sub> | **441** | 292 | 68 | 10 | 59 |
+| 456 | [Wonhyeok Kim (Project&#95;IO)](https://github.com/devproje) <sub>&#64;devproje</sub> | **440** | 360 | 78 | 0 | 0 |
+| 457 | [byunghoo.yu](https://github.com/goyusia) <sub>&#64;goyusia</sub> | **437** | 432 | 0 | 0 | 1 |
+| 458 | [Vitu Mafeni](https://github.com/vitu-mafeni) <sub>&#64;vitu-mafeni</sub> | **437** | 385 | 38 | 0 | 0 |
+| 459 | [Jihoon Seo](https://github.com/jihoon-seo) <sub>&#64;jihoon-seo</sub> | **436** | 227 | 74 | 56 | 65 |
+| 460 | [Arc-Jung](https://github.com/Arc-Jung) <sub>&#64;Arc-Jung</sub> | **433** | 320 | 101 | 0 | 0 |
 | 461 | [JungYeon Bae](https://github.com/jungyeons) <sub>&#64;jungyeons</sub> | **430** | 267 | 151 | 0 | 0 |
 | 462 | [Hyojeon Yoon](https://github.com/hjyoon) <sub>&#64;hjyoon</sub> | **425** | 390 | 8 | 0 | 9 |
 | 463 | [HyunSeob](https://github.com/HyunSeob) <sub>&#64;HyunSeob</sub> | **424** | 292 | 83 | 35 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,356 of 2,496 discovered developers (1,140 awaiting measurement).
+- **Measured:** 1,357 of 2,495 discovered developers (1,138 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

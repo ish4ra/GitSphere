@@ -1220,27 +1220,27 @@
 | 570 | [János Hunyadi](https://github.com/kidintwo3) <sub>&#64;kidintwo3</sub> | **30** | 9 | <sub>Hungary</sub> |
 | 571 | [Tamás Stefanovits](https://github.com/tstefanovits) <sub>&#64;tstefanovits</sub> | **30** | 7 | <sub>Budapest, Hungary</sub> |
 | 572 | [Adorjan Hevizi](https://github.com/hevizia) <sub>&#64;hevizia</sub> | **30** | 3 | <sub>Budapest, Hungary</sub> |
-| 573 | [Alex Stubbs](https://github.com/alexstubbs) <sub>&#64;alexstubbs</sub> | **30** | 2 | <sub>London &amp; Keszthely (Hungary)</sub> |
-| 574 | [Janos Miko](https://github.com/janosmiko) <sub>&#64;janosmiko</sub> | **30** | 0 | <sub>Budapest</sub> |
-| 575 | [halaszk](https://github.com/halaszk) <sub>&#64;halaszk</sub> | **29** | 151 | <sub>Hungary</sub> |
-| 576 | [Dénes Harmath](https://github.com/thSoft) <sub>&#64;thSoft</sub> | **29** | 104 | <sub>Hungary</sub> |
-| 577 | [Gabor Garami](https://github.com/hron84) <sub>&#64;hron84</sub> | **29** | 99 | <sub>Hungary</sub> |
-| 578 | [fagyi](https://github.com/Fagyi) <sub>&#64;Fagyi</sub> | **29** | 65 | <sub>Hungary</sub> |
-| 579 | [Richard O. Legendi](https://github.com/rlegendi) <sub>&#64;rlegendi</sub> | **29** | 55 | <sub>Hungary, Budapest</sub> |
-| 580 | [Aleksandra Klimantova](https://github.com/shinkai-tester) <sub>&#64;shinkai-tester</sub> | **29** | 47 | <sub>Hungary, Budapest</sub> |
-| 581 | [Miklos Maroti](https://github.com/mmaroti) <sub>&#64;mmaroti</sub> | **29** | 44 | <sub>Hungary</sub> |
-| 582 | [Bence Hornyák](https://github.com/benceHornyak) <sub>&#64;benceHornyak</sub> | **29** | 42 | <sub>Hungary</sub> |
-| 583 | [Immánuel!](https://github.com/immanuelfodor) <sub>&#64;immanuelfodor</sub> | **29** | 42 | <sub>Budapest, Hungary</sub> |
-| 584 | [Dudás Ádám](https://github.com/siliconbrain) <sub>&#64;siliconbrain</sub> | **29** | 40 | <sub>Budapest, Hungary</sub> |
-| 585 | [Tamás Stirling](https://github.com/stitam) <sub>&#64;stitam</sub> | **29** | 37 | <sub>Szeged, Hungary</sub> |
-| 586 | [Hunor Kovács](https://github.com/kovacshuni) <sub>&#64;kovacshuni</sub> | **29** | 33 | <sub>Budapest, Hungary</sub> |
-| 587 | [Levente](https://github.com/B1gLev) <sub>&#64;B1gLev</sub> | **29** | 32 | <sub>Hungary</sub> |
-| 588 | [Antal Orcsik](https://github.com/aorcsik) <sub>&#64;aorcsik</sub> | **29** | 26 | <sub>Budapest, Hungary</sub> |
-| 589 | [Dávid Paksy](https://github.com/PDavid) <sub>&#64;PDavid</sub> | **29** | 21 | <sub>Hungary</sub> |
-| 590 | [S M Sadman Sakib Sayor](https://github.com/sadman2762) <sub>&#64;sadman2762</sub> | **29** | 19 | <sub>Debrecen,Hungary</sub> |
-| 591 | [Natalia Ivanko](https://github.com/sharlns) <sub>&#64;sharlns</sub> | **29** | 8 | <sub>Budapest, Hungary</sub> |
-| 592 | [HorizonGamesRoland](https://github.com/HorizonGamesRoland) <sub>&#64;HorizonGamesRoland</sub> | **29** | 3 | <sub>Hungary</sub> |
-| 593 | [Szamosi Máté](https://github.com/SzamosiMate) <sub>&#64;SzamosiMate</sub> | **29** | 3 | <sub>Hungary</sub> |
+| 573 | [Szamosi Máté](https://github.com/SzamosiMate) <sub>&#64;SzamosiMate</sub> | **30** | 3 | <sub>Hungary</sub> |
+| 574 | [Alex Stubbs](https://github.com/alexstubbs) <sub>&#64;alexstubbs</sub> | **30** | 2 | <sub>London &amp; Keszthely (Hungary)</sub> |
+| 575 | [Janos Miko](https://github.com/janosmiko) <sub>&#64;janosmiko</sub> | **30** | 0 | <sub>Budapest</sub> |
+| 576 | [halaszk](https://github.com/halaszk) <sub>&#64;halaszk</sub> | **29** | 151 | <sub>Hungary</sub> |
+| 577 | [Dénes Harmath](https://github.com/thSoft) <sub>&#64;thSoft</sub> | **29** | 104 | <sub>Hungary</sub> |
+| 578 | [Gabor Garami](https://github.com/hron84) <sub>&#64;hron84</sub> | **29** | 99 | <sub>Hungary</sub> |
+| 579 | [fagyi](https://github.com/Fagyi) <sub>&#64;Fagyi</sub> | **29** | 65 | <sub>Hungary</sub> |
+| 580 | [Richard O. Legendi](https://github.com/rlegendi) <sub>&#64;rlegendi</sub> | **29** | 55 | <sub>Hungary, Budapest</sub> |
+| 581 | [Aleksandra Klimantova](https://github.com/shinkai-tester) <sub>&#64;shinkai-tester</sub> | **29** | 47 | <sub>Hungary, Budapest</sub> |
+| 582 | [Miklos Maroti](https://github.com/mmaroti) <sub>&#64;mmaroti</sub> | **29** | 44 | <sub>Hungary</sub> |
+| 583 | [Bence Hornyák](https://github.com/benceHornyak) <sub>&#64;benceHornyak</sub> | **29** | 42 | <sub>Hungary</sub> |
+| 584 | [Immánuel!](https://github.com/immanuelfodor) <sub>&#64;immanuelfodor</sub> | **29** | 42 | <sub>Budapest, Hungary</sub> |
+| 585 | [Dudás Ádám](https://github.com/siliconbrain) <sub>&#64;siliconbrain</sub> | **29** | 40 | <sub>Budapest, Hungary</sub> |
+| 586 | [Tamás Stirling](https://github.com/stitam) <sub>&#64;stitam</sub> | **29** | 37 | <sub>Szeged, Hungary</sub> |
+| 587 | [Hunor Kovács](https://github.com/kovacshuni) <sub>&#64;kovacshuni</sub> | **29** | 33 | <sub>Budapest, Hungary</sub> |
+| 588 | [Levente](https://github.com/B1gLev) <sub>&#64;B1gLev</sub> | **29** | 32 | <sub>Hungary</sub> |
+| 589 | [Antal Orcsik](https://github.com/aorcsik) <sub>&#64;aorcsik</sub> | **29** | 26 | <sub>Budapest, Hungary</sub> |
+| 590 | [Dávid Paksy](https://github.com/PDavid) <sub>&#64;PDavid</sub> | **29** | 21 | <sub>Hungary</sub> |
+| 591 | [S M Sadman Sakib Sayor](https://github.com/sadman2762) <sub>&#64;sadman2762</sub> | **29** | 19 | <sub>Debrecen,Hungary</sub> |
+| 592 | [Natalia Ivanko](https://github.com/sharlns) <sub>&#64;sharlns</sub> | **29** | 8 | <sub>Budapest, Hungary</sub> |
+| 593 | [HorizonGamesRoland](https://github.com/HorizonGamesRoland) <sub>&#64;HorizonGamesRoland</sub> | **29** | 3 | <sub>Hungary</sub> |
 | 594 | [Kurai András](https://github.com/KuraiAndras) <sub>&#64;KuraiAndras</sub> | **29** | 0 | <sub>Budapest</sub> |
 | 595 | [Marton Kovacs](https://github.com/marton-balazs-kovacs) <sub>&#64;marton-balazs-kovacs</sub> | **29** | 0 | <sub>Budapest</sub> |
 | 596 | [Joseph Ngugi Muiruri](https://github.com/Ngugisenior) <sub>&#64;Ngugisenior</sub> | **28** | 213 | <sub>Budapest, Hungary</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,417 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,413 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 11 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

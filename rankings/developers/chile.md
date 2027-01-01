@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/byron-villegas"><img src="https://avatars.githubusercontent.com/u/96267011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byron-villegas"><b>Byron Villegas Moya</b></a><br><sub>&#64;byron-villegas</sub></td>
-<td align="right"><b>363</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">37</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/jsanbae"><img src="https://avatars.githubusercontent.com/u/5470429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsanbae"><b>Javier Sánchez Baeza</b></a><br><sub>&#64;jsanbae</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">29</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -938,14 +938,14 @@
 | 296 | [Nicole-lq](https://github.com/Nicole-lq) <sub>&#64;Nicole-lq</sub> | **69** | 13 | <sub>Chile</sub> |
 | 297 | [Hector Vergara](https://github.com/hvergara) <sub>&#64;hvergara</sub> | **69** | 0 | <sub>Caulín, Chiloé</sub> |
 | 298 | [marcelodevops](https://github.com/marcelodevops) <sub>&#64;marcelodevops</sub> | **68** | 268 | <sub>Chile</sub> |
-| 299 | [Juan Vargas](https://github.com/v4rgas) <sub>&#64;v4rgas</sub> | **68** | 77 | <sub>Chile</sub> |
-| 300 | [Cristian Valdivia](https://github.com/TesslaRay) <sub>&#64;TesslaRay</sub> | **68** | 45 | <sub>Chile</sub> |
-| 301 | [Jose Lezama](https://github.com/joseglego) <sub>&#64;joseglego</sub> | **68** | 43 | <sub>Santiago, Chile</sub> |
-| 302 | [Camilo Acuña Godoy](https://github.com/cagodoy) <sub>&#64;cagodoy</sub> | **68** | 30 | <sub>Santiago de Chile</sub> |
-| 303 | [Sebastian](https://github.com/asystat) <sub>&#64;asystat</sub> | **68** | 27 | <sub>Chile</sub> |
-| 304 | [Matheus (Equal) Albino](https://github.com/is-equal) <sub>&#64;is-equal</sub> | **68** | 26 | <sub>Santiago, Chile</sub> |
-| 305 | [Mauricio Salinas](https://github.com/MauriDev94) <sub>&#64;MauriDev94</sub> | **68** | 12 | <sub>Santiago, Chile</sub> |
-| 306 | [Guillermo Moreno](https://github.com/gmq) <sub>&#64;gmq</sub> | **68** | 11 | <sub>Chile</sub> |
+| 299 | [Cristian Valdivia](https://github.com/TesslaRay) <sub>&#64;TesslaRay</sub> | **68** | 45 | <sub>Chile</sub> |
+| 300 | [Jose Lezama](https://github.com/joseglego) <sub>&#64;joseglego</sub> | **68** | 43 | <sub>Santiago, Chile</sub> |
+| 301 | [Camilo Acuña Godoy](https://github.com/cagodoy) <sub>&#64;cagodoy</sub> | **68** | 30 | <sub>Santiago de Chile</sub> |
+| 302 | [Sebastian](https://github.com/asystat) <sub>&#64;asystat</sub> | **68** | 27 | <sub>Chile</sub> |
+| 303 | [Matheus (Equal) Albino](https://github.com/is-equal) <sub>&#64;is-equal</sub> | **68** | 26 | <sub>Santiago, Chile</sub> |
+| 304 | [Mauricio Salinas](https://github.com/MauriDev94) <sub>&#64;MauriDev94</sub> | **68** | 12 | <sub>Santiago, Chile</sub> |
+| 305 | [Guillermo Moreno](https://github.com/gmq) <sub>&#64;gmq</sub> | **68** | 11 | <sub>Chile</sub> |
+| 306 | [Juan Vargas](https://github.com/v4rgas) <sub>&#64;v4rgas</sub> | **67** | 76 | <sub>Chile</sub> |
 | 307 | [Héctor Palma Téllez](https://github.com/hectorpalmatellez) <sub>&#64;hectorpalmatellez</sub> | **67** | 36 | <sub>Santiago, Chile</sub> |
 | 308 | [César Godoy Delaigue](https://github.com/Godoca2) <sub>&#64;Godoca2</sub> | **67** | 32 | <sub>Región Metropolitana Santiago d…</sub> |
 | 309 | [Jonathan](https://github.com/jsavargas) <sub>&#64;jsavargas</sub> | **67** | 25 | <sub>chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

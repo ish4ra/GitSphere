@@ -226,7 +226,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 49 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 100 | 1.7k | <sub>PrinsFrank/standards · ★ 488</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 100 | 1.1k | <sub>Llandy3d/pytheus · ★ 96</sub> |
 | 51 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 100 | 1.0k | <sub>kruseio/hygg · ★ 365</sub> |
-| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 444 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 118</sub> |
+| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 445 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 119</sub> |
 
 ### 🌎 North America
 
@@ -260,7 +260,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 955 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
 | 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
-| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 812 | <sub>XileHUD/poe&#95;overlay · ★ 155</sub> |
+| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 813 | <sub>XileHUD/poe&#95;overlay · ★ 156</sub> |
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 807 | <sub>astros3x/Astri · ★ 134</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 458 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 393 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 123</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"PE","name":"Peru","slug":"peru"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":154,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":154,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNTM2Njk3","name":"gmaps","nameWithOwner":"hpneo/gmaps","url":"https://github.com/hpneo/gmaps","description":"the easiest way to use Google Maps","stars":6953,"forks":1229,"primaryLanguage":"JavaScript","license":null,"createdAt":"2011-10-08T03:55:37Z","pushedAt":"2020-09-22T03:40:53Z","archived":true,"owner":{"login":"hpneo","name":"Gustavo Leon","type":"User","url":"https://github.com/hpneo","location":"Lima - Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTQxNzM1MzY=","name":"planify","nameWithOwner":"alainm23/planify","url":"https://github.com/alainm23/planify","description":"Task manager with Todoist, Nextcloud & CalDAV support designed for GNOME","stars":5875,"forks":357,"primaryLanguage":"Vala","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-10-22T16:02:34Z","pushedAt":"2026-12-30T20:12:20Z","archived":false,"owner":{"login":"alainm23","name":"Alain","type":"User","url":"https://github.com/alainm23","location":"Cusco, Cusco, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNjk3NDI5NDg=","name":"belongs-to-many-field-nova","nameWithOwner":"Benjacho/belongs-to-many-field-nova","url":"https://github.com/Benjacho/belongs-to-many-field-nova","description":"Belongs To Many field Laravel nova to represent many to many relationship in field.","stars":156,"forks":87,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2019-02-08T13:58:57Z","pushedAt":"2024-02-28T10:44:56Z","archived":false,"owner":{"login":"Benjacho","name":"Benjamin Flores Copa","type":"User","url":"https://github.com/Benjacho","location":"Arequipa Peru","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNzQ3NzgxMTU=","name":"GoGhost","nameWithOwner":"DeepSecurity-Pe/GoGhost","url":"https://github.com/DeepSecurity-Pe/GoGhost","description":"High Performance, lightweight, portable Open Source tool for mass SMBGhost Scan","stars":154,"forks":28,"primaryLanguage":"Go","license":null,"createdAt":"2020-06-24T22:03:23Z","pushedAt":"2020-06-25T05:18:16Z","archived":false,"owner":{"login":"DeepSecurity-Pe","name":"DeepSecurity","type":"User","url":"https://github.com/DeepSecurity-Pe","location":"Perú","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "9c11c0561e6367b6",
-"updatedAt": "2027-01-01T09:35:57.699Z",
+"contentHash": "242bd925eb65d1ef",
+"updatedAt": "2027-01-01T10:13:21.631Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-01T09:35:57.699Z"
+"generatedAt": "2027-01-01T10:13:21.631Z"
 }

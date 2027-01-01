@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/AhmadIbrahiim"><img src="https://avatars.githubusercontent.com/u/17949497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadIbrahiim"><b>Ahmed Ibrahim</b></a><br><sub>&#64;AhmadIbrahiim</sub></td>
+<td align="right"><b>376</b></td>
+<td align="right">66</td>
+<td><sub>Cairo, Egypt</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/MahmoudFayed"><img src="https://avatars.githubusercontent.com/u/9929374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoudFayed"><b>Mahmoud Samir Fayed</b></a><br><sub>&#64;MahmoudFayed</sub></td>
 <td align="right"><b>376</b></td>
 <td align="right">1</td>
 <td><sub>Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/AhmadIbrahiim"><img src="https://avatars.githubusercontent.com/u/17949497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadIbrahiim"><b>Ahmed Ibrahim</b></a><br><sub>&#64;AhmadIbrahiim</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">66</td>
-<td><sub>Cairo, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -734,8 +734,8 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [php anonymous](https://github.com/arabnewscms) <sub>&#64;arabnewscms</sub> | **374** | 41 | <sub>Egypt</sub> |
 | 102 | [Mohamed Kassem](https://github.com/mkassm) <sub>&#64;mkassm</sub> | **371** | 76 | <sub>Egypt, Cairo</sub> |
-| 103 | [Hazem Adel](https://github.com/hazemadelkhalel) <sub>&#64;hazemadelkhalel</sub> | **370** | 0 | <sub>Cairo, Egypt</sub> |
-| 104 | [Muhammad](https://github.com/mohamedhesham221) <sub>&#64;mohamedhesham221</sub> | **367** | 77 | <sub>Egypt</sub> |
+| 103 | [Hazem Adel](https://github.com/hazemadelkhalel) <sub>&#64;hazemadelkhalel</sub> | **370** | 6 | <sub>Cairo, Egypt</sub> |
+| 104 | [Muhammad](https://github.com/mohamedhesham221) <sub>&#64;mohamedhesham221</sub> | **366** | 77 | <sub>Egypt</sub> |
 | 105 | [kimz code](https://github.com/KimzCodes) <sub>&#64;KimzCodes</sub> | **365** | 22 | <sub>egypt</sub> |
 | 106 | [Mohamed Ibrahim](https://github.com/M0hamedIbrahim1) <sub>&#64;M0hamedIbrahim1</sub> | **365** | 20 | <sub>Cairo</sub> |
 | 107 | [Abdullah Ghanem](https://github.com/AbdullahGhanem) <sub>&#64;AbdullahGhanem</sub> | **364** | 81 | <sub>Cairo, Egypt</sub> |
@@ -756,7 +756,7 @@
 | 122 | [Abdelazeem Kuratem](https://github.com/Abdelazeem777) <sub>&#64;Abdelazeem777</sub> | **324** | 59 | <sub>Egypt</sub> |
 | 123 | [Mohab Mohie](https://github.com/MohabMohie) <sub>&#64;MohabMohie</sub> | **322** | 56 | <sub>Giza, Egypt</sub> |
 | 124 | [VA](https://github.com/deveni0) <sub>&#64;deveni0</sub> | **321** | 10 | <sub>Egypt, Cairo</sub> |
-| 125 | [Shehab Tarek](https://github.com/back1ply) <sub>&#64;back1ply</sub> | **319** | 77 | <sub>Egypt</sub> |
+| 125 | [Shehab Tarek](https://github.com/back1ply) <sub>&#64;back1ply</sub> | **320** | 77 | <sub>Egypt</sub> |
 | 126 | [Ahmed Abdelbaset](https://github.com/AhmedBaset) <sub>&#64;AhmedBaset</sub> | **318** | 88 | <sub>Egypt</sub> |
 | 127 | [Ahmed Kamel](https://github.com/Kamona-WD) <sub>&#64;Kamona-WD</sub> | **317** | 42 | <sub>Egypt</sub> |
 | 128 | [Monzer Omer](https://github.com/monzeromer-lab) <sub>&#64;monzeromer-lab</sub> | **315** | 67 | <sub>Egypt</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

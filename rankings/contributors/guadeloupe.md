@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/Matrice971"><img src="https://avatars.githubusercontent.com/u/316249509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matrice971"><b>Chathuant</b></a><br><sub>&#64;Matrice971 · 0 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/sguyader"><img src="https://avatars.githubusercontent.com/u/13856378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sguyader"><b>Sébastien Guyader</b></a><br><sub>&#64;sguyader · 2 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">13</td>
@@ -403,7 +412,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/juliegalendo-cpu"><img src="https://avatars.githubusercontent.com/u/239340589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliegalendo-cpu"><b>Julie Galendo</b></a><br><sub>&#64;juliegalendo-cpu · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
@@ -412,7 +421,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/El-Biiscuit"><img src="https://avatars.githubusercontent.com/u/114190336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-Biiscuit"><b>Biiscuit</b></a><br><sub>&#64;El-Biiscuit · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
@@ -421,7 +430,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/lsl3468a"><img src="https://avatars.githubusercontent.com/u/66391065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsl3468a"><b>Ludivine Lsr</b></a><br><sub>&#64;lsl3468a · 4 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">15</td>
@@ -430,22 +439,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/BLVCK971"><img src="https://avatars.githubusercontent.com/u/40273232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BLVCK971"><b>Yoel Pépin</b></a><br><sub>&#64;BLVCK971 · 18 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/Matrice971"><img src="https://avatars.githubusercontent.com/u/316249509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matrice971"><b>Chathuant</b></a><br><sub>&#64;Matrice971 · 0 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -870,10 +870,10 @@
 | 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **94** | #1 |
 | 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **64** | #7 |
 | 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **48** | #2 |
-| 4 | [Biiscuit](https://github.com/El-Biiscuit) <sub>&#64;El-Biiscuit</sub> | **17** | #44 |
+| 4 | [Biiscuit](https://github.com/El-Biiscuit) <sub>&#64;El-Biiscuit</sub> | **17** | #45 |
 | 5 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **8** | #18 |
-| 6 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **7** | #43 |
-| 7 | [Sébastien Guyader](https://github.com/sguyader) <sub>&#64;sguyader</sub> | **4** | #42 |
+| 6 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **7** | #44 |
+| 7 | [Sébastien Guyader](https://github.com/sguyader) <sub>&#64;sguyader</sub> | **4** | #43 |
 | 8 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **2** | #8 |
 | 9 | [Romain LAURENT](https://github.com/RomainLAU) <sub>&#64;RomainLAU</sub> | **2** | #23 |
 | 10 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **1** | #5 |

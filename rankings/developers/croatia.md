@@ -738,7 +738,7 @@
 | 104 | [Marko Topolnik](https://github.com/mtopolnik) <sub>&#64;mtopolnik</sub> | **94** | 36 | <sub>Zagreb, Croatia</sub> |
 | 105 | [Kristijan Bartol](https://github.com/kristijanbartol) <sub>&#64;kristijanbartol</sub> | **93** | 69 | <sub>Croatia</sub> |
 | 106 | [Darko Macesic](https://github.com/dark64) <sub>&#64;dark64</sub> | **93** | 65 | <sub>Croatia</sub> |
-| 107 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **93** | 35 | <sub>Croatia</sub> |
+| 107 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **93** | 37 | <sub>Croatia</sub> |
 | 108 | [Marin Heđeš](https://github.com/SincerelyFaust) <sub>&#64;SincerelyFaust</sub> | **91** | 13 | <sub>Croatia</sub> |
 | 109 | [Milan Mitch Jelicanin](https://github.com/jelicanin) <sub>&#64;jelicanin</sub> | **90** | 62 | <sub>Zagreb, Croatia</sub> |
 | 110 | [Miro](https://github.com/MiroDojkic) <sub>&#64;MiroDojkic</sub> | **90** | 34 | <sub>Split, Croatia / Johannesburg,…</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 37 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

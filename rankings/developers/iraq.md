@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/FardinRastakhiz"><img src="https://avatars.githubusercontent.com/u/11357723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FardinRastakhiz"><b>Fardin Rastakhiz</b></a><br><sub>&#64;FardinRastakhiz</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">19</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -1577,9 +1577,9 @@
 | 919 | [eng&#95;mustafa](https://github.com/mustafaa960) <sub>&#64;mustafaa960</sub> | **8** | 11 | <sub>baghdad</sub> |
 | 920 | [Mustafa Bashar](https://github.com/tofe812) <sub>&#64;tofe812</sub> | **8** | 11 | <sub>Baghdad , Iraq</sub> |
 | 921 | [Yakboon](https://github.com/Yakboon) <sub>&#64;Yakboon</sub> | **8** | 11 | <sub>Iraq/Erbil</sub> |
-| 922 | [Abdullah Adnan](https://github.com/Abd1h) <sub>&#64;Abd1h</sub> | **8** | 10 | <sub>Baghdad, Iraq</sub> |
-| 923 | [Mustafa Muhammed Dakhel](https://github.com/mustafadakhel) <sub>&#64;mustafadakhel</sub> | **8** | 10 | <sub>Iraq</sub> |
-| 924 | [Ahmed Albarwary](https://github.com/1nf1n7y) <sub>&#64;1nf1n7y</sub> | **8** | 9 | <sub>Duhok</sub> |
+| 922 | [Ahmed Albarwary](https://github.com/1nf1n7y) <sub>&#64;1nf1n7y</sub> | **8** | 10 | <sub>Duhok</sub> |
+| 923 | [Abdullah Adnan](https://github.com/Abd1h) <sub>&#64;Abd1h</sub> | **8** | 10 | <sub>Baghdad, Iraq</sub> |
+| 924 | [Mustafa Muhammed Dakhel](https://github.com/mustafadakhel) <sub>&#64;mustafadakhel</sub> | **8** | 10 | <sub>Iraq</sub> |
 | 925 | [Muhammed Al-Slamy](https://github.com/hamody19) <sub>&#64;hamody19</sub> | **8** | 8 | <sub>Iraq</sub> |
 | 926 | [Maytham Mahdi](https://github.com/maytham553) <sub>&#64;maytham553</sub> | **8** | 8 | <sub>Iraq</sub> |
 | 927 | [Det](https://github.com/Mrahmad09) <sub>&#64;Mrahmad09</sub> | **8** | 8 | <sub>Erbil</sub> |

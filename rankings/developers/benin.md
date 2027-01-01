@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/david15tonon"><img src="https://avatars.githubusercontent.com/u/82893290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david15tonon"><b>David Tonon &#124; AI engineering</b></a><br><sub>&#64;david15tonon</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">166</td>
-<td><sub>Benin, Bénin</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/Baroka-wp"><img src="https://avatars.githubusercontent.com/u/67879818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baroka-wp"><b>Baroka</b></a><br><sub>&#64;Baroka-wp</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">117</td>
 <td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/david15tonon"><img src="https://avatars.githubusercontent.com/u/82893290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david15tonon"><b>David Tonon &#124; AI engineering</b></a><br><sub>&#64;david15tonon</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">166</td>
+<td><sub>Benin, Bénin</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1304,11 +1304,11 @@
 | 654 | [Issa.dev](https://github.com/Issa-Mgn) <sub>&#64;Issa-Mgn</sub> | **1** | 44 | <sub>Porto-Novo / Cotonou</sub> |
 | 655 | [Fleury Setondji.](https://github.com/FleuryDev) <sub>&#64;FleuryDev</sub> | **1** | 43 | <sub>Abomey-calavi, Benin</sub> |
 | 656 | [Nahim SALAMI](https://github.com/nahim-salami) <sub>&#64;nahim-salami</sub> | **1** | 43 | <sub>Benin</sub> |
-| 657 | [Boris FAGBEDJI](https://github.com/camillefagbedji69-cpu) <sub>&#64;camillefagbedji69-cpu</sub> | **1** | 41 | <sub>Parakou</sub> |
-| 658 | [raymond](https://github.com/raymond-odounhitan2000) <sub>&#64;raymond-odounhitan2000</sub> | **1** | 40 | <sub>Cotonou</sub> |
-| 659 | [Robots&amp;Pixels](https://github.com/Robots-Pixels) <sub>&#64;Robots-Pixels</sub> | **1** | 40 | <sub>Cotonou, Benin</sub> |
-| 660 | [Komlan Edym BEDY](https://github.com/ebedy) <sub>&#64;ebedy</sub> | **1** | 39 | <sub>Cotonou, BENIN</sub> |
-| 661 | [Marel Agonglo](https://github.com/agonglomarel7) <sub>&#64;agonglomarel7</sub> | **1** | 38 | <sub>Cotonou, Benin</sub> |
+| 657 | [raymond](https://github.com/raymond-odounhitan2000) <sub>&#64;raymond-odounhitan2000</sub> | **1** | 40 | <sub>Cotonou</sub> |
+| 658 | [Robots&amp;Pixels](https://github.com/Robots-Pixels) <sub>&#64;Robots-Pixels</sub> | **1** | 40 | <sub>Cotonou, Benin</sub> |
+| 659 | [Komlan Edym BEDY](https://github.com/ebedy) <sub>&#64;ebedy</sub> | **1** | 39 | <sub>Cotonou, BENIN</sub> |
+| 660 | [Marel Agonglo](https://github.com/agonglomarel7) <sub>&#64;agonglomarel7</sub> | **1** | 38 | <sub>Cotonou, Benin</sub> |
+| 661 | [Boris FAGBEDJI](https://github.com/camillefagbedji69-cpu) <sub>&#64;camillefagbedji69-cpu</sub> | **1** | 37 | <sub>Parakou</sub> |
 | 662 | [Armand ANAGONOU](https://github.com/Armfath) <sub>&#64;Armfath</sub> | **1** | 36 | <sub>Benin</sub> |
 | 663 | [Judicaël Karol DOBOEVI](https://github.com/Judikardo14) <sub>&#64;Judikardo14</sub> | **1** | 35 | <sub>Abomey</sub> |
 | 664 | [FAGNIHOUN Finignon Fidélien](https://github.com/fid77) <sub>&#64;fid77</sub> | **1** | 34 | <sub>Benin</sub> |

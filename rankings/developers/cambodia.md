@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/sisovin"><img src="https://avatars.githubusercontent.com/u/9347735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sisovin"><b>Chieng Sisovin</b></a><br><sub>&#64;sisovin</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>370</b></td>
 <td align="right">365</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Parameow3"><img src="https://avatars.githubusercontent.com/u/87403363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Parameow3"><b>Tan Bunchhay</b></a><br><sub>&#64;Parameow3</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">62</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/socheatsok78"><img src="https://avatars.githubusercontent.com/u/4363857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/socheatsok78"><b>Socheat</b></a><br><sub>&#64;socheatsok78</sub></td>
 <td align="right"><b>316</b></td>
-<td align="right">249</td>
+<td align="right">250</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -764,10 +764,10 @@
 | 130 | [LY ChhayThean](https://github.com/chhaytheanly) <sub>&#64;chhaytheanly</sub> | **34** | 44 | <sub>Phnom Penh, Cambodia</sub> |
 | 131 | [Pheng Tola](https://github.com/phengtola) <sub>&#64;phengtola</sub> | **34** | 32 | <sub>Cambodia</sub> |
 | 132 | [MUTHBoravy](https://github.com/muthboravy007) <sub>&#64;muthboravy007</sub> | **34** | 12 | <sub>Phnom Penh, Cambodia</sub> |
-| 133 | [lim-anggun](https://github.com/lim-anggun) <sub>&#64;lim-anggun</sub> | **34** | 11 | <sub>Cambodia</sub> |
-| 134 | [Chetra Seng](https://github.com/chetra-seng) <sub>&#64;chetra-seng</sub> | **33** | 84 | <sub>Phnom Penh, Cambodia</sub> |
-| 135 | [Pok Hengly](https://github.com/pokhengly) <sub>&#64;pokhengly</sub> | **33** | 48 | <sub>Phnom Penh</sub> |
-| 136 | [Adam - The Developer](https://github.com/adamreaksmey) <sub>&#64;adamreaksmey</sub> | **33** | 47 | <sub>Phnom Penh, Cambodia</sub> |
+| 133 | [Chetra Seng](https://github.com/chetra-seng) <sub>&#64;chetra-seng</sub> | **33** | 84 | <sub>Phnom Penh, Cambodia</sub> |
+| 134 | [Pok Hengly](https://github.com/pokhengly) <sub>&#64;pokhengly</sub> | **33** | 48 | <sub>Phnom Penh</sub> |
+| 135 | [Adam - The Developer](https://github.com/adamreaksmey) <sub>&#64;adamreaksmey</sub> | **33** | 47 | <sub>Phnom Penh, Cambodia</sub> |
+| 136 | [lim-anggun](https://github.com/lim-anggun) <sub>&#64;lim-anggun</sub> | **33** | 11 | <sub>Cambodia</sub> |
 | 137 | [Touch Sek](https://github.com/TouchSek) <sub>&#64;TouchSek</sub> | **33** | 10 | <sub>Phnom Penh</sub> |
 | 138 | [Channa Ly](https://github.com/channainfo) <sub>&#64;channainfo</sub> | **32** | 322 | <sub>Phnom Penh</sub> |
 | 139 | [President Alien](https://github.com/Choeng-Rayu) <sub>&#64;Choeng-Rayu</sub> | **32** | 88 | <sub>Cambodia</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,403 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 107 of 174 in round 2.
+- Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 110 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

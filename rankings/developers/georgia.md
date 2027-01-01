@@ -806,9 +806,9 @@
 | 172 | [Merab Chikvaidze](https://github.com/merabchik) <sub>&#64;merabchik</sub> | **53** | 23 | <sub>Tbilisi, Georgia</sub> |
 | 173 | [Saba Pochkhua](https://github.com/CSenshi) <sub>&#64;CSenshi</sub> | **53** | 14 | <sub>Tbilisi, Georgia</sub> |
 | 174 | [Nadya Cherepaha](https://github.com/ncherepashka) <sub>&#64;ncherepashka</sub> | **53** | 8 | <sub>Georgia, Batumi</sub> |
-| 175 | [Besik Kristesiashvili](https://github.com/bkristesiashvili) <sub>&#64;bkristesiashvili</sub> | **52** | 115 | <sub>Tbilisi, Georgia</sub> |
-| 176 | [Oleg Veschin](https://github.com/veschin) <sub>&#64;veschin</sub> | **52** | 37 | <sub>Georgia, Tbilisi</sub> |
-| 177 | [Sasha Bratchikov](https://github.com/sashabratchikov) <sub>&#64;sashabratchikov</sub> | **51** | 35 | <sub>Tbilisi, Georgia</sub> |
+| 175 | [Oleg Veschin](https://github.com/veschin) <sub>&#64;veschin</sub> | **52** | 37 | <sub>Georgia, Tbilisi</sub> |
+| 176 | [Sasha Bratchikov](https://github.com/sashabratchikov) <sub>&#64;sashabratchikov</sub> | **51** | 35 | <sub>Tbilisi, Georgia</sub> |
+| 177 | [Besik Kristesiashvili](https://github.com/bkristesiashvili) <sub>&#64;bkristesiashvili</sub> | **50** | 115 | <sub>Tbilisi, Georgia</sub> |
 | 178 | [Konstantine Datunishvili](https://github.com/KostaD02) <sub>&#64;KostaD02</sub> | **50** | 27 | <sub>Georgia, Tbilisi</sub> |
 | 179 | [Rezi Gelenidze](https://github.com/rezi-gelenidze) <sub>&#64;rezi-gelenidze</sub> | **50** | 22 | <sub>Georgia, Kutaisi</sub> |
 | 180 | [jsopn](https://github.com/jsopn) <sub>&#64;jsopn</sub> | **50** | 6 | <sub>tbilisi, georgia</sub> |

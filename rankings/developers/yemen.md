@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CS2487"><img src="https://avatars.githubusercontent.com/u/127134204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CS2487"><b>Farea AL-Dhela&#39;a</b></a><br><sub>&#64;CS2487</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">48</td>
 <td><sub>Yemen, Sana’a,a</sub></td>
 </tr>
@@ -749,7 +749,7 @@
 | 115 | [Abdullah Almsaodi](https://github.com/abdullahalmsaodi) <sub>&#64;abdullahalmsaodi</sub> | **32** | 11 | <sub>Yemen - Sana&#39;a</sub> |
 | 116 | [Younis Dany &#124; يونس ضاعني](https://github.com/YounisDany) <sub>&#64;YounisDany</sub> | **31** | 172 | <sub>Yemen</sub> |
 | 117 | [Asma Kolaib](https://github.com/AsmaKolaib) <sub>&#64;AsmaKolaib</sub> | **31** | 153 | <sub>Yemen</sub> |
-| 118 | [Abdullah Alamodi](https://github.com/abdullahalamodi) <sub>&#64;abdullahalamodi</sub> | **31** | 88 | <sub>اليمن حضرموت</sub> |
+| 118 | [Abdullah Alamodi](https://github.com/abdullahalamodi) <sub>&#64;abdullahalamodi</sub> | **31** | 91 | <sub>اليمن حضرموت</sub> |
 | 119 | [Nao](https://github.com/Nao-30) <sub>&#64;Nao-30</sub> | **31** | 20 | <sub>Yemen - Sana&#39;a</sub> |
 | 120 | [aiman abo-molik](https://github.com/Aiman20-eng) <sub>&#64;Aiman20-eng</sub> | **31** | 19 | <sub>Taiz Yemen</sub> |
 | 121 | [Zaher Thaifani](https://github.com/thaifanisalla) <sub>&#64;thaifanisalla</sub> | **31** | 9 | <sub>Yemen</sub> |
@@ -1442,7 +1442,7 @@
 | 784 | [المحترف باجمعان](https://github.com/Noohbajmaan) <sub>&#64;Noohbajmaan</sub> | **4** | 0 | <sub>☠️🇾🇪اليمن- حضرموت</sub> |
 | 785 | [King WhatsApp](https://github.com/WhatsApp-King) <sub>&#64;WhatsApp-King</sub> | **4** | 0 | <sub>yemen</sub> |
 | 786 | [Yahya Al-Odhari](https://github.com/YahyaOdhari) <sub>&#64;YahyaOdhari</sub> | **4** | 0 | <sub>Yemen</sub> |
-| 787 | [safwt](https://github.com/safwt771754091s-crypto) <sub>&#64;safwt771754091s-crypto</sub> | **3** | 175 | <sub>اليمن</sub> |
+| 787 | [safwt](https://github.com/safwt771754091s-crypto) <sub>&#64;safwt771754091s-crypto</sub> | **3** | 176 | <sub>اليمن</sub> |
 | 788 | [abdulqwi mohammed Hassan](https://github.com/drhassan20990) <sub>&#64;drhassan20990</sub> | **3** | 130 | <sub>Yemen</sub> |
 | 789 | [Mohammed Bagowabair](https://github.com/MohammedBagowabair) <sub>&#64;MohammedBagowabair</sub> | **3** | 114 | <sub>Yemen</sub> |
 | 790 | [Shihab AL-Mekhlafi](https://github.com/Eng-Shihab) <sub>&#64;Eng-Shihab</sub> | **3** | 108 | <sub>Sana&#39;a , Yemen .</sub> |

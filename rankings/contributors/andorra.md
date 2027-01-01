@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/AdamBaali"><img src="https://avatars.githubusercontent.com/u/45665341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamBaali"><b>Adam Baali</b></a><br><sub>&#64;AdamBaali · 3 followers</sub></td>
-<td align="right"><b>873</b></td>
-<td align="right">522</td>
+<td align="right"><b>874</b></td>
+<td align="right">523</td>
 <td align="right">201</td>
 <td align="right">6</td>
 <td align="right">138</td>
@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/alvarofraguas"><img src="https://avatars.githubusercontent.com/u/69167722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarofraguas"><b>alvarofraguas</b></a><br><sub>&#64;alvarofraguas · 3 followers</sub></td>
-<td align="right"><b>698</b></td>
-<td align="right">576</td>
+<td align="right"><b>701</b></td>
+<td align="right">579</td>
 <td align="right">108</td>
 <td align="right">1</td>
 <td align="right">2</td>
@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/imnotquasar"><img src="https://avatars.githubusercontent.com/u/91174081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnotquasar"><b>ImNotQuasar</b></a><br><sub>&#64;imnotquasar · 108 followers</sub></td>
-<td align="right"><b>578</b></td>
-<td align="right">573</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/ntncstr"><img src="https://avatars.githubusercontent.com/u/117723118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntncstr"><b>Toni Castro</b></a><br><sub>&#64;ntncstr · 0 followers</sub></td>
 <td align="right"><b>569</b></td>
 <td align="right">471</td>
 <td align="right">93</td>
 <td align="right">4</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/imnotquasar"><img src="https://avatars.githubusercontent.com/u/91174081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnotquasar"><b>ImNotQuasar</b></a><br><sub>&#64;imnotquasar · 108 followers</sub></td>
+<td align="right"><b>560</b></td>
+<td align="right">555</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -279,9 +279,9 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/akurkin"><img src="https://avatars.githubusercontent.com/u/88654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akurkin"><b>Alex Kurkin</b></a><br><sub>&#64;akurkin · 44 followers</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">341</td>
-<td align="right">27</td>
+<td align="right"><b>372</b></td>
+<td align="right">343</td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

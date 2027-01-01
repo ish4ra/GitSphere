@@ -5,7 +5,7 @@
 "country": {"code":"PF","name":"French Polynesia","slug":"french-polynesia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":14,"terms":55,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":17,"terms":55,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxODQwNzc4Njg=","name":"spring-addons","nameWithOwner":"ch4mpy/spring-addons","url":"https://github.com/ch4mpy/spring-addons","description":"OAuth2 / OIDC for Spring backends of SPAs and mobile apps: the Spring Security beans the official starters leave to you (authorities, CORS, 2xx/401 for fetch,…","stars":674,"forks":98,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-04-29T13:37:17Z","pushedAt":"2026-12-28T16:07:26Z","archived":false,"owner":{"login":"ch4mpy","name":"Jérôme Wacongne","type":"User","url":"https://github.com/ch4mpy","location":"Papeete, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOKH8gNA","name":"bilbox-comfyui","nameWithOwner":"syllebra/bilbox-comfyui","url":"https://github.com/syllebra/bilbox-comfyui","description":"Various custom nodes for ComfyUI","stars":142,"forks":11,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2023-08-16T19:57:29Z","pushedAt":"2025-09-17T19:49:51Z","archived":false,"owner":{"login":"syllebra","name":"BilboX","type":"User","url":"https://github.com/syllebra","location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-27"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNTYzNzMxOTk=","name":"js-benchmark","nameWithOwner":"jalik/js-benchmark","url":"https://github.com/jalik/js-benchmark","description":"Utilities to benchmark code","stars":2,"forks":0,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2020-04-17T01:44:31Z","pushedAt":"2026-05-25T20:50:17Z","archived":false,"owner":{"login":"jalik","name":"Karl Stein","type":"User","url":"https://github.com/jalik","location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOWGGgnQ","name":"node-red-velair","nameWithOwner":"JDaviso1/node-red-velair","url":"https://github.com/JDaviso1/node-red-velair","description":"Node-RED nodes to control UFLEX Velair smart air conditioners over their local Wi-Fi API (unofficial)","stars":2,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-12-03T23:24:35Z","pushedAt":"2026-12-05T00:48:08Z","archived":false,"owner":{"login":"JDaviso1","name":"John Davison","type":"User","url":"https://github.com/JDaviso1","location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "14929960cd6457d4",
-"updatedAt": "2027-01-01T05:24:23.302Z",
+"contentHash": "7c4d342c36629637",
+"updatedAt": "2027-01-01T10:13:21.631Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2027-01-01T05:24:23.302Z"
+"generatedAt": "2027-01-01T10:13:21.631Z"
 }

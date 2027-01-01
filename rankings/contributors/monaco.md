@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/cocotsubo"><img src="https://avatars.githubusercontent.com/u/205740840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cocotsubo"><b>Takotsubo</b></a><br><sub>&#64;cocotsubo · 0 followers</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">30</td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -997,7 +997,7 @@
 | 🥈 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **560** | #2 |
 | 🥉 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **254** | #5 |
 | 4 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **249** | #8 |
-| 5 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **88** | #14 |
+| 5 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **89** | #14 |
 | 6 | [Trantorian1](https://github.com/Trantorian1) <sub>&#64;Trantorian1</sub> | **82** | #6 |
 | 7 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **78** | #9 |
 | 8 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **48** | #10 |

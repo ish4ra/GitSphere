@@ -991,8 +991,8 @@
 | 349 | [Tasir](https://github.com/boss2236) <sub>&#64;boss2236</sub> | **5** | 21 | <sub>Doha, Qatar</sub> |
 | 350 | [coding&#95;pal](https://github.com/Aaliyah379) <sub>&#64;Aaliyah379</sub> | **5** | 19 | <sub>Qatar</sub> |
 | 351 | [Junaid Farooq](https://github.com/mjfarooq) <sub>&#64;mjfarooq</sub> | **5** | 19 | <sub>Doha, Qatar</sub> |
-| 352 | [Turki Al-Marri](https://github.com/tjamaan) <sub>&#64;tjamaan</sub> | **5** | 18 | <sub>Qatar</sub> |
-| 353 | [Ajsal](https://github.com/ajsalkp) <sub>&#64;ajsalkp</sub> | **5** | 17 | <sub>qatar</sub> |
+| 352 | [Ajsal](https://github.com/ajsalkp) <sub>&#64;ajsalkp</sub> | **5** | 18 | <sub>qatar</sub> |
+| 353 | [Turki Al-Marri](https://github.com/tjamaan) <sub>&#64;tjamaan</sub> | **5** | 18 | <sub>Qatar</sub> |
 | 354 | [Iheb Jdey](https://github.com/ihebjdey2) <sub>&#64;ihebjdey2</sub> | **5** | 17 | <sub>Doha, Qatar</sub> |
 | 355 | [Maymona-M](https://github.com/Maymona-M) <sub>&#64;Maymona-M</sub> | **5** | 17 | <sub>Qatar</sub> |
 | 356 | [JAM.](https://github.com/SPECT3RR) <sub>&#64;SPECT3RR</sub> | **5** | 17 | <sub>Doha, Qatar</sub> |

@@ -129,23 +129,23 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/dsokol"><img src="https://avatars.githubusercontent.com/u/133998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsokol"><b>David J. Sokol</b></a><br><sub>&#64;dsokol</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">6</td>
+<td><sub>Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">29</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/DukeWF"><img src="https://avatars.githubusercontent.com/u/26487327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DukeWF"><b>Fan WANG</b></a><br><sub>&#64;DukeWF</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">19</td>
-<td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/dsokol"><img src="https://avatars.githubusercontent.com/u/133998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsokol"><b>David J. Sokol</b></a><br><sub>&#64;dsokol</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">6</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>

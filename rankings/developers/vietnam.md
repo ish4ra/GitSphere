@@ -732,19 +732,19 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Tùng Nguyễn](https://github.com/tung1883) <sub>&#64;tung1883</sub> | **361** | 43 | <sub>Hanoi, Vietnam</sub> |
+| 101 | [Tùng Nguyễn](https://github.com/tung1883) <sub>&#64;tung1883</sub> | **365** | 43 | <sub>Hanoi, Vietnam</sub> |
 | 102 | [Nguyen Sy Thanh Son](https://github.com/thanhson1085) <sub>&#64;thanhson1085</sub> | **360** | 113 | <sub>Hanoi, Vietnam</sub> |
 | 103 | [vucms](https://github.com/iamvucms) <sub>&#64;iamvucms</sub> | **352** | 35 | <sub>Viet Nam</sub> |
 | 104 | [Luật Nguyễn](https://github.com/l4wio) <sub>&#64;l4wio</sub> | **349** | 8 | <sub>Sài Gòn</sub> |
-| 105 | [Lã Minh Khánh](https://github.com/strawberrymilktea0604) <sub>&#64;strawberrymilktea0604</sub> | **347** | 17 | <sub>Hanoi</sub> |
+| 105 | [Lã Minh Khánh](https://github.com/strawberrymilktea0604) <sub>&#64;strawberrymilktea0604</sub> | **346** | 17 | <sub>Hanoi</sub> |
 | 106 | [Than Trieu](https://github.com/thantrieu) <sub>&#64;thantrieu</sub> | **340** | 121 | <sub>Vietnam</sub> |
-| 107 | [Nguyễn Anh Nhân](https://github.com/monokaijs) <sub>&#64;monokaijs</sub> | **339** | 238 | <sub>Hanoi, Vietnam</sub> |
+| 107 | [Nguyễn Anh Nhân](https://github.com/monokaijs) <sub>&#64;monokaijs</sub> | **339** | 239 | <sub>Hanoi, Vietnam</sub> |
 | 108 | [Ngô Quốc Đạt](https://github.com/datlechin) <sub>&#64;datlechin</sub> | **339** | 81 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 109 | [Vic P.](https://github.com/vic4key) <sub>&#64;vic4key</sub> | **338** | 705 | <sub>Việt Nam</sub> |
-| 110 | [Andrey Ruvi (Duong Lam)](https://github.com/andreyruvi) <sub>&#64;andreyruvi</sub> | **338** | 213 | <sub>Hanoi, Vietnam</sub> |
-| 111 | [vodkababy](https://github.com/vodkabebi) <sub>&#64;vodkabebi</sub> | **338** | 3 | <sub>Vietnam</sub> |
+| 110 | [vodkababy](https://github.com/vodkabebi) <sub>&#64;vodkabebi</sub> | **338** | 3 | <sub>Vietnam</sub> |
+| 111 | [Andrey Ruvi (Duong Lam)](https://github.com/andreyruvi) <sub>&#64;andreyruvi</sub> | **336** | 213 | <sub>Hanoi, Vietnam</sub> |
 | 112 | [Hong Phuc Nguyen](https://github.com/xnohat) <sub>&#64;xnohat</sub> | **336** | 167 | <sub>Vietnam</sub> |
-| 113 | [toan](https://github.com/phamtoantn1) <sub>&#64;phamtoantn1</sub> | **331** | 5 | <sub>viet nam</sub> |
+| 113 | [toan](https://github.com/phamtoantn1) <sub>&#64;phamtoantn1</sub> | **332** | 5 | <sub>viet nam</sub> |
 | 114 | [Trần Ngọc Tiến](https://github.com/ngoctienTNT) <sub>&#64;ngoctienTNT</sub> | **330** | 58 | <sub>Hồ Chí Minh</sub> |
 | 115 | [Chung Nguyen Thanh](https://github.com/ChunhThanhDe) <sub>&#64;ChunhThanhDe</sub> | **324** | 111 | <sub>Vietnam</sub> |
 | 116 | [Thành Thân Thiện](https://github.com/lelinhtinh) <sub>&#64;lelinhtinh</sub> | **320** | 54 | <sub>Da nang, Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

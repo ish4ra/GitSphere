@@ -6,9 +6,9 @@
 "terms": {"count":148,"fingerprint":"148:31f6f0b7"},
 "termIndex": 6,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Srbija","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T09:55:44.353Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":540,"pages":465,"accounts":20089},
+"stats": {"requests":546,"pages":471,"accounts":20389},
 "updatedAt": "2027-01-01T05:03:05.340Z"
 }
