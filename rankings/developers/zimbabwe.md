@@ -626,31 +626,31 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/tatendatembojnr-code"><img src="https://avatars.githubusercontent.com/u/282596577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatendatembojnr-code"><b>Tatenda Tembo</b></a><br><sub>&#64;tatendatembojnr-code</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">25</td>
+<td><sub>Harare Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/rapha18th"><img src="https://avatars.githubusercontent.com/u/12098655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rapha18th"><b>Rairo Mukamuri</b></a><br><sub>&#64;rapha18th</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">103</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/tonderaikawere"><img src="https://avatars.githubusercontent.com/u/176799652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonderaikawere"><b>Tonderai Kawere</b></a><br><sub>&#64;tonderaikawere</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">59</td>
 <td><sub>Bulawayo, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/MarlvinzW"><img src="https://avatars.githubusercontent.com/u/42843581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarlvinzW"><b>MarlvinzW</b></a><br><sub>&#64;MarlvinzW</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">28</td>
 <td><sub>Harare,Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/tatendatembojnr-code"><img src="https://avatars.githubusercontent.com/u/282596577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatendatembojnr-code"><b>Tatenda Tembo</b></a><br><sub>&#64;tatendatembojnr-code</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">24</td>
-<td><sub>Harare Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

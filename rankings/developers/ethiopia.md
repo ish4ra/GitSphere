@@ -361,23 +361,23 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/DemisoDaba"><img src="https://avatars.githubusercontent.com/u/125874545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DemisoDaba"><b>Demiso Daba</b></a><br><sub>&#64;DemisoDaba</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">79</td>
 <td><sub>Nekemt , Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/Dibora12"><img src="https://avatars.githubusercontent.com/u/141755795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dibora12"><b>Dibora Shibeshi</b></a><br><sub>&#64;Dibora12</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">28</td>
+<td><sub>Addis Ababa, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/abela12"><img src="https://avatars.githubusercontent.com/u/46282557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abela12"><b>Abel Berhanu</b></a><br><sub>&#64;abela12</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">52</td>
 <td><sub>Ethiopia , Addis Abeba</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/Dibora12"><img src="https://avatars.githubusercontent.com/u/141755795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dibora12"><b>Dibora Shibeshi</b></a><br><sub>&#64;Dibora12</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">28</td>
-<td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/yordanos-bogale5"><img src="https://avatars.githubusercontent.com/u/145749217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yordanos-bogale5"><b>Yordanos Bogale</b></a><br><sub>&#64;yordanos-bogale5</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">71</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/hgusweldeyowhanes"><img src="https://avatars.githubusercontent.com/u/158445585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hgusweldeyowhanes"><b>Hgus</b></a><br><sub>&#64;hgusweldeyowhanes</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">32</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/abduverse"><img src="https://avatars.githubusercontent.com/u/130459031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduverse"><b>Abdulsomed Jibril</b></a><br><sub>&#64;abduverse</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">11</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>

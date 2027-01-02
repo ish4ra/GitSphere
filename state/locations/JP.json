@@ -6,9 +6,9 @@
 "terms": {"count":162,"fingerprint":"162:95875d37"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Japan","kind":"users","queue":[{"metric":[5,5],"created":["2007-10-01T00:00:00Z","2012-07-14T06:45:50Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[3,4],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:23.319Z","stats":{"splits":58,"leaves":56,"pages":560}},
+"active": {"term":"Japan","kind":"users","queue":[{"metric":[4,4],"created":null,"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:03:23.319Z","stats":{"splits":59,"leaves":57,"pages":565}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":618,"pages":560,"accounts":26242},
+"stats": {"requests":624,"pages":565,"accounts":26444},
 "updatedAt": "2026-11-23T03:03:23.319Z"
 }

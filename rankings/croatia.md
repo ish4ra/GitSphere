@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/nibzard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibzard/awesome-agentic-patterns"><b>nibzard/awesome-agentic-patterns</b></a><br><sub>A curated catalogue of awesome agentic AI patterns</sub></td>
-<td align="right"><b>5,158</b></td>
-<td align="right">511</td>
+<td align="right"><b>5,162</b></td>
+<td align="right">514</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | Python | 9 | █▊ | 20k | #2 <a href="https://github.com/stamparm/maltrail">stamparm/maltrail</a> |
 | PHP | 4 | ▊ | 6.3k | #17 <a href="https://github.com/teamtnt/tntsearch">teamtnt/tntsearch</a> |
 | No language detected | 3 | ▋ | 30k | #1 <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> |
-| HTML | 3 | ▋ | 13k | #5 <a href="https://github.com/nibzard/awesome-agentic-patterns">nibzard/awesome-agentic-patterns</a> |
+| HTML | 3 | ▋ | 14k | #5 <a href="https://github.com/nibzard/awesome-agentic-patterns">nibzard/awesome-agentic-patterns</a> |
 | Java | 3 | ▋ | 4.6k | #26 <a href="https://github.com/dmilicic/Android-Clean-Boilerplate">dmilicic/Android-Clean-Boilerplate</a> |
 | Go | 3 | ▋ | 4.0k | #38 <a href="https://github.com/PentestPad/subzy">PentestPad/subzy</a> |
 | Swift | 3 | ▋ | 3.7k | #51 <a href="https://github.com/nmdias/DefaultsKit">nmdias/DefaultsKit</a> |

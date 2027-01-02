@@ -283,64 +283,64 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/c4stillo-manuel07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/c4stillo-manuel07/cerebrium"><b>c4stillo-manuel07/cerebrium</b></a><br><sub>Cerebrium; serverless GPU inference platform for ML teams; deploy models as APIs, autoscale to zero, and monitor latenc…</sub></td>
+<td align="right"><b>692</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/schors.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schors/tgdante2"><b>schors/tgdante2</b></a><br><sub>Dockerized Dante socks5 proxy for telegram. Alpine version</sub></td>
 <td align="right"><b>628</b></td>
 <td align="right">66</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/mvarnagiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvarnagiris/financius"><b>mvarnagiris/financius</b></a><br><sub>Personal expense manager</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">250</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Insality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Insality/druid"><b>Insality/druid</b></a><br><sub>Powerful Defold UI component framework</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">60</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/kibertoad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kibertoad/toad-scheduler"><b>kibertoad/toad-scheduler</b></a><br><sub>In-memory Node.js and browser job scheduler</sub></td>
 <td align="right"><b>611</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/ekvedaras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekvedaras/redis-gui"><b>ekvedaras/redis-gui</b></a><br><sub>🔬 Modern graphical user interface to peek into redis database</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">39</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">26</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/boristeam2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boristeam2003/arturia-filter-m12"><b>boristeam2003/arturia-filter-m12</b></a><br><sub>Arturia Filter M12; multimode filter plugin for the Windows desktop; 12 dB/octave lowpass, highpass and bandpass respon…</sub></td>
 <td align="right"><b>579</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/c4stillo-manuel07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/c4stillo-manuel07/cerebrium"><b>c4stillo-manuel07/cerebrium</b></a><br><sub>Cerebrium; serverless GPU inference platform for ML teams; deploy models as APIs, autoscale to zero, and monitor latenc…</sub></td>
-<td align="right"><b>577</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -739,8 +739,8 @@
 | Python | 7 | ████ | 4.5k | #23 <a href="https://github.com/ivelum/djangoql">ivelum/djangoql</a> |
 | Go | 6 | ███▍ | 14k | #2 <a href="https://github.com/DATA-DOG/go-sqlmock">DATA-DOG/go-sqlmock</a> |
 | JavaScript | 5 | ██▉ | 4.9k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |
-| Rust | 5 | ██▉ | 2.8k | #29 <a href="https://github.com/lustewart/plogue-bidule">lustewart/plogue-bidule</a> |
-| No language detected | 5 | ██▉ | 2.1k | #41 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
+| Rust | 5 | ██▉ | 2.9k | #29 <a href="https://github.com/lustewart/plogue-bidule">lustewart/plogue-bidule</a> |
+| No language detected | 5 | ██▉ | 2.1k | #42 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
 | Vue | 4 | ██▎ | 19k | #1 <a href="https://github.com/epicmaxco/vuestic-admin">epicmaxco/vuestic-admin</a> |
 | C# | 3 | █▊ | 5.6k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
 | HTML | 3 | █▊ | 1.6k | #34 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
@@ -748,11 +748,11 @@
 | C | 2 | █▏ | 2.7k | #14 <a href="https://github.com/aras-p/glsl-optimizer">aras-p/glsl-optimizer</a> |
 | Dart | 2 | █▏ | 2.4k | #13 <a href="https://github.com/mkobuolys/flutter-design-patterns">mkobuolys/flutter-design-patterns</a> |
 | Swift | 2 | █▏ | 2.3k | #12 <a href="https://github.com/sauliusgrigaitis/Swifton">sauliusgrigaitis/Swifton</a> |
-| Lua | 2 | █▏ | 1.1k | #40 <a href="https://github.com/Insality/druid">Insality/druid</a> |
+| Lua | 2 | █▏ | 1.1k | #41 <a href="https://github.com/Insality/druid">Insality/druid</a> |
 | Ruby | 2 | █▏ | 728 | #69 <a href="https://github.com/Nedomas/zapata">Nedomas/zapata</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
-| Shell | 1 | ▋ | 628 | #38 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |
-| Zig | 1 | ▋ | 591 | #44 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
+| Shell | 1 | ▋ | 628 | #39 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |
+| Zig | 1 | ▋ | 591 | #45 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
 | Kotlin | 1 | ▋ | 569 | #49 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | CoffeeScript | 1 | ▋ | 447 | #66 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
 | Clojure | 1 | ▋ | 377 | #77 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 306 stars; 150 attributed candidates are tracked.
-- 76 multi-repository owners are queued for expansion.
+- 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 63 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

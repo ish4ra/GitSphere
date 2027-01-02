@@ -1447,16 +1447,16 @@
 | 595 | [Mussa Mbwana](https://github.com/Moses1320) <sub>&#64;Moses1320</sub> | **53** | 36 | 2 | 3 | 0 |
 | 596 | [Karim S. Haruna](https://github.com/karimshaban01) <sub>&#64;karimshaban01</sub> | **52** | 43 | 0 | 0 | 1 |
 | 597 | [Shabani Magawila](https://github.com/ShabaniMagawila) <sub>&#64;ShabaniMagawila</sub> | **52** | 43 | 1 | 0 | 0 |
-| 598 | [Gwaliwa](https://github.com/Gwaliwa) <sub>&#64;Gwaliwa</sub> | **52** | 41 | 0 | 0 | 0 |
-| 599 | [Noel Makubi](https://github.com/noelmakubi) <sub>&#64;noelmakubi</sub> | **51** | 44 | 0 | 0 | 0 |
-| 600 | [Anselm Gervase](https://github.com/ansyg) <sub>&#64;ansyg</sub> | **51** | 44 | 0 | 0 | 1 |
-| 601 | [spark&#95;tech](https://github.com/mikeakim01) <sub>&#64;mikeakim01</sub> | **51** | 43 | 0 | 0 | 0 |
-| 602 | [Fahad Mohamedi Idrisa](https://github.com/f2-hue) <sub>&#64;f2-hue</sub> | **51** | 40 | 0 | 0 | 0 |
-| 603 | [Vinna Mapunda](https://github.com/t-riumphant) <sub>&#64;t-riumphant</sub> | **51** | 38 | 1 | 0 | 0 |
-| 604 | [Antoni Ndulu](https://github.com/Antoni-S-Ndulu) <sub>&#64;Antoni-S-Ndulu</sub> | **51** | 37 | 0 | 0 | 0 |
-| 605 | [JustineTechVault](https://github.com/Justine-Xagmi) <sub>&#64;Justine-Xagmi</sub> | **51** | 33 | 0 | 0 | 0 |
-| 606 | [sonofisrael](https://github.com/programmersoftwaredeveloper123-coder) <sub>&#64;programmersoftwaredeveloper123-coder</sub> | **51** | 31 | 0 | 0 | 0 |
-| 607 | [kasalesamwel.eng](https://github.com/kasaledev) <sub>&#64;kasaledev</sub> | **51** | 27 | 0 | 0 | 0 |
+| 598 | [Noel Makubi](https://github.com/noelmakubi) <sub>&#64;noelmakubi</sub> | **51** | 44 | 0 | 0 | 0 |
+| 599 | [Anselm Gervase](https://github.com/ansyg) <sub>&#64;ansyg</sub> | **51** | 44 | 0 | 0 | 1 |
+| 600 | [spark&#95;tech](https://github.com/mikeakim01) <sub>&#64;mikeakim01</sub> | **51** | 43 | 0 | 0 | 0 |
+| 601 | [Fahad Mohamedi Idrisa](https://github.com/f2-hue) <sub>&#64;f2-hue</sub> | **51** | 40 | 0 | 0 | 0 |
+| 602 | [Vinna Mapunda](https://github.com/t-riumphant) <sub>&#64;t-riumphant</sub> | **51** | 38 | 1 | 0 | 0 |
+| 603 | [Antoni Ndulu](https://github.com/Antoni-S-Ndulu) <sub>&#64;Antoni-S-Ndulu</sub> | **51** | 37 | 0 | 0 | 0 |
+| 604 | [JustineTechVault](https://github.com/Justine-Xagmi) <sub>&#64;Justine-Xagmi</sub> | **51** | 33 | 0 | 0 | 0 |
+| 605 | [sonofisrael](https://github.com/programmersoftwaredeveloper123-coder) <sub>&#64;programmersoftwaredeveloper123-coder</sub> | **51** | 31 | 0 | 0 | 0 |
+| 606 | [kasalesamwel.eng](https://github.com/kasaledev) <sub>&#64;kasaledev</sub> | **51** | 27 | 0 | 0 | 0 |
+| 607 | [Gwaliwa](https://github.com/Gwaliwa) <sub>&#64;Gwaliwa</sub> | **50** | 40 | 0 | 0 | 0 |
 | 608 | [SAMSON P. MWANG&#39;ONDA](https://github.com/msonetech1) <sub>&#64;msonetech1</sub> | **50** | 38 | 0 | 0 | 0 |
 | 609 | [Musa Gordard](https://github.com/Mozcodez) <sub>&#64;Mozcodez</sub> | **50** | 35 | 0 | 0 | 0 |
 | 610 | [HansTech](https://github.com/HansTz) <sub>&#64;HansTz</sub> | **50** | 31 | 0 | 0 | 0 |

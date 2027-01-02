@@ -939,8 +939,8 @@
 | 103 | [raulzarza](https://github.com/raulzarzadev) <sub>&#64;raulzarzadev</sub> | **977** | 943 | 24 | 0 | 4 |
 | 104 | [mel](https://github.com/troopdegen) <sub>&#64;troopdegen</sub> | **962** | 768 | 100 | 0 | 80 |
 | 105 | [Erika Flores](https://github.com/daedraMex) <sub>&#64;daedraMex</sub> | **957** | 556 | 142 | 67 | 177 |
-| 106 | [DAR4DS](https://github.com/dar4datascience) <sub>&#64;dar4datascience</sub> | **950** | 864 | 6 | 0 | 43 |
-| 107 | [Adolfo De Unánue](https://github.com/nanounanue) <sub>&#64;nanounanue</sub> | **946** | 721 | 165 | 1 | 56 |
+| 106 | [Adolfo De Unánue](https://github.com/nanounanue) <sub>&#64;nanounanue</sub> | **946** | 721 | 165 | 1 | 56 |
+| 107 | [DAR4DS](https://github.com/dar4datascience) <sub>&#64;dar4datascience</sub> | **945** | 856 | 6 | 0 | 43 |
 | 108 | [Emir Herrera González](https://github.com/emirhg) <sub>&#64;emirhg</sub> | **944** | 931 | 0 | 0 | 1 |
 | 109 | [Dante Castelán Carpinteyro](https://github.com/dantecc10) <sub>&#64;dantecc10</sub> | **933** | 905 | 5 | 0 | 1 |
 | 110 | [Jose Alfredo Roman Cruz](https://github.com/josealfredo79) <sub>&#64;josealfredo79</sub> | **926** | 434 | 176 | 88 | 206 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,407 of 2,494 discovered developers (1,087 awaiting measurement).
+- **Measured:** 1,407 of 2,499 discovered developers (1,092 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

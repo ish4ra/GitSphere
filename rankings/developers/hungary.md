@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/csabika98"><img src="https://avatars.githubusercontent.com/u/68144659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csabika98"><b>Csaba Sallai</b></a><br><sub>&#64;csabika98</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">168</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -1172,7 +1172,7 @@
 | 522 | [Zsolt Kocsmárszky](https://github.com/kocsmy) <sub>&#64;kocsmy</sub> | **33** | 4 | <sub>Budapest, Hungary</sub> |
 | 523 | [Tamas Fodor](https://github.com/ruffle1986) <sub>&#64;ruffle1986</sub> | **32** | 67 | <sub>Budapest, Hungary</sub> |
 | 524 | [Joshua](https://github.com/joshx01core) <sub>&#64;joshx01core</sub> | **32** | 66 | <sub>Budapest, Hungary</sub> |
-| 525 | [Balazs Saros](https://github.com/balzss) <sub>&#64;balzss</sub> | **32** | 49 | <sub>Budapest, Hungary</sub> |
+| 525 | [Balazs Saros](https://github.com/balzss) <sub>&#64;balzss</sub> | **32** | 50 | <sub>Budapest, Hungary</sub> |
 | 526 | [Marton Sereg](https://github.com/martonsereg) <sub>&#64;martonsereg</sub> | **32** | 47 | <sub>Budapest, Hungary</sub> |
 | 527 | [Trisztán Piller](https://github.com/triszt4n) <sub>&#64;triszt4n</sub> | **32** | 47 | <sub>Hungary</sub> |
 | 528 | [Kurucz István](https://github.com/nevergone) <sub>&#64;nevergone</sub> | **32** | 40 | <sub>Nyíregyháza, Hungary</sub> |

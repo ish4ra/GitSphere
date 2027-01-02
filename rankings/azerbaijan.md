@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/ufazien-cli"><b>martian56/ufazien-cli</b></a><br><sub>Command-line interface for working with the Ufazien hosting platform.</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">7</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/mr-ruhid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-ruhid/metro_core"><b>mr-ruhid/metro&#95;core</b></a><br><sub>Independent mobile OS shell inspired by Metro UI built using Flutter and mobile Linux with zero Android dependency</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">6</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/ufazien-cli"><b>martian56/ufazien-cli</b></a><br><sub>Command-line interface for working with the Ufazien hosting platform.</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">7</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>

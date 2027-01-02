@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/Daniel-TheProgrammer"><img src="https://avatars.githubusercontent.com/u/60320246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniel-TheProgrammer"><b>Nji Daniel</b></a><br><sub>&#64;Daniel-TheProgrammer</sub></td>
 <td align="right"><b>226</b></td>
-<td align="right">225</td>
+<td align="right">228</td>
 <td><sub>Buea,Cameroon</sub></td>
 </tr>
 <tr>

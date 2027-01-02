@@ -6,9 +6,9 @@
 "terms": {"count":123,"fingerprint":"123:9abca5fb"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"New Zealand","kind":"organizations","queue":[{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-02T05:07:38.802Z","stats":{"splits":6,"leaves":6,"pages":6}},
+"active": {"term":"New Zealand","kind":"organizations","queue":[{"metric":[0,195312],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-02T05:07:38.802Z","stats":{"splits":9,"leaves":9,"pages":9}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":608,"pages":542,"accounts":24812},
+"stats": {"requests":614,"pages":545,"accounts":24812},
 "updatedAt": "2027-01-01T22:57:31.269Z"
 }

@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/marishka1997"><img src="https://avatars.githubusercontent.com/u/86516649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marishka1997"><b>Mariam Gasparyan</b></a><br><sub>&#64;marishka1997</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">64</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,190 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,191 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 161 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

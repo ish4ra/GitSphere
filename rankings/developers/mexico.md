@@ -774,23 +774,23 @@
 | 140 | [Esteban Herrera](https://github.com/eh3rrera) <sub>&#64;eh3rrera</sub> | **234** | 65 | <sub>México</sub> |
 | 141 | [Klaus](https://github.com/goodfloore) <sub>&#64;goodfloore</sub> | **233** | 43 | <sub>Mexico</sub> |
 | 142 | [Jordi](https://github.com/JordiEspinozaMendoza) <sub>&#64;JordiEspinozaMendoza</sub> | **231** | 109 | <sub>México</sub> |
-| 143 | [José Antonio Polanco Oxté](https://github.com/Jose-Polanco-Oxte) <sub>&#64;Jose-Polanco-Oxte</sub> | **231** | 25 | <sub>Mérida Yuc.</sub> |
-| 144 | [AAraujo](https://github.com/ealexisaraujo) <sub>&#64;ealexisaraujo</sub> | **230** | 225 | <sub>Mexico</sub> |
-| 145 | [Kevin Luciano](https://github.com/kalg12) <sub>&#64;kalg12</sub> | **230** | 184 | <sub>Acapulco, Gro.</sub> |
-| 146 | [David Zavala](https://github.com/DeividZavala) <sub>&#64;DeividZavala</sub> | **230** | 121 | <sub>Mexico City</sub> |
+| 143 | [AAraujo](https://github.com/ealexisaraujo) <sub>&#64;ealexisaraujo</sub> | **230** | 225 | <sub>Mexico</sub> |
+| 144 | [Kevin Luciano](https://github.com/kalg12) <sub>&#64;kalg12</sub> | **230** | 184 | <sub>Acapulco, Gro.</sub> |
+| 145 | [David Zavala](https://github.com/DeividZavala) <sub>&#64;DeividZavala</sub> | **230** | 121 | <sub>Mexico City</sub> |
+| 146 | [José Antonio Polanco Oxté](https://github.com/Jose-Polanco-Oxte) <sub>&#64;Jose-Polanco-Oxte</sub> | **230** | 25 | <sub>Mérida Yuc.</sub> |
 | 147 | [Mohamed A. Hassan](https://github.com/MohamedAlaa) <sub>&#64;MohamedAlaa</sub> | **228** | 132 | <sub>Mexico City, Mexico</sub> |
 | 148 | [Jose Carlos Correa](https://github.com/Jossdz) <sub>&#64;Jossdz</sub> | **228** | 89 | <sub>CDMX</sub> |
-| 149 | [Angel D. Munoz](https://github.com/AngelMunoz) <sub>&#64;AngelMunoz</sub> | **226** | 296 | <sub>Mexico</sub> |
-| 150 | [Jonathan Casarrubias](https://github.com/jonathan-casarrubias) <sub>&#64;jonathan-casarrubias</sub> | **226** | 48 | <sub>Guadalajara, Mexico</sub> |
+| 149 | [Jonathan Casarrubias](https://github.com/jonathan-casarrubias) <sub>&#64;jonathan-casarrubias</sub> | **227** | 48 | <sub>Guadalajara, Mexico</sub> |
+| 150 | [Angel D. Munoz](https://github.com/AngelMunoz) <sub>&#64;AngelMunoz</sub> | **226** | 296 | <sub>Mexico</sub> |
 | 151 | [Josue](https://github.com/josueggh) <sub>&#64;josueggh</sub> | **224** | 203 | <sub>Mexico 🇲🇽</sub> |
 | 152 | [Juan Ortiz Jr.](https://github.com/juanortiz10) <sub>&#64;juanortiz10</sub> | **224** | 63 | <sub>Monterrey, Mexico</sub> |
 | 153 | [Juan Pablo Rojas Parra](https://github.com/UnMalNick) <sub>&#64;UnMalNick</sub> | **223** | 4 | <sub>Mexico City, Mexico</sub> |
-| 154 | [M e m e](https://github.com/EsmeMP) <sub>&#64;EsmeMP</sub> | **220** | 41 | <sub>Mexico</sub> |
+| 154 | [M e m e](https://github.com/EsmeMP) <sub>&#64;EsmeMP</sub> | **219** | 41 | <sub>Mexico</sub> |
 | 155 | [Jorge Luis Trejo Payan](https://github.com/jotredev) <sub>&#64;jotredev</sub> | **218** | 52 | <sub>Chihuahua, México</sub> |
 | 156 | [Diego Magaña Álvarez](https://github.com/Diegoo717) <sub>&#64;Diegoo717</sub> | **216** | 8 | <sub>Guanajuato, México</sub> |
 | 157 | [Miguel Segura](https://github.com/MiguelBrav) <sub>&#64;MiguelBrav</sub> | **214** | 45 | <sub>Cerro Azul, Ver.</sub> |
 | 158 | [Ana Villanueva](https://github.com/anagvillanueva) <sub>&#64;anagvillanueva</sub> | **214** | 35 | <sub>México</sub> |
-| 159 | [Federico Daniel Colombo](https://github.com/thepirat000) <sub>&#64;thepirat000</sub> | **213** | 30 | <sub>México</sub> |
+| 159 | [Federico Daniel Colombo](https://github.com/thepirat000) <sub>&#64;thepirat000</sub> | **213** | 31 | <sub>México</sub> |
 | 160 | [Alvaro Capaceta](https://github.com/INGCapaDev) <sub>&#64;INGCapaDev</sub> | **212** | 19 | <sub>Mazatlan, Sinaloa, Mexico.</sub> |
 | 161 | [p0pc0rninj4](https://github.com/hackermexico) <sub>&#64;hackermexico</sub> | **209** | 149 | <sub>México</sub> |
 | 162 | [Norberto Ortigoza](https://github.com/hiphoox) <sub>&#64;hiphoox</sub> | **206** | 67 | <sub>Mexico DF</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -251,7 +251,7 @@
   {"rank":242,"id":"MDQ6VXNlcjIxNzA4NzE=","login":"royriver23","name":"Roy Rivera","url":"https://github.com/royriver23","avatarUrl":"https://avatars.githubusercontent.com/u/2170871?s=80&v=4","followers":24,"publicRepos":21,"location":"San José, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":243,"id":"MDQ6VXNlcjIxNDQxNw==","login":"hmadrigal","name":"Herber","url":"https://github.com/hmadrigal","avatarUrl":"https://avatars.githubusercontent.com/u/214417?s=80&v=4","followers":24,"publicRepos":20,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":244,"id":"U_kgDOB74_kw","login":"akhoz","name":"Adrián Villalobos","url":"https://github.com/akhoz","avatarUrl":"https://avatars.githubusercontent.com/u/129908627?s=80&v=4","followers":24,"publicRepos":19,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
-  {"rank":245,"id":"MDQ6VXNlcjMwMDY1Njg2","login":"Juan-VC-gh","name":"Juan Vásquez Castro","url":"https://github.com/Juan-VC-gh","avatarUrl":"https://avatars.githubusercontent.com/u/30065686?s=80&v=4","followers":24,"publicRepos":14,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":245,"id":"MDQ6VXNlcjMwMDY1Njg2","login":"Juan-VC-gh","name":"Juan Vásquez Castro","url":"https://github.com/Juan-VC-gh","avatarUrl":"https://avatars.githubusercontent.com/u/30065686?s=80&v=4","followers":24,"publicRepos":14,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":246,"id":"MDQ6VXNlcjI5NDUzNDA=","login":"andersonqi","name":"Anderson Quezada","url":"https://github.com/andersonqi","avatarUrl":"https://avatars.githubusercontent.com/u/2945340?s=80&v=4","followers":24,"publicRepos":11,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":247,"id":"MDQ6VXNlcjExNDY0Mzc4","login":"alfonso-chacon-rodriguez","name":"Alfonso Chacon-Rodriguez","url":"https://github.com/alfonso-chacon-rodriguez","avatarUrl":"https://avatars.githubusercontent.com/u/11464378?s=80&v=4","followers":24,"publicRepos":6,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":248,"id":"MDQ6VXNlcjYxMjIzMzEz","login":"Si1ker","name":"Eddy Vega","url":"https://github.com/Si1ker","avatarUrl":"https://avatars.githubusercontent.com/u/61223313?s=80&v=4","followers":24,"publicRepos":3,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBe5uFQ","login":"tonyguev","name":"Anthony Guevara","url":"https://github.com/tonyguev","avatarUrl":"https://avatars.githubusercontent.com/u/99511829?s=80&v=4","followers":8,"publicRepos":1,"location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjY5OTI4Njc4","login":"dgomez04","name":"digi","url":"https://github.com/dgomez04","avatarUrl":"https://avatars.githubusercontent.com/u/69928678?s=80&v=4","followers":8,"publicRepos":0,"location":"San Jose, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "c78f6559c9daf47d",
-"updatedAt": "2027-01-02T19:01:43.736Z",
+"contentHash": "6fef34c7a4782bd8",
+"updatedAt": "2027-01-02T19:45:32.304Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T19:01:43.736Z"
+"generatedAt": "2027-01-02T19:45:32.304Z"
 }

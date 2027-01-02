@@ -936,11 +936,11 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Nihat Garibli](https://github.com/nihatgaribli) <sub>&#64;nihatgaribli</sub> | **511** | 466 | 17 | 1 | 1 |
 | 102 | [Revan](https://github.com/revandev11) <sub>&#64;revandev11</sub> | **511** | 332 | 112 | 0 | 1 |
-| 103 | [Orkhan Karimov](https://github.com/kerimovok) <sub>&#64;kerimovok</sub> | **489** | 474 | 0 | 0 | 0 |
-| 104 | [SarKhann](https://github.com/TheSarKhan) <sub>&#64;TheSarKhan</sub> | **488** | 388 | 78 | 0 | 0 |
-| 105 | [Ravan Ismayilov](https://github.com/RavanIsmayilov) <sub>&#64;RavanIsmayilov</sub> | **480** | 395 | 39 | 0 | 1 |
-| 106 | [Aykhan](https://github.com/AyKhanZ) <sub>&#64;AyKhanZ</sub> | **479** | 369 | 105 | 0 | 1 |
-| 107 | [Faiq Rasulov](https://github.com/faiqrasulov) <sub>&#64;faiqrasulov</sub> | **478** | 458 | 1 | 0 | 0 |
+| 103 | [Faiq Rasulov](https://github.com/faiqrasulov) <sub>&#64;faiqrasulov</sub> | **502** | 482 | 1 | 0 | 0 |
+| 104 | [Orkhan Karimov](https://github.com/kerimovok) <sub>&#64;kerimovok</sub> | **489** | 474 | 0 | 0 | 0 |
+| 105 | [SarKhann](https://github.com/TheSarKhan) <sub>&#64;TheSarKhan</sub> | **488** | 388 | 78 | 0 | 0 |
+| 106 | [Ravan Ismayilov](https://github.com/RavanIsmayilov) <sub>&#64;RavanIsmayilov</sub> | **480** | 395 | 39 | 0 | 1 |
+| 107 | [Aykhan](https://github.com/AyKhanZ) <sub>&#64;AyKhanZ</sub> | **479** | 369 | 105 | 0 | 1 |
 | 108 | [Aytaj Shakarzade](https://github.com/aytajshakarzade) <sub>&#64;aytajshakarzade</sub> | **478** | 394 | 20 | 0 | 0 |
 | 109 | [Emin Bakhishli](https://github.com/eminroot) <sub>&#64;eminroot</sub> | **477** | 450 | 0 | 0 | 0 |
 | 110 | [Sabahattin Kalkan](https://github.com/sabahattink) <sub>&#64;sabahattink</sub> | **477** | 335 | 72 | 0 | 30 |

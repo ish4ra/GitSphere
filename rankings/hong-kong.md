@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/CLI-Anything"><b>HKUDS/CLI-Anything</b></a><br><sub>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</sub></td>
-<td align="right"><b>76,513</b></td>
-<td align="right">6,891</td>
+<td align="right"><b>76,722</b></td>
+<td align="right">6,918</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -361,8 +361,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/hku-mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hku-mars/FAST_LIO"><b>hku-mars/FAST&#95;LIO</b></a><br><sub>A computationally efficient and robust LiDAR-inertial odometry (LIO) package</sub></td>
-<td align="right"><b>5,535</b></td>
-<td align="right">1,778</td>
+<td align="right"><b>5,539</b></td>
+<td align="right">1,780</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/UniAD"><b>OpenDriveLab/UniAD</b></a><br><sub>&#91;CVPR 2023 Best Paper Award&#93; Planning-oriented Autonomous Driving</sub></td>
-<td align="right"><b>4,863</b></td>
+<td align="right"><b>4,865</b></td>
 <td align="right">564</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 39 | ████████ | 572k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
+| Python | 39 | ████████ | 573k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
 | JavaScript | 10 | ██ | 238k | #2 <a href="https://github.com/louislam/uptime-kuma">louislam/uptime-kuma</a> |
 | No language detected | 10 | ██ | 162k | #1 <a href="https://github.com/Anduin2017/HowToCook">Anduin2017/HowToCook</a> |
 | Go | 7 | █▍ | 64k | #9 <a href="https://github.com/1Panel-dev/1Panel">1Panel-dev/1Panel</a> |

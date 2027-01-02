@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/mroman42"><img src="https://avatars.githubusercontent.com/u/5337877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mroman42"><b>Mario Román</b></a><br><sub>&#64;mroman42</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">117</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">211</td>
+<td align="right">212</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>

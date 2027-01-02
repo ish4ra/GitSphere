@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/4bdul4ziz"><img src="https://avatars.githubusercontent.com/u/66479632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4bdul4ziz"><b>Abdul Aziz A.B</b></a><br><sub>&#64;4bdul4ziz</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">30</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -339,184 +339,184 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/muradaljohani"><img src="https://avatars.githubusercontent.com/u/217512346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muradaljohani"><b>MURAD Abdulrazzaq ALJOHANI</b></a><br><sub>&#64;muradaljohani</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/kmm405sa-cyber"><img src="https://avatars.githubusercontent.com/u/236732594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmm405sa-cyber"><b>Riv0Labs</b></a><br><sub>&#64;kmm405sa-cyber</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">34</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/ipMurad"><img src="https://avatars.githubusercontent.com/u/217512346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ipMurad"><b>MURAD Abdulrazzaq ALJOHANI</b></a><br><sub>&#64;ipMurad</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">13</td>
+<td><sub>Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/M4DM0e"><img src="https://avatars.githubusercontent.com/u/33535839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M4DM0e"><b>Mohammed Al-Barbari</b></a><br><sub>&#64;M4DM0e</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">9</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/ialhashim"><img src="https://avatars.githubusercontent.com/u/2434978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ialhashim"><b>Ibraheem Alhashim</b></a><br><sub>&#64;ialhashim</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">54</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/cyberkrap"><img src="https://avatars.githubusercontent.com/u/139158862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberkrap"><b>cyberkrap</b></a><br><sub>&#64;cyberkrap</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">3</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/MagedSaeed"><img src="https://avatars.githubusercontent.com/u/18549783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagedSaeed"><b>Maged Saeed</b></a><br><sub>&#64;MagedSaeed</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">72</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/FatoomRe"><img src="https://avatars.githubusercontent.com/u/112693194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatoomRe"><b>Fatimah Alabbas</b></a><br><sub>&#64;FatoomRe</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">28</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/xsoh"><img src="https://avatars.githubusercontent.com/u/871079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xsoh"><b>Suhail</b></a><br><sub>&#64;xsoh</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">53</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/usefksa"><img src="https://avatars.githubusercontent.com/u/2154387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usefksa"><b>Yousef Alrasheedi</b></a><br><sub>&#64;usefksa</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">6</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/NawafSwe"><img src="https://avatars.githubusercontent.com/u/35840833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NawafSwe"><b>Nawaf Alsharqi</b></a><br><sub>&#64;NawafSwe</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">96</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/orangci"><img src="https://avatars.githubusercontent.com/u/90866414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orangci"><b>orangci</b></a><br><sub>&#64;orangci</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">7</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">243</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/ecleel"><img src="https://avatars.githubusercontent.com/u/25447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecleel"><b>Abdulaziz Alshetwi</b></a><br><sub>&#64;ecleel</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">52</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/natbusa"><img src="https://avatars.githubusercontent.com/u/634995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natbusa"><b>Nate Busa</b></a><br><sub>&#64;natbusa</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">128</td>
 <td><sub>Neom, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/yazeed44"><img src="https://avatars.githubusercontent.com/u/5549281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yazeed44"><b>Yazeed Almuqwishi</b></a><br><sub>&#64;yazeed44</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">48</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/OmerAlfiel"><img src="https://avatars.githubusercontent.com/u/174686802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmerAlfiel"><b>omer ahmed</b></a><br><sub>&#64;OmerAlfiel</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">41</td>
 <td><sub>KSA</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sja-thedude"><b>Syeda Juveria Afreen</b></a><br><sub>&#64;sja-thedude</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">136</td>
 <td><sub>Jeddah, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/salkhwlani"><img src="https://avatars.githubusercontent.com/u/10876587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salkhwlani"><b>Salah Alkhwlani</b></a><br><sub>&#64;salkhwlani</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">97</td>
 <td><sub>Riyadh, Ar Riyāḑ, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/dalcinl"><img src="https://avatars.githubusercontent.com/u/294981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalcinl"><b>Lisandro Dalcin</b></a><br><sub>&#64;dalcinl</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">38</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/trsi-me"><img src="https://avatars.githubusercontent.com/u/111729973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trsi-me"><b>TLER AL-SHAHRANI &#124; تلر الشهراني</b></a><br><sub>&#64;trsi-me</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">20</td>
 <td><sub>المملكة العربية السعودية</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/mubassirhayat"><img src="https://avatars.githubusercontent.com/u/6506964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubassirhayat"><b>Mubassir Hayat</b></a><br><sub>&#64;mubassirhayat</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">399</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anqorithm"><b>Abdullah Alqahtani</b></a><br><sub>&#64;anqorithm</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">214</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Almo7aya"><img src="https://avatars.githubusercontent.com/u/17254073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almo7aya"><b>Ali Almohaya</b></a><br><sub>&#64;Almo7aya</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">244</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/ahmedrowaihi"><img src="https://avatars.githubusercontent.com/u/67356781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedrowaihi"><b>Ahmed Rowaihi</b></a><br><sub>&#64;ahmedrowaihi</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">258</td>
 <td><sub>Jeddah</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/musabkhunaijir"><img src="https://avatars.githubusercontent.com/u/32375050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musabkhunaijir"><b>Musab Khunaijir</b></a><br><sub>&#64;musabkhunaijir</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">18</td>
 <td><sub>Riyadh - Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Hamed-Hasan"><img src="https://avatars.githubusercontent.com/u/71956267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamed-Hasan"><b>Hamed Hasan</b></a><br><sub>&#64;Hamed-Hasan</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">197</td>
-<td><sub>Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/kmm405sa-cyber"><img src="https://avatars.githubusercontent.com/u/236732594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmm405sa-cyber"><b>Riv0Labs</b></a><br><sub>&#64;kmm405sa-cyber</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">34</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -1671,7 +1671,7 @@
 | Dammam | 14 | ▍ | #13 <a href="https://github.com/pr-Mais">&#64;pr-Mais</a> |
 | Thuwal | 14 | ▍ | #22 <a href="https://github.com/davidrpugh">&#64;davidrpugh</a> |
 | Dhahran | 13 | ▍ | #14 <a href="https://github.com/zaidalyafeai">&#64;zaidalyafeai</a> |
-| Riyadh - Saudi Arabia | 8 | ▎ | #69 <a href="https://github.com/musabkhunaijir">&#64;musabkhunaijir</a> |
+| Riyadh - Saudi Arabia | 8 | ▎ | #70 <a href="https://github.com/musabkhunaijir">&#64;musabkhunaijir</a> |
 | Saudi Arabia - Riyadh | 8 | ▎ | #130 <a href="https://github.com/ibraheeamm">&#64;ibraheeamm</a> |
 | Al Khobar | 7 | ▎ | #163 <a href="https://github.com/alioh">&#64;alioh</a> |
 | Saudi Arabia - Jeddah | 7 | ▎ | #173 <a href="https://github.com/emran-alhaddad">&#64;emran-alhaddad</a> |

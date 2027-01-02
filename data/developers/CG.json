@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1015,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjE3NjY5OTgw","login":"chronoss09","name":"Chronoss","url":"https://github.com/chronoss09","avatarUrl":"https://avatars.githubusercontent.com/u/17669980?s=80&v=4","followers":220,"publicRepos":68,"location":"Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
+  {"rank":1,"id":"MDQ6VXNlcjE3NjY5OTgw","login":"chronoss09","name":"Chronoss","url":"https://github.com/chronoss09","avatarUrl":"https://avatars.githubusercontent.com/u/17669980?s=80&v=4","followers":220,"publicRepos":68,"location":"Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":2,"id":"U_kgDOBuyq4w","login":"Shadow8021","name":"Red_Sh@dow","url":"https://github.com/Shadow8021","avatarUrl":"https://avatars.githubusercontent.com/u/116173539?s=80&v=4","followers":209,"publicRepos":21,"location":"Congo, brazzaville","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":3,"id":"MDQ6VXNlcjI2OTAxOTg0","login":"sufeidechabei","name":"Hao Zhang","url":"https://github.com/sufeidechabei","avatarUrl":"https://avatars.githubusercontent.com/u/26901984?s=80&v=4","followers":124,"publicRepos":73,"location":"刚果","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":4,"id":"MDQ6VXNlcjQ4MTUwNTM3","login":"Josephbakulikira","name":"Joseph","url":"https://github.com/Josephbakulikira","avatarUrl":"https://avatars.githubusercontent.com/u/48150537?s=80&v=4","followers":109,"publicRepos":112,"location":"Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOExyd5g","login":"tchikodibm-dotcom","name":"TCHI-BOU Ing","url":"https://github.com/tchikodibm-dotcom","avatarUrl":"https://avatars.githubusercontent.com/u/320642534?s=80&v=4","followers":0,"publicRepos":0,"location":"Pointe-Noire","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":1000,"id":"U_kgDOC1cb-Q","login":"TechMasterSupport","name":"christ strauss kimbata","url":"https://github.com/TechMasterSupport","avatarUrl":"https://avatars.githubusercontent.com/u/190258169?s=80&v=4","followers":0,"publicRepos":0,"location":"Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "5c5de77768b76f2f",
-"updatedAt": "2027-01-02T19:01:43.736Z",
+"contentHash": "ba3753bad692279a",
+"updatedAt": "2027-01-02T19:45:32.304Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T19:01:43.736Z"
+"generatedAt": "2027-01-02T19:45:32.304Z"
 }

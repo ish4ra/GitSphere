@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ceasor-elvis"><img src="https://avatars.githubusercontent.com/u/155080563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceasor-elvis"><b>Elvis Joseph Kawalya</b></a><br><sub>&#64;ceasor-elvis</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">23</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>

@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/k1ngmang"><img src="https://avatars.githubusercontent.com/u/126554294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k1ngmang"><b>Artyom Lipatov</b></a><br><sub>&#64;k1ngmang</sub></td>
 <td align="right"><b>226</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>

@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/stas00"><img src="https://avatars.githubusercontent.com/u/10676103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stas00"><b>Stas Bekman</b></a><br><sub>&#64;stas00</sub></td>
-<td align="right"><b>2,668</b></td>
+<td align="right"><b>2,669</b></td>
 <td align="right">151</td>
 <td><sub>BC, Canada</sub></td>
 </tr>
@@ -743,7 +743,7 @@
 | 109 | [Denis Astahov](https://github.com/adv4000) <sub>&#64;adv4000</sub> | **1,522** | 60 | <sub>Canada, Vancouver</sub> |
 | 110 | [Andriy Burkov](https://github.com/aburkov) <sub>&#64;aburkov</sub> | **1,514** | 29 | <sub>Quebec City, Canada</sub> |
 | 111 | [Alec Kazakova](https://github.com/AlecKazakova) <sub>&#64;AlecKazakova</sub> | **1,490** | 33 | <sub>Kitchener, Ontario</sub> |
-| 112 | [chris1111](https://github.com/chris1111) <sub>&#64;chris1111</sub> | **1,480** | 280 | <sub>Montreal Canada</sub> |
+| 112 | [chris1111](https://github.com/chris1111) <sub>&#64;chris1111</sub> | **1,483** | 280 | <sub>Montreal Canada</sub> |
 | 113 | [John Capobianco](https://github.com/automateyournetwork) <sub>&#64;automateyournetwork</sub> | **1,477** | 247 | <sub>Val-des-Monts, Quebec, Canada</sub> |
 | 114 | [Luis Serrano](https://github.com/luisguiserrano) <sub>&#64;luisguiserrano</sub> | **1,469** | 35 | <sub>Toronto, Canada</sub> |
 | 115 | [Princess Charming](https://github.com/PrinceGoblinTech) <sub>&#64;PrinceGoblinTech</sub> | **1,458** | 15 | <sub>Canada</sub> |
@@ -862,7 +862,7 @@
 | 228 | [Anthony Chu](https://github.com/anthonychu) <sub>&#64;anthonychu</sub> | **878** | 550 | <sub>Vancouver, BC</sub> |
 | 229 | [Matt Massicotte](https://github.com/mattmassicotte) <sub>&#64;mattmassicotte</sub> | **873** | 34 | <sub>Montreal, Canada</sub> |
 | 230 | [Ben Emdon](https://github.com/BenEmdon) <sub>&#64;BenEmdon</sub> | **868** | 35 | <sub>Ottawa, ON, Canada</sub> |
-| 231 | [Steve Seguin](https://github.com/steveseguin) <sub>&#64;steveseguin</sub> | **864** | 327 | <sub>Toronto, Canada</sub> |
+| 231 | [Steve Seguin](https://github.com/steveseguin) <sub>&#64;steveseguin</sub> | **865** | 327 | <sub>Toronto, Canada</sub> |
 | 232 | [K.](https://github.com/Krasjet) <sub>&#64;Krasjet</sub> | **858** | 41 | <sub>Montréal, QC, Canada</sub> |
 | 233 | [Adam Bard](https://github.com/adambard) <sub>&#64;adambard</sub> | **853** | 79 | <sub>Canada</sub> |
 | 234 | [Steven Luscher](https://github.com/steveluscher) <sub>&#64;steveluscher</sub> | **851** | 130 | <sub>Vancouver, BC</sub> |

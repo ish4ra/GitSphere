@@ -514,31 +514,31 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">65</td>
+<td><sub>South Africa, Free State, Bloemfontein</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/StuartGordonReid"><img src="https://avatars.githubusercontent.com/u/7847409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StuartGordonReid"><b>Stuart Gordon Reid</b></a><br><sub>&#64;StuartGordonReid</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">10</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Passion-Over-Pain"><img src="https://avatars.githubusercontent.com/u/193404105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Passion-Over-Pain"><b>Tino Mhedziso</b></a><br><sub>&#64;Passion-Over-Pain</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">43</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/GregSithole"><img src="https://avatars.githubusercontent.com/u/18423188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GregSithole"><b>Greg Sithole</b></a><br><sub>&#64;GregSithole</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">28</td>
 <td><sub>Midrand, Gauteng</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/Rethabile2004"><img src="https://avatars.githubusercontent.com/u/177023752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rethabile2004"><b>Rethabile Eric Siase</b></a><br><sub>&#64;Rethabile2004</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">65</td>
-<td><sub>South Africa, Free State, Bloemfontein</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -914,8 +914,8 @@
 | 272 | [Wayne Munro Former Microsoft Premier Fi…](https://github.com/waynemunro) <sub>&#64;waynemunro</sub> | **89** | 590 | <sub>Cape Town, South Africa</sub> |
 | 273 | [JP Meijers](https://github.com/jpmeijers) <sub>&#64;jpmeijers</sub> | **89** | 87 | <sub>Stellenbosch, South Africa</sub> |
 | 274 | [Themba The C# Prince](https://github.com/ThembaGlen) <sub>&#64;ThembaGlen</sub> | **89** | 15 | <sub>South Africa</sub> |
-| 275 | [Given Lepita](https://github.com/GhettoCole) <sub>&#64;GhettoCole</sub> | **88** | 30 | <sub>South Africa, North West</sub> |
-| 276 | [Gerrid Olivier](https://github.com/gerridolivier) <sub>&#64;gerridolivier</sub> | **87** | 63 | <sub>South Africa</sub> |
+| 275 | [Gerrid Olivier](https://github.com/gerridolivier) <sub>&#64;gerridolivier</sub> | **88** | 63 | <sub>South Africa</sub> |
+| 276 | [Given Lepita](https://github.com/GhettoCole) <sub>&#64;GhettoCole</sub> | **88** | 30 | <sub>South Africa, North West</sub> |
 | 277 | [S-codes14](https://github.com/S-codes14) <sub>&#64;S-codes14</sub> | **86** | 68 | <sub>South Africa</sub> |
 | 278 | [Petrus Janse van Rensburg](https://github.com/petrus-jvrensburg) <sub>&#64;petrus-jvrensburg</sub> | **86** | 53 | <sub>Cape Town, South Africa</sub> |
 | 279 | [Tobias Brandt](https://github.com/snth) <sub>&#64;snth</sub> | **86** | 51 | <sub>Cape town, South Africa</sub> |
@@ -1672,7 +1672,7 @@
 | Durban | 29 | █ | #101 <a href="https://github.com/markwhitfeld">&#64;markwhitfeld</a> |
 | Gauteng | 13 | ▌ | #80 <a href="https://github.com/Dumisani21">&#64;Dumisani21</a> |
 | Western Cape | 8 | ▎ | #17 <a href="https://github.com/mortolian">&#64;mortolian</a> |
-| Midrand | 7 | ▎ | #73 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |
+| Midrand | 7 | ▎ | #74 <a href="https://github.com/GregSithole">&#64;GregSithole</a> |
 | Stellenbosch | 6 | ▎ | #135 <a href="https://github.com/DawievLill">&#64;DawievLill</a> |
 | Cape Town South Africa | 4 | ▏ | #187 <a href="https://github.com/MarcoVCarreira">&#64;MarcoVCarreira</a> |
 | Sandton | 4 | ▏ | #254 <a href="https://github.com/gtchakama">&#64;gtchakama</a> |

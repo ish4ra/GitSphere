@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Zai-52"><img src="https://avatars.githubusercontent.com/u/77395208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zai-52"><b>Zaw Ye Htet</b></a><br><sub>&#64;Zai-52</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">10</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/mango-ai-lab"><img src="https://avatars.githubusercontent.com/u/48912393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mango-ai-lab"><b>MANGO AI</b></a><br><sub>&#64;mango-ai-lab</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">10</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,284 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 145 of 161 in round 1.
+- Organizations are excluded. 2,285 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 148 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

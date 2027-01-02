@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/bl4tcz"><img src="https://avatars.githubusercontent.com/u/90587911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bl4tcz"><b>Bryant Caballero</b></a><br><sub>&#64;bl4tcz</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">33</td>
 <td><sub>Venezuela · Remote (GMT-4)</sub></td>
 </tr>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/GaboInsane6489"><img src="https://avatars.githubusercontent.com/u/218426526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaboInsane6489"><b>Gabriel González</b></a><br><sub>&#64;GaboInsane6489</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">31</td>
+<td><sub>Venezuela, Distrito Capital</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/thevacs"><img src="https://avatars.githubusercontent.com/u/8504550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevacs"><b>Juan Rivas</b></a><br><sub>&#64;thevacs</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">7</td>
 <td><sub>La Guaira, Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/GaboInsane6489"><img src="https://avatars.githubusercontent.com/u/218426526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaboInsane6489"><b>Gabriel González</b></a><br><sub>&#64;GaboInsane6489</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">31</td>
-<td><sub>Venezuela, Distrito Capital</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

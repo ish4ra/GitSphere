@@ -5,12 +5,12 @@
 "roundStartedAt": "2026-12-18T22:01:19.372Z",
 "terms": {"count":68,"fingerprint":"68:47cca7a0"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Maldives","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-02T04:29:32.086Z","stats":{"pages":12}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T12:50:53.845Z","completedAt":"2026-12-18T22:01:19.372Z","terms":68,"unresolved":0}
 ],
-"stats": {"requests":169,"pages":169,"accounts":1776},
-"updatedAt": "2026-12-18T22:01:19.372Z"
+"stats": {"requests":175,"pages":175,"accounts":2063},
+"updatedAt": "2027-01-02T19:21:28.262Z"
 }

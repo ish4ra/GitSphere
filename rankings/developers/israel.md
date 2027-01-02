@@ -736,8 +736,8 @@
 | 102 | [Tomer Eyzenberg](https://github.com/eLoopWoo) <sub>&#64;eLoopWoo</sub> | **220** | 37 | <sub>Israel</sub> |
 | 103 | [Yuval Hazaz](https://github.com/yuval-hazaz) <sub>&#64;yuval-hazaz</sub> | **219** | 23 | <sub>Tel Aviv</sub> |
 | 104 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **215** | 40 | <sub>Israel</sub> |
-| 105 | [Mali](https://github.com/mali053) <sub>&#64;mali053</sub> | **215** | 11 | <sub>israel</sub> |
-| 106 | [Tomer Klein](https://github.com/t0mer) <sub>&#64;t0mer</sub> | **214** | 243 | <sub>Raanana, Israel</sub> |
+| 105 | [Tomer Klein](https://github.com/t0mer) <sub>&#64;t0mer</sub> | **214** | 243 | <sub>Raanana, Israel</sub> |
+| 106 | [Mali](https://github.com/mali053) <sub>&#64;mali053</sub> | **214** | 11 | <sub>israel</sub> |
 | 107 | [Elisha Hollander](https://github.com/donno2048) <sub>&#64;donno2048</sub> | **210** | 191 | <sub>Israel</sub> |
 | 108 | [Mattan S. Ben-Shachar](https://github.com/mattansb) <sub>&#64;mattansb</sub> | **208** | 30 | <sub>Israel</sub> |
 | 109 | [Michael Sutton](https://github.com/michaelsutton) <sub>&#64;michaelsutton</sub> | **207** | 28 | <sub>Israel</sub> |
@@ -834,13 +834,13 @@
 | 200 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **124** | 12 | <sub>israel</sub> |
 | 201 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **123** | 285 | <sub>Israel</sub> |
 | 202 | [Gilad Peleg](https://github.com/pgilad) <sub>&#64;pgilad</sub> | **123** | 108 | <sub>Tel Aviv, Israel</sub> |
-| 203 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **123** | 79 | <sub>Israel</sub> |
-| 204 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **123** | 46 | <sub>Israel</sub> |
-| 205 | [Elad Kalif](https://github.com/eladkal) <sub>&#64;eladkal</sub> | **123** | 8 | <sub>Tel Aviv, Israel</sub> |
-| 206 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **122** | 266 | <sub>Ariel, Israel</sub> |
-| 207 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **122** | 164 | <sub>Tel-Aviv</sub> |
-| 208 | [Shalev Arazi](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **122** | 128 | <sub>Israel</sub> |
-| 209 | [Eliran Eliassy](https://github.com/eliraneliassy) <sub>&#64;eliraneliassy</sub> | **122** | 110 | <sub>Tel Aviv</sub> |
+| 203 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **123** | 46 | <sub>Israel</sub> |
+| 204 | [Elad Kalif](https://github.com/eladkal) <sub>&#64;eladkal</sub> | **123** | 8 | <sub>Tel Aviv, Israel</sub> |
+| 205 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **122** | 266 | <sub>Ariel, Israel</sub> |
+| 206 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **122** | 164 | <sub>Tel-Aviv</sub> |
+| 207 | [Shalev Arazi](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **122** | 128 | <sub>Israel</sub> |
+| 208 | [Eliran Eliassy](https://github.com/eliraneliassy) <sub>&#64;eliraneliassy</sub> | **122** | 110 | <sub>Tel Aviv</sub> |
+| 209 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **122** | 79 | <sub>Israel</sub> |
 | 210 | [Shahar Kazaz](https://github.com/shaharkazaz) <sub>&#64;shaharkazaz</sub> | **122** | 31 | <sub>Tel Aviv, Israel</sub> |
 | 211 | [Linoy Tsaban](https://github.com/linoytsaban) <sub>&#64;linoytsaban</sub> | **122** | 25 | <sub>Tel Aviv</sub> |
 | 212 | [George Djabarov](https://github.com/djabarovgeorge) <sub>&#64;djabarovgeorge</sub> | **122** | 21 | <sub>Tel Aviv, Israel</sub> |
@@ -1674,7 +1674,7 @@
 | Kfar Saba | 4 | ▏ | #29 <a href="https://github.com/goldshtn">&#64;goldshtn</a> |
 | Ramat Gan | 4 | ▏ | #54 <a href="https://github.com/zsuraski">&#64;zsuraski</a> |
 | Herzliya | 3 | ▏ | #26 <a href="https://github.com/avikivity">&#64;avikivity</a> |
-| Raanana | 3 | ▏ | #106 <a href="https://github.com/t0mer">&#64;t0mer</a> |
+| Raanana | 3 | ▏ | #105 <a href="https://github.com/t0mer">&#64;t0mer</a> |
 | Tel Aviv-Yafo | 3 | ▏ | #362 <a href="https://github.com/hamatoyogi">&#64;hamatoyogi</a> |
 | Tel Aviv Israel | 3 | ▏ | #415 <a href="https://github.com/LironHazan">&#64;LironHazan</a> |
 

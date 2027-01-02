@@ -206,108 +206,108 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
+<td align="right"><b>590</b></td>
+<td align="right">24</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/Long-digital59.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Long-digital59/dmg-audio-track-control"><b>Long-digital59/dmg-audio-track-control</b></a><br><sub>DMG Audio Track Control is an audio plugin for track-level control in Windows DAWs. Includes input and output gain, ste…</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/saintplay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saintplay/vue-swatches"><b>saintplay/vue-swatches</b></a><br><sub>:art: Help the user picking beautiful colors!</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">52</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-hono"><b>sergiodxa/remix-hono</b></a><br><sub>Hono middlewares for Remix</sub></td>
 <td align="right"><b>552</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/emedinaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emedinaa/kotlin-mvvm"><b>emedinaa/kotlin-mvvm</b></a><br><sub>MVVM(Model View ViewModel) sample in Kotlin using the components ViewModel, LiveData and Retrofit library</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">115</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">69</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/ccarruitero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccarruitero/makemehapi"><b>ccarruitero/makemehapi</b></a><br><sub>Self guided workshops to teach you about hapi.</sub></td>
 <td align="right"><b>477</b></td>
 <td align="right">102</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/enzoruiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzoruiz/3dbinpacking"><b>enzoruiz/3dbinpacking</b></a><br><sub>A python library for 3D Bin Packing</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/Lightning.NET"><b>CoreyKaylor/Lightning.NET</b></a><br><sub>.NET library for LMDB key-value store</sub></td>
 <td align="right"><b>462</b></td>
 <td align="right">93</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
 <td align="right"><b>441</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/mccarlosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mccarlosen/laravel-mpdf"><b>mccarlosen/laravel-mpdf</b></a><br><sub>Generate PDFs in Laravel with Mpdf.</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">111</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/desdelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desdelinux/awesome-odoo"><b>desdelinux/awesome-odoo</b></a><br><sub>A curated list of awesome Odoo resources</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">127</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/jinjax"><b>jpsca/jinjax</b></a><br><sub>Server-Side Components with Jinja</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/flagged"><b>sergiodxa/flagged</b></a><br><sub>Feature Flags for React made easy with hooks, HOC and Render Props</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/thunderbird-gnome-theme"><b>rafaelmardojai/thunderbird-gnome-theme</b></a><br><sub>A GNOME👣 theme for Thunderbird📨</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">19</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
-<td align="right"><b>416</b></td>
-<td align="right">15</td>
-<td>Lua</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/Enriquefft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Enriquefft/openclaw-kapso-whatsapp"><b>Enriquefft/openclaw-kapso-whatsapp</b></a><br><sub>Give your OpenClaw AI agent a WhatsApp number. Official Meta Cloud API via Kapso. No ban risk.</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">24</td>
 <td>Go</td>
 </tr>
@@ -738,20 +738,20 @@
 | CSS | 6 | ███▍ | 5.1k | #4 <a href="https://github.com/rafaelmardojai/firefox-gnome-theme">rafaelmardojai/firefox-gnome-theme</a> |
 | Java | 6 | ███▍ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
 | Rust | 6 | ███▍ | 2.0k | #19 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
-| C | 4 | ██▎ | 1.5k | #31 <a href="https://github.com/leonardo-alegria/garlic-llm">leonardo-alegria/garlic-llm</a> |
+| C | 4 | ██▎ | 1.5k | #32 <a href="https://github.com/leonardo-alegria/garlic-llm">leonardo-alegria/garlic-llm</a> |
 | Swift | 4 | ██▎ | 1.3k | #25 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
-| No language detected | 4 | ██▎ | 1.2k | #37 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
-| PHP | 4 | ██▎ | 1.2k | #36 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
+| No language detected | 4 | ██▎ | 1.2k | #38 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
+| PHP | 4 | ██▎ | 1.2k | #37 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
 | C++ | 3 | █▊ | 8.3k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |
 | Kotlin | 3 | █▊ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |
 | HTML | 3 | █▊ | 1.8k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
 | Jupyter Notebook | 3 | █▊ | 1.3k | #18 <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience">DataScienceResearchPeru/OpenSource-Road…</a> |
 | C# | 3 | █▊ | 1.3k | #20 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
 | Dart | 3 | █▊ | 745 | #49 <a href="https://github.com/Frave07/Flutter-Delivery-App">Frave07/Flutter-Delivery-App</a> |
-| Go | 3 | █▊ | 603 | #63 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
+| Go | 3 | █▊ | 602 | #63 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
 | Vala | 2 | █▏ | 6.0k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
 | Handlebars | 2 | █▏ | 1.3k | #22 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
-| Lua | 1 | ▋ | 416 | #41 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
+| Lua | 1 | ▋ | 590 | #27 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
 | Blade | 1 | ▋ | 377 | #46 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
 | Emacs Lisp | 1 | ▋ | 356 | #47 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |
 | Ruby | 1 | ▋ | 326 | #50 <a href="https://github.com/continuum/active_importer">continuum/active&#95;importer</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 107 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

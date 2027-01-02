@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
-<td align="right"><b>1,333</b></td>
+<td align="right"><b>1,335</b></td>
 <td align="right">369</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/btk"><img src="https://avatars.githubusercontent.com/u/5216601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btk"><b>Burak Tokak</b></a><br><sub>&#64;btk</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">140</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/CSaratakij"><img src="https://avatars.githubusercontent.com/u/9628627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CSaratakij"><b>Chatchai Saratakij</b></a><br><sub>&#64;CSaratakij</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">155</td>
 <td><sub>Pathum Thani, Thailand</sub></td>
 </tr>

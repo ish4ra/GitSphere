@@ -800,21 +800,21 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/mabalderramav"><img src="https://avatars.githubusercontent.com/u/7308841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabalderramav"><b>Miguel Aldo Balderrama Vaca</b></a><br><sub>&#64;mabalderramav · 0 followers</sub></td>
-<td align="right"><b>578</b></td>
-<td align="right">342</td>
-<td align="right">127</td>
-<td align="right">1</td>
-<td align="right">87</td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/Keith017385"><img src="https://avatars.githubusercontent.com/u/206786803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keith017385"><b>Keith Melani Calle Rivera</b></a><br><sub>&#64;Keith017385 · 0 followers</sub></td>
 <td align="right"><b>576</b></td>
 <td align="right">512</td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/mabalderramav"><img src="https://avatars.githubusercontent.com/u/7308841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabalderramav"><b>Miguel Aldo Balderrama Vaca</b></a><br><sub>&#64;mabalderramav · 0 followers</sub></td>
+<td align="right"><b>575</b></td>
+<td align="right">339</td>
+<td align="right">127</td>
+<td align="right">1</td>
+<td align="right">87</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -937,9 +937,9 @@
 | 101 | [Mau Foronda](https://github.com/mauforonda) <sub>&#64;mauforonda</sub> | **539** | 525 | 2 | 0 | 1 |
 | 102 | [Dayana Ortuño](https://github.com/Dayana200505) <sub>&#64;Dayana200505</sub> | **539** | 271 | 59 | 28 | 171 |
 | 103 | [Brandon Bert](https://github.com/brandonbert8) <sub>&#64;brandonbert8</sub> | **535** | 509 | 11 | 0 | 0 |
-| 104 | [0w3nw1ls0n](https://github.com/owenwilson) <sub>&#64;owenwilson</sub> | **530** | 470 | 3 | 0 | 0 |
-| 105 | [Henry Taby](https://github.com/henrytaby) <sub>&#64;henrytaby</sub> | **529** | 502 | 3 | 0 | 0 |
-| 106 | [DJ ARKY](https://github.com/djarky) <sub>&#64;djarky</sub> | **528** | 506 | 8 | 0 | 0 |
+| 104 | [DJ ARKY](https://github.com/djarky) <sub>&#64;djarky</sub> | **532** | 510 | 8 | 0 | 0 |
+| 105 | [0w3nw1ls0n](https://github.com/owenwilson) <sub>&#64;owenwilson</sub> | **530** | 470 | 3 | 0 | 0 |
+| 106 | [Henry Taby](https://github.com/henrytaby) <sub>&#64;henrytaby</sub> | **529** | 502 | 3 | 0 | 0 |
 | 107 | [Anahí Sanabria Ugarte](https://github.com/AnahiSU) <sub>&#64;AnahiSU</sub> | **528** | 364 | 66 | 72 | 18 |
 | 108 | [Aliz](https://github.com/AndreaQuelali) <sub>&#64;AndreaQuelali</sub> | **513** | 415 | 81 | 0 | 0 |
 | 109 | [Steven Joel Ramos Salazar](https://github.com/Stevenjoelrs) <sub>&#64;Stevenjoelrs</sub> | **513** | 344 | 52 | 6 | 98 |

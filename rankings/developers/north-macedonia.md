@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/stefanandonov"><img src="https://avatars.githubusercontent.com/u/25883420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanandonov"><b>Stefan Andonov</b></a><br><sub>&#64;stefanandonov</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">96</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
@@ -785,7 +785,7 @@
 | 151 | [bosko](https://github.com/zosko) <sub>&#64;zosko</sub> | **23** | 61 | <sub>Macedonia</sub> |
 | 152 | [Aleksandar Kex Trpeski](https://github.com/kexoth) <sub>&#64;kexoth</sub> | **23** | 32 | <sub>Skopje, Macedonia</sub> |
 | 153 | [Daniel Kostoski](https://github.com/Dkostoski30) <sub>&#64;Dkostoski30</sub> | **23** | 28 | <sub>Skopje</sub> |
-| 154 | [Ilche Bedelovski](https://github.com/ilchebedelovski) <sub>&#64;ilchebedelovski</sub> | **23** | 24 | <sub>Bitola, North Macedonia</sub> |
+| 154 | [Ilche Bedelovski](https://github.com/ilchebedelovski) <sub>&#64;ilchebedelovski</sub> | **23** | 25 | <sub>Bitola, North Macedonia</sub> |
 | 155 | [Stefan Angelovski](https://github.com/StefanAngelovski) <sub>&#64;StefanAngelovski</sub> | **23** | 23 | <sub>Skopje, Macedonia</sub> |
 | 156 | [Bojan Veljanovski](https://github.com/bojanv91) <sub>&#64;bojanv91</sub> | **23** | 11 | <sub>Skopje, Macedonia</sub> |
 | 157 | [Dobre Stavrov](https://github.com/dobredodo) <sub>&#64;dobredodo</sub> | **23** | 11 | <sub>Kavadarci, Tikveš, Macedonia</sub> |

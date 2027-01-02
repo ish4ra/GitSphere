@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/aditiapratama"><img src="https://avatars.githubusercontent.com/u/982553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aditiapratama"><b>Aditia A. Pratama</b></a><br><sub>&#64;aditiapratama</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">324</td>
 <td><sub>Cyberjaya, Malaysia</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/zulhfreelancer"><img src="https://avatars.githubusercontent.com/u/3416976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zulhfreelancer"><b>Zulhilmi Zainudin</b></a><br><sub>&#64;zulhfreelancer</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">210</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -591,31 +591,31 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/cchitsiang"><img src="https://avatars.githubusercontent.com/u/343107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchitsiang"><b>Chew Chit Siang</b></a><br><sub>&#64;cchitsiang</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">51</td>
-<td><sub>Kuala Lumpur, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/abebegetchawzz"><img src="https://avatars.githubusercontent.com/u/318339012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abebegetchawzz"><b>Aizat Khalid</b></a><br><sub>&#64;abebegetchawzz</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">2</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/InspectorGadget"><img src="https://avatars.githubusercontent.com/u/20971020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InspectorGadget"><b>RTG™</b></a><br><sub>&#64;InspectorGadget</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">252</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/kuanhoong"><img src="https://avatars.githubusercontent.com/u/2316456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuanhoong"><b>Kuan Hoong</b></a><br><sub>&#64;kuanhoong</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">174</td>
 <td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/cchitsiang"><img src="https://avatars.githubusercontent.com/u/343107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchitsiang"><b>Chew Chit Siang</b></a><br><sub>&#64;cchitsiang</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">51</td>
+<td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

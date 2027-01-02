@@ -897,7 +897,7 @@
 | 255 | [Admir Hodzic](https://github.com/admirhodzic) <sub>&#64;admirhodzic</sub> | **18** | 20 | <sub>Bosnia and Herzegovina</sub> |
 | 256 | [Zoran Kokeza](https://github.com/zoran995) <sub>&#64;zoran995</sub> | **18** | 17 | <sub>Banja Luka</sub> |
 | 257 | [Harun Riđević](https://github.com/harunridjevic) <sub>&#64;harunridjevic</sub> | **18** | 13 | <sub>Sarajevo</sub> |
-| 258 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **18** | 9 | <sub>Sarajevo, Bosnia</sub> |
+| 258 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **18** | 10 | <sub>Sarajevo, Bosnia</sub> |
 | 259 | [Nedim Badzak](https://github.com/NedimBadzak) <sub>&#64;NedimBadzak</sub> | **18** | 9 | <sub>Sarajevo</sub> |
 | 260 | [Emin Muftic](https://github.com/eminmuftic) <sub>&#64;eminmuftic</sub> | **18** | 2 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 261 | [Ahmet Macić](https://github.com/moahmo) <sub>&#64;moahmo</sub> | **18** | 2 | <sub>Mostar, Bosnia and Herzegovina</sub> |

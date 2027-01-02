@@ -5,7 +5,7 @@
 "country": {"code":"KY","name":"Cayman Islands","slug":"cayman-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":309,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":10,"terms":67,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":309,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":13,"terms":67,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBaG15Q","login":"nodersteam","name":"[NODERS]TEAM","url":"https://github.com/nodersteam","avatarUrl":"https://avatars.githubusercontent.com/u/94483941?s=80&v=4","followers":153,"publicRepos":58,"location":"Cayman islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjQ4NjAzMTk0","login":"pjdurden","name":"Prajjwal Chittori","url":"https://github.com/pjdurden","avatarUrl":"https://avatars.githubusercontent.com/u/48603194?s=80&v=4","followers":152,"publicRepos":184,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -317,8 +317,8 @@
   {"rank":308,"id":"U_kgDOFZZhnw","login":"zarcicayman-tech","name":"Cezar Lagata Jr","url":"https://github.com/zarcicayman-tech","avatarUrl":"https://avatars.githubusercontent.com/u/362176927?s=80&v=4","followers":0,"publicRepos":0,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":309,"id":"U_kgDODptLQQ","login":"zcw7qgkj6p-a11y","name":"YldLock Wallet","url":"https://github.com/zcw7qgkj6p-a11y","avatarUrl":"https://avatars.githubusercontent.com/u/245058369?s=80&v=4","followers":0,"publicRepos":0,"location":"George Town, Midland, Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "78121295bdcfa406",
-"updatedAt": "2027-01-02T12:07:58.678Z",
+"contentHash": "0fc75f2815070193",
+"updatedAt": "2027-01-02T19:45:32.304Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T12:07:58.678Z"
+"generatedAt": "2027-01-02T19:45:32.304Z"
 }

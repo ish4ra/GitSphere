@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ShahramShakiba"><img src="https://avatars.githubusercontent.com/u/110089830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShahramShakiba"><b>Shahram Shakiba</b></a><br><sub>&#64;ShahramShakiba</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">51</td>
 <td><sub>Erbil, Erbil Governorate, Iraq</sub></td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/TARQkop"><img src="https://avatars.githubusercontent.com/u/210092720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TARQkop"><b>TARIQ</b></a><br><sub>&#64;TARQkop</sub></td>
 <td align="right"><b>220</b></td>
-<td align="right">28</td>
+<td align="right">26</td>
 <td><sub>IRAQ</sub></td>
 </tr>
 <tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,391 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 99 of 149 in round 2.
+- **Location discovery:** term 102 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

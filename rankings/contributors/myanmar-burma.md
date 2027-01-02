@@ -1190,14 +1190,14 @@
 | 346 | [jinny232](https://github.com/jinny232) <sub>&#64;jinny232</sub> | **96** | 86 | 2 | 0 | 0 |
 | 347 | [HtooThetNaung](https://github.com/htoothetnaung) <sub>&#64;htoothetnaung</sub> | **96** | 80 | 1 | 0 | 0 |
 | 348 | [ZweAungNaing](https://github.com/Adam26114) <sub>&#64;Adam26114</sub> | **96** | 26 | 27 | 0 | 31 |
-| 349 | [MANGO AI](https://github.com/mango-ai-lab) <sub>&#64;mango-ai-lab</sub> | **95** | 93 | 0 | 0 | 0 |
-| 350 | [Mr.47M](https://github.com/AungThuMyint) <sub>&#64;AungThuMyint</sub> | **95** | 91 | 0 | 0 | 1 |
-| 351 | [KhaingKyaw Min](https://github.com/kkm1991) <sub>&#64;kkm1991</sub> | **94** | 88 | 0 | 0 | 0 |
-| 352 | [Min Thu Khant](https://github.com/SPADE-VEXZY) <sub>&#64;SPADE-VEXZY</sub> | **94** | 65 | 18 | 0 | 1 |
-| 353 | [Sithu Naing](https://github.com/sithu-developer) <sub>&#64;sithu-developer</sub> | **93** | 90 | 1 | 0 | 0 |
-| 354 | [Oakkar](https://github.com/OakkarNyunt) <sub>&#64;OakkarNyunt</sub> | **93** | 88 | 0 | 0 | 1 |
-| 355 | [Thadar Shin Htet](https://github.com/Thadar01) <sub>&#64;Thadar01</sub> | **93** | 88 | 0 | 0 | 0 |
-| 356 | [Dolores](https://github.com/DoloresAx) <sub>&#64;DoloresAx</sub> | **93** | 58 | 11 | 0 | 0 |
+| 349 | [Mr.47M](https://github.com/AungThuMyint) <sub>&#64;AungThuMyint</sub> | **95** | 91 | 0 | 0 | 1 |
+| 350 | [KhaingKyaw Min](https://github.com/kkm1991) <sub>&#64;kkm1991</sub> | **94** | 88 | 0 | 0 | 0 |
+| 351 | [Min Thu Khant](https://github.com/SPADE-VEXZY) <sub>&#64;SPADE-VEXZY</sub> | **94** | 65 | 18 | 0 | 1 |
+| 352 | [Sithu Naing](https://github.com/sithu-developer) <sub>&#64;sithu-developer</sub> | **93** | 90 | 1 | 0 | 0 |
+| 353 | [Oakkar](https://github.com/OakkarNyunt) <sub>&#64;OakkarNyunt</sub> | **93** | 88 | 0 | 0 | 1 |
+| 354 | [Thadar Shin Htet](https://github.com/Thadar01) <sub>&#64;Thadar01</sub> | **93** | 88 | 0 | 0 | 0 |
+| 355 | [Dolores](https://github.com/DoloresAx) <sub>&#64;DoloresAx</sub> | **93** | 58 | 11 | 0 | 0 |
+| 356 | [MANGO AI](https://github.com/mango-ai-lab) <sub>&#64;mango-ai-lab</sub> | **92** | 90 | 0 | 0 | 0 |
 | 357 | [Keo Tan](https://github.com/Khant-Min-Htut) <sub>&#64;Khant-Min-Htut</sub> | **92** | 85 | 0 | 0 | 0 |
 | 358 | [Win Khaing](https://github.com/winkhaing) <sub>&#64;winkhaing</sub> | **92** | 63 | 5 | 0 | 0 |
 | 359 | [Phone Waiyam Hein](https://github.com/pwhb) <sub>&#64;pwhb</sub> | **91** | 85 | 0 | 0 | 0 |
@@ -1241,28 +1241,28 @@
 | 397 | [Min Thway Khaing](https://github.com/MinThwayKhaing) <sub>&#64;MinThwayKhaing</sub> | **78** | 73 | 0 | 0 | 0 |
 | 398 | [Hmue Thet Paing Kyaw](https://github.com/hmuethetpaingkyaw) <sub>&#64;hmuethetpaingkyaw</sub> | **78** | 63 | 5 | 0 | 0 |
 | 399 | [Htet Zarni](https://github.com/retardH) <sub>&#64;retardH</sub> | **77** | 69 | 1 | 0 | 0 |
-| 400 | [HtetNyiAung](https://github.com/HtetNyiAung) <sub>&#64;HtetNyiAung</sub> | **77** | 64 | 3 | 0 | 0 |
-| 401 | [PhoneThetNaingTun](https://github.com/PhoneThetNaingTun) <sub>&#64;PhoneThetNaingTun</sub> | **77** | 60 | 12 | 0 | 0 |
-| 402 | [Zaw Linn Htet](https://github.com/zawlinnhtet03) <sub>&#64;zawlinnhtet03</sub> | **76** | 73 | 1 | 0 | 0 |
-| 403 | [Kyaw Naing Win](https://github.com/knwin) <sub>&#64;knwin</sub> | **76** | 65 | 0 | 0 | 8 |
-| 404 | [Thae Shwe Sin](https://github.com/thaeshwesin29) <sub>&#64;thaeshwesin29</sub> | **76** | 62 | 0 | 0 | 0 |
-| 405 | [Si Thu Pyae Sone](https://github.com/Schuffle20) <sub>&#64;Schuffle20</sub> | **76** | 41 | 29 | 0 | 1 |
-| 406 | [Saw Mon Han](https://github.com/sawmon71293) <sub>&#64;sawmon71293</sub> | **75** | 74 | 1 | 0 | 0 |
-| 407 | [Khant Phone Naing](https://github.com/koKhanttt) <sub>&#64;koKhanttt</sub> | **75** | 64 | 2 | 0 | 0 |
-| 408 | [Chow Wain Sein &#64; Mg Aung Hein](https://github.com/mgsein) <sub>&#64;mgsein</sub> | **75** | 25 | 39 | 0 | 1 |
-| 409 | [Chan Min Khant](https://github.com/ChanMinKhant) <sub>&#64;ChanMinKhant</sub> | **74** | 64 | 6 | 0 | 0 |
-| 410 | [Kaung Sat Hein](https://github.com/KSHDestiny) <sub>&#64;KSHDestiny</sub> | **74** | 58 | 13 | 0 | 0 |
-| 411 | [Linn Khant Kyaw](https://github.com/lINNkHANTkYAW) <sub>&#64;lINNkHANTkYAW</sub> | **74** | 57 | 0 | 0 | 0 |
-| 412 | [Shwe Phue Hmone](https://github.com/shwephuehmone25) <sub>&#64;shwephuehmone25</sub> | **73** | 69 | 0 | 0 | 0 |
-| 413 | [ThuYainSoe](https://github.com/thuyainsoe) <sub>&#64;thuyainsoe</sub> | **73** | 67 | 1 | 0 | 0 |
-| 414 | [Ye Myint Soe](https://github.com/YeMyintSoeKMD) <sub>&#64;YeMyintSoeKMD</sub> | **72** | 66 | 0 | 0 | 0 |
-| 415 | [Hein Htet](https://github.com/JamesCartar) <sub>&#64;JamesCartar</sub> | **72** | 64 | 0 | 0 | 0 |
-| 416 | [Aung Khaing Khant](https://github.com/jironemo) <sub>&#64;jironemo</sub> | **72** | 57 | 1 | 1 | 0 |
-| 417 | [Thet Naing Htun](https://github.com/thatnaingtun3) <sub>&#64;thatnaingtun3</sub> | **72** | 57 | 2 | 0 | 0 |
-| 418 | [Thiha Soe](https://github.com/thihadev) <sub>&#64;thihadev</sub> | **71** | 66 | 1 | 0 | 0 |
-| 419 | [Leo](https://github.com/khant-game-dev1437) <sub>&#64;khant-game-dev1437</sub> | **71** | 66 | 0 | 0 | 0 |
-| 420 | [KyawZinAung12](https://github.com/KyawZinAung12) <sub>&#64;KyawZinAung12</sub> | **71** | 61 | 1 | 0 | 0 |
-| 421 | [Thein Zaw Myo](https://github.com/TheinZawMyo) <sub>&#64;TheinZawMyo</sub> | **71** | 60 | 0 | 0 | 0 |
+| 400 | [Thein Zaw Myo](https://github.com/TheinZawMyo) <sub>&#64;TheinZawMyo</sub> | **77** | 65 | 0 | 0 | 0 |
+| 401 | [HtetNyiAung](https://github.com/HtetNyiAung) <sub>&#64;HtetNyiAung</sub> | **77** | 64 | 3 | 0 | 0 |
+| 402 | [PhoneThetNaingTun](https://github.com/PhoneThetNaingTun) <sub>&#64;PhoneThetNaingTun</sub> | **77** | 60 | 12 | 0 | 0 |
+| 403 | [Zaw Linn Htet](https://github.com/zawlinnhtet03) <sub>&#64;zawlinnhtet03</sub> | **76** | 73 | 1 | 0 | 0 |
+| 404 | [Kyaw Naing Win](https://github.com/knwin) <sub>&#64;knwin</sub> | **76** | 65 | 0 | 0 | 8 |
+| 405 | [Thae Shwe Sin](https://github.com/thaeshwesin29) <sub>&#64;thaeshwesin29</sub> | **76** | 62 | 0 | 0 | 0 |
+| 406 | [Si Thu Pyae Sone](https://github.com/Schuffle20) <sub>&#64;Schuffle20</sub> | **76** | 41 | 29 | 0 | 1 |
+| 407 | [Saw Mon Han](https://github.com/sawmon71293) <sub>&#64;sawmon71293</sub> | **75** | 74 | 1 | 0 | 0 |
+| 408 | [Khant Phone Naing](https://github.com/koKhanttt) <sub>&#64;koKhanttt</sub> | **75** | 64 | 2 | 0 | 0 |
+| 409 | [Chow Wain Sein &#64; Mg Aung Hein](https://github.com/mgsein) <sub>&#64;mgsein</sub> | **75** | 25 | 39 | 0 | 1 |
+| 410 | [Chan Min Khant](https://github.com/ChanMinKhant) <sub>&#64;ChanMinKhant</sub> | **74** | 64 | 6 | 0 | 0 |
+| 411 | [Kaung Sat Hein](https://github.com/KSHDestiny) <sub>&#64;KSHDestiny</sub> | **74** | 58 | 13 | 0 | 0 |
+| 412 | [Linn Khant Kyaw](https://github.com/lINNkHANTkYAW) <sub>&#64;lINNkHANTkYAW</sub> | **74** | 57 | 0 | 0 | 0 |
+| 413 | [Shwe Phue Hmone](https://github.com/shwephuehmone25) <sub>&#64;shwephuehmone25</sub> | **73** | 69 | 0 | 0 | 0 |
+| 414 | [ThuYainSoe](https://github.com/thuyainsoe) <sub>&#64;thuyainsoe</sub> | **73** | 67 | 1 | 0 | 0 |
+| 415 | [Ye Myint Soe](https://github.com/YeMyintSoeKMD) <sub>&#64;YeMyintSoeKMD</sub> | **72** | 66 | 0 | 0 | 0 |
+| 416 | [Hein Htet](https://github.com/JamesCartar) <sub>&#64;JamesCartar</sub> | **72** | 64 | 0 | 0 | 0 |
+| 417 | [Aung Khaing Khant](https://github.com/jironemo) <sub>&#64;jironemo</sub> | **72** | 57 | 1 | 1 | 0 |
+| 418 | [Thet Naing Htun](https://github.com/thatnaingtun3) <sub>&#64;thatnaingtun3</sub> | **72** | 57 | 2 | 0 | 0 |
+| 419 | [Thiha Soe](https://github.com/thihadev) <sub>&#64;thihadev</sub> | **71** | 66 | 1 | 0 | 0 |
+| 420 | [Leo](https://github.com/khant-game-dev1437) <sub>&#64;khant-game-dev1437</sub> | **71** | 66 | 0 | 0 | 0 |
+| 421 | [KyawZinAung12](https://github.com/KyawZinAung12) <sub>&#64;KyawZinAung12</sub> | **71** | 61 | 1 | 0 | 0 |
 | 422 | [TunAungLwin](https://github.com/tunaunglwin-dev) <sub>&#64;tunaunglwin-dev</sub> | **71** | 57 | 0 | 0 | 0 |
 | 423 | [Zin Phyo Thant](https://github.com/donecho) <sub>&#64;donecho</sub> | **71** | 57 | 1 | 0 | 0 |
 | 424 | [Aung Khant](https://github.com/aungkhantzaw777) <sub>&#64;aungkhantzaw777</sub> | **71** | 49 | 2 | 0 | 7 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,378 of 2,284 discovered developers (906 awaiting measurement).
+- **Measured:** 1,378 of 2,285 discovered developers (907 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 145 of 161 in round 1.
+- **Location discovery:** term 148 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,470</b></td>
+<td align="right"><b>3,469</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Mitxsukii"><img src="https://avatars.githubusercontent.com/u/238949708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitxsukii"><b>𐐪⠀Eve⠀ɞ</b></a><br><sub>&#64;Mitxsukii</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">1</td>
 <td><sub>★ ⏖ mostly in the library or outside it, someti…</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/samuraswife"><img src="https://avatars.githubusercontent.com/u/236795549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuraswife"><b>❤︎ 𓏼 ︶ ba ku ᣟ݂ ㅤ ㅤ ㅤ ㅤ</b></a><br><sub>&#64;samuraswife</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">1</td>
 <td><sub>docks, island, sometimes danganronpa spot</sub></td>
 </tr>

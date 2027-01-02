@@ -6,9 +6,9 @@
 "terms": {"count":171,"fingerprint":"171:c7206721"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Italy","kind":"users","queue":[{"metric":[2,2],"created":["2022-02-08T20:16:57Z","2023-04-21T21:58:21Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[2,2],"created":["2017-04-27T13:31:18Z","2022-02-08T20:16:56Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:17Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:34.034Z","stats":{"splits":61,"leaves":58,"pages":557}},
+"active": {"term":"Italy","kind":"users","queue":[{"metric":[2,2],"created":["2019-09-18T16:54:08Z","2022-02-08T20:16:56Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2017-04-27T13:31:18Z","2019-09-18T16:54:07Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:17Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:34.034Z","stats":{"splits":62,"leaves":59,"pages":562}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":618,"pages":557,"accounts":26069},
+"stats": {"requests":624,"pages":562,"accounts":26296},
 "updatedAt": "2026-11-23T03:02:34.034Z"
 }

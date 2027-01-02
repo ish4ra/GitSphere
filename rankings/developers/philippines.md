@@ -741,20 +741,20 @@
 | 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **238** | 106 | <sub>Manila, Philippines</sub> |
 | 108 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **234** | 177 | <sub>Taytay, Philippines</sub> |
 | 109 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **232** | 52 | <sub>Philippines, Cavite</sub> |
-| 110 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
-| 111 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **231** | 15 | <sub>Philippines</sub> |
+| 110 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **232** | 15 | <sub>Philippines</sub> |
+| 111 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
 | 112 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **228** | 260 | <sub>Philippines</sub> |
-| 113 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **226** | 25 | <sub>Pangasinan, Philippines</sub> |
-| 114 | [Alexander R Torrijos](https://github.com/stormwild) <sub>&#64;stormwild</sub> | **222** | 1,449 | <sub>Philippines</sub> |
+| 113 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **227** | 25 | <sub>Pangasinan, Philippines</sub> |
+| 114 | [Alexander R Torrijos](https://github.com/stormwild) <sub>&#64;stormwild</sub> | **223** | 1,449 | <sub>Philippines</sub> |
 | 115 | [Jeferson Mari](https://github.com/JefMari) <sub>&#64;JefMari</sub> | **222** | 36 | <sub>Manila</sub> |
-| 116 | [Christian Paul Flores](https://github.com/GinoongFlores) <sub>&#64;GinoongFlores</sub> | **219** | 161 | <sub>Cagayan de Oro City, Philippines</sub> |
-| 117 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **219** | 8 | <sub>negros occidental</sub> |
+| 116 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **220** | 8 | <sub>negros occidental</sub> |
+| 117 | [Christian Paul Flores](https://github.com/GinoongFlores) <sub>&#64;GinoongFlores</sub> | **218** | 161 | <sub>Cagayan de Oro City, Philippines</sub> |
 | 118 | [Mark Joseph Potot](https://github.com/Mark20042) <sub>&#64;Mark20042</sub> | **218** | 115 | <sub>Cebu-city, Philippines</sub> |
 | 119 | [Dezza Anne Peregrina](https://github.com/DezzaAnnePeregrina) <sub>&#64;DezzaAnnePeregrina</sub> | **218** | 69 | <sub>Cavite, Philppines</sub> |
-| 120 | [Mateo Cruz](https://github.com/mateocruz311) <sub>&#64;mateocruz311</sub> | **217** | 5 | <sub>Cebu, Philippine</sub> |
-| 121 | [Glendon Philipp Baculio](https://github.com/gpbaculio) <sub>&#64;gpbaculio</sub> | **216** | 147 | <sub>Zone 3, Poblacion El Salvador C…</sub> |
-| 122 | [Adones Pitogo](https://github.com/adonespitogo) <sub>&#64;adonespitogo</sub> | **214** | 75 | <sub>Cebu City, Philippines</sub> |
-| 123 | [izkillaz](https://github.com/izkillaz) <sub>&#64;izkillaz</sub> | **214** | 6 | <sub>Philippines</sub> |
+| 120 | [Glendon Philipp Baculio](https://github.com/gpbaculio) <sub>&#64;gpbaculio</sub> | **215** | 147 | <sub>Zone 3, Poblacion El Salvador C…</sub> |
+| 121 | [Adones Pitogo](https://github.com/adonespitogo) <sub>&#64;adonespitogo</sub> | **214** | 75 | <sub>Cebu City, Philippines</sub> |
+| 122 | [izkillaz](https://github.com/izkillaz) <sub>&#64;izkillaz</sub> | **214** | 6 | <sub>Philippines</sub> |
+| 123 | [Mateo Cruz](https://github.com/mateocruz311) <sub>&#64;mateocruz311</sub> | **214** | 5 | <sub>Cebu, Philippine</sub> |
 | 124 | [xenroth](https://github.com/xenroth) <sub>&#64;xenroth</sub> | **211** | 32 | <sub>Cebu, Philippines</sub> |
 | 125 | [Chael Gutierrez](https://github.com/michaeljymsgutierrez) <sub>&#64;michaeljymsgutierrez</sub> | **209** | 98 | <sub>Philippines</sub> |
 | 126 | [Dalubhasaan ng Lungsod ng Lucena](https://github.com/dllitweb) <sub>&#64;dllitweb</sub> | **209** | 0 | <sub>Lucena City, Quezon</sub> |

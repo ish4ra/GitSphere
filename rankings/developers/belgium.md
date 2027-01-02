@@ -793,7 +793,7 @@
 | 159 | [Jeremy Lainé](https://github.com/jlaine) <sub>&#64;jlaine</sub> | **239** | 88 | <sub>Brussels</sub> |
 | 160 | [Adriaan Marain](https://github.com/AdrianMrn) <sub>&#64;AdrianMrn</sub> | **239** | 65 | <sub>Antwerp, Belgium</sub> |
 | 161 | [Johan Vos](https://github.com/johanvos) <sub>&#64;johanvos</sub> | **238** | 165 | <sub>Belgium</sub> |
-| 162 | [Stephane Delcroix](https://github.com/StephaneDelcroix) <sub>&#64;StephaneDelcroix</sub> | **238** | 46 | <sub>Belgium</sub> |
+| 162 | [Stephane Delcroix](https://github.com/StephaneDelcroix) <sub>&#64;StephaneDelcroix</sub> | **237** | 46 | <sub>Belgium</sub> |
 | 163 | [Suzan](https://github.com/suzanbaert) <sub>&#64;suzanbaert</sub> | **237** | 24 | <sub>Belgium</sub> |
 | 164 | [Simon Geilfus](https://github.com/simongeilfus) <sub>&#64;simongeilfus</sub> | **236** | 51 | <sub>Brussels</sub> |
 | 165 | [Kevin Chapelier](https://github.com/kchapelier) <sub>&#64;kchapelier</sub> | **235** | 93 | <sub>Namur, Belgium</sub> |
@@ -817,9 +817,9 @@
 | 183 | [Jo Van Bulck](https://github.com/jovanbulck) <sub>&#64;jovanbulck</sub> | **219** | 53 | <sub>Leuven, Belgium</sub> |
 | 184 | [JF](https://github.com/JF002) <sub>&#64;JF002</sub> | **218** | 44 | <sub>Belgium</sub> |
 | 185 | [Louis Hoebregts](https://github.com/Mamboleoo) <sub>&#64;Mamboleoo</sub> | **218** | 33 | <sub>Belgium</sub> |
-| 186 | [eschnou](https://github.com/eschnou) <sub>&#64;eschnou</sub> | **216** | 54 | <sub>Liège, Belgium</sub> |
-| 187 | [Rojina Kashefi](https://github.com/rojinakashefi) <sub>&#64;rojinakashefi</sub> | **216** | 38 | <sub>Belgium</sub> |
-| 188 | [Dries C](https://github.com/dries-c) <sub>&#64;dries-c</sub> | **216** | 4 | <sub>Belgium</sub> |
+| 186 | [Rojina Kashefi](https://github.com/rojinakashefi) <sub>&#64;rojinakashefi</sub> | **216** | 38 | <sub>Belgium</sub> |
+| 187 | [Dries C](https://github.com/dries-c) <sub>&#64;dries-c</sub> | **216** | 4 | <sub>Belgium</sub> |
+| 188 | [eschnou](https://github.com/eschnou) <sub>&#64;eschnou</sub> | **215** | 54 | <sub>Liège, Belgium</sub> |
 | 189 | [Brecht Van Lommel](https://github.com/brechtvl) <sub>&#64;brechtvl</sub> | **214** | 11 | <sub>Belgium</sub> |
 | 190 | [Jelle Vermandere](https://github.com/Jellevermandere) <sub>&#64;Jellevermandere</sub> | **212** | 26 | <sub>Belgium</sub> |
 | 191 | [Antoine Soetewey](https://github.com/AntoineSoetewey) <sub>&#64;AntoineSoetewey</sub> | **211** | 41 | <sub>Belgium</sub> |

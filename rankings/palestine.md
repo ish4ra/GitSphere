@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/AbdAlftahSalem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdAlftahSalem/flutter_remote"><b>AbdAlftahSalem/flutter&#95;remote</b></a><br><sub>Run Flutter iOS applications on a real iOS Simulator on GitHub macOS runners and stream interactively to your browser.</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 14 | ████████ | 1.7k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
-| JavaScript | 14 | ████████ | 543 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
+| JavaScript | 14 | ████████ | 544 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
 | Python | 13 | ███████▍ | 1.0k | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | No language detected | 9 | █████▏ | 408 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 475 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |

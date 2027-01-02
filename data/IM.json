@@ -5,7 +5,7 @@
 "country": {"code":"IM","name":"Isle of Man","slug":"isle-of-man"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":33,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":36,"terms":39,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0OTAwOTk1MA==","name":"HowToBeAProgrammer","nameWithOwner":"braydie/HowToBeAProgrammer","url":"https://github.com/braydie/HowToBeAProgrammer","description":"A guide on how to be a Programmer - originally published by Robert L Read","stars":16333,"forks":1348,"primaryLanguage":null,"license":null,"createdAt":"2016-01-04T16:47:54Z","pushedAt":"2025-09-28T17:08:19Z","archived":false,"owner":{"login":"braydie","name":"Braydie Grove","type":"User","url":"https://github.com/braydie","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzIxNzYx","name":"autosize","nameWithOwner":"jackmoore/autosize","url":"https://github.com/jackmoore/autosize","description":"Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.","stars":5072,"forks":689,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2011-11-06T19:21:21Z","pushedAt":"2023-02-15T07:30:24Z","archived":true,"owner":{"login":"jackmoore","name":"Jack Moore","type":"User","url":"https://github.com/jackmoore","location":"Florida, man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMzkzMzY2MjA=","name":"distroscript","nameWithOwner":"observium/distroscript","url":"https://github.com/observium/distroscript","description":null,"stars":3,"forks":0,"primaryLanguage":"Shell","license":{"spdxId":"NOASSERTION"},"createdAt":"2021-02-16T08:51:00Z","pushedAt":"2026-08-06T11:13:13Z","archived":false,"owner":{"login":"observium","name":"Observium Limited","type":"Organization","url":"https://github.com/observium","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxOTYyMTc5Ng==","name":"angular-geo-maplocation","nameWithOwner":"stavinski/angular-geo-maplocation","url":"https://github.com/stavinski/angular-geo-maplocation","description":"An angular directive for marking a geo-location on a map","stars":3,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2014-05-09T18:49:43Z","pushedAt":"2014-05-17T19:53:59Z","archived":false,"owner":{"login":"stavinski","name":"Mike","type":"User","url":"https://github.com/stavinski","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "7ef1b823ed488049",
-"updatedAt": "2027-01-02T19:01:43.736Z",
+"contentHash": "07ccfe5221d26bef",
+"updatedAt": "2027-01-02T19:45:32.304Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2027-01-02T19:01:43.736Z"
+"generatedAt": "2027-01-02T19:45:32.304Z"
 }

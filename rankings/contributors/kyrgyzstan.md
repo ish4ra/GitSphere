@@ -1476,24 +1476,24 @@
 | 624 | [Erkebaev Iskender](https://github.com/Iskender-Torokulovich-dev) <sub>&#64;Iskender-Torokulovich-dev</sub> | **15** | 8 | 0 | 0 | 0 |
 | 625 | [AinazZz](https://github.com/Ainazzzzz) <sub>&#64;Ainazzzzz</sub> | **15** | 5 | 1 | 0 | 0 |
 | 626 | [Bektur](https://github.com/Bektur756) <sub>&#64;Bektur756</sub> | **15** | 3 | 6 | 0 | 0 |
-| 627 | [Danil Apanovich](https://github.com/dvapan) <sub>&#64;dvapan</sub> | **14** | 14 | 0 | 0 | 0 |
-| 628 | [Malik Kekenov](https://github.com/kemalik) <sub>&#64;kemalik</sub> | **14** | 13 | 0 | 0 | 0 |
-| 629 | [Zhamiila Kartanbaeva](https://github.com/zhamiila824) <sub>&#64;zhamiila824</sub> | **14** | 13 | 0 | 0 | 0 |
-| 630 | [Ruslan Tolkun uulu](https://github.com/mrCrendel) <sub>&#64;mrCrendel</sub> | **14** | 13 | 0 | 0 | 0 |
-| 631 | [Alexsander Kumbrov](https://github.com/AlexanderKumbrov) <sub>&#64;AlexanderKumbrov</sub> | **14** | 13 | 0 | 0 | 0 |
-| 632 | [Ulukbek](https://github.com/Scr00b1e) <sub>&#64;Scr00b1e</sub> | **14** | 13 | 0 | 0 | 0 |
-| 633 | [Aidar](https://github.com/sentares) <sub>&#64;sentares</sub> | **14** | 13 | 0 | 0 | 0 |
-| 634 | [Eugene Kulyabin](https://github.com/unsigable) <sub>&#64;unsigable</sub> | **14** | 12 | 0 | 0 | 0 |
-| 635 | [SultanZhakypov](https://github.com/SultanZhakypov) <sub>&#64;SultanZhakypov</sub> | **14** | 12 | 0 | 0 | 0 |
-| 636 | [Baatyr Aliev](https://github.com/botredze) <sub>&#64;botredze</sub> | **14** | 12 | 1 | 0 | 0 |
-| 637 | [Ilias Dzhumabekov](https://github.com/Ilias2020) <sub>&#64;Ilias2020</sub> | **14** | 12 | 0 | 0 | 0 |
-| 638 | [Ilias](https://github.com/Prosto312) <sub>&#64;Prosto312</sub> | **14** | 12 | 0 | 0 | 0 |
-| 639 | [Daiyrbek Artelov](https://github.com/4unkur) <sub>&#64;4unkur</sub> | **14** | 10 | 0 | 0 | 0 |
-| 640 | [Ernis](https://github.com/Nikinsky) <sub>&#64;Nikinsky</sub> | **14** | 10 | 0 | 0 | 0 |
-| 641 | [Timur Cherny](https://github.com/Timur-Cherny) <sub>&#64;Timur-Cherny</sub> | **14** | 10 | 1 | 0 | 0 |
-| 642 | [Zhakyp](https://github.com/zhakyp-dev) <sub>&#64;zhakyp-dev</sub> | **14** | 9 | 1 | 0 | 0 |
-| 643 | [Sherdos](https://github.com/Sherdos) <sub>&#64;Sherdos</sub> | **14** | 7 | 0 | 0 | 0 |
-| 644 | [Samurai](https://github.com/Safekeepers) <sub>&#64;Safekeepers</sub> | **14** | 0 | 0 | 0 | 0 |
+| 627 | [Samurai](https://github.com/Safekeepers) <sub>&#64;Safekeepers</sub> | **15** | 0 | 0 | 0 | 0 |
+| 628 | [Danil Apanovich](https://github.com/dvapan) <sub>&#64;dvapan</sub> | **14** | 14 | 0 | 0 | 0 |
+| 629 | [Malik Kekenov](https://github.com/kemalik) <sub>&#64;kemalik</sub> | **14** | 13 | 0 | 0 | 0 |
+| 630 | [Zhamiila Kartanbaeva](https://github.com/zhamiila824) <sub>&#64;zhamiila824</sub> | **14** | 13 | 0 | 0 | 0 |
+| 631 | [Ruslan Tolkun uulu](https://github.com/mrCrendel) <sub>&#64;mrCrendel</sub> | **14** | 13 | 0 | 0 | 0 |
+| 632 | [Alexsander Kumbrov](https://github.com/AlexanderKumbrov) <sub>&#64;AlexanderKumbrov</sub> | **14** | 13 | 0 | 0 | 0 |
+| 633 | [Ulukbek](https://github.com/Scr00b1e) <sub>&#64;Scr00b1e</sub> | **14** | 13 | 0 | 0 | 0 |
+| 634 | [Aidar](https://github.com/sentares) <sub>&#64;sentares</sub> | **14** | 13 | 0 | 0 | 0 |
+| 635 | [Eugene Kulyabin](https://github.com/unsigable) <sub>&#64;unsigable</sub> | **14** | 12 | 0 | 0 | 0 |
+| 636 | [SultanZhakypov](https://github.com/SultanZhakypov) <sub>&#64;SultanZhakypov</sub> | **14** | 12 | 0 | 0 | 0 |
+| 637 | [Baatyr Aliev](https://github.com/botredze) <sub>&#64;botredze</sub> | **14** | 12 | 1 | 0 | 0 |
+| 638 | [Ilias Dzhumabekov](https://github.com/Ilias2020) <sub>&#64;Ilias2020</sub> | **14** | 12 | 0 | 0 | 0 |
+| 639 | [Ilias](https://github.com/Prosto312) <sub>&#64;Prosto312</sub> | **14** | 12 | 0 | 0 | 0 |
+| 640 | [Daiyrbek Artelov](https://github.com/4unkur) <sub>&#64;4unkur</sub> | **14** | 10 | 0 | 0 | 0 |
+| 641 | [Ernis](https://github.com/Nikinsky) <sub>&#64;Nikinsky</sub> | **14** | 10 | 0 | 0 | 0 |
+| 642 | [Timur Cherny](https://github.com/Timur-Cherny) <sub>&#64;Timur-Cherny</sub> | **14** | 10 | 1 | 0 | 0 |
+| 643 | [Zhakyp](https://github.com/zhakyp-dev) <sub>&#64;zhakyp-dev</sub> | **14** | 9 | 1 | 0 | 0 |
+| 644 | [Sherdos](https://github.com/Sherdos) <sub>&#64;Sherdos</sub> | **14** | 7 | 0 | 0 | 0 |
 | 645 | [Тетерев Артём](https://github.com/TeterevArtem) <sub>&#64;TeterevArtem</sub> | **13** | 13 | 0 | 0 | 0 |
 | 646 | [Polina](https://github.com/an4morph) <sub>&#64;an4morph</sub> | **13** | 11 | 0 | 0 | 0 |
 | 647 | [Dastanio](https://github.com/Dastanio) <sub>&#64;Dastanio</sub> | **13** | 11 | 0 | 0 | 0 |

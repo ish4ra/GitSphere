@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/uoxiu"><img src="https://avatars.githubusercontent.com/u/4772240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uoxiu"><b>Nicolae Godina</b></a><br><sub>&#64;uoxiu</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">13</td>
 <td><sub>Moldova, Chișinău</sub></td>
 </tr>

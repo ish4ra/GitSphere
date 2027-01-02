@@ -1097,7 +1097,7 @@
 | 455 | [JEAN CLAUDE](https://github.com/blufa) <sub>&#64;blufa</sub> | **8** | 62 | <sub>Dakar</sub> |
 | 456 | [Etienne de Longeaux](https://github.com/alhassane) <sub>&#64;alhassane</sub> | **8** | 61 | <sub>SENEGAL</sub> |
 | 457 | [KHARY&#95;SEYE](https://github.com/kharyseye) <sub>&#64;kharyseye</sub> | **8** | 59 | <sub>Dakar-Sénégal</sub> |
-| 458 | [Adama Ndour](https://github.com/adamavip) <sub>&#64;adamavip</sub> | **8** | 56 | <sub>Senegal</sub> |
+| 458 | [Adama Ndour](https://github.com/adamavip) <sub>&#64;adamavip</sub> | **8** | 58 | <sub>Senegal</sub> |
 | 459 | [Daniel André Sogo DIEME](https://github.com/Sogo28) <sub>&#64;Sogo28</sub> | **8** | 52 | <sub>Dakar, Senegal</sub> |
 | 460 | [Doudou Mohamet GAYE](https://github.com/dmgaye96) <sub>&#64;dmgaye96</sub> | **8** | 49 | <sub>Dakar</sub> |
 | 461 | [Papa Ibrahima SOW](https://github.com/papaibrahima12) <sub>&#64;papaibrahima12</sub> | **8** | 49 | <sub>Dakar, Sénégal</sub> |

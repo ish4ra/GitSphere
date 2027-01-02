@@ -5,7 +5,7 @@
 "country": {"code":"NE","name":"Niger","slug":"niger"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":2,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":117,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":65,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOnQ8Wg","name":"d4rt","nameWithOwner":"kodjodevf/d4rt","url":"https://github.com/kodjodevf/d4rt","description":"An interpreter and runtime for the Dart language","stars":77,"forks":10,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2025-05-09T14:56:50Z","pushedAt":"2026-10-21T12:35:37Z","archived":false,"owner":{"login":"kodjodevf","name":"Moustapha Kodjo Amadou","type":"User","url":"https://github.com/kodjodevf","location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-28"},
   {"rank":2,"id":"R_kgDOJIPXDg","name":"oppo_color_os_launcher","nameWithOwner":"ab3masta/oppo_color_os_launcher","url":"https://github.com/ab3masta/oppo_color_os_launcher","description":"📱🎨 A customizable launcher for Oppo devices, featuring advanced search and gesture controls.","stars":42,"forks":8,"primaryLanguage":"Dart","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2023-03-11T13:46:43Z","pushedAt":"2023-03-22T09:03:08Z","archived":false,"owner":{"login":"ab3masta","name":"Abdou Abarchi Aboubacar","type":"User","url":"https://github.com/ab3masta","location":"Niamey-Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2027-01-01"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIdBTKg","name":"laravel-nuxt","nameWithOwner":"ibkhall/laravel-nuxt","url":"https://github.com/ibkhall/laravel-nuxt","description":"Boilerplate Laravel Nuxt","stars":3,"forks":0,"primaryLanguage":"PHP","license":null,"createdAt":"2022-11-17T13:58:48Z","pushedAt":"2023-04-02T11:27:29Z","archived":false,"owner":{"login":"ibkhall","name":"Ibrahim Boubacar","type":"User","url":"https://github.com/ibkhall","location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2027-01-01"},
   {"rank":100,"id":"R_kgDOJthZcA","name":"Bookstore","nameWithOwner":"Mahamadou-Nouridine/Bookstore","url":"https://github.com/Mahamadou-Nouridine/Bookstore","description":null,"stars":3,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2023-06-09T22:11:11Z","pushedAt":"2023-06-25T13:05:45Z","archived":false,"owner":{"login":"Mahamadou-Nouridine","name":"Mahamadou Nouridine","type":"User","url":"https://github.com/Mahamadou-Nouridine","location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "14a15871fe0a71c6",
-"updatedAt": "2027-01-02T12:07:58.678Z",
+"contentHash": "282366ed706c5648",
+"updatedAt": "2027-01-02T19:45:32.304Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-02T12:07:58.678Z"
+"generatedAt": "2027-01-02T19:45:32.304Z"
 }

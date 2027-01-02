@@ -5,7 +5,7 @@
 "country": {"code":"JO","name":"Jordan","slug":"jordan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":2339,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":76,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":9,"candidates":2339,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":79,"terms":106,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCieh9A","login":"waelodeh98","name":"Wael Samer | Software Engineer","url":"https://github.com/waelodeh98","avatarUrl":"https://avatars.githubusercontent.com/u/170369524?s=80&v=4","followers":1141,"publicRepos":8,"location":"Amman , Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":2,"id":"MDQ6VXNlcjg1ODc0ODYz","login":"Asaqa988","name":"Abedalraheem","url":"https://github.com/Asaqa988","avatarUrl":"https://avatars.githubusercontent.com/u/85874863?s=80&v=4","followers":740,"publicRepos":40,"location":"Amman, Amman Governorate, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
@@ -22,7 +22,7 @@
   {"rank":13,"id":"MDQ6VXNlcjEzMTI2ODM=","login":"muayyad-alsadi","name":"Muayyad Alsadi","url":"https://github.com/muayyad-alsadi","avatarUrl":"https://avatars.githubusercontent.com/u/1312683?s=80&v=4","followers":267,"publicRepos":99,"location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":14,"id":"MDQ6VXNlcjUwNTM1MDM=","login":"afaneh92","name":"mohammad.afaneh92","url":"https://github.com/afaneh92","avatarUrl":"https://avatars.githubusercontent.com/u/5053503?s=80&v=4","followers":253,"publicRepos":57,"location":"Amman-Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":15,"id":"U_kgDOBpYbIw","login":"OmarAzizi","name":"Kryptonite","url":"https://github.com/OmarAzizi","avatarUrl":"https://avatars.githubusercontent.com/u/110500643?s=80&v=4","followers":241,"publicRepos":42,"location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
-  {"rank":16,"id":"U_kgDOClppkw","login":"Sad3nwl","name":"Sadeen","url":"https://github.com/Sad3nwl","avatarUrl":"https://avatars.githubusercontent.com/u/173697427?s=80&v=4","followers":222,"publicRepos":22,"location":"Amman ,Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
+  {"rank":16,"id":"U_kgDOClppkw","login":"Sad3nwl","name":"Sadeen","url":"https://github.com/Sad3nwl","avatarUrl":"https://avatars.githubusercontent.com/u/173697427?s=80&v=4","followers":224,"publicRepos":22,"location":"Amman ,Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":17,"id":"MDQ6VXNlcjY3ODU2NDgx","login":"Eng-Mohamed-Elsayed","name":"Eng-Mohamed Elsayed","url":"https://github.com/Eng-Mohamed-Elsayed","avatarUrl":"https://avatars.githubusercontent.com/u/67856481?s=80&v=4","followers":196,"publicRepos":22,"location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":18,"id":"MDQ6VXNlcjExNzQzMzg5","login":"omar-dulaimi","name":"Omar Dulaimi","url":"https://github.com/omar-dulaimi","avatarUrl":"https://avatars.githubusercontent.com/u/11743389?s=80&v=4","followers":195,"publicRepos":173,"location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":19,"id":"U_kgDOEjpcZg","login":"adwoakwabrown","name":"Ammar Rajihi","url":"https://github.com/adwoakwabrown","avatarUrl":"https://avatars.githubusercontent.com/u/305814630?s=80&v=4","followers":186,"publicRepos":2,"location":"Irbid, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg0MzA4MDk2","login":"YanalShmilan","name":"Yanal Alshmalan","url":"https://github.com/YanalShmilan","avatarUrl":"https://avatars.githubusercontent.com/u/84308096?s=80&v=4","followers":9,"publicRepos":75,"location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":1000,"id":"U_kgDOBn4sjw","login":"RashedAlmayyas","name":"R-Almayyas","url":"https://github.com/RashedAlmayyas","avatarUrl":"https://avatars.githubusercontent.com/u/108932239?s=80&v=4","followers":9,"publicRepos":73,"location":"jordan-amman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "12c4a6cd80c7d1bd",
-"updatedAt": "2027-01-02T19:01:43.736Z",
+"contentHash": "27007d1fe6e1218e",
+"updatedAt": "2027-01-02T19:45:32.304Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T19:01:43.736Z"
+"generatedAt": "2027-01-02T19:45:32.304Z"
 }
