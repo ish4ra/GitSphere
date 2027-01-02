@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/cpq"><img src="https://avatars.githubusercontent.com/u/601816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpq"><b>Sergey Lyubka</b></a><br><sub>&#64;cpq</sub></td>
-<td align="right"><b>871</b></td>
+<td align="right"><b>872</b></td>
 <td align="right">12</td>
 <td><sub>Galway, Ireland</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/avidLearnerInProgress"><img src="https://avatars.githubusercontent.com/u/28640082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avidLearnerInProgress"><b>Chirag Shah</b></a><br><sub>&#64;avidLearnerInProgress</sub></td>
-<td align="right"><b>808</b></td>
+<td align="right"><b>811</b></td>
 <td align="right">126</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/conorheffron"><img src="https://avatars.githubusercontent.com/u/8218626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorheffron"><b>Conor Heffron</b></a><br><sub>&#64;conorheffron</sub></td>
-<td align="right"><b>584</b></td>
+<td align="right"><b>585</b></td>
 <td align="right">64</td>
 <td><sub>Kilcock, Co. Kildare, Ireland</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

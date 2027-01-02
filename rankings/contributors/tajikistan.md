@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/horexdev"><img src="https://avatars.githubusercontent.com/u/51069884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horexdev"><b>Nick</b></a><br><sub>&#64;horexdev · 0 followers</sub></td>
+<td align="right"><b>2,127</b></td>
+<td align="right">1,604</td>
+<td align="right">387</td>
+<td align="right">0</td>
+<td align="right">129</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/veyxov"><img src="https://avatars.githubusercontent.com/u/78646870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veyxov"><b>Shekhov Ismoil</b></a><br><sub>&#64;veyxov · 57 followers</sub></td>
 <td align="right"><b>2,124</b></td>
 <td align="right">1,974</td>
@@ -79,19 +88,10 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><a href="https://github.com/horexdev"><img src="https://avatars.githubusercontent.com/u/51069884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horexdev"><b>Nick</b></a><br><sub>&#64;horexdev · 0 followers</sub></td>
-<td align="right"><b>2,091</b></td>
-<td align="right">1,587</td>
-<td align="right">368</td>
-<td align="right">0</td>
-<td align="right">129</td>
-</tr>
-<tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MUHAMMADAMIN100"><img src="https://avatars.githubusercontent.com/u/177657179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUHAMMADAMIN100"><b>Muhammadamin</b></a><br><sub>&#64;MUHAMMADAMIN100 · 10 followers</sub></td>
-<td align="right"><b>1,753</b></td>
-<td align="right">1,720</td>
+<td align="right"><b>1,751</b></td>
+<td align="right">1,719</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1553,7 +1553,7 @@
 | 🥈 | [Fakhridin Ibragimov](https://github.com/neyron357-boop) <sub>&#64;neyron357-boop</sub> | **692** | #4 |
 | 🥉 | [Абдураҳмонов Хайём Орифхуҷаевич](https://github.com/Khayom1) <sub>&#64;Khayom1</sub> | **607** | #1 |
 | 4 | [Jamoliddin](https://github.com/beginwebdev2002) <sub>&#64;beginwebdev2002</sub> | **485** | #10 |
-| 5 | [Nick](https://github.com/horexdev) <sub>&#64;horexdev</sub> | **368** | #7 |
+| 5 | [Nick](https://github.com/horexdev) <sub>&#64;horexdev</sub> | **387** | #6 |
 | 6 | [Bakhtovar Gulomov](https://github.com/GulomovCreative) <sub>&#64;GulomovCreative</sub> | **288** | #13 |
 | 7 | [KOMIL MUMINOV](https://github.com/Komil-Muminov) <sub>&#64;Komil-Muminov</sub> | **269** | #12 |
 | 8 | [Sultonzoda Abdulloh](https://github.com/sultonzoda2011) <sub>&#64;sultonzoda2011</sub> | **203** | #15 |
@@ -1572,7 +1572,7 @@
 | 🥉 | [Rustam Nortadzhiev](https://github.com/nortadzhiev-rustam) <sub>&#64;nortadzhiev-rustam</sub> | **7** | #46 |
 | 4 | [Behruz Saifov](https://github.com/behruzsaifov) <sub>&#64;behruzsaifov</sub> | **6** | #230 |
 | 5 | [Абдураҳмонов Хайём Орифхуҷаевич](https://github.com/Khayom1) <sub>&#64;Khayom1</sub> | **4** | #1 |
-| 6 | [Shekhov Ismoil](https://github.com/veyxov) <sub>&#64;veyxov</sub> | **4** | #6 |
+| 6 | [Shekhov Ismoil](https://github.com/veyxov) <sub>&#64;veyxov</sub> | **4** | #7 |
 | 7 | [Parviz](https://github.com/parviz-93) <sub>&#64;parviz-93</sub> | **4** | #195 |
 | 8 | [Ilyos Jabborov](https://github.com/jabborovilyos29) <sub>&#64;jabborovilyos29</sub> | **4** | #319 |
 | 9 | [Jamoliddin](https://github.com/beginwebdev2002) <sub>&#64;beginwebdev2002</sub> | **3** | #10 |
@@ -1586,7 +1586,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Bakhtovar Gulomov](https://github.com/GulomovCreative) <sub>&#64;GulomovCreative</sub> | **154** | #13 |
-| 🥈 | [Nick](https://github.com/horexdev) <sub>&#64;horexdev</sub> | **129** | #7 |
+| 🥈 | [Nick](https://github.com/horexdev) <sub>&#64;horexdev</sub> | **129** | #6 |
 | 🥉 | [Ibrahim Talib](https://github.com/ibrahim-talib-ds) <sub>&#64;ibrahim-talib-ds</sub> | **47** | #44 |
 | 4 | [Orasta Mirdadoeva](https://github.com/mirora95) <sub>&#64;mirora95</sub> | **33** | #61 |
 | 5 | [Muhammad](https://github.com/MahmudovMZ) <sub>&#64;MahmudovMZ</sub> | **30** | #55 |

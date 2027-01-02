@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/serhii-londar"><img src="https://avatars.githubusercontent.com/u/15808174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhii-londar"><b>Serhii Londar</b></a><br><sub>&#64;serhii-londar</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>887</b></td>
 <td align="right">144</td>
 <td><sub>Lviv, Ukraine</sub></td>
 </tr>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/dkaraush"><img src="https://avatars.githubusercontent.com/u/10834227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkaraush"><b>Dmytro Karaush</b></a><br><sub>&#64;dkaraush</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>851</b></td>
 <td align="right">64</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/dgam777"><img src="https://avatars.githubusercontent.com/u/35722068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgam777"><b>bear crypto</b></a><br><sub>&#64;dgam777</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>844</b></td>
 <td align="right">27</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -284,14 +284,14 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/vimjoyer"><img src="https://avatars.githubusercontent.com/u/140887703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vimjoyer"><b>Vimjoyer</b></a><br><sub>&#64;vimjoyer</sub></td>
-<td align="right"><b>813</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">44</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/AndriyPapirnyk"><img src="https://avatars.githubusercontent.com/u/105712915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndriyPapirnyk"><b>Andriy Papirnyk</b></a><br><sub>&#64;AndriyPapirnyk</sub></td>
-<td align="right"><b>801</b></td>
+<td align="right"><b>802</b></td>
 <td align="right">74</td>
 <td><sub>Ukraine , Lviv</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/applewood101"><img src="https://avatars.githubusercontent.com/u/208835507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/applewood101"><b>Olek</b></a><br><sub>&#64;applewood101</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">13</td>
 <td><sub>Zhytomyr, Ukraine</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -753,10 +753,10 @@
 | 119 | [Rob Tillaart](https://github.com/RobTillaart) <sub>&#64;RobTillaart</sub> | **873** | 394 | <sub>Gemert Netherlands</sub> |
 | 120 | [Alba Silvente Fuentes](https://github.com/Dawntraoz) <sub>&#64;Dawntraoz</sub> | **864** | 59 | <sub>Amsterdam, The Netherlands</sub> |
 | 121 | [Onur](https://github.com/suyalcinkaya) <sub>&#64;suyalcinkaya</sub> | **862** | 41 | <sub>Amsterdam, The Netherlands</sub> |
-| 122 | [Gergely Orosz](https://github.com/gergelyorosz) <sub>&#64;gergelyorosz</sub> | **857** | 27 | <sub>Amsterdam, NL</sub> |
+| 122 | [Gergely Orosz](https://github.com/gergelyorosz) <sub>&#64;gergelyorosz</sub> | **858** | 27 | <sub>Amsterdam, NL</sub> |
 | 123 | [Arris Huijgen](https://github.com/bitsadmin) <sub>&#64;bitsadmin</sub> | **842** | 15 | <sub>Netherlands</sub> |
 | 124 | [Dirk Lemstra](https://github.com/dlemstra) <sub>&#64;dlemstra</sub> | **831** | 152 | <sub>Leeuwarden, The Netherlands</sub> |
-| 125 | [Christian Tzolov](https://github.com/tzolov) <sub>&#64;tzolov</sub> | **830** | 262 | <sub>Amsterdam, Netherlands</sub> |
+| 125 | [Christian Tzolov](https://github.com/tzolov) <sub>&#64;tzolov</sub> | **829** | 262 | <sub>Amsterdam, Netherlands</sub> |
 | 126 | [Nikita Bobko](https://github.com/nikitabobko) <sub>&#64;nikitabobko</sub> | **826** | 72 | <sub>Amsterdam, The Netherlands</sub> |
 | 127 | [Amir Zaidi](https://github.com/amirzaidi) <sub>&#64;amirzaidi</sub> | **824** | 73 | <sub>&#39;s-Gravendeel - The Netherlands</sub> |
 | 128 | [Martijn van Dijk](https://github.com/martijn00) <sub>&#64;martijn00</sub> | **814** | 132 | <sub>The Netherlands</sub> |
@@ -784,23 +784,23 @@
 | 150 | [Eduardo Shiota Yasuda](https://github.com/eshiota) <sub>&#64;eshiota</sub> | **696** | 31 | <sub>Amsterdam, The Netherlands</sub> |
 | 151 | [Chris Andriessen](https://github.com/ChrisAnd1998) <sub>&#64;ChrisAnd1998</sub> | **692** | 26 | <sub>Netherlands</sub> |
 | 152 | [S. Ilker Birbil](https://github.com/sibirbil) <sub>&#64;sibirbil</sub> | **686** | 29 | <sub>Utrecht</sub> |
-| 153 | [Andrey Tikhonov](https://github.com/Tishka17) <sub>&#64;Tishka17</sub> | **678** | 53 | <sub>Netherlands</sub> |
+| 153 | [Andrey Tikhonov](https://github.com/Tishka17) <sub>&#64;Tishka17</sub> | **677** | 53 | <sub>Netherlands</sub> |
 | 154 | [R Max Espinoza](https://github.com/rmax) <sub>&#64;rmax</sub> | **675** | 98 | <sub>Amsterdam, The Netherlands</sub> |
 | 155 | [Paul Larsen](https://github.com/PaulSonOfLars) <sub>&#64;PaulSonOfLars</sub> | **675** | 47 | <sub>Amsterdam, NL</sub> |
 | 156 | [Raymond Penners](https://github.com/pennersr) <sub>&#64;pennersr</sub> | **660** | 76 | <sub>The Netherlands</sub> |
 | 157 | [Jolanda Verhoef](https://github.com/JolandaVerhoef) <sub>&#64;JolandaVerhoef</sub> | **660** | 32 | <sub>The Netherlands</sub> |
-| 158 | [Norbert de Langen](https://github.com/ndelangen) <sub>&#64;ndelangen</sub> | **659** | 201 | <sub>Netherlands</sub> |
-| 159 | [Cees-Jan Kiewiet](https://github.com/WyriHaximus) <sub>&#64;WyriHaximus</sub> | **658** | 541 | <sub>Broek op Langedijk, The Netherl…</sub> |
+| 158 | [Norbert de Langen](https://github.com/ndelangen) <sub>&#64;ndelangen</sub> | **659** | 202 | <sub>Netherlands</sub> |
+| 159 | [Cees-Jan Kiewiet](https://github.com/WyriHaximus) <sub>&#64;WyriHaximus</sub> | **658** | 542 | <sub>Broek op Langedijk, The Netherl…</sub> |
 | 160 | [Waldek Mastykarz](https://github.com/waldekmastykarz) <sub>&#64;waldekmastykarz</sub> | **653** | 219 | <sub>The Netherlands</sub> |
-| 161 | [Chillout](https://github.com/jilleb) <sub>&#64;jilleb</sub> | **651** | 22 | <sub>the Netherlands</sub> |
+| 161 | [Chillout](https://github.com/jilleb) <sub>&#64;jilleb</sub> | **653** | 22 | <sub>the Netherlands</sub> |
 | 162 | [Emily Albini](https://github.com/emilyalbini) <sub>&#64;emilyalbini</sub> | **646** | 62 | <sub>The Netherlands</sub> |
 | 163 | [Coder Shiyar](https://github.com/codershiyar) <sub>&#64;codershiyar</sub> | **638** | 41 | <sub>Netherlands</sub> |
-| 164 | [Pascal Baljet](https://github.com/pascalbaljet) <sub>&#64;pascalbaljet</sub> | **636** | 175 | <sub>The Netherlands</sub> |
+| 164 | [Pascal Baljet](https://github.com/pascalbaljet) <sub>&#64;pascalbaljet</sub> | **637** | 175 | <sub>The Netherlands</sub> |
 | 165 | [Danny van Kooten](https://github.com/dannyvankooten) <sub>&#64;dannyvankooten</sub> | **631** | 57 | <sub>Nijmegen, The Netherlands</sub> |
 | 166 | [Caio Delgado](https://github.com/caiodelgadonew) <sub>&#64;caiodelgadonew</sub> | **628** | 41 | <sub>Amsterdam - Netherlands</sub> |
 | 167 | [Matthew Little](https://github.com/zone117x) <sub>&#64;zone117x</sub> | **617** | 162 | <sub>Amsterdam, Netherlands</sub> |
 | 168 | [Willem Melching](https://github.com/pd0wm) <sub>&#64;pd0wm</sub> | **614** | 29 | <sub>The Netherlands</sub> |
-| 169 | [Rik](https://github.com/rikschennink) <sub>&#64;rikschennink</sub> | **607** | 70 | <sub>The Netherlands</sub> |
+| 169 | [Rik](https://github.com/rikschennink) <sub>&#64;rikschennink</sub> | **608** | 70 | <sub>The Netherlands</sub> |
 | 170 | [Erik Schierboom](https://github.com/ErikSchierboom) <sub>&#64;ErikSchierboom</sub> | **604** | 520 | <sub>Arnhem</sub> |
 | 171 | [Joost de Valk](https://github.com/jdevalk) <sub>&#64;jdevalk</sub> | **601** | 83 | <sub>The Netherlands</sub> |
 | 172 | [Zaid Ajaj](https://github.com/Zaid-Ajaj) <sub>&#64;Zaid-Ajaj</sub> | **598** | 267 | <sub>Arnhem, The Netherlands</sub> |
@@ -1378,11 +1378,11 @@
 | 728 | [Gido van de Ven](https://github.com/GMvandeVen) <sub>&#64;GMvandeVen</sub> | **183** | 11 | <sub>Groningen, the Netherlands</sub> |
 | 729 | [David de Boer](https://github.com/ddeboer) <sub>&#64;ddeboer</sub> | **182** | 142 | <sub>The Netherlands</sub> |
 | 730 | [White Rabbit](https://github.com/orchestr7) <sub>&#64;orchestr7</sub> | **182** | 52 | <sub>Netherlands</sub> |
-| 731 | [B](https://github.com/zoidyzoidzoid) <sub>&#64;zoidyzoidzoid</sub> | **181** | 225 | <sub>Amsterdam, Netherlands</sub> |
-| 732 | [Stephan van Stekelenburg](https://github.com/Stephanvs) <sub>&#64;Stephanvs</sub> | **181** | 215 | <sub>Netherlands</sub> |
-| 733 | [Bob den Otter](https://github.com/bobdenotter) <sub>&#64;bobdenotter</sub> | **181** | 72 | <sub>The Hague, Netherlands</sub> |
-| 734 | [Coen Jacobs](https://github.com/coenjacobs) <sub>&#64;coenjacobs</sub> | **181** | 50 | <sub>Bladel, The Netherlands</sub> |
-| 735 | [MTJailed](https://github.com/MTJailed) <sub>&#64;MTJailed</sub> | **181** | 33 | <sub>Netherlands</sub> |
+| 731 | [MTJailed](https://github.com/MTJailed) <sub>&#64;MTJailed</sub> | **182** | 33 | <sub>Netherlands</sub> |
+| 732 | [B](https://github.com/zoidyzoidzoid) <sub>&#64;zoidyzoidzoid</sub> | **181** | 225 | <sub>Amsterdam, Netherlands</sub> |
+| 733 | [Stephan van Stekelenburg](https://github.com/Stephanvs) <sub>&#64;Stephanvs</sub> | **181** | 215 | <sub>Netherlands</sub> |
+| 734 | [Bob den Otter](https://github.com/bobdenotter) <sub>&#64;bobdenotter</sub> | **181** | 72 | <sub>The Hague, Netherlands</sub> |
+| 735 | [Coen Jacobs](https://github.com/coenjacobs) <sub>&#64;coenjacobs</sub> | **181** | 50 | <sub>Bladel, The Netherlands</sub> |
 | 736 | [Cagri Dursun](https://github.com/cagridursun) <sub>&#64;cagridursun</sub> | **181** | 22 | <sub>Netherlands, Amsterdam</sub> |
 | 737 | [Timo](https://github.com/systimotic) <sub>&#64;systimotic</sub> | **181** | 18 | <sub>Breda, The Netherlands</sub> |
 | 738 | [Achim Pieters](https://github.com/AchimPieters) <sub>&#64;AchimPieters</sub> | **180** | 136 | <sub>Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

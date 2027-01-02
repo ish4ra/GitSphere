@@ -1041,7 +1041,7 @@
 | 205 | [Mahdi Farmahini Farahani](https://github.com/aradfarahani) <sub>&#64;aradfarahani</sub> | **787** | 757 | 2 | 18 | 4 |
 | 206 | [Larry](https://github.com/burkaslarry) <sub>&#64;burkaslarry</sub> | **782** | 718 | 55 | 0 | 0 |
 | 207 | [Energy](https://github.com/Energy0124) <sub>&#64;Energy0124</sub> | **775** | 684 | 78 | 2 | 0 |
-| 208 | [Joshua Tam](https://github.com/joshuatam) <sub>&#64;joshuatam</sub> | **771** | 499 | 255 | 9 | 0 |
+| 208 | [Joshua Tam](https://github.com/joshuatam) <sub>&#64;joshuatam</sub> | **772** | 499 | 256 | 9 | 0 |
 | 209 | [Andrew SZE-TO](https://github.com/zkwokleung) <sub>&#64;zkwokleung</sub> | **770** | 585 | 44 | 0 | 135 |
 | 210 | [barnie曹斌](https://github.com/Bin-Cao) <sub>&#64;Bin-Cao</sub> | **768** | 752 | 1 | 0 | 0 |
 | 211 | [Leonhard Weese](https://github.com/Liongrass) <sub>&#64;Liongrass</sub> | **765** | 626 | 51 | 1 | 59 |
@@ -1069,7 +1069,7 @@
 | 233 | [Yuer Yang](https://github.com/yueryang) <sub>&#64;yueryang</sub> | **664** | 639 | 4 | 1 | 14 |
 | 234 | [sourcetf](https://github.com/sourcetf) <sub>&#64;sourcetf</sub> | **664** | 564 | 42 | 0 | 9 |
 | 235 | [louis&#95;tk](https://github.com/louiskwt) <sub>&#64;louiskwt</sub> | **660** | 595 | 36 | 3 | 0 |
-| 236 | [Matthew Kwong](https://github.com/mwskwong) <sub>&#64;mwskwong</sub> | **653** | 485 | 155 | 0 | 9 |
+| 236 | [Matthew Kwong](https://github.com/mwskwong) <sub>&#64;mwskwong</sub> | **660** | 490 | 157 | 0 | 9 |
 | 237 | [chifongip](https://github.com/chifongip) <sub>&#64;chifongip</sub> | **645** | 560 | 33 | 0 | 1 |
 | 238 | [Zhihan JIANG](https://github.com/zhjiang22) <sub>&#64;zhjiang22</sub> | **644** | 243 | 185 | 0 | 207 |
 | 239 | [Jerry Lum](https://github.com/Jerrylum) <sub>&#64;Jerrylum</sub> | **636** | 623 | 0 | 1 | 0 |
@@ -1162,15 +1162,15 @@
 | 318 | [Harry Ng](https://github.com/harryworld) <sub>&#64;harryworld</sub> | **428** | 366 | 31 | 0 | 21 |
 | 319 | [Ben Lau](https://github.com/benlau) <sub>&#64;benlau</sub> | **427** | 423 | 1 | 0 | 1 |
 | 320 | [Patrick Kan](https://github.com/patrickkfkan) <sub>&#64;patrickkfkan</sub> | **427** | 403 | 19 | 1 | 0 |
-| 321 | [John Ho](https://github.com/ohjho) <sub>&#64;ohjho</sub> | **423** | 407 | 7 | 0 | 1 |
-| 322 | [Ching Wing Kwok](https://github.com/SeleiXi) <sub>&#64;SeleiXi</sub> | **421** | 338 | 33 | 8 | 17 |
-| 323 | [karan1&#95;2](https://github.com/karankumar12345) <sub>&#64;karankumar12345</sub> | **420** | 382 | 33 | 0 | 0 |
-| 324 | [Zhijian Qiao](https://github.com/qiaozhijian) <sub>&#64;qiaozhijian</sub> | **419** | 395 | 4 | 0 | 11 |
-| 325 | [舟舟 tovarishch](https://github.com/kydchen) <sub>&#64;kydchen</sub> | **416** | 363 | 26 | 0 | 0 |
-| 326 | [Adrian](https://github.com/righthandabacus) <sub>&#64;righthandabacus</sub> | **411** | 181 | 185 | 35 | 4 |
-| 327 | [s4kura](https://github.com/Iams4kura) <sub>&#64;Iams4kura</sub> | **410** | 144 | 165 | 0 | 2 |
-| 328 | [Edward Lo](https://github.com/Ares16x16) <sub>&#64;Ares16x16</sub> | **406** | 333 | 35 | 5 | 12 |
-| 329 | [Cyrus Ngan](https://github.com/cyrusn) <sub>&#64;cyrusn</sub> | **404** | 387 | 2 | 0 | 0 |
+| 321 | [Ching Wing Kwok](https://github.com/SeleiXi) <sub>&#64;SeleiXi</sub> | **421** | 338 | 33 | 8 | 17 |
+| 322 | [karan1&#95;2](https://github.com/karankumar12345) <sub>&#64;karankumar12345</sub> | **420** | 382 | 33 | 0 | 0 |
+| 323 | [Zhijian Qiao](https://github.com/qiaozhijian) <sub>&#64;qiaozhijian</sub> | **419** | 395 | 4 | 0 | 11 |
+| 324 | [舟舟 tovarishch](https://github.com/kydchen) <sub>&#64;kydchen</sub> | **416** | 363 | 26 | 0 | 0 |
+| 325 | [Adrian](https://github.com/righthandabacus) <sub>&#64;righthandabacus</sub> | **411** | 181 | 185 | 35 | 4 |
+| 326 | [s4kura](https://github.com/Iams4kura) <sub>&#64;Iams4kura</sub> | **410** | 144 | 165 | 0 | 2 |
+| 327 | [Edward Lo](https://github.com/Ares16x16) <sub>&#64;Ares16x16</sub> | **406** | 333 | 35 | 5 | 12 |
+| 328 | [Cyrus Ngan](https://github.com/cyrusn) <sub>&#64;cyrusn</sub> | **404** | 387 | 2 | 0 | 0 |
+| 329 | [John Ho](https://github.com/ohjho) <sub>&#64;ohjho</sub> | **402** | 385 | 7 | 0 | 1 |
 | 330 | [tumalaB](https://github.com/gvtret) <sub>&#64;gvtret</sub> | **398** | 237 | 87 | 0 | 37 |
 | 331 | [Dambar](https://github.com/dambar08) <sub>&#64;dambar08</sub> | **395** | 376 | 1 | 0 | 5 |
 | 332 | [Brian](https://github.com/brian9206) <sub>&#64;brian9206</sub> | **394** | 376 | 7 | 1 | 5 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,403 of 2,481 discovered developers (1,078 awaiting measurement).
+- **Measured:** 1,403 of 2,479 discovered developers (1,076 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

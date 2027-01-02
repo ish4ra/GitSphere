@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon · 622 followers</sub></td>
+<td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon · 623 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">30</td>
 <td align="right">0</td>

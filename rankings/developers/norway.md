@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/ludeeus"><img src="https://avatars.githubusercontent.com/u/15093472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludeeus"><b>Joakim Sørensen</b></a><br><sub>&#64;ludeeus</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>742</b></td>
 <td align="right">108</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/mhjensen"><img src="https://avatars.githubusercontent.com/u/2732953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhjensen"><b>Morten Hjorth-Jensen</b></a><br><sub>&#64;mhjensen</sub></td>
 <td align="right"><b>713</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto</sub></td>
 <td align="right"><b>689</b></td>
-<td align="right">640</td>
+<td align="right">641</td>
 <td><sub>Oslo</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

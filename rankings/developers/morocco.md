@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/walidbosso"><img src="https://avatars.githubusercontent.com/u/121355412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walidbosso"><b>Walid BOUSSOU</b></a><br><sub>&#64;walidbosso</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>857</b></td>
 <td align="right">30</td>
 <td><sub>Tetouan, Morocco.</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/younesseddahby"><img src="https://avatars.githubusercontent.com/u/106482563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/younesseddahby"><b>youness eddahby</b></a><br><sub>&#64;younesseddahby</sub></td>
-<td align="right"><b>774</b></td>
+<td align="right"><b>771</b></td>
 <td align="right">17</td>
 <td><sub>morocco</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/yassnemo"><img src="https://avatars.githubusercontent.com/u/97001899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassnemo"><b>Yassine Erradouani</b></a><br><sub>&#64;yassnemo</sub></td>
-<td align="right"><b>736</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">27</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/ali-eljerrari"><img src="https://avatars.githubusercontent.com/u/33126685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-eljerrari"><b>Ali&#95;Eljerrari</b></a><br><sub>&#64;ali-eljerrari</sub></td>
-<td align="right"><b>591</b></td>
-<td align="right">356</td>
+<td align="right"><b>593</b></td>
+<td align="right">357</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/HoussamMrabet"><img src="https://avatars.githubusercontent.com/u/52783782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoussamMrabet"><b>Houssam Mrabet</b></a><br><sub>&#64;HoussamMrabet</sub></td>
-<td align="right"><b>324</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">76</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 41 followers.
+- Organizations are excluded. 2,438 attributed developers are tracked; the cutoff is 41 followers.
 - **Location discovery:** term 2 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

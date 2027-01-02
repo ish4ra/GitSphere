@@ -1646,11 +1646,11 @@
 | 988 | [Benjamin Castillo Eguez](https://github.com/benjiCastillo) <sub>&#64;benjiCastillo</sub> | **4** | 14 | <sub>Sucre, Bolivia</sub> |
 | 989 | [José Barros](https://github.com/JoseBarros98) <sub>&#64;JoseBarros98</sub> | **4** | 14 | <sub>Tarija</sub> |
 | 990 | [Jose Velasco Merida](https://github.com/JoseVelascoM) <sub>&#64;JoseVelascoM</sub> | **4** | 14 | <sub>Cochabamba - Bolivia</sub> |
-| 991 | [pattyto](https://github.com/pattyt0) <sub>&#64;pattyt0</sub> | **4** | 14 | <sub>cochabamba, Bolivia</sub> |
-| 992 | [Milton Loayza](https://github.com/1000ton) <sub>&#64;1000ton</sub> | **4** | 13 | <sub>Bolivia</sub> |
-| 993 | [Saul Fuentes](https://github.com/eliosfg) <sub>&#64;eliosfg</sub> | **4** | 13 | <sub>Cochabamba, Bolivia</sub> |
-| 994 | [María José Salinas](https://github.com/Mah0j0) <sub>&#64;Mah0j0</sub> | **4** | 13 | <sub>Bolivia</sub> |
-| 995 | [Melanie Yupanqui](https://github.com/melanieyl) <sub>&#64;melanieyl</sub> | **4** | 13 | <sub>Santa Cruz, Bolivia</sub> |
+| 991 | [Melanie Yupanqui](https://github.com/melanieyl) <sub>&#64;melanieyl</sub> | **4** | 14 | <sub>Santa Cruz, Bolivia</sub> |
+| 992 | [pattyto](https://github.com/pattyt0) <sub>&#64;pattyt0</sub> | **4** | 14 | <sub>cochabamba, Bolivia</sub> |
+| 993 | [Milton Loayza](https://github.com/1000ton) <sub>&#64;1000ton</sub> | **4** | 13 | <sub>Bolivia</sub> |
+| 994 | [Saul Fuentes](https://github.com/eliosfg) <sub>&#64;eliosfg</sub> | **4** | 13 | <sub>Cochabamba, Bolivia</sub> |
+| 995 | [María José Salinas](https://github.com/Mah0j0) <sub>&#64;Mah0j0</sub> | **4** | 13 | <sub>Bolivia</sub> |
 | 996 | [HugoLora](https://github.com/Astel98) <sub>&#64;Astel98</sub> | **4** | 12 | <sub>Santa Cruz, Bolivia</sub> |
 | 997 | [Cristian Cuellar](https://github.com/ccuellar260) <sub>&#64;ccuellar260</sub> | **4** | 12 | <sub>Santa Cruz - Bolivia</sub> |
 | 998 | [Genaro Alvarez](https://github.com/GenaroAlvarez) <sub>&#64;GenaroAlvarez</sub> | **4** | 12 | <sub>Santa Cruz de la Sierra</sub> |

@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/LeetoMotloheloaJoseph40"><img src="https://avatars.githubusercontent.com/u/201271852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeetoMotloheloaJoseph40"><b>Leeto Motloheloa</b></a><br><sub>&#64;LeetoMotloheloaJoseph40 · 8 followers</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">91</td>
+<td align="right">22</td>
+<td align="right">25</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/DevnProgg"><img src="https://avatars.githubusercontent.com/u/128149241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevnProgg"><b>Khalapa Lauren Qokolo</b></a><br><sub>&#64;DevnProgg · 0 followers</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">143</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/LeetoMotloheloaJoseph40"><img src="https://avatars.githubusercontent.com/u/201271852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeetoMotloheloaJoseph40"><b>Leeto Motloheloa</b></a><br><sub>&#64;LeetoMotloheloaJoseph40 · 8 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">81</td>
-<td align="right">21</td>
-<td align="right">25</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1082,13 +1082,13 @@
 | 🥇 | [Lebajoa Mphatsi](https://github.com/lmphatsi) <sub>&#64;lmphatsi</sub> | **62** | #22 |
 | 🥈 | [Midnight](https://github.com/Lekoetje) <sub>&#64;Lekoetje</sub> | **36** | #8 |
 | 🥉 | [kgatman](https://github.com/kgatman) <sub>&#64;kgatman</sub> | **24** | #17 |
-| 4 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **21** | #19 |
+| 4 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **22** | #18 |
 | 5 | [Bonzy Salesman](https://github.com/bonzysalesman) <sub>&#64;bonzysalesman</sub> | **11** | #21 |
 | 6 | [SechabaLaptopTracker](https://github.com/hitman1c) <sub>&#64;hitman1c</sub> | **11** | #23 |
 | 7 | [Thabo ليكوبي](https://github.com/ThaboBot) <sub>&#64;ThaboBot</sub> | **11** | #43 |
 | 8 | [Simon Thoabala](https://github.com/SimonThoabaladev) <sub>&#64;SimonThoabaladev</sub> | **10** | #66 |
 | 9 | [Thabo Lekoba](https://github.com/ThaboXiaomi) <sub>&#64;ThaboXiaomi</sub> | **10** | #113 |
-| 10 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **9** | #18 |
+| 10 | [Khalapa Lauren Qokolo](https://github.com/DevnProgg) <sub>&#64;DevnProgg</sub> | **9** | #19 |
 
 </details>
 
@@ -1097,7 +1097,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **25** | #19 |
+| 🥇 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **25** | #18 |
 | 🥈 | [Tshaka Lekholoane](https://github.com/tshakalekholoane) <sub>&#64;tshakalekholoane</sub> | **19** | #25 |
 | 🥉 | [Lereko Seholoholo](https://github.com/reitumetseseholoholo-svg) <sub>&#64;reitumetseseholoholo-svg</sub> | **4** | #5 |
 | 4 | [Vicent Matela](https://github.com/Matela-cyber) <sub>&#64;Matela-cyber</sub> | **1** | #3 |
@@ -1115,7 +1115,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dikopo Sello](https://github.com/dikoposello-dk) <sub>&#64;dikoposello-dk</sub> | **37** | #60 |
-| 🥈 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **14** | #19 |
+| 🥈 | [Leeto Motloheloa](https://github.com/LeetoMotloheloaJoseph40) <sub>&#64;LeetoMotloheloaJoseph40</sub> | **14** | #18 |
 | 🥉 | [kgatman](https://github.com/kgatman) <sub>&#64;kgatman</sub> | **7** | #17 |
 | 4 | [Rethabile Mabaso](https://github.com/rethabile-mabaso) <sub>&#64;rethabile-mabaso</sub> | **3** | #51 |
 | 5 | [Khauta Maliehe](https://github.com/khauta) <sub>&#64;khauta</sub> | **1** | #27 |

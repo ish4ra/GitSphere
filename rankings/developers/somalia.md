@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CanoGel"><img src="https://avatars.githubusercontent.com/u/190362716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CanoGel"><b>Ahmad Isse Farah</b></a><br><sub>&#64;CanoGel</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">22</td>
 <td><sub>Mogadishu</sub></td>
 </tr>

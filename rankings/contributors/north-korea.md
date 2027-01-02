@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/PookiePepelsss"><img src="https://avatars.githubusercontent.com/u/125786325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PookiePepelsss"><b>Pookie</b></a><br><sub>&#64;PookiePepelsss · 8 followers</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">381</td>
+<td align="right"><b>389</b></td>
+<td align="right">383</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -297,8 +297,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/kjj07dev"><img src="https://avatars.githubusercontent.com/u/268797198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjj07dev"><b>kjj07dev</b></a><br><sub>&#64;kjj07dev · 0 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">83</td>
+<td align="right"><b>90</b></td>
+<td align="right">84</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

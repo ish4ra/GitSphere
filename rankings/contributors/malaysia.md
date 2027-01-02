@@ -1440,19 +1440,19 @@
 | 588 | [Hazri](https://github.com/Pixelshot) <sub>&#64;Pixelshot</sub> | **103** | 101 | 1 | 0 | 0 |
 | 589 | [git-sachin1066](https://github.com/git-sachin1066) <sub>&#64;git-sachin1066</sub> | **103** | 94 | 0 | 0 | 0 |
 | 590 | [Muhammad Aizzat Zakaria](https://github.com/aizzat) <sub>&#64;aizzat</sub> | **103** | 93 | 1 | 4 | 0 |
-| 591 | [Amin Shazrin](https://github.com/ammein) <sub>&#64;ammein</sub> | **103** | 76 | 15 | 0 | 12 |
-| 592 | [Heng Kar](https://github.com/hengkar) <sub>&#64;hengkar</sub> | **103** | 53 | 0 | 0 | 0 |
-| 593 | [Hvfiz.Devn8](https://github.com/mhmtmohd148) <sub>&#64;mhmtmohd148</sub> | **103** | 0 | 0 | 0 | 1 |
-| 594 | [Bruce Mui](https://github.com/invabun) <sub>&#64;invabun</sub> | **102** | 79 | 5 | 0 | 0 |
-| 595 | [Mohd shawal bin sidek](https://github.com/Shawal87) <sub>&#64;Shawal87</sub> | **102** | 1 | 0 | 0 | 0 |
-| 596 | [Muhammad Farhan](https://github.com/mhmdd-farhan) <sub>&#64;mhmdd-farhan</sub> | **101** | 85 | 2 | 3 | 1 |
-| 597 | [Pisyek K.](https://github.com/pisyek) <sub>&#64;pisyek</sub> | **101** | 79 | 10 | 3 | 0 |
-| 598 | [iamsyahirah](https://github.com/iamsyahirah) <sub>&#64;iamsyahirah</sub> | **101** | 77 | 0 | 0 | 0 |
-| 599 | [Nicholas Lu Chee Seng](https://github.com/lucheeseng827) <sub>&#64;lucheeseng827</sub> | **101** | 70 | 12 | 1 | 0 |
-| 600 | [Ahmed](https://github.com/Khnaz35) <sub>&#64;Khnaz35</sub> | **101** | 22 | 5 | 0 | 40 |
-| 601 | [Aizat Faiz](https://github.com/aizatto) <sub>&#64;aizatto</sub> | **100** | 98 | 2 | 0 | 0 |
-| 602 | [Muhammad Zahiruddin](https://github.com/zahir248) <sub>&#64;zahir248</sub> | **100** | 96 | 0 | 0 | 0 |
-| 603 | [Yasir Hussein Shakir](https://github.com/yasserhessein) <sub>&#64;yasserhessein</sub> | **100** | 85 | 0 | 0 | 0 |
+| 591 | [Heng Kar](https://github.com/hengkar) <sub>&#64;hengkar</sub> | **103** | 53 | 0 | 0 | 0 |
+| 592 | [Hvfiz.Devn8](https://github.com/mhmtmohd148) <sub>&#64;mhmtmohd148</sub> | **103** | 0 | 0 | 0 | 1 |
+| 593 | [Bruce Mui](https://github.com/invabun) <sub>&#64;invabun</sub> | **102** | 79 | 5 | 0 | 0 |
+| 594 | [Mohd shawal bin sidek](https://github.com/Shawal87) <sub>&#64;Shawal87</sub> | **102** | 1 | 0 | 0 | 0 |
+| 595 | [Muhammad Farhan](https://github.com/mhmdd-farhan) <sub>&#64;mhmdd-farhan</sub> | **101** | 85 | 2 | 3 | 1 |
+| 596 | [Pisyek K.](https://github.com/pisyek) <sub>&#64;pisyek</sub> | **101** | 79 | 10 | 3 | 0 |
+| 597 | [iamsyahirah](https://github.com/iamsyahirah) <sub>&#64;iamsyahirah</sub> | **101** | 77 | 0 | 0 | 0 |
+| 598 | [Nicholas Lu Chee Seng](https://github.com/lucheeseng827) <sub>&#64;lucheeseng827</sub> | **101** | 70 | 12 | 1 | 0 |
+| 599 | [Ahmed](https://github.com/Khnaz35) <sub>&#64;Khnaz35</sub> | **101** | 22 | 5 | 0 | 40 |
+| 600 | [Aizat Faiz](https://github.com/aizatto) <sub>&#64;aizatto</sub> | **100** | 98 | 2 | 0 | 0 |
+| 601 | [Muhammad Zahiruddin](https://github.com/zahir248) <sub>&#64;zahir248</sub> | **100** | 96 | 0 | 0 | 0 |
+| 602 | [Yasir Hussein Shakir](https://github.com/yasserhessein) <sub>&#64;yasserhessein</sub> | **100** | 85 | 0 | 0 | 0 |
+| 603 | [Amin Shazrin](https://github.com/ammein) <sub>&#64;ammein</sub> | **100** | 73 | 15 | 0 | 12 |
 | 604 | [Wan Nor Arifin](https://github.com/wnarifin) <sub>&#64;wnarifin</sub> | **99** | 94 | 0 | 0 | 1 |
 | 605 | [Tengku Hanis](https://github.com/tengku-hanis) <sub>&#64;tengku-hanis</sub> | **99** | 90 | 0 | 0 | 0 |
 | 606 | [Amirul Ikmal](https://github.com/mirul22) <sub>&#64;mirul22</sub> | **99** | 69 | 9 | 5 | 8 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,430 of 2,500 discovered developers (1,070 awaiting measurement).
+- **Measured:** 1,430 of 2,498 discovered developers (1,068 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

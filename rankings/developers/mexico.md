@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/condabeta"><img src="https://avatars.githubusercontent.com/u/61369488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/condabeta"><b>condabeta</b></a><br><sub>&#64;condabeta</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">26</td>
 <td><sub>Mexico city</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/marcos1394"><img src="https://avatars.githubusercontent.com/u/76020778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos1394"><b>Marcos Sandoval</b></a><br><sub>&#64;marcos1394</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>775</b></td>
 <td align="right">71</td>
 <td><sub>Los Mochis, Sinaloa</sub></td>
 </tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/carlogilmar"><img src="https://avatars.githubusercontent.com/u/17634377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlogilmar"><b>Carlo</b></a><br><sub>&#64;carlogilmar</sub></td>
 <td align="right"><b>773</b></td>
-<td align="right">257</td>
+<td align="right">258</td>
 <td><sub>Mexico</sub></td>
 </tr>
 <tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Mata13"><img src="https://avatars.githubusercontent.com/u/36939966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mata13"><b>Space Marc 🪐</b></a><br><sub>&#64;Mata13</sub></td>
-<td align="right"><b>635</b></td>
+<td align="right"><b>636</b></td>
 <td align="right">27</td>
 <td><sub>Mexico City, Mexico</sub></td>
 </tr>
@@ -1028,14 +1028,14 @@
 | 386 | [Miguel Ángel Reyes Moreno](https://github.com/Mike-droid) <sub>&#64;Mike-droid</sub> | **110** | 207 | <sub>Piedras Negras, Coahuila, México</sub> |
 | 387 | [Jose Salcido](https://github.com/jmsalcido) <sub>&#64;jmsalcido</sub> | **110** | 94 | <sub>Mexico</sub> |
 | 388 | [Luis Elizondo](https://github.com/luiselizondo) <sub>&#64;luiselizondo</sub> | **110** | 86 | <sub>Mexico</sub> |
-| 389 | [Adrian](https://github.com/JoseAdrianRodriguezGonzalez) <sub>&#64;JoseAdrianRodriguezGonzalez</sub> | **110** | 78 | <sub>Mexico</sub> |
-| 390 | [Rogelio Villarreal](https://github.com/rogervdo) <sub>&#64;rogervdo</sub> | **110** | 67 | <sub>Monterrey, Mexico</sub> |
-| 391 | [Juan Correa](https://github.com/juan-carlos-correa) <sub>&#64;juan-carlos-correa</sub> | **110** | 66 | <sub>Mexico</sub> |
-| 392 | [Ricardo Vallejo Sánchez](https://github.com/TodTete) <sub>&#64;TodTete</sub> | **110** | 62 | <sub>México</sub> |
-| 393 | [Thiago Almeida](https://github.com/ch1ago) <sub>&#64;ch1ago</sub> | **110** | 46 | <sub>Mexico City</sub> |
-| 394 | [Efren Martinez](https://github.com/efrencodes) <sub>&#64;efrencodes</sub> | **110** | 34 | <sub>Mexico</sub> |
-| 395 | [Luis E. Jiménez](https://github.com/luisejrobles) <sub>&#64;luisejrobles</sub> | **110** | 34 | <sub>Ciudad de México, México</sub> |
-| 396 | [José Luis Chiquete](https://github.com/josechval) <sub>&#64;josechval</sub> | **110** | 26 | <sub>Mexico</sub> |
+| 389 | [Rogelio Villarreal](https://github.com/rogervdo) <sub>&#64;rogervdo</sub> | **110** | 67 | <sub>Monterrey, Mexico</sub> |
+| 390 | [Juan Correa](https://github.com/juan-carlos-correa) <sub>&#64;juan-carlos-correa</sub> | **110** | 66 | <sub>Mexico</sub> |
+| 391 | [Ricardo Vallejo Sánchez](https://github.com/TodTete) <sub>&#64;TodTete</sub> | **110** | 62 | <sub>México</sub> |
+| 392 | [Thiago Almeida](https://github.com/ch1ago) <sub>&#64;ch1ago</sub> | **110** | 46 | <sub>Mexico City</sub> |
+| 393 | [Efren Martinez](https://github.com/efrencodes) <sub>&#64;efrencodes</sub> | **110** | 34 | <sub>Mexico</sub> |
+| 394 | [Luis E. Jiménez](https://github.com/luisejrobles) <sub>&#64;luisejrobles</sub> | **110** | 34 | <sub>Ciudad de México, México</sub> |
+| 395 | [José Luis Chiquete](https://github.com/josechval) <sub>&#64;josechval</sub> | **110** | 26 | <sub>Mexico</sub> |
+| 396 | [Adrian](https://github.com/JoseAdrianRodriguezGonzalez) <sub>&#64;JoseAdrianRodriguezGonzalez</sub> | **109** | 78 | <sub>Mexico</sub> |
 | 397 | [Florent Poinsard](https://github.com/frouioui) <sub>&#64;frouioui</sub> | **109** | 45 | <sub>Mexico City, Mexico</sub> |
 | 398 | [Martín Calderón](https://github.com/DevMCalderon) <sub>&#64;DevMCalderon</sub> | **109** | 17 | <sub>México</sub> |
 | 399 | [Carlos Arriaga](https://github.com/TheStrechh) <sub>&#64;TheStrechh</sub> | **109** | 8 | <sub>México</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/jackson951"><img src="https://avatars.githubusercontent.com/u/127627309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackson951"><b>Jackson Khuto</b></a><br><sub>&#64;jackson951</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>761</b></td>
 <td align="right">22</td>
 <td><sub>Pretoria</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/mortolian"><img src="https://avatars.githubusercontent.com/u/12611057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortolian"><b>Gideon Schoonbee</b></a><br><sub>&#64;mortolian</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>725</b></td>
 <td align="right">25</td>
 <td><sub>Western Cape, South Africa</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ghost2468developer"><img src="https://avatars.githubusercontent.com/u/160495796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghost2468developer"><b>Kenneth Siyabonga Ncube</b></a><br><sub>&#64;ghost2468developer</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">64</td>
 <td><sub>Johannesburg, Gauteng, SA</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

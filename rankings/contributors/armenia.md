@@ -972,14 +972,14 @@
 | 136 | [Bruno Gelb](https://github.com/bruno-gelb) <sub>&#64;bruno-gelb</sub> | **531** | 297 | 112 | 0 | 112 |
 | 137 | [Alexander Danilov](https://github.com/RALIST) <sub>&#64;RALIST</sub> | **526** | 505 | 5 | 0 | 10 |
 | 138 | [Andranik Torgomyan](https://github.com/torgomyan01) <sub>&#64;torgomyan01</sub> | **512** | 501 | 0 | 0 | 0 |
-| 139 | [Mohammad Rajaei Monfared](https://github.com/mrajaeim) <sub>&#64;mrajaeim</sub> | **504** | 471 | 24 | 0 | 0 |
-| 140 | [Rafa Lyóvson](https://github.com/rafalyovson) <sub>&#64;rafalyovson</sub> | **489** | 312 | 161 | 0 | 11 |
-| 141 | [Bagrat Aznauryan](https://github.com/bagrat) <sub>&#64;bagrat</sub> | **485** | 208 | 239 | 1 | 25 |
-| 142 | [Gegham Khachatryan](https://github.com/gegham-khachatryan) <sub>&#64;gegham-khachatryan</sub> | **483** | 452 | 13 | 15 | 0 |
-| 143 | [Emil](https://github.com/Emil1733) <sub>&#64;Emil1733</sub> | **481** | 421 | 48 | 0 | 0 |
-| 144 | [David Galstyan](https://github.com/DGalstyan) <sub>&#64;DGalstyan</sub> | **481** | 395 | 83 | 0 | 0 |
-| 145 | [Alexander Plesovskikh](https://github.com/hgenru) <sub>&#64;hgenru</sub> | **478** | 206 | 142 | 0 | 127 |
-| 146 | [Amir Berenji](https://github.com/AmirBerenji) <sub>&#64;AmirBerenji</sub> | **473** | 329 | 133 | 0 | 0 |
+| 139 | [Amir Berenji](https://github.com/AmirBerenji) <sub>&#64;AmirBerenji</sub> | **508** | 350 | 145 | 0 | 0 |
+| 140 | [Mohammad Rajaei Monfared](https://github.com/mrajaeim) <sub>&#64;mrajaeim</sub> | **504** | 471 | 24 | 0 | 0 |
+| 141 | [Rafa Lyóvson](https://github.com/rafalyovson) <sub>&#64;rafalyovson</sub> | **489** | 312 | 161 | 0 | 11 |
+| 142 | [Bagrat Aznauryan](https://github.com/bagrat) <sub>&#64;bagrat</sub> | **485** | 208 | 239 | 1 | 25 |
+| 143 | [Gegham Khachatryan](https://github.com/gegham-khachatryan) <sub>&#64;gegham-khachatryan</sub> | **483** | 452 | 13 | 15 | 0 |
+| 144 | [Emil](https://github.com/Emil1733) <sub>&#64;Emil1733</sub> | **481** | 421 | 48 | 0 | 0 |
+| 145 | [David Galstyan](https://github.com/DGalstyan) <sub>&#64;DGalstyan</sub> | **481** | 395 | 83 | 0 | 0 |
+| 146 | [Alexander Plesovskikh](https://github.com/hgenru) <sub>&#64;hgenru</sub> | **478** | 206 | 142 | 0 | 127 |
 | 147 | [Isa](https://github.com/magaflaca) <sub>&#64;magaflaca</sub> | **467** | 419 | 16 | 0 | 0 |
 | 148 | [Knarik](https://github.com/knarhar) <sub>&#64;knarhar</sub> | **466** | 329 | 50 | 59 | 5 |
 | 149 | [Armando](https://github.com/arm092) <sub>&#64;arm092</sub> | **462** | 418 | 31 | 0 | 0 |
@@ -1835,29 +1835,29 @@
 | 975 | [Sophia Shashova](https://github.com/sonkashash) <sub>&#64;sonkashash</sub> | **10** | 9 | 0 | 0 | 0 |
 | 976 | [Andrew](https://github.com/sunnydesign) <sub>&#64;sunnydesign</sub> | **10** | 8 | 0 | 0 | 1 |
 | 977 | [Levon Khachatryan](https://github.com/khlevon) <sub>&#64;khlevon</sub> | **10** | 6 | 0 | 0 | 0 |
-| 978 | [Martin Hakobyan](https://github.com/Martinhak7655) <sub>&#64;Martinhak7655</sub> | **10** | 6 | 0 | 0 | 0 |
-| 979 | [Sebastian Grisales](https://github.com/heysebas) <sub>&#64;heysebas</sub> | **9** | 8 | 0 | 0 | 1 |
-| 980 | [Andrey Arakelyan](https://github.com/andryush) <sub>&#64;andryush</sub> | **9** | 8 | 0 | 0 | 0 |
-| 981 | [Wladimir Kaminski](https://github.com/rtql) <sub>&#64;rtql</sub> | **9** | 8 | 0 | 0 | 0 |
-| 982 | [Tigran Ghazaryan](https://github.com/ARM-TigRRR) <sub>&#64;ARM-TigRRR</sub> | **9** | 8 | 0 | 0 | 0 |
-| 983 | [David Sargsyan](https://github.com/sargsiann) <sub>&#64;sargsiann</sub> | **9** | 7 | 1 | 0 | 0 |
-| 984 | [amirkhanyan11](https://github.com/amirkhanyan11) <sub>&#64;amirkhanyan11</sub> | **9** | 7 | 0 | 0 | 0 |
-| 985 | [Dmitry Petrov](https://github.com/dmitrypetrov-dev) <sub>&#64;dmitrypetrov-dev</sub> | **9** | 7 | 0 | 0 | 0 |
-| 986 | [Levon Sargsyan](https://github.com/levonsargsyan1990) <sub>&#64;levonsargsyan1990</sub> | **9** | 7 | 0 | 0 | 0 |
-| 987 | [Grigor](https://github.com/Grigor159) <sub>&#64;Grigor159</sub> | **9** | 7 | 0 | 0 | 0 |
-| 988 | [KarenDanielyan](https://github.com/KarenDanielyan) <sub>&#64;KarenDanielyan</sub> | **9** | 6 | 0 | 0 | 1 |
-| 989 | [Artur Harutyunyan](https://github.com/ArturHarutyunyan1) <sub>&#64;ArturHarutyunyan1</sub> | **9** | 6 | 0 | 0 | 0 |
-| 990 | [Arman Mesropyan](https://github.com/armanmesropyan) <sub>&#64;armanmesropyan</sub> | **9** | 6 | 0 | 0 | 0 |
-| 991 | [creator](https://github.com/aregchatalyan) <sub>&#64;aregchatalyan</sub> | **9** | 6 | 1 | 0 | 0 |
-| 992 | [Artyom Hayrapetyan](https://github.com/Artyom7577) <sub>&#64;Artyom7577</sub> | **9** | 6 | 0 | 0 | 0 |
-| 993 | [David Arakelyan](https://github.com/barigisherdzez) <sub>&#64;barigisherdzez</sub> | **9** | 5 | 0 | 0 | 0 |
-| 994 | [Violeta Azatyan](https://github.com/azatyanviola) <sub>&#64;azatyanviola</sub> | **9** | 5 | 0 | 0 | 0 |
-| 995 | [Hakob Hakobyan](https://github.com/hakobhn) <sub>&#64;hakobhn</sub> | **9** | 5 | 2 | 0 | 0 |
-| 996 | [Levon Harutyunyan](https://github.com/Levon930) <sub>&#64;Levon930</sub> | **9** | 5 | 0 | 0 | 0 |
-| 997 | [Mher](https://github.com/MherAnanyan) <sub>&#64;MherAnanyan</sub> | **9** | 5 | 0 | 0 | 0 |
-| 998 | [melontron](https://github.com/melontron) <sub>&#64;melontron</sub> | **9** | 4 | 2 | 0 | 1 |
-| 999 | [lisp3r](https://github.com/lisp3r) <sub>&#64;lisp3r</sub> | **9** | 3 | 1 | 0 | 1 |
-| 1000 | [Avetisyan Danila](https://github.com/Avetisyan-Danila) <sub>&#64;Avetisyan-Danila</sub> | **9** | 1 | 0 | 0 | 0 |
+| 978 | [Yesayi Babakhanyan](https://github.com/yesayi98) <sub>&#64;yesayi98</sub> | **10** | 6 | 2 | 0 | 0 |
+| 979 | [Martin Hakobyan](https://github.com/Martinhak7655) <sub>&#64;Martinhak7655</sub> | **10** | 6 | 0 | 0 | 0 |
+| 980 | [Sebastian Grisales](https://github.com/heysebas) <sub>&#64;heysebas</sub> | **9** | 8 | 0 | 0 | 1 |
+| 981 | [Andrey Arakelyan](https://github.com/andryush) <sub>&#64;andryush</sub> | **9** | 8 | 0 | 0 | 0 |
+| 982 | [Wladimir Kaminski](https://github.com/rtql) <sub>&#64;rtql</sub> | **9** | 8 | 0 | 0 | 0 |
+| 983 | [Tigran Ghazaryan](https://github.com/ARM-TigRRR) <sub>&#64;ARM-TigRRR</sub> | **9** | 8 | 0 | 0 | 0 |
+| 984 | [David Sargsyan](https://github.com/sargsiann) <sub>&#64;sargsiann</sub> | **9** | 7 | 1 | 0 | 0 |
+| 985 | [amirkhanyan11](https://github.com/amirkhanyan11) <sub>&#64;amirkhanyan11</sub> | **9** | 7 | 0 | 0 | 0 |
+| 986 | [Dmitry Petrov](https://github.com/dmitrypetrov-dev) <sub>&#64;dmitrypetrov-dev</sub> | **9** | 7 | 0 | 0 | 0 |
+| 987 | [Levon Sargsyan](https://github.com/levonsargsyan1990) <sub>&#64;levonsargsyan1990</sub> | **9** | 7 | 0 | 0 | 0 |
+| 988 | [Grigor](https://github.com/Grigor159) <sub>&#64;Grigor159</sub> | **9** | 7 | 0 | 0 | 0 |
+| 989 | [KarenDanielyan](https://github.com/KarenDanielyan) <sub>&#64;KarenDanielyan</sub> | **9** | 6 | 0 | 0 | 1 |
+| 990 | [Artur Harutyunyan](https://github.com/ArturHarutyunyan1) <sub>&#64;ArturHarutyunyan1</sub> | **9** | 6 | 0 | 0 | 0 |
+| 991 | [Arman Mesropyan](https://github.com/armanmesropyan) <sub>&#64;armanmesropyan</sub> | **9** | 6 | 0 | 0 | 0 |
+| 992 | [creator](https://github.com/aregchatalyan) <sub>&#64;aregchatalyan</sub> | **9** | 6 | 1 | 0 | 0 |
+| 993 | [Artyom Hayrapetyan](https://github.com/Artyom7577) <sub>&#64;Artyom7577</sub> | **9** | 6 | 0 | 0 | 0 |
+| 994 | [David Arakelyan](https://github.com/barigisherdzez) <sub>&#64;barigisherdzez</sub> | **9** | 5 | 0 | 0 | 0 |
+| 995 | [Violeta Azatyan](https://github.com/azatyanviola) <sub>&#64;azatyanviola</sub> | **9** | 5 | 0 | 0 | 0 |
+| 996 | [Hakob Hakobyan](https://github.com/hakobhn) <sub>&#64;hakobhn</sub> | **9** | 5 | 2 | 0 | 0 |
+| 997 | [Levon Harutyunyan](https://github.com/Levon930) <sub>&#64;Levon930</sub> | **9** | 5 | 0 | 0 | 0 |
+| 998 | [Mher](https://github.com/MherAnanyan) <sub>&#64;MherAnanyan</sub> | **9** | 5 | 0 | 0 | 0 |
+| 999 | [melontron](https://github.com/melontron) <sub>&#64;melontron</sub> | **9** | 4 | 2 | 0 | 1 |
+| 1000 | [lisp3r](https://github.com/lisp3r) <sub>&#64;lisp3r</sub> | **9** | 3 | 1 | 0 | 1 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,462 of 2,405 discovered developers (943 awaiting measurement).
+- **Measured:** 1,462 of 2,402 discovered developers (940 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 117 of 135 in round 1.

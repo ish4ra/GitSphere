@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/alenfour"><img src="https://avatars.githubusercontent.com/u/21028029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alenfour"><b>Alenfour</b></a><br><sub>&#64;alenfour</sub></td>
-<td align="right"><b>659</b></td>
+<td align="right"><b>660</b></td>
 <td align="right">32</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/rooootdev"><img src="https://avatars.githubusercontent.com/u/103732419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rooootdev"><b>roooot</b></a><br><sub>&#64;rooootdev</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">20</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
+<td align="right"><b>598</b></td>
+<td align="right">22</td>
+<td><sub>Vienna, Austria, Europe</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/enyo"><img src="https://avatars.githubusercontent.com/u/133277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enyo"><b>Mat Simon</b></a><br><sub>&#64;enyo</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">167</td>
 <td><sub>Vienna, Austria</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/adokhugi"><img src="https://avatars.githubusercontent.com/u/49327712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adokhugi"><b>Claus Volko</b></a><br><sub>&#64;adokhugi</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">22</td>
-<td><sub>Vienna, Austria, Europe</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

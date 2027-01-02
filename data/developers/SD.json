@@ -5,7 +5,7 @@
 "country": {"code":"SD","name":"Sudan","slug":"sudan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1460,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1458,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":106,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOC1jisQ","login":"sealsoro","name":"💫 soro , eve .","url":"https://github.com/sealsoro","avatarUrl":"https://avatars.githubusercontent.com/u/190374577?s=80&v=4","followers":446,"publicRepos":10,"location":"DW, FSKN, MCYT, or with oomfs °0°","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"U_kgDODn-Gzw","login":"demonbell3","name":"❤️ . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ >ᴗ<","url":"https://github.com/demonbell3","avatarUrl":"https://avatars.githubusercontent.com/u/243238607?s=80&v=4","followers":390,"publicRepos":3,"location":"Hellaverse, Forsaken/DW, CRK or Fnaf ! | 🌈","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
@@ -24,7 +24,7 @@
   {"rank":15,"id":"U_kgDOB0HIDQ","login":"Muawia24","name":"Ahmed Muawia","url":"https://github.com/Muawia24","avatarUrl":"https://avatars.githubusercontent.com/u/121751565?s=80&v=4","followers":100,"publicRepos":40,"location":"Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":16,"id":"MDQ6VXNlcjE2MTY0Nzkz","login":"phr3nzy","name":"Osama Adil","url":"https://github.com/phr3nzy","avatarUrl":"https://avatars.githubusercontent.com/u/16164793?s=80&v=4","followers":87,"publicRepos":39,"location":"Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":17,"id":"MDQ6VXNlcjQ0MDA5NzYw","login":"saeedo201","name":"Saeed Ahmeed","url":"https://github.com/saeedo201","avatarUrl":"https://avatars.githubusercontent.com/u/44009760?s=80&v=4","followers":77,"publicRepos":27,"location":"sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
-  {"rank":18,"id":"MDQ6VXNlcjE4MzAzMzkw","login":"the94air","name":"Abdalla Arbab","url":"https://github.com/the94air","avatarUrl":"https://avatars.githubusercontent.com/u/18303390?s=80&v=4","followers":72,"publicRepos":25,"location":"Khartoum, Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
+  {"rank":18,"id":"MDQ6VXNlcjE4MzAzMzkw","login":"the94air","name":"Abdalla Arbab","url":"https://github.com/the94air","avatarUrl":"https://avatars.githubusercontent.com/u/18303390?s=80&v=4","followers":72,"publicRepos":25,"location":"Khartoum, Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":19,"id":"MDQ6VXNlcjQ5NTI3MzY=","login":"vzool","name":"Abdelaziz Elrashed","url":"https://github.com/vzool","avatarUrl":"https://avatars.githubusercontent.com/u/4952736?s=80&v=4","followers":63,"publicRepos":494,"location":"Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":20,"id":"MDQ6VXNlcjIzNDQzMTUw","login":"HussamAdil","name":"Hussam Adil","url":"https://github.com/HussamAdil","avatarUrl":"https://avatars.githubusercontent.com/u/23443150?s=80&v=4","followers":58,"publicRepos":60,"location":"Sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":21,"id":"U_kgDOCkar0A","login":"Amar-Dev1","name":"Amar","url":"https://github.com/Amar-Dev1","avatarUrl":"https://avatars.githubusercontent.com/u/172403664?s=80&v=4","followers":57,"publicRepos":47,"location":"Sudan, Khartoum","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCuOFGQ","login":"dreamsmokecmepthuk","name":null,"url":"https://github.com/dreamsmokecmepthuk","avatarUrl":"https://avatars.githubusercontent.com/u/182682905?s=80&v=4","followers":0,"publicRepos":5,"location":"Sudan (SD)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjgzMzAzMTg4","login":"ElfatihSaeed","name":"Elfatih Saeed","url":"https://github.com/ElfatihSaeed","avatarUrl":"https://avatars.githubusercontent.com/u/83303188?s=80&v=4","followers":0,"publicRepos":5,"location":"khartoum - Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "0d432d0c67edc4ae",
-"updatedAt": "2027-01-02T04:09:11.316Z",
+"contentHash": "f05fd0065b60b96a",
+"updatedAt": "2027-01-02T05:34:03.264Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T04:09:11.316Z"
+"generatedAt": "2027-01-02T05:34:03.264Z"
 }

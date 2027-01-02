@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:ada5fb83"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Romania","kind":"organizations","queue":[{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T19:54:08.490Z","stats":{"splits":4,"leaves":4,"pages":4}},
+"active": {"term":"Romania","kind":"organizations","queue":[{"metric":[0,781250],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T19:54:08.490Z","stats":{"splits":7,"leaves":7,"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":601,"pages":540,"accounts":25015},
+"stats": {"requests":607,"pages":543,"accounts":25015},
 "updatedAt": "2027-01-01T19:54:08.490Z"
 }

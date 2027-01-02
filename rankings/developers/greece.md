@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/ypersyntelykos"><img src="https://avatars.githubusercontent.com/u/10236771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ypersyntelykos"><b>ypersyntelykos</b></a><br><sub>&#64;ypersyntelykos</sub></td>
-<td align="right"><b>740</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">61</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/stevsharp"><img src="https://avatars.githubusercontent.com/u/1948318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevsharp"><b>Spyros Ponaris</b></a><br><sub>&#64;stevsharp</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>667</b></td>
 <td align="right">134</td>
 <td><sub>Athens Greece</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/hackerd2020"><img src="https://avatars.githubusercontent.com/u/67505023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hackerd2020"><b>hackerd2020</b></a><br><sub>&#64;hackerd2020</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">1</td>
 <td><sub>Kolonaki</sub></td>
 </tr>
@@ -1428,7 +1428,7 @@
 | 770 | [Aggelos Gesoulis](https://github.com/anges244) <sub>&#64;anges244</sub> | **39** | 3 | <sub>Thessaloniki, Greece</sub> |
 | 771 | [Symeon Papadopoulos](https://github.com/kleinmind) <sub>&#64;kleinmind</sub> | **39** | 2 | <sub>Thessaloniki, Greece</sub> |
 | 772 | [Pavlos Kokozidis](https://github.com/paulkokos) <sub>&#64;paulkokos</sub> | **38** | 95 | <sub>Thesaloniki, Greece</sub> |
-| 773 | [Michalis Molfetas](https://github.com/greekfetacheese) <sub>&#64;greekfetacheese</sub> | **38** | 45 | <sub>Greece</sub> |
+| 773 | [Michalis Molfetas](https://github.com/greekfetacheese) <sub>&#64;greekfetacheese</sub> | **38** | 46 | <sub>Greece</sub> |
 | 774 | [Yiannis Tsampoulatidis](https://github.com/itsam) <sub>&#64;itsam</sub> | **38** | 44 | <sub>Thessaloniki Greece</sub> |
 | 775 | [Giorgos Avramidis](https://github.com/tdgs) <sub>&#64;tdgs</sub> | **38** | 42 | <sub>Athens, Greece</sub> |
 | 776 | [Ilias Sarantopoulos](https://github.com/isaranto) <sub>&#64;isaranto</sub> | **38** | 40 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

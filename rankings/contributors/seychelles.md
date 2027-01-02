@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../seychelles.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/seychelles.md">👥<br><sub>Developers</sub><br><sub>🟢 196</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 54</sub> |
+| <a href="../seychelles.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/seychelles.md">👥<br><sub>Developers</sub><br><sub>🟢 196</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 55</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>54</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>55</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
 
 </div>
 
@@ -440,6 +440,15 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/dnblack3"><img src="https://avatars.githubusercontent.com/u/11405264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnblack3"><b>Darrach</b></a><br><sub>&#64;dnblack3 · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/Ebixx-Dracion"><img src="https://avatars.githubusercontent.com/u/192394520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebixx-Dracion"><b>Ebixx</b></a><br><sub>&#64;Ebixx-Dracion · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/1337gamesnl"><img src="https://avatars.githubusercontent.com/u/256844778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1337gamesnl"><b>1337gamesnl</b></a><br><sub>&#64;1337gamesnl · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/altitudetechnologies"><img src="https://avatars.githubusercontent.com/u/347271709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altitudetechnologies"><b>Altitude Technologies LTD</b></a><br><sub>&#64;altitudetechnologies · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/EX-EDGE"><img src="https://avatars.githubusercontent.com/u/321694494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EX-EDGE"><b>FX-EDGE</b></a><br><sub>&#64;EX-EDGE · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Seychelles-CompanyRegistration"><img src="https://avatars.githubusercontent.com/u/260592101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seychelles-CompanyRegistration"><b>Seychelles Company Registration</b></a><br><sub>&#64;Seychelles-CompanyRegistration · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/seychellestrusts11-byte"><img src="https://avatars.githubusercontent.com/u/245182198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seychellestrusts11-byte"><b>Seychellestrusts</b></a><br><sub>&#64;seychellestrusts11-byte · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/thegameroomnl"><img src="https://avatars.githubusercontent.com/u/256113370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thegameroomnl"><b>Daniel</b></a><br><sub>&#64;thegameroomnl · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/xoibit13"><img src="https://avatars.githubusercontent.com/u/372098787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xoibit13"><b>XOIBIT</b></a><br><sub>&#64;xoibit13 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

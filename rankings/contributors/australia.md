@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/kim-em"><img src="https://avatars.githubusercontent.com/u/477956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kim-em"><b>Kim Morrison</b></a><br><sub>&#64;kim-em · 754 followers</sub></td>
+<td><a href="https://github.com/kim-em"><img src="https://avatars.githubusercontent.com/u/477956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kim-em"><b>Kim Morrison</b></a><br><sub>&#64;kim-em · 755 followers</sub></td>
 <td align="right"><b>72,050</b></td>
 <td align="right">49,699</td>
 <td align="right">9,585</td>
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Hona"><img src="https://avatars.githubusercontent.com/u/10430890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hona"><b>Luke Parker</b></a><br><sub>&#64;Hona · 858 followers</sub></td>
+<td><a href="https://github.com/Hona"><img src="https://avatars.githubusercontent.com/u/10430890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hona"><b>Luke Parker</b></a><br><sub>&#64;Hona · 864 followers</sub></td>
 <td align="right"><b>31,697</b></td>
 <td align="right">23,563</td>
 <td align="right">7,633</td>
@@ -1334,10 +1334,10 @@
 | 490 | [AHdark](https://github.com/AH-dark) <sub>&#64;AH-dark</sub> | **562** | 531 | 14 | 0 | 3 |
 | 491 | [Adolfo](https://github.com/adolfoweloy) <sub>&#64;adolfoweloy</sub> | **559** | 530 | 8 | 0 | 11 |
 | 492 | [Matt Johnston](https://github.com/mkj) <sub>&#64;mkj</sub> | **559** | 418 | 104 | 24 | 2 |
-| 493 | [Sam Wilson](https://github.com/samwilson) <sub>&#64;samwilson</sub> | **557** | 414 | 110 | 19 | 13 |
-| 494 | [Brad Heffernan](https://github.com/BradHeff) <sub>&#64;BradHeff</sub> | **553** | 458 | 84 | 0 | 0 |
-| 495 | [Anchen](https://github.com/mzbac) <sub>&#64;mzbac</sub> | **551** | 525 | 7 | 0 | 4 |
-| 496 | [Graeme](https://github.com/graemefoster) <sub>&#64;graemefoster</sub> | **548** | 488 | 29 | 5 | 14 |
+| 493 | [Graeme](https://github.com/graemefoster) <sub>&#64;graemefoster</sub> | **558** | 492 | 33 | 5 | 16 |
+| 494 | [Sam Wilson](https://github.com/samwilson) <sub>&#64;samwilson</sub> | **557** | 414 | 110 | 19 | 13 |
+| 495 | [Brad Heffernan](https://github.com/BradHeff) <sub>&#64;BradHeff</sub> | **553** | 458 | 84 | 0 | 0 |
+| 496 | [Anchen](https://github.com/mzbac) <sub>&#64;mzbac</sub> | **551** | 525 | 7 | 0 | 4 |
 | 497 | [GUNNER](https://github.com/ashishachopra) <sub>&#64;ashishachopra</sub> | **547** | 445 | 1 | 0 | 0 |
 | 498 | [Andrew Wong](https://github.com/featherbear) <sub>&#64;featherbear</sub> | **545** | 509 | 5 | 5 | 3 |
 | 499 | [Adam Burmister](https://github.com/adamburmister) <sub>&#64;adamburmister</sub> | **545** | 363 | 119 | 9 | 50 |
@@ -1694,9 +1694,9 @@
 | 834 | [Damian Demasi](https://github.com/Colo-Codes) <sub>&#64;Colo-Codes</sub> | **167** | 146 | 8 | 0 | 0 |
 | 835 | [Cong Nguyen](https://github.com/rampadc) <sub>&#64;rampadc</sub> | **167** | 139 | 15 | 2 | 1 |
 | 836 | [Manodeep Sinha](https://github.com/manodeep) <sub>&#64;manodeep</sub> | **167** | 12 | 37 | 42 | 72 |
-| 837 | [Ahad Chowdhury](https://github.com/maacpiash) <sub>&#64;maacpiash</sub> | **165** | 152 | 6 | 0 | 0 |
-| 838 | [Stu Eggerton](https://github.com/gitstua) <sub>&#64;gitstua</sub> | **165** | 142 | 4 | 2 | 1 |
-| 839 | [Ben Schwarz](https://github.com/benschwarz) <sub>&#64;benschwarz</sub> | **164** | 150 | 4 | 7 | 2 |
+| 837 | [Ben Schwarz](https://github.com/benschwarz) <sub>&#64;benschwarz</sub> | **166** | 151 | 5 | 7 | 2 |
+| 838 | [Ahad Chowdhury](https://github.com/maacpiash) <sub>&#64;maacpiash</sub> | **165** | 152 | 6 | 0 | 0 |
+| 839 | [Stu Eggerton](https://github.com/gitstua) <sub>&#64;gitstua</sub> | **165** | 142 | 4 | 2 | 1 |
 | 840 | [Artem Shubovych](https://github.com/shybovycha) <sub>&#64;shybovycha</sub> | **163** | 158 | 0 | 0 | 0 |
 | 841 | [Naag](https://github.com/NaagAlgates) <sub>&#64;NaagAlgates</sub> | **163** | 120 | 15 | 0 | 6 |
 | 842 | [Dylan McCarthy](https://github.com/dylan-mccarthy) <sub>&#64;dylan-mccarthy</sub> | **162** | 134 | 14 | 1 | 0 |
@@ -1724,10 +1724,10 @@
 | 864 | [Andrei Filippov](https://github.com/filippov-au) <sub>&#64;filippov-au</sub> | **152** | 110 | 19 | 2 | 0 |
 | 865 | [Jestin Roy](https://github.com/mr-jestin-roy) <sub>&#64;mr-jestin-roy</sub> | **151** | 137 | 7 | 1 | 0 |
 | 866 | [Pradeep Loganathan](https://github.com/PradeepLoganathan) <sub>&#64;PradeepLoganathan</sub> | **151** | 127 | 13 | 0 | 0 |
-| 867 | [Raphael Gaschignard](https://github.com/rtpg) <sub>&#64;rtpg</sub> | **151** | 89 | 22 | 8 | 11 |
-| 868 | [Sudhanshu Mishra](https://github.com/mishrsud) <sub>&#64;mishrsud</sub> | **150** | 131 | 12 | 0 | 0 |
-| 869 | [Leevi Graham](https://github.com/leevigraham) <sub>&#64;leevigraham</sub> | **149** | 123 | 7 | 1 | 12 |
-| 870 | [Jason Shin](https://github.com/JasonShin) <sub>&#64;JasonShin</sub> | **149** | 107 | 38 | 3 | 0 |
+| 867 | [Sudhanshu Mishra](https://github.com/mishrsud) <sub>&#64;mishrsud</sub> | **150** | 131 | 12 | 0 | 0 |
+| 868 | [Leevi Graham](https://github.com/leevigraham) <sub>&#64;leevigraham</sub> | **149** | 123 | 7 | 1 | 12 |
+| 869 | [Jason Shin](https://github.com/JasonShin) <sub>&#64;JasonShin</sub> | **149** | 107 | 38 | 3 | 0 |
+| 870 | [Raphael Gaschignard](https://github.com/rtpg) <sub>&#64;rtpg</sub> | **149** | 89 | 22 | 8 | 9 |
 | 871 | [Emil Kloeden](https://github.com/emilkloeden) <sub>&#64;emilkloeden</sub> | **149** | 58 | 41 | 0 | 41 |
 | 872 | [Peter Georgeson](https://github.com/supernifty) <sub>&#64;supernifty</sub> | **148** | 143 | 0 | 0 | 1 |
 | 873 | [PiggyPiglet](https://github.com/PiggyPiglet) <sub>&#64;PiggyPiglet</sub> | **148** | 89 | 40 | 6 | 3 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,392 of 2,500 discovered developers (1,108 awaiting measurement).
+- **Measured:** 1,392 of 2,497 discovered developers (1,105 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

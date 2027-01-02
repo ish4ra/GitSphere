@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Angellatoky"><img src="https://avatars.githubusercontent.com/u/181120440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angellatoky"><b>Harilanto Angella</b></a><br><sub>&#64;Angellatoky</sub></td>
-<td align="right"><b>866</b></td>
+<td align="right"><b>867</b></td>
 <td align="right">7</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/AnachiAndria"><img src="https://avatars.githubusercontent.com/u/110989600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnachiAndria"><b>Achina ANDRIA</b></a><br><sub>&#64;AnachiAndria</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">22</td>
+<td><sub>MADAGASCAR</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/MandaHarou"><img src="https://avatars.githubusercontent.com/u/176880586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MandaHarou"><b>Andrainiony Manda Aroniaina</b></a><br><sub>&#64;MandaHarou</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">32</td>
 <td><sub>madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/tiavina-mika"><img src="https://avatars.githubusercontent.com/u/42656064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiavina-mika"><b>Tiavina Michael Ralainirina</b></a><br><sub>&#64;tiavina-mika</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">232</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/valdoth"><img src="https://avatars.githubusercontent.com/u/50540492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valdoth"><b>NDIMBIARISOA Valdo Tsiaro Hasina</b></a><br><sub>&#64;valdoth</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">75</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Nandrianinaraobelina"><img src="https://avatars.githubusercontent.com/u/196411582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nandrianinaraobelina"><b>&#64;Nandrianina</b></a><br><sub>&#64;Nandrianinaraobelina</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">28</td>
 <td><sub>Fianarantsoa Andrainjato (Madagascar 🇲🇬)</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/AnachiAndria"><img src="https://avatars.githubusercontent.com/u/110989600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnachiAndria"><b>Achina ANDRIA</b></a><br><sub>&#64;AnachiAndria</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">22</td>
-<td><sub>MADAGASCAR</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

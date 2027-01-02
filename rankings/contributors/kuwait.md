@@ -36,17 +36,17 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/BAWES"><img src="https://avatars.githubusercontent.com/u/5470101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAWES"><b>Khalid Al-Mutawa</b></a><br><sub>&#64;BAWES · 24 followers</sub></td>
-<td align="right"><b>11,136</b></td>
-<td align="right">2,679</td>
-<td align="right">6,277</td>
-<td align="right">702</td>
-<td align="right">1,414</td>
+<td align="right"><b>11,823</b></td>
+<td align="right">2,735</td>
+<td align="right">6,755</td>
+<td align="right">805</td>
+<td align="right">1,461</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SiteQ8"><img src="https://avatars.githubusercontent.com/u/311682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiteQ8"><b>Ali AlEnezi</b></a><br><sub>&#64;SiteQ8 · 29 followers</sub></td>
-<td align="right"><b>10,322</b></td>
-<td align="right">10,112</td>
+<td align="right"><b>9,566</b></td>
+<td align="right">9,356</td>
 <td align="right">109</td>
 <td align="right">7</td>
 <td align="right">4</td>
@@ -1539,7 +1539,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **6,277** | #2 |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **6,755** | #2 |
 | 🥈 | [Kuwait Computer Repair on Call](https://github.com/quadrillion-q8) <sub>&#64;quadrillion-q8</sub> | **818** | #4 |
 | 🥉 | [Mubder Alfaris](https://github.com/Mubder) <sub>&#64;Mubder</sub> | **406** | #6 |
 | 4 | [Synapse-Solutions](https://github.com/Synapsekw) <sub>&#64;Synapsekw</sub> | **390** | #1 |
@@ -1557,7 +1557,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **702** | #2 |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **805** | #2 |
 | 🥈 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **40** | #16 |
 | 🥉 | [Abdalrahman Albthali](https://github.com/albthali) <sub>&#64;albthali</sub> | **15** | #382 |
 | 4 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **7** | #3 |
@@ -1575,7 +1575,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **1,414** | #2 |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **1,461** | #2 |
 | 🥈 | [anajar](https://github.com/a-najar) <sub>&#64;a-najar</sub> | **84** | #57 |
 | 🥉 | [Ahmad Mollaei](https://github.com/lonlydwolf) <sub>&#64;lonlydwolf</sub> | **54** | #15 |
 | 4 | [Mubder Alfaris](https://github.com/Mubder) <sub>&#64;Mubder</sub> | **37** | #6 |

@@ -1126,7 +1126,7 @@
 | 484 | [Moskah Co.](https://github.com/moskah2024) <sub>&#64;moskah2024</sub> | **3** | 0 | <sub>Misurata-Libya</sub> |
 | 485 | [olfa&#95;nasser](https://github.com/Olfanasser) <sub>&#64;Olfanasser</sub> | **3** | 0 | <sub>alzawia,libya</sub> |
 | 486 | [Salama Elrabey](https://github.com/Salamaelrabey) <sub>&#64;Salamaelrabey</sub> | **3** | 0 | <sub>Libya</sub> |
-| 487 | [ULDY](https://github.com/Uldy-USDBOT) <sub>&#64;Uldy-USDBOT</sub> | **2** | 60 | <sub>Libya</sub> |
+| 487 | [ULDY](https://github.com/Uldy-USDBOT) <sub>&#64;Uldy-USDBOT</sub> | **2** | 61 | <sub>Libya</sub> |
 | 488 | [Ayoub](https://github.com/Ayuob) <sub>&#64;Ayuob</sub> | **2** | 50 | <sub>Libya</sub> |
 | 489 | [Mansour Omran](https://github.com/elmandodge) <sub>&#64;elmandodge</sub> | **2** | 34 | <sub>Tripoli - Libya</sub> |
 | 490 | [Mohammed Hamza](https://github.com/mohammedhamza123) <sub>&#64;mohammedhamza123</sub> | **2** | 29 | <sub>Libya</sub> |

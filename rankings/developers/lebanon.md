@@ -472,38 +472,38 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/sboghossian"><img src="https://avatars.githubusercontent.com/u/51855857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sboghossian"><b>Stephane Boghossian</b></a><br><sub>&#64;sboghossian</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">80</td>
+<td><sub>Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/abdallahmoubarak"><img src="https://avatars.githubusercontent.com/u/112470831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahmoubarak"><b>Abdallah Moubarak</b></a><br><sub>&#64;abdallahmoubarak</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">69</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/AlaaAlsalem"><img src="https://avatars.githubusercontent.com/u/45306358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlaaAlsalem"><b>Aladdin Alsalem</b></a><br><sub>&#64;AlaaAlsalem</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">58</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/moehamade"><img src="https://avatars.githubusercontent.com/u/69801237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moehamade"><b>Moe Hamade</b></a><br><sub>&#64;moehamade</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">25</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/mahmoudhamwi"><img src="https://avatars.githubusercontent.com/u/48806650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmoudhamwi"><b>Mahmoud</b></a><br><sub>&#64;mahmoudhamwi</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">9</td>
 <td><sub>Lebanon, Tripoli</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/sboghossian"><img src="https://avatars.githubusercontent.com/u/51855857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sboghossian"><b>Stephane Boghossian</b></a><br><sub>&#64;sboghossian</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">80</td>
-<td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

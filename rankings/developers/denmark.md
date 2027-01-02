@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/davsclaus"><img src="https://avatars.githubusercontent.com/u/477100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davsclaus"><b>Claus Ibsen</b></a><br><sub>&#64;davsclaus</sub></td>
-<td align="right"><b>711</b></td>
+<td align="right"><b>715</b></td>
 <td align="right">77</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -333,14 +333,14 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Cwackz"><img src="https://avatars.githubusercontent.com/u/72893853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cwackz"><b>Benjamin</b></a><br><sub>&#64;Cwackz</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">23</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/cafkafk"><img src="https://avatars.githubusercontent.com/u/89321978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafkafk"><b>Christina Sørensen</b></a><br><sub>&#64;cafkafk</sub></td>
-<td align="right"><b>602</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">43</td>
 <td><sub>Denmark 🇩🇰</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

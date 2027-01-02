@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/pjchender"><img src="https://avatars.githubusercontent.com/u/13399740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjchender"><b>Aaron Chen</b></a><br><sub>&#64;pjchender</sub></td>
 <td align="right"><b>814</b></td>
-<td align="right">93</td>
+<td align="right">68</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/kdchang"><img src="https://avatars.githubusercontent.com/u/2097473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdchang"><b>KD Chang</b></a><br><sub>&#64;kdchang</sub></td>
-<td align="right"><b>775</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">61</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/x200706"><img src="https://avatars.githubusercontent.com/u/99391710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x200706"><b>Chris</b></a><br><sub>&#64;x200706</sub></td>
-<td align="right"><b>682</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">75</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narumiruna"><b>なるみ</b></a><br><sub>&#64;narumiruna</sub></td>
 <td align="right"><b>602</b></td>
-<td align="right">379</td>
+<td align="right">380</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -751,10 +751,10 @@
 | 117 | [Yea Chen](https://github.com/yeataro) <sub>&#64;yeataro</sub> | **416** | 126 | <sub>Taipei, Taiwan</sub> |
 | 118 | [FrankWang](https://github.com/eternnoir) <sub>&#64;eternnoir</sub> | **414** | 192 | <sub>Taiwan</sub> |
 | 119 | [sunset](https://github.com/sunset1995) <sub>&#64;sunset1995</sub> | **412** | 50 | <sub>Hsinchu, Taiwan</sub> |
-| 120 | [Po-Lung Wang](https://github.com/Brownwang0426) <sub>&#64;Brownwang0426</sub> | **407** | 14 | <sub>Taipei, Taiwan</sub> |
-| 121 | [Gianni Hong](https://github.com/kkpan11) <sub>&#64;kkpan11</sub> | **405** | 4,250 | <sub>Taipei, Taiwan</sub> |
-| 122 | [Larry Lu](https://github.com/LarryLuTW) <sub>&#64;LarryLuTW</sub> | **404** | 48 | <sub>Taiwan</sub> |
-| 123 | [Willie](https://github.com/runkids) <sub>&#64;runkids</sub> | **403** | 58 | <sub>Taiwan</sub> |
+| 120 | [Willie](https://github.com/runkids) <sub>&#64;runkids</sub> | **411** | 58 | <sub>Taiwan</sub> |
+| 121 | [Po-Lung Wang](https://github.com/Brownwang0426) <sub>&#64;Brownwang0426</sub> | **407** | 14 | <sub>Taipei, Taiwan</sub> |
+| 122 | [Gianni Hong](https://github.com/kkpan11) <sub>&#64;kkpan11</sub> | **405** | 4,250 | <sub>Taipei, Taiwan</sub> |
+| 123 | [Larry Lu](https://github.com/LarryLuTW) <sub>&#64;LarryLuTW</sub> | **404** | 48 | <sub>Taiwan</sub> |
 | 124 | [Shengyou Fan](https://github.com/shengyou) <sub>&#64;shengyou</sub> | **402** | 134 | <sub>Taipei, Taiwan</sub> |
 | 125 | [SerKo](https://github.com/serkodev) <sub>&#64;serkodev</sub> | **402** | 86 | <sub>Taiwan</sub> |
 | 126 | [Chu-Siang Lai](https://github.com/chusiang) <sub>&#64;chusiang</sub> | **400** | 198 | <sub>Hsinchu County, Taiwan</sub> |

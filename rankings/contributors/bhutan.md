@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/rinzindorjit"><img src="https://avatars.githubusercontent.com/u/176378053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinzindorjit"><b>B4U Esports</b></a><br><sub>&#64;rinzindorjit · 1 followers</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">102</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/Tasshi"><img src="https://avatars.githubusercontent.com/u/100692735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tasshi"><b>Tashi Phuntsho</b></a><br><sub>&#64;Tasshi · 0 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">80</td>
@@ -367,21 +376,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/AmitPokhrel05082002"><img src="https://avatars.githubusercontent.com/u/129354623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmitPokhrel05082002"><b>Amit Sharma</b></a><br><sub>&#64;AmitPokhrel05082002 · 6 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">85</td>
 <td align="right">1</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/rinzindorjit"><img src="https://avatars.githubusercontent.com/u/176378053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinzindorjit"><b>B4U Esports</b></a><br><sub>&#64;rinzindorjit · 1 followers</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">95</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>

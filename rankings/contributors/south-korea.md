@@ -1618,11 +1618,11 @@
 | 758 | [BornToVision](https://github.com/neverabandon80) <sub>&#64;neverabandon80</sub> | **124** | 45 | 5 | 0 | 0 |
 | 759 | [Jason Juhyun Kim](https://github.com/mtinet) <sub>&#64;mtinet</sub> | **123** | 105 | 3 | 0 | 0 |
 | 760 | [Juyoung Kim](https://github.com/wndudwkd003) <sub>&#64;wndudwkd003</sub> | **121** | 109 | 0 | 0 | 0 |
-| 761 | [Haewon Shin](https://github.com/haew0nsh1n) <sub>&#64;haew0nsh1n</sub> | **121** | 93 | 7 | 0 | 0 |
-| 762 | [Hyeonho Lee (Ethan)](https://github.com/ethznn) <sub>&#64;ethznn</sub> | **121** | 84 | 13 | 0 | 14 |
-| 763 | [Marshall Kim](https://github.com/synthdnb) <sub>&#64;synthdnb</sub> | **121** | 76 | 40 | 0 | 1 |
-| 764 | [coffee kimchi](https://github.com/Cup-Of-Liber-Tea) <sub>&#64;Cup-Of-Liber-Tea</sub> | **121** | 63 | 2 | 0 | 2 |
-| 765 | [Junbum Lee](https://github.com/Beomi) <sub>&#64;Beomi</sub> | **120** | 102 | 4 | 0 | 2 |
+| 761 | [Hyeonho Lee (Ethan)](https://github.com/ethznn) <sub>&#64;ethznn</sub> | **121** | 84 | 13 | 0 | 14 |
+| 762 | [Marshall Kim](https://github.com/synthdnb) <sub>&#64;synthdnb</sub> | **121** | 76 | 40 | 0 | 1 |
+| 763 | [coffee kimchi](https://github.com/Cup-Of-Liber-Tea) <sub>&#64;Cup-Of-Liber-Tea</sub> | **121** | 63 | 2 | 0 | 2 |
+| 764 | [Junbum Lee](https://github.com/Beomi) <sub>&#64;Beomi</sub> | **120** | 102 | 4 | 0 | 2 |
+| 765 | [Haewon Shin](https://github.com/haew0nsh1n) <sub>&#64;haew0nsh1n</sub> | **120** | 93 | 7 | 0 | 0 |
 | 766 | [JG](https://github.com/newmind) <sub>&#64;newmind</sub> | **120** | 68 | 29 | 0 | 0 |
 | 767 | [Jaewan Park](https://github.com/hueypark) <sub>&#64;hueypark</sub> | **118** | 114 | 1 | 0 | 0 |
 | 768 | [이정민 Jeongmin Lee](https://github.com/danmin20) <sub>&#64;danmin20</sub> | **118** | 113 | 2 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,357 of 2,500 discovered developers (1,143 awaiting measurement).
+- **Measured:** 1,357 of 2,498 discovered developers (1,141 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

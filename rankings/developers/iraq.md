@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/tatsumoto-ren"><img src="https://avatars.githubusercontent.com/u/69171671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatsumoto-ren"><b>Ren Tatsumoto</b></a><br><sub>&#64;tatsumoto-ren</sub></td>
-<td align="right"><b>796</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">13</td>
 <td><sub>Baghdad</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rahman-O"><img src="https://avatars.githubusercontent.com/u/56340698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahman-O"><b>Abdalrahman M.Mohhy</b></a><br><sub>&#64;rahman-O</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">20</td>
 <td><sub>Iraq</sub></td>
 </tr>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/keylase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keylase/nvidia-patch"><b>keylase/nvidia-patch</b></a><br><sub>This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to con…</sub></td>
-<td align="right"><b>4,945</b></td>
-<td align="right">397</td>
+<td align="right"><b>4,949</b></td>
+<td align="right">398</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/xlsx2csv"><b>dilshod/xlsx2csv</b></a><br><sub>Convert xslx to csv, it is fast, and works for huge xlsx files</sub></td>
 <td align="right"><b>1,782</b></td>
-<td align="right">339</td>
+<td align="right">348</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Maxmudjon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxmudjon/Get_MiHome_devices_token"><b>Maxmudjon/Get&#95;MiHome&#95;devices&#95;token</b></a><br><sub>Get Mi Home devices token Windows/MacOS app.</sub></td>
-<td align="right"><b>790</b></td>
+<td align="right"><b>791</b></td>
 <td align="right">72</td>
 <td>JavaScript</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/ramziddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramziddin/solid-skills"><b>ramziddin/solid-skills</b></a><br><sub>AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture</sub></td>
-<td align="right"><b>658</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">77</td>
 <td>—</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 78 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

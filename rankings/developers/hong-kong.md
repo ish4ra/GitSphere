@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/cain2"><img src="https://avatars.githubusercontent.com/u/4524003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cain2"><b>Cain</b></a><br><sub>&#64;cain2</sub></td>
-<td align="right"><b>730</b></td>
+<td align="right"><b>731</b></td>
 <td align="right">2</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/YiChenCityU"><img src="https://avatars.githubusercontent.com/u/12424523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YiChenCityU"><b>YiChenCityU</b></a><br><sub>&#64;YiChenCityU</sub></td>
-<td align="right"><b>662</b></td>
+<td align="right"><b>663</b></td>
 <td align="right">91</td>
 <td><sub>HongKong</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

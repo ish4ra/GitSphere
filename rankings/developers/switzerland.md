@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/andimarafioti"><img src="https://avatars.githubusercontent.com/u/9143109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andimarafioti"><b>Andrés Marafioti</b></a><br><sub>&#64;andimarafioti</sub></td>
-<td align="right"><b>701</b></td>
+<td align="right"><b>705</b></td>
 <td align="right">65</td>
 <td><sub>Bern, Switzerland</sub></td>
 </tr>
@@ -741,7 +741,7 @@
 | 107 | [Livio Brunner](https://github.com/BrunnerLivio) <sub>&#64;BrunnerLivio</sub> | **581** | 109 | <sub>Switzerland</sub> |
 | 108 | [Martin Larralde](https://github.com/althonos) <sub>&#64;althonos</sub> | **578** | 95 | <sub>Martigny, Switzerland</sub> |
 | 109 | [Martin Geisler](https://github.com/mgeisler) <sub>&#64;mgeisler</sub> | **569** | 218 | <sub>Switzerland</sub> |
-| 110 | [c22dev](https://github.com/c22dev) <sub>&#64;c22dev</sub> | **568** | 20 | <sub>Switzerland</sub> |
+| 110 | [c22dev](https://github.com/c22dev) <sub>&#64;c22dev</sub> | **569** | 20 | <sub>Switzerland</sub> |
 | 111 | [Skander Boudawara](https://github.com/skanderboudawara) <sub>&#64;skanderboudawara</sub> | **566** | 16 | <sub>Switzerland</sub> |
 | 112 | [Pascal Vizeli](https://github.com/pvizeli) <sub>&#64;pvizeli</sub> | **558** | 54 | <sub>Switzerland</sub> |
 | 113 | [Denys Vitali](https://github.com/denysvitali) <sub>&#64;denysvitali</sub> | **549** | 538 | <sub>Zürich, Switzerland</sub> |
@@ -788,8 +788,8 @@
 | 154 | [Erich Styger](https://github.com/ErichStyger) <sub>&#64;ErichStyger</sub> | **464** | 50 | <sub>Switzerland</sub> |
 | 155 | [David Buchmann](https://github.com/dbu) <sub>&#64;dbu</sub> | **463** | 65 | <sub>Switzerland</sub> |
 | 156 | [David Given](https://github.com/davidgiven) <sub>&#64;davidgiven</sub> | **462** | 111 | <sub>Zürich, Switzerland</sub> |
-| 157 | [Isidor Nikolic](https://github.com/isidorn) <sub>&#64;isidorn</sub> | **461** | 20 | <sub>Zürich, Switzerland</sub> |
-| 158 | [Mayank Mittal](https://github.com/Mayankm96) <sub>&#64;Mayankm96</sub> | **460** | 57 | <sub>Zurich, Switzerland</sub> |
+| 157 | [Mayank Mittal](https://github.com/Mayankm96) <sub>&#64;Mayankm96</sub> | **461** | 57 | <sub>Zurich, Switzerland</sub> |
+| 158 | [Isidor Nikolic](https://github.com/isidorn) <sub>&#64;isidorn</sub> | **461** | 20 | <sub>Zürich, Switzerland</sub> |
 | 159 | [Kumar Shridhar](https://github.com/kumar-shridhar) <sub>&#64;kumar-shridhar</sub> | **458** | 78 | <sub>Zürich, Switzerland</sub> |
 | 160 | [Alex Denisov](https://github.com/AlexDenisov) <sub>&#64;AlexDenisov</sub> | **456** | 89 | <sub>Zurich, Switzerland</sub> |
 | 161 | [David Barrat](https://github.com/dbrrt) <sub>&#64;dbrrt</sub> | **454** | 49 | <sub>Switzerland</sub> |
@@ -1440,7 +1440,7 @@
 | 782 | [Damian Senn](https://github.com/topaxi) <sub>&#64;topaxi</sub> | **112** | 233 | <sub>Bern Switzerland</sub> |
 | 783 | [Frédéric Junod](https://github.com/fredj) <sub>&#64;fredj</sub> | **112** | 218 | <sub>Switzerland</sub> |
 | 784 | [Rene K. Mueller](https://github.com/Spiritdude) <sub>&#64;Spiritdude</sub> | **112** | 106 | <sub>Switzerland</sub> |
-| 785 | [Mirek Rusin](https://github.com/mirek) <sub>&#64;mirek</sub> | **112** | 97 | <sub>Lausanne, Switzerland</sub> |
+| 785 | [Mirek Rusin](https://github.com/mirek) <sub>&#64;mirek</sub> | **112** | 95 | <sub>Lausanne, Switzerland</sub> |
 | 786 | [Thomas Gassmann](https://github.com/thomasgassmann) <sub>&#64;thomasgassmann</sub> | **112** | 93 | <sub>Switzerland</sub> |
 | 787 | [Kyle M. Douglass](https://github.com/kmdouglass) <sub>&#64;kmdouglass</sub> | **112** | 68 | <sub>Lausanne, Switzerland</sub> |
 | 788 | [Jeremy Seitz](https://github.com/somebox) <sub>&#64;somebox</sub> | **112** | 61 | <sub>Luzern, Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

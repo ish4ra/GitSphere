@@ -72,10 +72,10 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HotCakeX"><img src="https://avatars.githubusercontent.com/u/118815227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HotCakeX"><b>Violet Hansen</b></a><br><sub>&#64;HotCakeX · 1,325 followers</sub></td>
-<td align="right"><b>1,760</b></td>
-<td align="right">1,610</td>
-<td align="right">35</td>
-<td align="right">85</td>
+<td align="right"><b>1,780</b></td>
+<td align="right">1,630</td>
+<td align="right">33</td>
+<td align="right">86</td>
 <td align="right">7</td>
 </tr>
 <tr>
@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/khamisilawrence"><img src="https://avatars.githubusercontent.com/u/130081031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khamisilawrence"><b>Khamisi Lawrence</b></a><br><sub>&#64;khamisilawrence · 2 followers</sub></td>
-<td align="right"><b>933</b></td>
-<td align="right">691</td>
-<td align="right">224</td>
+<td align="right"><b>994</b></td>
+<td align="right">721</td>
+<td align="right">255</td>
 <td align="right">16</td>
 <td align="right">0</td>
 </tr>
@@ -1458,7 +1458,7 @@
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **4,101** | #1 |
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **307** | #14 |
 | 🥉 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **284** | #5 |
-| 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **224** | #10 |
+| 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **255** | #10 |
 | 5 | [Jobsy](https://github.com/Machell1) <sub>&#64;Machell1</sub> | **160** | #12 |
 | 6 | [Willy London](https://github.com/willylondon) <sub>&#64;willylondon</sub> | **134** | #9 |
 | 7 | [Craig &quot;Craole&#39; Cole](https://github.com/craole-cc) <sub>&#64;craole-cc</sub> | **127** | #4 |
@@ -1476,7 +1476,7 @@
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,610** | #1 |
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **159** | #14 |
 | 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **120** | #13 |
-| 4 | [Violet Hansen](https://github.com/HotCakeX) <sub>&#64;HotCakeX</sub> | **85** | #6 |
+| 4 | [Violet Hansen](https://github.com/HotCakeX) <sub>&#64;HotCakeX</sub> | **86** | #6 |
 | 5 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **69** | #43 |
 | 6 | [Gevaun Grant](https://github.com/gevaun) <sub>&#64;gevaun</sub> | **65** | #98 |
 | 7 | [Kevin Leyow](https://github.com/kleyow) <sub>&#64;kleyow</sub> | **28** | #47 |

@@ -129,8 +129,8 @@
   {"rank":120,"id":"U_kgDOCTtBqw","login":"helgiwo","name":"Helgi","url":"https://github.com/helgiwo","avatarUrl":"https://avatars.githubusercontent.com/u/154878379?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":121,"id":"MDQ6VXNlcjUyODUxMzIz","login":"Hererijeg","name":"Kári Djurhuus","url":"https://github.com/Hererijeg","avatarUrl":"https://avatars.githubusercontent.com/u/52851323?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":122,"id":"U_kgDOENlUvA","login":"Hvidtfeldt-Group","name":"Kari_Hvidtfeldt","url":"https://github.com/Hvidtfeldt-Group","avatarUrl":"https://avatars.githubusercontent.com/u/282678460?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":123,"id":"U_kgDOB02dfg","login":"Jakalintel","name":"jakal","url":"https://github.com/Jakalintel","avatarUrl":"https://avatars.githubusercontent.com/u/122527102?s=80&v=4","followers":0,"publicRepos":0,"location":"faroe islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":124,"id":"U_kgDOBsd-ag","login":"Juan-Joya-Borja","name":"Juan Joya Borja","url":"https://github.com/Juan-Joya-Borja","avatarUrl":"https://avatars.githubusercontent.com/u/113737322?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":123,"id":"U_kgDOB02dfg","login":"Jakalintel","name":"jakal","url":"https://github.com/Jakalintel","avatarUrl":"https://avatars.githubusercontent.com/u/122527102?s=80&v=4","followers":0,"publicRepos":0,"location":"faroe islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
+  {"rank":124,"id":"U_kgDOBsd-ag","login":"Juan-Joya-Borja","name":"Juan Joya Borja","url":"https://github.com/Juan-Joya-Borja","avatarUrl":"https://avatars.githubusercontent.com/u/113737322?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":125,"id":"U_kgDODOgDIg","login":"justdriverental","name":"Just Drive Car Rental","url":"https://github.com/justdriverental","avatarUrl":"https://avatars.githubusercontent.com/u/216531746?s=80&v=4","followers":0,"publicRepos":0,"location":"20 Rundingurin, Tórshavn 100, Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":126,"id":"MDQ6VXNlcjIyNTE4NTk2","login":"Khaliqhey","name":null,"url":"https://github.com/Khaliqhey","avatarUrl":"https://avatars.githubusercontent.com/u/22518596?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":127,"id":"U_kgDOCjulkQ","login":"KlintraTeitur","name":"Teitur Arge Seloy","url":"https://github.com/KlintraTeitur","avatarUrl":"https://avatars.githubusercontent.com/u/171681169?s=80&v=4","followers":0,"publicRepos":0,"location":"Tórshavn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
@@ -147,8 +147,8 @@
   {"rank":138,"id":"MDQ6VXNlcjIyNDE0MzU0","login":"shadhahn","name":"Joanny","url":"https://github.com/shadhahn","avatarUrl":"https://avatars.githubusercontent.com/u/22414354?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":139,"id":"MDQ6VXNlcjE4NzE3MzU4","login":"TorbjornN","name":"Torbjörn Nyström","url":"https://github.com/TorbjornN","avatarUrl":"https://avatars.githubusercontent.com/u/18717358?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "b647a0f105c36613",
-"updatedAt": "2027-01-02T04:09:11.316Z",
+"contentHash": "2d254927e97eed1b",
+"updatedAt": "2027-01-02T05:34:03.264Z",
 "verifiedOn": "2026-12-31",
-"generatedAt": "2027-01-02T04:09:11.316Z"
+"generatedAt": "2027-01-02T05:34:03.264Z"
 }

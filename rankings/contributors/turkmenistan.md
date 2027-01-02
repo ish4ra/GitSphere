@@ -593,6 +593,15 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/ErdanJorayev"><img src="https://avatars.githubusercontent.com/u/106279401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErdanJorayev"><b>Erdan</b></a><br><sub>&#64;ErdanJorayev · 5 followers</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">88</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/aganepes"><img src="https://avatars.githubusercontent.com/u/82721519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aganepes"><b>Aganepes Ahmedow</b></a><br><sub>&#64;aganepes · 0 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">62</td>
@@ -601,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Kerim002"><img src="https://avatars.githubusercontent.com/u/148777391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kerim002"><b>Kerim</b></a><br><sub>&#64;Kerim002 · 5 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">70</td>
@@ -610,22 +619,13 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/sahygeld1"><img src="https://avatars.githubusercontent.com/u/102580409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahygeld1"><b>Sahy</b></a><br><sub>&#64;sahygeld1 · 9 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">84</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/ErdanJorayev"><img src="https://avatars.githubusercontent.com/u/106279401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErdanJorayev"><b>Erdan</b></a><br><sub>&#64;ErdanJorayev · 5 followers</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">83</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1318,7 +1318,7 @@
 | 7 | [Abdulla Amangeldiyev](https://github.com/Softdeveloper03) <sub>&#64;Softdeveloper03</sub> | **47** | #102 |
 | 8 | [yazmyrat](https://github.com/yazmyrathudaynazarow) <sub>&#64;yazmyrathudaynazarow</sub> | **32** | #141 |
 | 9 | [Umyt](https://github.com/lightRain0629) <sub>&#64;lightRain0629</sub> | **22** | #33 |
-| 10 | [Kerim](https://github.com/Kerim002) <sub>&#64;Kerim002</sub> | **21** | #65 |
+| 10 | [Kerim](https://github.com/Kerim002) <sub>&#64;Kerim002</sub> | **21** | #66 |
 
 </details>
 

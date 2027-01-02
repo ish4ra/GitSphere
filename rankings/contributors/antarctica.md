@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JohnChristianD"><img src="https://avatars.githubusercontent.com/u/26460879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnChristianD"><b>John Christian Domingo</b></a><br><sub>&#64;JohnChristianD · 5 followers</sub></td>
-<td align="right"><b>6,025</b></td>
-<td align="right">5,629</td>
-<td align="right">390</td>
+<td align="right"><b>6,122</b></td>
+<td align="right">5,709</td>
+<td align="right">406</td>
 <td align="right">2</td>
-<td align="right">3</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk · 536 followers</sub></td>
+<td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk · 535 followers</sub></td>
 <td align="right"><b>985</b></td>
 <td align="right">871</td>
 <td align="right">64</td>
@@ -1368,7 +1368,7 @@
 | 🥈 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **963** | #8 |
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **811** | #7 |
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **507** | #1 |
-| 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **390** | #2 |
+| 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **406** | #2 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **233** | #6 |
 | 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #12 |
 | 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #17 |

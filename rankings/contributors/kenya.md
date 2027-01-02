@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/malcomowilla"><img src="https://avatars.githubusercontent.com/u/117739365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malcomowilla"><b>Malcom Owilla</b></a><br><sub>&#64;malcomowilla · 11 followers</sub></td>
-<td align="right"><b>1,787</b></td>
-<td align="right">1,783</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/thealmikey"><img src="https://avatars.githubusercontent.com/u/3298815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thealmikey"><b>Michael Gikaru</b></a><br><sub>&#64;thealmikey · 61 followers</sub></td>
 <td align="right"><b>1,781</b></td>
 <td align="right">1,761</td>
@@ -331,13 +322,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/NexusGKSoftwares"><img src="https://avatars.githubusercontent.com/u/186822374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NexusGKSoftwares"><b>Eng. Gideon Bett</b></a><br><sub>&#64;NexusGKSoftwares · 229 followers</sub></td>
 <td align="right"><b>1,780</b></td>
 <td align="right">1,761</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/malcomowilla"><img src="https://avatars.githubusercontent.com/u/117739365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malcomowilla"><b>Malcom Owilla</b></a><br><sub>&#64;malcomowilla · 11 followers</sub></td>
+<td align="right"><b>1,770</b></td>
+<td align="right">1,766</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1296,9 +1296,9 @@
 | 452 | [Brightvilla](https://github.com/Brightvilla) <sub>&#64;Brightvilla</sub> | **163** | 103 | 2 | 0 | 0 |
 | 453 | [Brian Juma Okelo](https://github.com/Okelo123) <sub>&#64;Okelo123</sub> | **161** | 143 | 7 | 5 | 0 |
 | 454 | [Lorraine Chepkemoi Simotwo](https://github.com/Lomemoraine) <sub>&#64;Lomemoraine</sub> | **161** | 121 | 15 | 9 | 0 |
-| 455 | [Arera](https://github.com/areraexe) <sub>&#64;areraexe</sub> | **160** | 136 | 2 | 0 | 0 |
-| 456 | [Silvanus Oketch](https://github.com/Silvokyda) <sub>&#64;Silvokyda</sub> | **160** | 132 | 6 | 0 | 4 |
-| 457 | [Ivan Bowen](https://github.com/874bowen) <sub>&#64;874bowen</sub> | **159** | 155 | 1 | 0 | 0 |
+| 455 | [Silvanus Oketch](https://github.com/Silvokyda) <sub>&#64;Silvokyda</sub> | **160** | 132 | 6 | 0 | 4 |
+| 456 | [Ivan Bowen](https://github.com/874bowen) <sub>&#64;874bowen</sub> | **159** | 155 | 1 | 0 | 0 |
+| 457 | [Arera](https://github.com/areraexe) <sub>&#64;areraexe</sub> | **159** | 135 | 2 | 0 | 0 |
 | 458 | [Benjamin Mwalimu](https://github.com/dubdabasoduba) <sub>&#64;dubdabasoduba</sub> | **159** | 103 | 49 | 3 | 1 |
 | 459 | [Josiah ⚡](https://github.com/spectr-e) <sub>&#64;spectr-e</sub> | **158** | 145 | 5 | 1 | 0 |
 | 460 | [Yvonne Mbuvi](https://github.com/MbuviM) <sub>&#64;MbuviM</sub> | **158** | 72 | 80 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,389 of 2,500 discovered developers (1,111 awaiting measurement).
+- **Measured:** 1,389 of 2,498 discovered developers (1,109 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

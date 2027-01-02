@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/KazuCocoa"><img src="https://avatars.githubusercontent.com/u/5511591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KazuCocoa"><b>Kazuaki Matsuo</b></a><br><sub>&#64;KazuCocoa</sub></td>
 <td align="right"><b>637</b></td>
-<td align="right">371</td>
+<td align="right">372</td>
 <td><sub>California, US</sub></td>
 </tr>
 <tr>

@@ -188,21 +188,21 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/timfnash"><img src="https://avatars.githubusercontent.com/u/12484005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timfnash"><b>Tim F Nash</b></a><br><sub>&#64;timfnash · 0 followers</sub></td>
+<td align="right"><b>328</b></td>
+<td align="right">261</td>
+<td align="right">62</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/elhajahmadj"><img src="https://avatars.githubusercontent.com/u/279557787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhajahmadj"><b>ILikeChicken</b></a><br><sub>&#64;elhajahmadj · 2 followers</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">148</td>
 <td align="right">59</td>
 <td align="right">68</td>
 <td align="right">42</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/timfnash"><img src="https://avatars.githubusercontent.com/u/12484005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timfnash"><b>Tim F Nash</b></a><br><sub>&#64;timfnash · 0 followers</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">241</td>
-<td align="right">62</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -593,15 +593,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/millerthegorilla"><img src="https://avatars.githubusercontent.com/u/3696921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/millerthegorilla"><b>James Stewart Miller</b></a><br><sub>&#64;millerthegorilla · 5 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">45</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/gmachat"><img src="https://avatars.githubusercontent.com/u/54391220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmachat"><b>gmachat</b></a><br><sub>&#64;gmachat · 2 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">48</td>
@@ -610,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/justsomeon123"><img src="https://avatars.githubusercontent.com/u/70872797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justsomeon123"><b>Roshan Sujith</b></a><br><sub>&#64;justsomeon123 · 5 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">45</td>
@@ -619,13 +610,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/acewave"><img src="https://avatars.githubusercontent.com/u/9142943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acewave"><b>acewave</b></a><br><sub>&#64;acewave · 0 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">42</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/millerthegorilla"><img src="https://avatars.githubusercontent.com/u/3696921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/millerthegorilla"><b>James Stewart Miller</b></a><br><sub>&#64;millerthegorilla · 5 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">38</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1100,7 +1100,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **189** | #10 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **96** | #3 |
-| 🥉 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **68** | #19 |
+| 🥉 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **68** | #20 |
 | 4 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **39** | #2 |
 | 5 | [Ged Sargent](https://github.com/GedSargent) <sub>&#64;GedSargent</sub> | **12** | #63 |
 | 6 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **11** | #7 |
@@ -1121,7 +1121,7 @@
 | 🥉 | [André Tanguy](https://github.com/vraic) <sub>&#64;vraic</sub> | **79** | #12 |
 | 4 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **66** | #10 |
 | 5 | [Roberto Moller](https://github.com/papapitufo) <sub>&#64;papapitufo</sub> | **65** | #23 |
-| 6 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **42** | #19 |
+| 6 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **42** | #20 |
 | 7 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **36** | #13 |
 | 8 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **36** | #53 |
 | 9 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **29** | #24 |

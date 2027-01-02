@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/LaurentMaxhuni"><img src="https://avatars.githubusercontent.com/u/152623037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurentMaxhuni"><b>Laurent Maxhuni</b></a><br><sub>&#64;LaurentMaxhuni · 4 followers</sub></td>
+<td align="right"><b>1,793</b></td>
+<td align="right">1,548</td>
+<td align="right">153</td>
+<td align="right">0</td>
+<td align="right">62</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/vigan-abd"><img src="https://avatars.githubusercontent.com/u/20401969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigan-abd"><b>Vigan Abdurrahmani</b></a><br><sub>&#64;vigan-abd · 43 followers</sub></td>
 <td align="right"><b>1,742</b></td>
 <td align="right">827</td>
 <td align="right">73</td>
 <td align="right">824</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/LaurentMaxhuni"><img src="https://avatars.githubusercontent.com/u/152623037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurentMaxhuni"><b>Laurent Maxhuni</b></a><br><sub>&#64;LaurentMaxhuni · 4 followers</sub></td>
-<td align="right"><b>1,569</b></td>
-<td align="right">1,446</td>
-<td align="right">82</td>
-<td align="right">4</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -89,10 +89,10 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/gentritbiba"><img src="https://avatars.githubusercontent.com/u/43895066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gentritbiba"><b>Gentrit Biba</b></a><br><sub>&#64;gentritbiba · 6 followers</sub></td>
-<td align="right"><b>1,489</b></td>
-<td align="right">1,386</td>
-<td align="right">85</td>
+<td><a href="https://github.com/gentritbiba"><img src="https://avatars.githubusercontent.com/u/43895066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gentritbiba"><b>Gentrit Biba</b></a><br><sub>&#64;gentritbiba · 7 followers</sub></td>
+<td align="right"><b>1,511</b></td>
+<td align="right">1,407</td>
+<td align="right">86</td>
 <td align="right">0</td>
 <td align="right">7</td>
 </tr>
@@ -1577,9 +1577,9 @@
 | 5 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **268** | #3 |
 | 6 | [Ilaz Gashi](https://github.com/iligashi) <sub>&#64;iligashi</sub> | **268** | #12 |
 | 7 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **200** | #10 |
-| 8 | [Endrit Bejta](https://github.com/endritbejta) <sub>&#64;endritbejta</sub> | **129** | #18 |
-| 9 | [Etrit Neziri](https://github.com/Etriti00) <sub>&#64;Etriti00</sub> | **121** | #26 |
-| 10 | [Denis Januzi](https://github.com/Xprim3) <sub>&#64;Xprim3</sub> | **111** | #30 |
+| 8 | [Laurent Maxhuni](https://github.com/LaurentMaxhuni) <sub>&#64;LaurentMaxhuni</sub> | **153** | #5 |
+| 9 | [Endrit Bejta](https://github.com/endritbejta) <sub>&#64;endritbejta</sub> | **129** | #18 |
+| 10 | [Etrit Neziri](https://github.com/Etriti00) <sub>&#64;Etriti00</sub> | **121** | #26 |
 
 </details>
 
@@ -1588,7 +1588,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **824** | #5 |
+| 🥇 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **824** | #6 |
 | 🥈 | [Vegim Çarkaxhija](https://github.com/vegimcarkaxhija) <sub>&#64;vegimcarkaxhija</sub> | **326** | #4 |
 | 🥉 | [Etrit Neziri](https://github.com/Etriti00) <sub>&#64;Etriti00</sub> | **104** | #26 |
 | 4 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **49** | #59 |
@@ -1613,9 +1613,9 @@
 | 5 | [DiellFazliu](https://github.com/DiellFazliu) <sub>&#64;DiellFazliu</sub> | **77** | #29 |
 | 6 | [Ebrar Dushullovci](https://github.com/ebrardushullovcii) <sub>&#64;ebrardushullovcii</sub> | **73** | #1 |
 | 7 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #53 |
-| 8 | [Johnson](https://github.com/Johnson-Berisha) <sub>&#64;Johnson-Berisha</sub> | **60** | #17 |
-| 9 | [Rexhep Krasniqi](https://github.com/xhepi6) <sub>&#64;xhepi6</sub> | **52** | #41 |
-| 10 | [Sara Ramadani](https://github.com/ssaraa-ra) <sub>&#64;ssaraa-ra</sub> | **42** | #67 |
+| 8 | [Laurent Maxhuni](https://github.com/LaurentMaxhuni) <sub>&#64;LaurentMaxhuni</sub> | **62** | #5 |
+| 9 | [Johnson](https://github.com/Johnson-Berisha) <sub>&#64;Johnson-Berisha</sub> | **60** | #17 |
+| 10 | [Rexhep Krasniqi](https://github.com/xhepi6) <sub>&#64;xhepi6</sub> | **52** | #41 |
 
 </details>
 

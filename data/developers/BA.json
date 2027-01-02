@@ -5,10 +5,10 @@
 "country": {"code":"BA","name":"Bosnia & Herzegovina","slug":"bosnia-herzegovina"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":5,"candidates":2275,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":123,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":5,"candidates":2274,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":123,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYxNDY0MjY3","login":"marjanovicbrane","name":"Brane Marjanovic","url":"https://github.com/marjanovicbrane","avatarUrl":"https://avatars.githubusercontent.com/u/61464267?s=80&v=4","followers":968,"publicRepos":17,"location":"Banja Luka, Serb Republic","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-02"},
-  {"rank":2,"id":"MDQ6VXNlcjQ4OTA1NDg=","login":"inputsh","name":"Aleksandar Todorović","url":"https://github.com/inputsh","avatarUrl":"https://avatars.githubusercontent.com/u/4890548?s=80&v=4","followers":749,"publicRepos":100,"location":"Sarajevo, Bosnia & Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
+  {"rank":2,"id":"MDQ6VXNlcjQ4OTA1NDg=","login":"inputsh","name":"Aleksandar Todorović","url":"https://github.com/inputsh","avatarUrl":"https://avatars.githubusercontent.com/u/4890548?s=80&v=4","followers":749,"publicRepos":100,"location":"Sarajevo, Bosnia & Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":3,"id":"MDQ6VXNlcjg5MDUxMzgx","login":"BenjaminMahmic","name":"Benjamin Mahmić","url":"https://github.com/BenjaminMahmic","avatarUrl":"https://avatars.githubusercontent.com/u/89051381?s=80&v=4","followers":458,"publicRepos":18,"location":"Zenica, Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":4,"id":"MDQ6VXNlcjE1MDI5NTMx","login":"adnanrahic","name":"Adnan Rahić","url":"https://github.com/adnanrahic","avatarUrl":"https://avatars.githubusercontent.com/u/15029531?s=80&v=4","followers":382,"publicRepos":116,"location":"Sarajevo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":5,"id":"U_kgDOBe9FHg","login":"izzetfurkancari","name":null,"url":"https://github.com/izzetfurkancari","avatarUrl":"https://avatars.githubusercontent.com/u/99566878?s=80&v=4","followers":247,"publicRepos":55,"location":"Bosnia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjM0MzM3OTUx","login":"TatjanaTomic","name":"Tatjana Tomić","url":"https://github.com/TatjanaTomic","avatarUrl":"https://avatars.githubusercontent.com/u/34337951?s=80&v=4","followers":5,"publicRepos":20,"location":"Banja Luka, Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":1000,"id":"U_kgDOCGi4pA","login":"EmaSah01","name":null,"url":"https://github.com/EmaSah01","avatarUrl":"https://avatars.githubusercontent.com/u/141080740?s=80&v=4","followers":5,"publicRepos":19,"location":"Sarajevo, BiH","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "71a64a778554d050",
-"updatedAt": "2027-01-02T04:52:04.955Z",
+"contentHash": "cedb130af52a5b2e",
+"updatedAt": "2027-01-02T05:34:03.264Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T04:52:04.955Z"
+"generatedAt": "2027-01-02T05:34:03.264Z"
 }

@@ -53,6 +53,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eznix86"><b>Bruno Bernard</b></a><br><sub>&#64;eznix86 · 153 followers</sub></td>
+<td align="right"><b>2,252</b></td>
+<td align="right">1,461</td>
+<td align="right">494</td>
+<td align="right">7</td>
+<td align="right">216</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/Redstoneinvente"><img src="https://avatars.githubusercontent.com/u/45894815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Redstoneinvente"><b>Doshagyasing Gowardun</b></a><br><sub>&#64;Redstoneinvente · 8 followers</sub></td>
 <td align="right"><b>2,231</b></td>
 <td align="right">2,169</td>
@@ -61,22 +70,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Nadia-Odame"><img src="https://avatars.githubusercontent.com/u/221729107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadia-Odame"><b>Nadia Akua Nsiah Odame</b></a><br><sub>&#64;Nadia-Odame · 0 followers</sub></td>
 <td align="right"><b>2,140</b></td>
 <td align="right">2,118</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eznix86"><b>Bruno Bernard</b></a><br><sub>&#64;eznix86 · 153 followers</sub></td>
-<td align="right"><b>2,037</b></td>
-<td align="right">1,299</td>
-<td align="right">441</td>
-<td align="right">6</td>
-<td align="right">216</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1501,8 +1501,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **580** | #3 |
-| 🥈 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **469** | #1 |
-| 🥉 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **441** | #6 |
+| 🥈 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **494** | #4 |
+| 🥉 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **469** | #1 |
 | 4 | [Sandeep Ramgolam](https://github.com/MrSunshyne) <sub>&#64;MrSunshyne</sub> | **270** | #9 |
 | 5 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **238** | #8 |
 | 6 | [hitesh](https://github.com/thhsie) <sub>&#64;thhsie</sub> | **229** | #39 |
@@ -1537,7 +1537,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **236** | #16 |
-| 🥈 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **216** | #6 |
+| 🥈 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **216** | #4 |
 | 🥉 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **210** | #3 |
 | 4 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **145** | #46 |
 | 5 | [Mohammad Asad Atterkhan](https://github.com/amatterkhan) <sub>&#64;amatterkhan</sub> | **112** | #38 |

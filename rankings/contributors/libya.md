@@ -63,17 +63,17 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/OthmanHaba"><img src="https://avatars.githubusercontent.com/u/124089971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OthmanHaba"><b>Othman Haba (ง&#39;̀-&#39;́)ง</b></a><br><sub>&#64;OthmanHaba · 30 followers</sub></td>
-<td align="right"><b>1,345</b></td>
-<td align="right">1,193</td>
-<td align="right">118</td>
+<td align="right"><b>1,338</b></td>
+<td align="right">1,186</td>
+<td align="right">120</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Uldy-USDBOT"><img src="https://avatars.githubusercontent.com/u/273348295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uldy-USDBOT"><b>ULDY</b></a><br><sub>&#64;Uldy-USDBOT · 2 followers</sub></td>
-<td align="right"><b>1,282</b></td>
-<td align="right">1,221</td>
+<td align="right"><b>1,209</b></td>
+<td align="right">1,147</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1541,7 +1541,7 @@
 | 🥉 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **267** | #2 |
 | 4 | [Mohamed Elkmeshi](https://github.com/MElkmeshi) <sub>&#64;MElkmeshi</sub> | **209** | #8 |
 | 5 | [Makhlwf](https://github.com/makhlwf) <sub>&#64;makhlwf</sub> | **149** | #20 |
-| 6 | [Othman Haba (ง&#39;̀-&#39;́)ง](https://github.com/OthmanHaba) <sub>&#64;OthmanHaba</sub> | **118** | #5 |
+| 6 | [Othman Haba (ง&#39;̀-&#39;́)ง](https://github.com/OthmanHaba) <sub>&#64;OthmanHaba</sub> | **120** | #5 |
 | 7 | [MohandL3G](https://github.com/MohandL3G) <sub>&#64;MohandL3G</sub> | **114** | #18 |
 | 8 | [Sanad AlArousi](https://github.com/swe-sanad) <sub>&#64;swe-sanad</sub> | **103** | #63 |
 | 9 | [Faysil Alshareef](https://github.com/FaysilAlshareef) <sub>&#64;FaysilAlshareef</sub> | **93** | #14 |

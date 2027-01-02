@@ -378,8 +378,8 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/CMBill"><img src="https://avatars.githubusercontent.com/u/51294526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CMBill"><b>CallMeBill</b></a><br><sub>&#64;CMBill · 9 followers</sub></td>
-<td align="right"><b>665</b></td>
-<td align="right">622</td>
+<td align="right"><b>661</b></td>
+<td align="right">618</td>
 <td align="right">14</td>
 <td align="right">2</td>
 <td align="right">7</td>

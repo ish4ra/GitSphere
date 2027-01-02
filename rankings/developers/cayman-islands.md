@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 309</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 89</sub></a> |
+| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 309</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 90</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/sharkzp"><img src="https://avatars.githubusercontent.com/u/594960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkzp"><b>Alex Topalov</b></a><br><sub>&#64;sharkzp</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>

@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:7b9879"},
 "termIndex": 6,
 "specIndex": 0,
-"active": {"term":"Tunisie","kind":"users","queue":[{"metric":[96,190],"created":null,"cursor":null,"page":1},{"metric":[0,95],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:33:23.959Z","stats":{"splits":20,"leaves":19,"pages":19}},
+"active": {"term":"Tunisie","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:33:23.959Z","stats":{"splits":23,"leaves":22,"pages":22}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":600,"pages":484,"accounts":19014},
+"stats": {"requests":606,"pages":487,"accounts":19034},
 "updatedAt": "2027-01-01T01:26:45.761Z"
 }

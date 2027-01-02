@@ -776,10 +776,10 @@
 | 142 | [Oscar Deus](https://github.com/Oscah01) <sub>&#64;Oscah01</sub> | **53** | 46 | <sub>Dar es salaam, Tanzania</sub> |
 | 143 | [Markus Walsh](https://github.com/mgwalsh) <sub>&#64;mgwalsh</sub> | **53** | 38 | <sub>Arusha, Tanzania</sub> |
 | 144 | [danielmwakanema](https://github.com/danielmwakanema) <sub>&#64;danielmwakanema</sub> | **53** | 28 | <sub>Dar es Salaam, Tanzania</sub> |
-| 145 | [Fatma Nassib](https://github.com/fatma-nassib) <sub>&#64;fatma-nassib</sub> | **52** | 35 | <sub>Dar es Salaam, Tanzania</sub> |
-| 146 | [Tito Oscar Mwaisengela](https://github.com/tito-devsec) <sub>&#64;tito-devsec</sub> | **52** | 29 | <sub>Tanzania,dar es salaam</sub> |
-| 147 | [will john](https://github.com/bainari8136) <sub>&#64;bainari8136</sub> | **52** | 27 | <sub>Songwe, Tanzania</sub> |
-| 148 | [Abdulbasit Rubeya](https://github.com/ibnsultan) <sub>&#64;ibnsultan</sub> | **52** | 13 | <sub>Dar es Salaam, Tanzania</sub> |
+| 145 | [Tito Oscar Mwaisengela](https://github.com/tito-devsec) <sub>&#64;tito-devsec</sub> | **52** | 29 | <sub>Tanzania,dar es salaam</sub> |
+| 146 | [will john](https://github.com/bainari8136) <sub>&#64;bainari8136</sub> | **52** | 27 | <sub>Songwe, Tanzania</sub> |
+| 147 | [Abdulbasit Rubeya](https://github.com/ibnsultan) <sub>&#64;ibnsultan</sub> | **52** | 13 | <sub>Dar es Salaam, Tanzania</sub> |
+| 148 | [Fatma Nassib](https://github.com/fatma-nassib) <sub>&#64;fatma-nassib</sub> | **51** | 35 | <sub>Dar es Salaam, Tanzania</sub> |
 | 149 | [Joseph Makwaya](https://github.com/astrojose) <sub>&#64;astrojose</sub> | **51** | 24 | <sub>Tanzania</sub> |
 | 150 | [Joctan](https://github.com/intuitiversHQ) <sub>&#64;intuitiversHQ</sub> | **51** | 5 | <sub>Tanzania</sub> |
 | 151 | [Abubakary Kowero](https://github.com/abuyako) <sub>&#64;abuyako</sub> | **50** | 63 | <sub>Dar Es Salaam, Tanzania</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,342 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 122 of 145 in round 1.
+- Organizations are excluded. 2,343 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 125 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

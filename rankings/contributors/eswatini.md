@@ -404,6 +404,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/coderkwan"><img src="https://avatars.githubusercontent.com/u/82277005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderkwan"><b>Kwanele Gamedze</b></a><br><sub>&#64;coderkwan · 9 followers</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">33</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/siko13-bot"><img src="https://avatars.githubusercontent.com/u/79026954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siko13-bot"><b>202101251</b></a><br><sub>&#64;siko13-bot · 1 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">33</td>
@@ -412,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/jaydenzjaydot"><img src="https://avatars.githubusercontent.com/u/147808153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaydenzjaydot"><b>Thabo Zwane</b></a><br><sub>&#64;jaydenzjaydot · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">23</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/thembinkosikunene"><img src="https://avatars.githubusercontent.com/u/38222947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thembinkosikunene"><b>Thembinkosi Kunene</b></a><br><sub>&#64;thembinkosikunene · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">29</td>
@@ -430,21 +439,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/wandilemawelela"><img src="https://avatars.githubusercontent.com/u/37802607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wandilemawelela"><b>Wandile Mawelela</b></a><br><sub>&#64;wandilemawelela · 192 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/coderkwan"><img src="https://avatars.githubusercontent.com/u/82277005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coderkwan"><b>Kwanele Gamedze</b></a><br><sub>&#64;coderkwan · 9 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1027,7 +1027,7 @@
 | 🥈 | [Charles Bartaria](https://github.com/CBahtaria) <sub>&#64;CBahtaria</sub> | **1** | #3 |
 | 🥉 | [Mpumelelo Mancoba Dlamini](https://github.com/mpumelelo810) <sub>&#64;mpumelelo810</sub> | **1** | #6 |
 | 4 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **1** | #25 |
-| 5 | [Kwanele Gamedze](https://github.com/coderkwan) <sub>&#64;coderkwan</sub> | **1** | #47 |
+| 5 | [Kwanele Gamedze](https://github.com/coderkwan) <sub>&#64;coderkwan</sub> | **1** | #43 |
 | 6 | [Phumelela Mdluli](https://github.com/phume03) <sub>&#64;phume03</sub> | **1** | #49 |
 
 </details>

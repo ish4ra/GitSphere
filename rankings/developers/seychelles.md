@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../seychelles.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 196</sub> | <a href="../contributors/seychelles.md">🔥<br><sub>Contributors</sub><br><sub>🟢 54</sub></a> |
+| <a href="../seychelles.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 196</sub> | <a href="../contributors/seychelles.md">🔥<br><sub>Contributors</sub><br><sub>🟢 55</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -577,21 +577,21 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/fadrienne"><img src="https://avatars.githubusercontent.com/u/197874571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fadrienne"><b>Francesca Adrienne</b></a><br><sub>&#64;fadrienne</sub></td>
+<td><a href="https://github.com/dnblack3"><img src="https://avatars.githubusercontent.com/u/11405264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnblack3"><b>Darrach</b></a><br><sub>&#64;dnblack3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/AnnabelleConstance"><img src="https://avatars.githubusercontent.com/u/7770116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnnabelleConstance"><b>Lusianna Constance</b></a><br><sub>&#64;AnnabelleConstance</sub></td>
+<td><a href="https://github.com/fadrienne"><img src="https://avatars.githubusercontent.com/u/197874571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fadrienne"><b>Francesca Adrienne</b></a><br><sub>&#64;fadrienne</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/dnblack3"><img src="https://avatars.githubusercontent.com/u/11405264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnblack3"><b>Darrach</b></a><br><sub>&#64;dnblack3</sub></td>
+<td><a href="https://github.com/AnnabelleConstance"><img src="https://avatars.githubusercontent.com/u/7770116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnnabelleConstance"><b>Lusianna Constance</b></a><br><sub>&#64;AnnabelleConstance</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Seychelles</sub></td>

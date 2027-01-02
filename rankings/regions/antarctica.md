@@ -39,7 +39,7 @@
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/3613449?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Washi1337"><b>Washi</b></a> <sub>&#64;Washi1337</sub> | <b>623</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/797193?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nvk"><b>nvk</b></a> <sub>&#64;nvk</sub> | <b>536</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/797193?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nvk"><b>nvk</b></a> <sub>&#64;nvk</sub> | <b>535</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/35402248?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh"><b>r-lyeh</b></a> <sub>&#64;r-lyeh</sub> | <b>461</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/13424781?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/josephpoon"><b>Joseph Poon</b></a> <sub>&#64;josephpoon</sub> | <b>342</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/118616388?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69"><b>Walter</b></a> <sub>&#64;walterwhite-69</sub> | <b>266</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
@@ -54,7 +54,7 @@
 | # | Developer | Contributions | Country |
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/25751709?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ethicnology"><b>Azad</b></a> <sub>&#64;ethicnology</sub> | <b>10,976</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/26460879?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JohnChristianD"><b>John Christian Domingo</b></a> <sub>&#64;JohnChristianD</sub> | <b>6,025</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/26460879?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JohnChristianD"><b>John Christian Domingo</b></a> <sub>&#64;JohnChristianD</sub> | <b>6,122</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/102817779?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a> <sub>&#64;Sup2point0</sub> | <b>4,889</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/36997863?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a> <sub>&#64;FreezingSnail</sub> | <b>4,721</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/91963632?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/morgaesis"><b>Mörgæsis</b></a> <sub>&#64;morgaesis</sub> | <b>3,670</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
