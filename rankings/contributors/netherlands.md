@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can1357"><b>Can Bölük</b></a><br><sub>&#64;can1357 · 4,183 followers</sub></td>
+<td><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can1357"><b>Can Bölük</b></a><br><sub>&#64;can1357 · 4,184 followers</sub></td>
 <td align="right"><b>30,857</b></td>
 <td align="right">30,764</td>
 <td align="right">37</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,375 of 2,498 discovered developers (1,123 awaiting measurement).
+- **Measured:** 1,375 of 2,490 discovered developers (1,115 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

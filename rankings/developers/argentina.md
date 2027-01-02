@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/Julianidiego"><img src="https://avatars.githubusercontent.com/u/150284138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Julianidiego"><b>Diego Hernán Juliani</b></a><br><sub>&#64;Julianidiego</sub></td>
-<td align="right"><b>529</b></td>
+<td align="right"><b>528</b></td>
 <td align="right">44</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -556,31 +556,31 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/alanrios21"><img src="https://avatars.githubusercontent.com/u/58795417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanrios21"><b>Alan Rios</b></a><br><sub>&#64;alanrios21</sub></td>
+<td align="right"><b>440</b></td>
+<td align="right">25</td>
+<td><sub>Cordoba, Cordoba, Argentina</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/msarfernandez"><img src="https://avatars.githubusercontent.com/u/7469760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msarfernandez"><b>Max Sar Fernández</b></a><br><sub>&#64;msarfernandez</sub></td>
 <td align="right"><b>438</b></td>
 <td align="right">36</td>
 <td><sub>Buenos Aires</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><a href="https://github.com/alanrios21"><img src="https://avatars.githubusercontent.com/u/58795417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanrios21"><b>Alan Rios</b></a><br><sub>&#64;alanrios21</sub></td>
-<td align="right"><b>438</b></td>
-<td align="right">25</td>
-<td><sub>Cordoba, Cordoba, Argentina</sub></td>
-</tr>
-<tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Bounsert"><img src="https://avatars.githubusercontent.com/u/200809066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bounsert"><b>Bone$</b></a><br><sub>&#64;Bounsert</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">22</td>
-<td><sub>Rosario, Santa Fe, Argentina</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/biancarosa"><img src="https://avatars.githubusercontent.com/u/1480558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biancarosa"><b>bianca rosa</b></a><br><sub>&#64;biancarosa</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">225</td>
 <td><sub>Buenos Aires, AR</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/Bounsert"><img src="https://avatars.githubusercontent.com/u/200809066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bounsert"><b>Bone$</b></a><br><sub>&#64;Bounsert</sub></td>
+<td align="right"><b>430</b></td>
+<td align="right">22</td>
+<td><sub>Rosario, Santa Fe, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/dandelg88"><img src="https://avatars.githubusercontent.com/u/19698148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dandelg88"><b>Dan Delgado</b></a><br><sub>&#64;dandelg88</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">32</td>
 <td><sub>Rosario, Santa Fe, Argentina.</sub></td>
 </tr>
@@ -1668,11 +1668,11 @@
 | :-- | --: | :-- | :-- |
 | Buenos Aires | 340 | ████████ | #2 <a href="https://github.com/bevacqua">&#64;bevacqua</a> |
 | Córdoba | 37 | ▉ | #41 <a href="https://github.com/asterite">&#64;asterite</a> |
-| Rosario | 21 | ▌ | #79 <a href="https://github.com/Bounsert">&#64;Bounsert</a> |
+| Rosario | 21 | ▌ | #80 <a href="https://github.com/Bounsert">&#64;Bounsert</a> |
 | La Plata | 17 | ▍ | #76 <a href="https://github.com/Fabian-Martinez-Rincon">&#64;Fabian-Martinez-Rincon</a> |
 | Mendoza | 16 | ▍ | #3 <a href="https://github.com/pablokbs">&#64;pablokbs</a> |
 | Buenos Aires - Argentina | 16 | ▍ | #39 <a href="https://github.com/galva-dev">&#64;galva-dev</a> |
-| Cordoba | 12 | ▎ | #78 <a href="https://github.com/alanrios21">&#64;alanrios21</a> |
+| Cordoba | 12 | ▎ | #77 <a href="https://github.com/alanrios21">&#64;alanrios21</a> |
 | Santa Fe | 9 | ▎ | #120 <a href="https://github.com/bcamandone">&#64;bcamandone</a> |
 | Ciudad Autónoma de Buenos Aires | 9 | ▎ | #228 <a href="https://github.com/G4sp4rCS">&#64;G4sp4rCS</a> |
 | Buenos Aires Argentina | 8 | ▎ | #149 <a href="https://github.com/JoseAlz">&#64;JoseAlz</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

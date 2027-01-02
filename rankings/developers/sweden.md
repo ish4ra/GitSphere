@@ -757,7 +757,7 @@
 | 123 | [Emil Widlund](https://github.com/emilwidlund) <sub>&#64;emilwidlund</sub> | **566** | 27 | <sub>Stockholm, Sweden</sub> |
 | 124 | [Steven V. Miller](https://github.com/svmiller) <sub>&#64;svmiller</sub> | **564** | 102 | <sub>Stockholm, Sweden</sub> |
 | 125 | [Qingwen Zhang](https://github.com/Kin-Zhang) <sub>&#64;Kin-Zhang</sub> | **561** | 54 | <sub>Stockholm, Sweden</sub> |
-| 126 | [Jimmy Wärting](https://github.com/jimmywarting) <sub>&#64;jimmywarting</sub> | **550** | 517 | <sub>Sverige</sub> |
+| 126 | [Jimmy Wärting](https://github.com/jimmywarting) <sub>&#64;jimmywarting</sub> | **550** | 518 | <sub>Sverige</sub> |
 | 127 | [Daniel Collin](https://github.com/emoon) <sub>&#64;emoon</sub> | **537** | 105 | <sub>Karlskoga</sub> |
 | 128 | [Roger Johansson](https://github.com/rogeralsing) <sub>&#64;rogeralsing</sub> | **528** | 124 | <sub>Stockholm, Sweden</sub> |
 | 129 | [Bjorn Stahl](https://github.com/letoram) <sub>&#64;letoram</sub> | **527** | 44 | <sub>Sweden</sub> |
@@ -776,11 +776,11 @@
 | 142 | [Robert Nagy](https://github.com/ronag) <sub>&#64;ronag</sub> | **479** | 104 | <sub>Malmö</sub> |
 | 143 | [Viktor Lidholt](https://github.com/vlidholt) <sub>&#64;vlidholt</sub> | **479** | 66 | <sub>Stockholm</sub> |
 | 144 | [Ivan Liljeqvist](https://github.com/ivan-liljeqvist) <sub>&#64;ivan-liljeqvist</sub> | **478** | 34 | <sub>Stockholm - Sweden</sub> |
-| 145 | [Markus Gothe](https://github.com/nihilus) <sub>&#64;nihilus</sub> | **471** | 449 | <sub>Sweden</sub> |
+| 145 | [Markus Gothe](https://github.com/nihilus) <sub>&#64;nihilus</sub> | **471** | 450 | <sub>Sweden</sub> |
 | 146 | [Per Wendel](https://github.com/perwendel) <sub>&#64;perwendel</sub> | **470** | 8 | <sub>Malmö, Sweden</sub> |
 | 147 | [arturo182](https://github.com/arturo182) <sub>&#64;arturo182</sub> | **469** | 150 | <sub>Malmö, Sweden</sub> |
 | 148 | [David Barroso](https://github.com/dbarrosop) <sub>&#64;dbarrosop</sub> | **467** | 80 | <sub>Stockholm, Sweden</sub> |
-| 149 | [Reda Lemeden](https://github.com/kaishin) <sub>&#64;kaishin</sub> | **465** | 117 | <sub>Stockholm</sub> |
+| 149 | [Reda Lemeden](https://github.com/kaishin) <sub>&#64;kaishin</sub> | **465** | 118 | <sub>Stockholm</sub> |
 | 150 | [Atul R](https://github.com/a7ul) <sub>&#64;a7ul</sub> | **464** | 117 | <sub>Stockholm, Sweden</sub> |
 | 151 | [Darius Khll](https://github.com/darius-khll) <sub>&#64;darius-khll</sub> | **462** | 53 | <sub>Stockholm</sub> |
 | 152 | [AB](https://github.com/aziz) <sub>&#64;aziz</sub> | **459** | 22 | <sub>Gothenburg, Sweden</sub> |
@@ -794,7 +794,7 @@
 | 160 | [Andreas Pardeike](https://github.com/pardeike) <sub>&#64;pardeike</sub> | **442** | 137 | <sub>Stockholm, Sweden</sub> |
 | 161 | [Luke Gorrie](https://github.com/lukego) <sub>&#64;lukego</sub> | **437** | 80 | <sub>Sweden</sub> |
 | 162 | [Erika](https://github.com/Princesseuh) <sub>&#64;Princesseuh</sub> | **437** | 55 | <sub>Sweden</sub> |
-| 163 | [Carl Thomé](https://github.com/carlthome) <sub>&#64;carlthome</sub> | **434** | 170 | <sub>Stockholm, Sweden</sub> |
+| 163 | [Carl Thomé](https://github.com/carlthome) <sub>&#64;carlthome</sub> | **435** | 170 | <sub>Stockholm, Sweden</sub> |
 | 164 | [Simon Pieters](https://github.com/zcorpan) <sub>&#64;zcorpan</sub> | **433** | 196 | <sub>Sweden</sub> |
 | 165 | [Stanislav Khromov](https://github.com/khromov) <sub>&#64;khromov</sub> | **431** | 348 | <sub>Stockholm, Sweden</sub> |
 | 166 | [Philip Harrison](https://github.com/feelepxyz) <sub>&#64;feelepxyz</sub> | **431** | 85 | <sub>Stockholm, Sweden</sub> |
@@ -805,19 +805,19 @@
 | 171 | [Rasmus Bååth](https://github.com/rasmusab) <sub>&#64;rasmusab</sub> | **422** | 42 | <sub>Lund, Sweden</sub> |
 | 172 | [Olle Jonsson](https://github.com/olleolleolle) <sub>&#64;olleolleolle</sub> | **421** | 1,609 | <sub>sunny Malmö in Sweden</sub> |
 | 173 | [Johan Edstedt](https://github.com/Parskatt) <sub>&#64;Parskatt</sub> | **420** | 87 | <sub>Linköping</sub> |
-| 174 | [Johan Haleby](https://github.com/johanhaleby) <sub>&#64;johanhaleby</sub> | **419** | 76 | <sub>Sweden</sub> |
+| 174 | [Johan Haleby](https://github.com/johanhaleby) <sub>&#64;johanhaleby</sub> | **420** | 76 | <sub>Sweden</sub> |
 | 175 | [magnus woldrich](https://github.com/trapd00r) <sub>&#64;trapd00r</sub> | **417** | 266 | <sub>sweden</sub> |
 | 176 | [Quan Nguyen](https://github.com/qnguyen3) <sub>&#64;qnguyen3</sub> | **417** | 105 | <sub>Sweden</sub> |
 | 177 | [Richèl Bilderbeek](https://github.com/richelbilderbeek) <sub>&#64;richelbilderbeek</sub> | **416** | 1,255 | <sub>Uppsala, Sweden</sub> |
 | 178 | [Jonatan Heyman](https://github.com/heyman) <sub>&#64;heyman</sub> | **416** | 84 | <sub>Uppsala / Stockholm, Sweden</sub> |
 | 179 | [Jakob Krantz](https://github.com/jakkra) <sub>&#64;jakkra</sub> | **416** | 44 | <sub>Malmö Sweden</sub> |
 | 180 | [Thomas Sjögren](https://github.com/konstruktoid) <sub>&#64;konstruktoid</sub> | **415** | 63 | <sub>Sweden</sub> |
-| 181 | [Anders Norén](https://github.com/andersnoren) <sub>&#64;andersnoren</sub> | **414** | 43 | <sub>Funäsdalen, Sweden</sub> |
-| 182 | [Johan Haals](https://github.com/jhaals) <sub>&#64;jhaals</sub> | **413** | 106 | <sub>Sweden</sub> |
-| 183 | [anma-dev](https://github.com/anma-dev) <sub>&#64;anma-dev</sub> | **412** | 35 | <sub>Sweden</sub> |
+| 181 | [Anders Norén](https://github.com/andersnoren) <sub>&#64;andersnoren</sub> | **414** | 45 | <sub>Funäsdalen, Sweden</sub> |
+| 182 | [anma-dev](https://github.com/anma-dev) <sub>&#64;anma-dev</sub> | **414** | 35 | <sub>Sweden</sub> |
+| 183 | [Johan Haals](https://github.com/jhaals) <sub>&#64;jhaals</sub> | **413** | 106 | <sub>Sweden</sub> |
 | 184 | [Isabella Gross Alström](https://github.com/isabellaalstrom) <sub>&#64;isabellaalstrom</sub> | **411** | 12 | <sub>Stockholm, Sweden</sub> |
 | 185 | [Daniel Mårtensson](https://github.com/DanielMartensson) <sub>&#64;DanielMartensson</sub> | **408** | 53 | <sub>Sweden</sub> |
-| 186 | [Max Emil Yoon Blomstervall](https://github.com/fulsomenko) <sub>&#64;fulsomenko</sub> | **407** | 21 | <sub>Stockholm, Sweden</sub> |
+| 186 | [Max Emil Yoon Blomstervall](https://github.com/fulsomenko) <sub>&#64;fulsomenko</sub> | **408** | 21 | <sub>Stockholm, Sweden</sub> |
 | 187 | [Alex Usbergo](https://github.com/alexdrone) <sub>&#64;alexdrone</sub> | **406** | 37 | <sub>Stockholm, Sweden</sub> |
 | 188 | [Per Gantelius](https://github.com/perarnia) <sub>&#64;perarnia</sub> | **397** | 14 | <sub>Stockholm, Sweden</sub> |
 | 189 | [Rhys Arkins](https://github.com/rarkins) <sub>&#64;rarkins</sub> | **393** | 6 | <sub>Stockholm, Sweden</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

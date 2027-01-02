@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 536 followers</sub></td>
+<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 537 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">59</td>
 <td align="right">0</td>

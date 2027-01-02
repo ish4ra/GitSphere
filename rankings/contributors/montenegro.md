@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>648</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;161k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>648</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;162k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/potapenko"><img src="https://avatars.githubusercontent.com/u/612926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/potapenko"><b>Eugene Potapenko</b></a><br><sub>&#64;potapenko · 67 followers</sub></td>
-<td align="right"><b>3,523</b></td>
-<td align="right">3,495</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">2</td>
+<td><a href="https://github.com/stevyhacker"><img src="https://avatars.githubusercontent.com/u/6293174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevyhacker"><b>Stevan Bogosavljević</b></a><br><sub>&#64;stevyhacker · 84 followers</sub></td>
+<td align="right"><b>3,581</b></td>
+<td align="right">2,750</td>
+<td align="right">728</td>
+<td align="right">33</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/stevyhacker"><img src="https://avatars.githubusercontent.com/u/6293174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevyhacker"><b>Stevan Bogosavljević</b></a><br><sub>&#64;stevyhacker · 84 followers</sub></td>
-<td align="right"><b>3,412</b></td>
-<td align="right">2,656</td>
-<td align="right">654</td>
-<td align="right">33</td>
-<td align="right">10</td>
+<td><a href="https://github.com/potapenko"><img src="https://avatars.githubusercontent.com/u/612926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/potapenko"><b>Eugene Potapenko</b></a><br><sub>&#64;potapenko · 67 followers</sub></td>
+<td align="right"><b>3,552</b></td>
+<td align="right">3,523</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -135,35 +135,35 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ffaxl"><img src="https://avatars.githubusercontent.com/u/2190907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ffaxl"><b>Evgeniy Slizevich</b></a><br><sub>&#64;ffaxl · 1 followers</sub></td>
-<td align="right"><b>2,524</b></td>
-<td align="right">1,176</td>
-<td align="right">1,309</td>
+<td align="right"><b>2,682</b></td>
+<td align="right">1,246</td>
+<td align="right">1,398</td>
 <td align="right">0</td>
 <td align="right">34</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/SashaRX"><img src="https://avatars.githubusercontent.com/u/6702929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SashaRX"><b>SashaRX</b></a><br><sub>&#64;SashaRX · 4 followers</sub></td>
-<td align="right"><b>2,460</b></td>
-<td align="right">1,280</td>
-<td align="right">1,155</td>
-<td align="right">5</td>
+<td align="right"><b>2,494</b></td>
+<td align="right">1,298</td>
+<td align="right">1,170</td>
+<td align="right">6</td>
 <td align="right">12</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/artempartos"><img src="https://avatars.githubusercontent.com/u/1943859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artempartos"><b>Artem Petrov</b></a><br><sub>&#64;artempartos · 27 followers</sub></td>
-<td align="right"><b>2,186</b></td>
-<td align="right">1,431</td>
-<td align="right">703</td>
+<td align="right"><b>2,257</b></td>
+<td align="right">1,472</td>
+<td align="right">733</td>
 <td align="right">8</td>
 <td align="right">12</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/lunochkin"><img src="https://avatars.githubusercontent.com/u/1681473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lunochkin"><b>Maksim Lunochkin</b></a><br><sub>&#64;lunochkin · 7 followers</sub></td>
-<td align="right"><b>2,136</b></td>
-<td align="right">2,131</td>
+<td align="right"><b>2,183</b></td>
+<td align="right">2,178</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1511,11 +1511,11 @@
 | 🥇 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **4,085** | #2 |
 | 🥈 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **2,235** | #3 |
 | 🥉 | [Evgenii Timofeev](https://github.com/Timev) <sub>&#64;Timev</sub> | **1,646** | #7 |
-| 4 | [Evgeniy Slizevich](https://github.com/ffaxl) <sub>&#64;ffaxl</sub> | **1,309** | #13 |
-| 5 | [SashaRX](https://github.com/SashaRX) <sub>&#64;SashaRX</sub> | **1,155** | #14 |
+| 4 | [Evgeniy Slizevich](https://github.com/ffaxl) <sub>&#64;ffaxl</sub> | **1,398** | #13 |
+| 5 | [SashaRX](https://github.com/SashaRX) <sub>&#64;SashaRX</sub> | **1,170** | #14 |
 | 6 | [Константин Зивенко](https://github.com/KonstZiv) <sub>&#64;KonstZiv</sub> | **920** | #8 |
-| 7 | [Artem Petrov](https://github.com/artempartos) <sub>&#64;artempartos</sub> | **703** | #15 |
-| 8 | [Stevan Bogosavljević](https://github.com/stevyhacker) <sub>&#64;stevyhacker</sub> | **654** | #11 |
+| 7 | [Artem Petrov](https://github.com/artempartos) <sub>&#64;artempartos</sub> | **733** | #15 |
+| 8 | [Stevan Bogosavljević](https://github.com/stevyhacker) <sub>&#64;stevyhacker</sub> | **728** | #10 |
 | 9 | [Yuriy Bakhtin](https://github.com/yurabakhtin) <sub>&#64;yurabakhtin</sub> | **605** | #22 |
 | 10 | [alex blocked](https://github.com/blockedby) <sub>&#64;blockedby</sub> | **417** | #20 |
 

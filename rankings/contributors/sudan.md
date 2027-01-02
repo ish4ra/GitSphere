@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 629</sub> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 632</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>629</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>632</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SD.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–629
+### Ranks 101–632
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–629</b></summary>
+<summary><b>Ranks 501–632</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1472,13 +1472,16 @@
 | 620 | [Magzob Mahgoub Hasan Adam](https://github.com/magzob-1234) <sub>&#64;magzob-1234</sub> | **1** | 0 | 0 | 0 | 0 |
 | 621 | [Mohamed Mordas](https://github.com/mohamedmordas) <sub>&#64;mohamedmordas</sub> | **1** | 0 | 0 | 0 | 0 |
 | 622 | [mohamed bashir alamin hamid](https://github.com/mystrobasheer) <sub>&#64;mystrobasheer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 623 | [Omer Elhossain Mohammed abdalla](https://github.com/omerelhossain-lang) <sub>&#64;omerelhossain-lang</sub> | **1** | 0 | 0 | 0 | 0 |
-| 624 | [Deng Jelvado](https://github.com/RainRahma) <sub>&#64;RainRahma</sub> | **1** | 0 | 0 | 0 | 0 |
-| 625 | [Abdalwahid ahmed](https://github.com/thatdudeone) <sub>&#64;thatdudeone</sub> | **1** | 0 | 0 | 0 | 0 |
-| 626 | [Ahmed Abdelmalik](https://github.com/uniquefor96) <sub>&#64;uniquefor96</sub> | **1** | 0 | 0 | 0 | 0 |
-| 627 | [Yagoub Suliman](https://github.com/yagoub-code) <sub>&#64;yagoub-code</sub> | **1** | 0 | 0 | 0 | 0 |
-| 628 | [Yaser Salah](https://github.com/yaserat2014-source) <sub>&#64;yaserat2014-source</sub> | **1** | 0 | 0 | 0 | 0 |
-| 629 | [Yassin Hakim](https://github.com/Yassin-HakimAyoub) <sub>&#64;Yassin-HakimAyoub</sub> | **1** | 0 | 0 | 0 | 0 |
+| 623 | [NourainTechnology](https://github.com/NourainTechnology) <sub>&#64;NourainTechnology</sub> | **1** | 0 | 0 | 0 | 0 |
+| 624 | [Omer Elhossain Mohammed abdalla](https://github.com/omerelhossain-lang) <sub>&#64;omerelhossain-lang</sub> | **1** | 0 | 0 | 0 | 0 |
+| 625 | [Deng Jelvado](https://github.com/RainRahma) <sub>&#64;RainRahma</sub> | **1** | 0 | 0 | 0 | 0 |
+| 626 | [seticolimited-ai](https://github.com/seticolimited-ai) <sub>&#64;seticolimited-ai</sub> | **1** | 0 | 0 | 0 | 0 |
+| 627 | [Sudan Kong gatguey](https://github.com/sudankong75-ai) <sub>&#64;sudankong75-ai</sub> | **1** | 0 | 0 | 0 | 0 |
+| 628 | [Abdalwahid ahmed](https://github.com/thatdudeone) <sub>&#64;thatdudeone</sub> | **1** | 0 | 0 | 0 | 0 |
+| 629 | [Ahmed Abdelmalik](https://github.com/uniquefor96) <sub>&#64;uniquefor96</sub> | **1** | 0 | 0 | 0 | 0 |
+| 630 | [Yagoub Suliman](https://github.com/yagoub-code) <sub>&#64;yagoub-code</sub> | **1** | 0 | 0 | 0 | 0 |
+| 631 | [Yaser Salah](https://github.com/yaserat2014-source) <sub>&#64;yaserat2014-source</sub> | **1** | 0 | 0 | 0 | 0 |
+| 632 | [Yassin Hakim](https://github.com/Yassin-HakimAyoub) <sub>&#64;Yassin-HakimAyoub</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1542,7 +1545,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,449 of 1,458 discovered developers (9 awaiting measurement).
+- **Measured:** 1,451 of 1,452 discovered developers (1 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

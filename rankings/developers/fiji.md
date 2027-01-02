@@ -765,8 +765,8 @@
 | 131 | [maiwang li](https://github.com/limaiwang) <sub>&#64;limaiwang</sub> | **3** | 26 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 132 | [rick147](https://github.com/rick147) <sub>&#64;rick147</sub> | **3** | 25 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 133 | [Mao YanJ](https://github.com/mjayeey) <sub>&#64;mjayeey</sub> | **3** | 24 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 134 | [Morton Lv](https://github.com/morton666) <sub>&#64;morton666</sub> | **3** | 21 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 135 | [libing](https://github.com/lb290) <sub>&#64;lb290</sub> | **3** | 20 | <sub>0598 ,Emelia Rest ,Marcelenepor…</sub> |
+| 134 | [libing](https://github.com/lb290) <sub>&#64;lb290</sub> | **3** | 21 | <sub>0598 ,Emelia Rest ,Marcelenepor…</sub> |
+| 135 | [Morton Lv](https://github.com/morton666) <sub>&#64;morton666</sub> | **3** | 21 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 136 | [Nick](https://github.com/MKNick) <sub>&#64;MKNick</sub> | **3** | 14 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 137 | [yangstar](https://github.com/hxtsg) <sub>&#64;hxtsg</sub> | **3** | 11 | <sub>0588, Emelia Rest, Marcelenepor…</sub> |
 | 138 | [Kaushik Goundar](https://github.com/K-Goundar00) <sub>&#64;K-Goundar00</sub> | **3** | 9 | <sub>Fiji 🇫🇯</sub> |
@@ -1680,7 +1680,7 @@
 | 588 | 4 | ▏ | #41 <a href="https://github.com/heyyyss">&#64;heyyyss</a> |
 | 0578 | 4 | ▏ | #52 <a href="https://github.com/Boxser567">&#64;Boxser567</a> |
 | 0587 | 4 | ▏ | #214 <a href="https://github.com/zld1005">&#64;zld1005</a> |
-| 0598 | 3 | ▏ | #135 <a href="https://github.com/lb290">&#64;lb290</a> |
+| 0598 | 3 | ▏ | #134 <a href="https://github.com/lb290">&#64;lb290</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

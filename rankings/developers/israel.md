@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/roman-shneer"><img src="https://avatars.githubusercontent.com/u/313599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman-shneer"><b>Roman Shneer</b></a><br><sub>&#64;roman-shneer</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>409</b></td>
 <td align="right">17</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/igalklebanov"><img src="https://avatars.githubusercontent.com/u/14938291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalklebanov"><b>Igal Klebanov</b></a><br><sub>&#64;igalklebanov</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">54</td>
-<td><sub>Tel Aviv, Israel</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/oranagra"><img src="https://avatars.githubusercontent.com/u/7045099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oranagra"><b>Oran Agra</b></a><br><sub>&#64;oranagra</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">12</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/hassonor"><img src="https://avatars.githubusercontent.com/u/70104184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassonor"><b>Or Hasson</b></a><br><sub>&#64;hassonor</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">56</td>
 <td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/igalklebanov"><img src="https://avatars.githubusercontent.com/u/14938291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalklebanov"><b>Igal Klebanov</b></a><br><sub>&#64;igalklebanov</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">54</td>
+<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

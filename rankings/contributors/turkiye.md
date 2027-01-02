@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f · 12,088 followers</sub></td>
+<td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f · 12,089 followers</sub></td>
 <td align="right"><b>3,536</b></td>
 <td align="right">3,218</td>
 <td align="right">223</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/sametcn99"><img src="https://avatars.githubusercontent.com/u/57061347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sametcn99"><b>sametcn99</b></a><br><sub>&#64;sametcn99 · 411 followers</sub></td>
+<td><a href="https://github.com/sametcn99"><img src="https://avatars.githubusercontent.com/u/57061347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sametcn99"><b>sametcn99</b></a><br><sub>&#64;sametcn99 · 410 followers</sub></td>
 <td align="right"><b>2,304</b></td>
 <td align="right">2,180</td>
 <td align="right">33</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,494 discovered developers (1,194 awaiting measurement).
+- **Measured:** 1,300 of 2,487 discovered developers (1,187 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 2.

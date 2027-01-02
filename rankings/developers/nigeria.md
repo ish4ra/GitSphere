@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/adenekan41"><img src="https://avatars.githubusercontent.com/u/25548490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adenekan41"><b>Adenekan Wonderful</b></a><br><sub>&#64;adenekan41</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>525</b></td>
 <td align="right">37</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/AbasThomas"><img src="https://avatars.githubusercontent.com/u/126991828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbasThomas"><b>ThomasTheGuy</b></a><br><sub>&#64;AbasThomas</sub></td>
-<td align="right"><b>489</b></td>
-<td align="right">90</td>
+<td align="right"><b>490</b></td>
+<td align="right">92</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
@@ -458,31 +458,31 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Scute12"><img src="https://avatars.githubusercontent.com/u/78453778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Scute12"><b>Sarah Daniel Nirat</b></a><br><sub>&#64;Scute12</sub></td>
-<td align="right"><b>421</b></td>
-<td align="right">0</td>
-<td><sub>Jos</sub></td>
+<td><a href="https://github.com/Suleimankaita"><img src="https://avatars.githubusercontent.com/u/152778430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suleimankaita"><b>Suleimanyusuf</b></a><br><sub>&#64;Suleimankaita</sub></td>
+<td align="right"><b>424</b></td>
+<td align="right">61</td>
+<td><sub>katsina state</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/kromate"><img src="https://avatars.githubusercontent.com/u/52849936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kromate"><b>Anthony Akpan</b></a><br><sub>&#64;kromate</sub></td>
 <td align="right"><b>420</b></td>
-<td align="right">206</td>
+<td align="right">207</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/heyrapto"><img src="https://avatars.githubusercontent.com/u/155694747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyrapto"><b>Caleb Kale!</b></a><br><sub>&#64;heyrapto</sub></td>
+<td><a href="https://github.com/Scute12"><img src="https://avatars.githubusercontent.com/u/78453778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Scute12"><b>Sarah Daniel Nirat</b></a><br><sub>&#64;Scute12</sub></td>
 <td align="right"><b>420</b></td>
-<td align="right">178</td>
-<td><sub>Nigeria</sub></td>
+<td align="right">0</td>
+<td><sub>Jos</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Suleimankaita"><img src="https://avatars.githubusercontent.com/u/152778430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suleimankaita"><b>Suleimanyusuf</b></a><br><sub>&#64;Suleimankaita</sub></td>
+<td><a href="https://github.com/heyrapto"><img src="https://avatars.githubusercontent.com/u/155694747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyrapto"><b>Caleb Kale!</b></a><br><sub>&#64;heyrapto</sub></td>
 <td align="right"><b>419</b></td>
-<td align="right">61</td>
-<td><sub>katsina state</sub></td>
+<td align="right">178</td>
+<td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/Ifihan"><img src="https://avatars.githubusercontent.com/u/49107589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ifihan"><b>Ifihanagbara Olusheye</b></a><br><sub>&#64;Ifihan</sub></td>
 <td align="right"><b>411</b></td>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
@@ -1676,7 +1676,7 @@
 | Lagos State | 7 | ▏ | #111 <a href="https://github.com/tosinchukwu">&#64;tosinchukwu</a> |
 | Ilorin | 6 | ▏ | #152 <a href="https://github.com/jalasem">&#64;jalasem</a> |
 | Kano | 6 | ▏ | #204 <a href="https://github.com/techadam">&#64;techadam</a> |
-| Jos | 5 | ▏ | #63 <a href="https://github.com/Scute12">&#64;Scute12</a> |
+| Jos | 5 | ▏ | #65 <a href="https://github.com/Scute12">&#64;Scute12</a> |
 | Abuja Nigeria | 5 | ▏ | #158 <a href="https://github.com/Emirate111">&#64;Emirate111</a> |
 | Benin City | 5 | ▏ | #188 <a href="https://github.com/Ephraim69">&#64;Ephraim69</a> |
 | Kwara | 4 | ▏ | #78 <a href="https://github.com/unclebay143">&#64;unclebay143</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

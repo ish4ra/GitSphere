@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/prosperincode"><img src="https://avatars.githubusercontent.com/u/52801366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prosperincode"><b>Ofentse Nglazi</b></a><br><sub>&#64;prosperincode · 4 followers</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">251</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/mrselemogo777-gif"><img src="https://avatars.githubusercontent.com/u/233279635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrselemogo777-gif"><b>LEGAKWA SELEMOGO</b></a><br><sub>&#64;mrselemogo777-gif · 2 followers</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">237</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/mulaxprime"><img src="https://avatars.githubusercontent.com/u/161124347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mulaxprime"><b>Mulax Prime</b></a><br><sub>&#64;mulaxprime · 59 followers</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">234</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/molatlhegipolitemasego-cyber"><img src="https://avatars.githubusercontent.com/u/267561273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molatlhegipolitemasego-cyber"><b>Polite Masego Molatlhegi</b></a><br><sub>&#64;molatlhegipolitemasego-cyber · 1 followers</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">229</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/cse21-077"><img src="https://avatars.githubusercontent.com/u/102771883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cse21-077"><b>Topo Lefika Rapula</b></a><br><sub>&#64;cse21-077 · 9 followers</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">230</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/AllenGMeti"><img src="https://avatars.githubusercontent.com/u/261495749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AllenGMeti"><b>Allen G Meti</b></a><br><sub>&#64;AllenGMeti · 6 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">194</td>
@@ -367,19 +376,10 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/joaharajsm-create"><img src="https://avatars.githubusercontent.com/u/260241866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaharajsm-create"><b>jeanine mfolwe</b></a><br><sub>&#64;joaharajsm-create · 1 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">143</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/prosperincode"><img src="https://avatars.githubusercontent.com/u/52801366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prosperincode"><b>Ofentse Nglazi</b></a><br><sub>&#64;prosperincode · 4 followers</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">220</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goitseone-Themba"><b>ISOTOPE &#124; THEMBA</b></a><br><sub>&#64;Goitseone-Themba · 99 followers</sub></td>
+<td align="right"><b>212</b></td>
+<td align="right">167</td>
+<td align="right">13</td>
+<td align="right">2</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/tmotswagole"><img src="https://avatars.githubusercontent.com/u/38315070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmotswagole"><b>Thabiso Motswagole</b></a><br><sub>&#64;tmotswagole · 2 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">180</td>
@@ -403,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/vingvolten-ux"><img src="https://avatars.githubusercontent.com/u/239567488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vingvolten-ux"><b>Reph&#95;193</b></a><br><sub>&#64;vingvolten-ux · 7 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">181</td>
@@ -412,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Yasuke1711"><img src="https://avatars.githubusercontent.com/u/64384624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yasuke1711"><b>Onkemetse Khavara</b></a><br><sub>&#64;Yasuke1711 · 0 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">182</td>
@@ -421,22 +430,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/LizzyMagano"><img src="https://avatars.githubusercontent.com/u/295411497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizzyMagano"><b>Gorata Lizzy Magano</b></a><br><sub>&#64;LizzyMagano · 0 followers</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">193</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Goitseone-Themba"><img src="https://avatars.githubusercontent.com/u/97857682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goitseone-Themba"><b>ISOTOPE &#124; THEMBA</b></a><br><sub>&#64;Goitseone-Themba · 99 followers</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">166</td>
-<td align="right">11</td>
-<td align="right">2</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1489,7 +1489,7 @@
 | 4 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **3** | #21 |
 | 5 | [Phemelo Moloi](https://github.com/WyvernPirate) <sub>&#64;WyvernPirate</sub> | **3** | #26 |
 | 6 | [Unity Ndimande](https://github.com/UnityNdimande) <sub>&#64;UnityNdimande</sub> | **3** | #185 |
-| 7 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **2** | #46 |
+| 7 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **2** | #42 |
 | 8 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **2** | #52 |
 | 9 | [Brent](https://github.com/Brent26) <sub>&#64;Brent26</sub> | **2** | #97 |
 | 10 | [Edgar Kealeboga](https://github.com/Ed1ezac) <sub>&#64;Ed1ezac</sub> | **2** | #155 |
@@ -1507,10 +1507,10 @@
 | 4 | [justin](https://github.com/justindotdevv) <sub>&#64;justindotdevv</sub> | **28** | #25 |
 | 5 | [Malcolm](https://github.com/iam-malc) <sub>&#64;iam-malc</sub> | **27** | #193 |
 | 6 | [Keletso Ronald Mosidila](https://github.com/Kelronmos) <sub>&#64;Kelronmos</sub> | **17** | #9 |
-| 7 | [Allen G Meti](https://github.com/AllenGMeti) <sub>&#64;AllenGMeti</sub> | **17** | #38 |
-| 8 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **11** | #52 |
-| 9 | [Conrad](https://github.com/coucee) <sub>&#64;coucee</sub> | **11** | #265 |
-| 10 | [Tumisang Mogotsi](https://github.com/tumisangStarfire) <sub>&#64;tumisangStarfire</sub> | **10** | #246 |
+| 7 | [Allen G Meti](https://github.com/AllenGMeti) <sub>&#64;AllenGMeti</sub> | **17** | #39 |
+| 8 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **14** | #42 |
+| 9 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **11** | #52 |
+| 10 | [Conrad](https://github.com/coucee) <sub>&#64;coucee</sub> | **11** | #265 |
 
 </details>
 

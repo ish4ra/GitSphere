@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/asolntsev"><img src="https://avatars.githubusercontent.com/u/279773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asolntsev"><b>Andrei Solntsev</b></a><br><sub>&#64;asolntsev</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">82</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Wirasm"><img src="https://avatars.githubusercontent.com/u/152263317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wirasm"><b>Rasmus Widing</b></a><br><sub>&#64;Wirasm</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">51</td>
 <td><sub>tallinn</sub></td>
 </tr>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -791,15 +791,6 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/MigueldeHaroce"><img src="https://avatars.githubusercontent.com/u/106353927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MigueldeHaroce"><b>Miguel</b></a><br><sub>&#64;MigueldeHaroce · 5 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">29</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/marcalj"><img src="https://avatars.githubusercontent.com/u/63667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcalj"><b>Marçal</b></a><br><sub>&#64;marcalj · 20 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
@@ -808,7 +799,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/cuva"><img src="https://avatars.githubusercontent.com/u/1389642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuva"><b>Hugo Cuvillier</b></a><br><sub>&#64;cuva · 155 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
@@ -817,7 +808,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/pauforner"><img src="https://avatars.githubusercontent.com/u/22826061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pauforner"><b>Pau</b></a><br><sub>&#64;pauforner · 1 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
@@ -826,7 +817,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Diizer"><img src="https://avatars.githubusercontent.com/u/23100906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diizer"><b>Dmitry Zeleniak</b></a><br><sub>&#64;Diizer · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
@@ -835,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/bfcapell"><img src="https://avatars.githubusercontent.com/u/64509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bfcapell"><b>Bernat Foj Capell</b></a><br><sub>&#64;bfcapell · 28 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">25</td>
@@ -844,10 +835,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Kest3"><img src="https://avatars.githubusercontent.com/u/170255919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kest3"><b>Kevin Stiven Guzmán Ovalle</b></a><br><sub>&#64;Kest3 · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/MigueldeHaroce"><img src="https://avatars.githubusercontent.com/u/106353927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MigueldeHaroce"><b>Miguel</b></a><br><sub>&#64;MigueldeHaroce · 5 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Juan Broullon](https://github.com/ph3t) <sub>&#64;ph3t</sub> | **20** | 5 | 9 | 6 | 0 |
+| 101 | [Juan Broullon](https://github.com/ph3t) <sub>&#64;ph3t</sub> | **19** | 4 | 9 | 6 | 0 |
 | 102 | [Miguel de Haro](https://github.com/madharoce-web) <sub>&#64;madharoce-web</sub> | **18** | 13 | 0 | 0 | 0 |
 | 103 | [José Ignacio (Nacho) Aguirre Álvarez](https://github.com/nachoaguirrealvarez) <sub>&#64;nachoaguirrealvarez</sub> | **17** | 17 | 0 | 0 | 0 |
 | 104 | [Sergi Buendia](https://github.com/sergibuendia) <sub>&#64;sergibuendia</sub> | **17** | 17 | 0 | 0 | 0 |

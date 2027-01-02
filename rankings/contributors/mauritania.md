@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/Teyeb911"><img src="https://avatars.githubusercontent.com/u/210384590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teyeb911"><b>Teyeb&#95;sidi</b></a><br><sub>&#64;Teyeb911 · 4 followers</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">112</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/MouhamedMoukhtarval"><img src="https://avatars.githubusercontent.com/u/160268861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MouhamedMoukhtarval"><b>Mohamed El Moctarval</b></a><br><sub>&#64;MouhamedMoukhtarval · 1 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">91</td>
@@ -313,20 +322,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/medghilly"><img src="https://avatars.githubusercontent.com/u/202573523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medghilly"><b>Mohamed Ghelli</b></a><br><sub>&#64;medghilly · 8 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">111</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/Teyeb911"><img src="https://avatars.githubusercontent.com/u/210384590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teyeb911"><b>Teyeb&#95;sidi</b></a><br><sub>&#64;Teyeb911 · 3 followers</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">110</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1117,7 +1117,7 @@
 | 7 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **35** | #28 |
 | 8 | [Saeed Bark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **31** | #29 |
 | 9 | [Lhacen Med](https://github.com/LhacenMed) <sub>&#64;LhacenMed</sub> | **30** | #3 |
-| 10 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **28** | #32 |
+| 10 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **28** | #33 |
 
 </details>
 

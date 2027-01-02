@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/truedawrin"><img src="https://avatars.githubusercontent.com/u/295479190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truedawrin"><b>Dawrin</b></a><br><sub>&#64;truedawrin · 2 followers</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/rkeneith10"><img src="https://avatars.githubusercontent.com/u/44124932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rkeneith10"><b>Romain Keneith Salnave</b></a><br><sub>&#64;rkeneith10 · 3 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">37</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/boletPam"><img src="https://avatars.githubusercontent.com/u/253871654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boletPam"><b>BoletPam</b></a><br><sub>&#64;boletPam · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">36</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/suprespirimusunblocking"><img src="https://avatars.githubusercontent.com/u/326953589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suprespirimusunblocking"><b>Suprespirimus</b></a><br><sub>&#64;suprespirimusunblocking · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">36</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Kendyelisca"><img src="https://avatars.githubusercontent.com/u/99511929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kendyelisca"><b>Kendy Elisca</b></a><br><sub>&#64;Kendyelisca · 6 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
@@ -826,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/KeitelDOG"><img src="https://avatars.githubusercontent.com/u/14042152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeitelDOG"><b>Keitel Jovin</b></a><br><sub>&#64;KeitelDOG · 32 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">27</td>
@@ -835,20 +844,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/joacoxz24"><img src="https://avatars.githubusercontent.com/u/72166703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joacoxz24"><b>joacoxz24</b></a><br><sub>&#64;joacoxz24 · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">33</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/truedawrin"><img src="https://avatars.githubusercontent.com/u/295479190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truedawrin"><b>Dawrin</b></a><br><sub>&#64;truedawrin · 2 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">30</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1199,7 +1199,7 @@
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **11** | #1 |
 | 5 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **2** | #2 |
 | 6 | [Larry](https://github.com/creaturefeaturelarry) <sub>&#64;creaturefeaturelarry</sub> | **2** | #45 |
-| 7 | [Keitel Jovin](https://github.com/KeitelDOG) <sub>&#64;KeitelDOG</sub> | **1** | #90 |
+| 7 | [Keitel Jovin](https://github.com/KeitelDOG) <sub>&#64;KeitelDOG</sub> | **1** | #91 |
 
 </details>
 

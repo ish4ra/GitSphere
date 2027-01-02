@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/wildlandwheels"><img src="https://avatars.githubusercontent.com/u/19712005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wildlandwheels"><b>Austin Wheeler</b></a><br><sub>&#64;wildlandwheels · 0 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">22</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/sujan91bnks"><img src="https://avatars.githubusercontent.com/u/77631976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sujan91bnks"><b>Sujan Thapa</b></a><br><sub>&#64;sujan91bnks · 6 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">27</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/jlugo32"><img src="https://avatars.githubusercontent.com/u/199011505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlugo32"><b>Jose Lugo</b></a><br><sub>&#64;jlugo32 · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">23</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/azanadeel017"><img src="https://avatars.githubusercontent.com/u/299947829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azanadeel017"><b>Azan Adeel</b></a><br><sub>&#64;azanadeel017 · 2 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">30</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/chrisbraddock"><img src="https://avatars.githubusercontent.com/u/130854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisbraddock"><b>Chris Braddock</b></a><br><sub>&#64;chrisbraddock · 54 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">17</td>
@@ -736,7 +745,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/DominicTurn"><img src="https://avatars.githubusercontent.com/u/212235550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicTurn"><b>Dominic Turner</b></a><br><sub>&#64;DominicTurn · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">32</td>
@@ -745,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Demetrius32"><img src="https://avatars.githubusercontent.com/u/186840102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demetrius32"><b>Demetrius Couillard</b></a><br><sub>&#64;Demetrius32 · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">29</td>
@@ -754,20 +763,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/waynethewizard"><img src="https://avatars.githubusercontent.com/u/3376159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waynethewizard"><b>W.</b></a><br><sub>&#64;waynethewizard · 64 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">30</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/wildlandwheels"><img src="https://avatars.githubusercontent.com/u/19712005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wildlandwheels"><b>Austin Wheeler</b></a><br><sub>&#64;wildlandwheels · 0 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">20</td>
-<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/chesnay"><img src="https://avatars.githubusercontent.com/u/8298010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chesnay"><b>Francois Chesnay</b></a><br><sub>&#64;chesnay · 4 followers</sub></td>
+<td><a href="https://github.com/chesnay"><img src="https://avatars.githubusercontent.com/u/8298010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chesnay"><b>Francois Chesnay</b></a><br><sub>&#64;chesnay · 5 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">22</td>
 <td align="right">0</td>

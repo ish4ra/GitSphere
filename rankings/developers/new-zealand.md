@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/CyrisXD"><img src="https://avatars.githubusercontent.com/u/3248638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyrisXD"><b>Cyris</b></a><br><sub>&#64;CyrisXD</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>507</b></td>
 <td align="right">45</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/RyanBlundell"><img src="https://avatars.githubusercontent.com/u/18232558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanBlundell"><b>Ryan Blundell</b></a><br><sub>&#64;RyanBlundell</sub></td>
+<td align="right"><b>443</b></td>
+<td align="right">0</td>
+<td><sub>Auckland</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/jesserockz"><img src="https://avatars.githubusercontent.com/u/3060199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesserockz"><b>Jesse Hills</b></a><br><sub>&#64;jesserockz</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">167</td>
 <td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/RyanBlundell"><img src="https://avatars.githubusercontent.com/u/18232558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanBlundell"><b>Ryan Blundell</b></a><br><sub>&#64;RyanBlundell</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

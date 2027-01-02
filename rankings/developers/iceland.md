@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/jalcine"><img src="https://avatars.githubusercontent.com/u/452100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalcine"><b>jalciné</b></a><br><sub>&#64;jalcine</sub></td>
-<td align="right"><b>532</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">143</td>
 <td><sub>Occupied Lands of Turtle Island</sub></td>
 </tr>
@@ -849,9 +849,9 @@
 | 215 | [Matt Mueller](https://github.com/mattmueller) <sub>&#64;mattmueller</sub> | **47** | 24 | <sub>Amelia Island, FL</sub> |
 | 216 | [AShujiao](https://github.com/AShujiao) <sub>&#64;AShujiao</sub> | **47** | 20 | <sub>China Ice Fire Island</sub> |
 | 217 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **47** | 15 | <sub>The United Kingdom of Great Bri…</sub> |
-| 218 | [Marks Polakovs](https://github.com/markspolakovs) <sub>&#64;markspolakovs</sub> | **46** | 56 | <sub>Null Island</sub> |
-| 219 | [Gumeo](https://github.com/gumeo) <sub>&#64;gumeo</sub> | **46** | 40 | <sub>Reykjavík Iceland</sub> |
-| 220 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **45** | 65 | <sub>Reykjavik, Iceland</sub> |
+| 218 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **46** | 65 | <sub>Reykjavik, Iceland</sub> |
+| 219 | [Marks Polakovs](https://github.com/markspolakovs) <sub>&#64;markspolakovs</sub> | **46** | 56 | <sub>Null Island</sub> |
+| 220 | [Gumeo](https://github.com/gumeo) <sub>&#64;gumeo</sub> | **46** | 40 | <sub>Reykjavík Iceland</sub> |
 | 221 | [Madeleine](https://github.com/madeleine-patience) <sub>&#64;madeleine-patience</sub> | **45** | 27 | <sub>Vancouver Island</sub> |
 | 222 | [🎀 Kyu / Kiwi . 𖹭 .ᐟ ᶻzZ](https://github.com/Kyuwri) <sub>&#64;Kyuwri</sub> | **45** | 1 | <sub>Mainly in safe server, Glitch P…</sub> |
 | 223 | [Paul G](https://github.com/disegnovitruviano) <sub>&#64;disegnovitruviano</sub> | **44** | 152 | <sub>yoshi&#39;s island</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,257 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,255 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

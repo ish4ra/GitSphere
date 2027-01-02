@@ -76,7 +76,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟢 1,000 | 7.9k | <sub>&#64;Mardo-k12 · 687</sub> |
 | 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟢 443 | 7.2k | <sub>&#64;Shipow · 899</sub> |
 | 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟢 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 723</sub> |
-| 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.6k | <sub>&#64;sealsoro · 446</sub> |
+| 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.6k | <sub>&#64;sealsoro · 445</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟢 1,000 | 5.4k | <sub>&#64;Langageneo · 400</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 379</sub> |
 | 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 226</sub> |
@@ -292,7 +292,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 8 | 🇵🇾 [Paraguay](./paraguay.md) | 🟢 1,000 | 14k | <sub>&#64;matiasinsaurralde · 2.1k</sub> |
 | 9 | 🇻🇪 [Venezuela](./venezuela.md) | 🟡 1,000 | 13k | <sub>&#64;luisdgd07 · 578</sub> |
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟢 1,000 | 13k | <sub>&#64;Frosmin · 2.5k</sub> |
-| 11 | 🇬🇾 [Guyana](./guyana.md) | 🟢 288 | 5.7k | <sub>&#64;evboMC · 536</sub> |
+| 11 | 🇬🇾 [Guyana](./guyana.md) | 🟢 288 | 5.7k | <sub>&#64;evboMC · 537</sub> |
 | 12 | 🇸🇷 [Suriname](./suriname.md) | 🟢 270 | 1.2k | <sub>&#64;ragnarok22 · 118</sub> |
 | 13 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 83 | 1.0k | <sub>&#64;Equim-chan · 451</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 19 | 16 | <sub>&#64;trrt54999 · 6</sub> |

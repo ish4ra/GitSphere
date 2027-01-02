@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟢 761</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 318</sub> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟢 761</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 319</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>318</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>319</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 
@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/emscodex"><img src="https://avatars.githubusercontent.com/u/253862117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emscodex"><b>Emma-Roseanne Amini</b></a><br><sub>&#64;emscodex · 1 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">67</td>
+<td align="right"><b>90</b></td>
+<td align="right">68</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–318
+### Ranks 101–319
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–318</b></summary>
+<summary><b>Ranks 251–319</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1129,37 +1129,38 @@
 | 285 | [Gabriel Jambert](https://github.com/gjambert) <sub>&#64;gjambert</sub> | **1** | 0 | 0 | 0 | 0 |
 | 286 | [Gary Samuel](https://github.com/gsamuelmatrix-cmyk) <sub>&#64;gsamuelmatrix-cmyk</sub> | **1** | 0 | 0 | 0 | 0 |
 | 287 | [PNG Unlock Pro](https://github.com/hkglobalharbour-source) <sub>&#64;hkglobalharbour-source</sub> | **1** | 0 | 0 | 0 | 0 |
-| 288 | [Htet Shwe Yi Oo](https://github.com/htetshweyioo9999-debug) <sub>&#64;htetshweyioo9999-debug</sub> | **1** | 0 | 0 | 0 | 0 |
-| 289 | [David Nasiling](https://github.com/imainfjbutitsok) <sub>&#64;imainfjbutitsok</sub> | **1** | 0 | 0 | 0 | 0 |
-| 290 | [Jay123](https://github.com/jeromebarreng-del) <sub>&#64;jeromebarreng-del</sub> | **1** | 0 | 0 | 0 | 1 |
-| 291 | [Justin Kama Kuadilu](https://github.com/jkama26) <sub>&#64;jkama26</sub> | **1** | 0 | 0 | 0 | 0 |
-| 292 | [Jonathan Kena](https://github.com/jkena115) <sub>&#64;jkena115</sub> | **1** | 0 | 0 | 0 | 0 |
-| 293 | [John Moyor](https://github.com/jmoyor01-max) <sub>&#64;jmoyor01-max</sub> | **1** | 0 | 0 | 0 | 0 |
-| 294 | [Max](https://github.com/johnmcqeen99-coder) <sub>&#64;johnmcqeen99-coder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 295 | [Josh](https://github.com/joshjoku96-cmd) <sub>&#64;joshjoku96-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 296 | [Austin Polin](https://github.com/Kamesos) <sub>&#64;Kamesos</sub> | **1** | 0 | 0 | 0 | 0 |
-| 297 | [Kaveroi Business Consulting](https://github.com/kaveroibc4960) <sub>&#64;kaveroibc4960</sub> | **1** | 0 | 0 | 0 | 0 |
-| 298 | [Sandro Kave](https://github.com/kavesaohm9-cmd) <sub>&#64;kavesaohm9-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 299 | [Kenneth C. Jr. Sali](https://github.com/kennethsalisac) <sub>&#64;kennethsalisac</sub> | **1** | 0 | 0 | 0 | 0 |
-| 300 | [ToKalia](https://github.com/kml-gordon) <sub>&#64;kml-gordon</sub> | **1** | 0 | 0 | 0 | 0 |
-| 301 | [Charlie Mathew Maku](https://github.com/mamakuFinance) <sub>&#64;mamakuFinance</sub> | **1** | 0 | 0 | 0 | 0 |
-| 302 | [Maximillan TODOL](https://github.com/maxtodol) <sub>&#64;maxtodol</sub> | **1** | 0 | 0 | 0 | 0 |
-| 303 | [Malford Yalo Kandenge](https://github.com/mk-yalo) <sub>&#64;mk-yalo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 304 | [Mahmudul Karim](https://github.com/munna785) <sub>&#64;munna785</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [Urban Malana](https://github.com/murban-netwoking) <sub>&#64;murban-netwoking</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [Ian Isamo](https://github.com/numbamedia) <sub>&#64;numbamedia</sub> | **1** | 0 | 0 | 0 | 0 |
-| 307 | [Odeela](https://github.com/Odeela) <sub>&#64;Odeela</sub> | **1** | 0 | 0 | 0 | 0 |
-| 308 | [Reichert Jonathan Thanda](https://github.com/rjthanda) <sub>&#64;rjthanda</sub> | **1** | 0 | 0 | 0 | 0 |
-| 309 | [rodneynanape-ui](https://github.com/rodneynanape-ui) <sub>&#64;rodneynanape-ui</sub> | **1** | 0 | 0 | 0 | 0 |
-| 310 | [Roland&#95;V](https://github.com/rvara) <sub>&#64;rvara</sub> | **1** | 0 | 0 | 0 | 0 |
-| 311 | [SaiLee](https://github.com/simonluke621-maker) <sub>&#64;simonluke621-maker</sub> | **1** | 0 | 0 | 0 | 0 |
-| 312 | [Smith KULINA](https://github.com/sksmith990-cyber) <sub>&#64;sksmith990-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
-| 313 | [Sherolyne Hinamwai Kalabus](https://github.com/sskalabus-tech) <sub>&#64;sskalabus-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 314 | [KAIJU](https://github.com/stevekarapakblvd) <sub>&#64;stevekarapakblvd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 315 | [Vincent Mala](https://github.com/vincentmala) <sub>&#64;vincentmala</sub> | **1** | 0 | 0 | 0 | 0 |
-| 316 | [Von](https://github.com/Walizopa) <sub>&#64;Walizopa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 317 | [Chris](https://github.com/yagichris06-lab) <sub>&#64;yagichris06-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 318 | [ZP Creatives](https://github.com/zechariahpery53-a11y) <sub>&#64;zechariahpery53-a11y</sub> | **1** | 0 | 0 | 0 | 0 |
+| 288 | [HNK Creative](https://github.com/hnkcreative) <sub>&#64;hnkcreative</sub> | **1** | 0 | 0 | 0 | 0 |
+| 289 | [Htet Shwe Yi Oo](https://github.com/htetshweyioo9999-debug) <sub>&#64;htetshweyioo9999-debug</sub> | **1** | 0 | 0 | 0 | 0 |
+| 290 | [David Nasiling](https://github.com/imainfjbutitsok) <sub>&#64;imainfjbutitsok</sub> | **1** | 0 | 0 | 0 | 0 |
+| 291 | [Jay123](https://github.com/jeromebarreng-del) <sub>&#64;jeromebarreng-del</sub> | **1** | 0 | 0 | 0 | 1 |
+| 292 | [Justin Kama Kuadilu](https://github.com/jkama26) <sub>&#64;jkama26</sub> | **1** | 0 | 0 | 0 | 0 |
+| 293 | [Jonathan Kena](https://github.com/jkena115) <sub>&#64;jkena115</sub> | **1** | 0 | 0 | 0 | 0 |
+| 294 | [John Moyor](https://github.com/jmoyor01-max) <sub>&#64;jmoyor01-max</sub> | **1** | 0 | 0 | 0 | 0 |
+| 295 | [Max](https://github.com/johnmcqeen99-coder) <sub>&#64;johnmcqeen99-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 296 | [Josh](https://github.com/joshjoku96-cmd) <sub>&#64;joshjoku96-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 297 | [Austin Polin](https://github.com/Kamesos) <sub>&#64;Kamesos</sub> | **1** | 0 | 0 | 0 | 0 |
+| 298 | [Kaveroi Business Consulting](https://github.com/kaveroibc4960) <sub>&#64;kaveroibc4960</sub> | **1** | 0 | 0 | 0 | 0 |
+| 299 | [Sandro Kave](https://github.com/kavesaohm9-cmd) <sub>&#64;kavesaohm9-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 300 | [Kenneth C. Jr. Sali](https://github.com/kennethsalisac) <sub>&#64;kennethsalisac</sub> | **1** | 0 | 0 | 0 | 0 |
+| 301 | [ToKalia](https://github.com/kml-gordon) <sub>&#64;kml-gordon</sub> | **1** | 0 | 0 | 0 | 0 |
+| 302 | [Charlie Mathew Maku](https://github.com/mamakuFinance) <sub>&#64;mamakuFinance</sub> | **1** | 0 | 0 | 0 | 0 |
+| 303 | [Maximillan TODOL](https://github.com/maxtodol) <sub>&#64;maxtodol</sub> | **1** | 0 | 0 | 0 | 0 |
+| 304 | [Malford Yalo Kandenge](https://github.com/mk-yalo) <sub>&#64;mk-yalo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [Mahmudul Karim](https://github.com/munna785) <sub>&#64;munna785</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [Urban Malana](https://github.com/murban-netwoking) <sub>&#64;murban-netwoking</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Ian Isamo](https://github.com/numbamedia) <sub>&#64;numbamedia</sub> | **1** | 0 | 0 | 0 | 0 |
+| 308 | [Odeela](https://github.com/Odeela) <sub>&#64;Odeela</sub> | **1** | 0 | 0 | 0 | 0 |
+| 309 | [Reichert Jonathan Thanda](https://github.com/rjthanda) <sub>&#64;rjthanda</sub> | **1** | 0 | 0 | 0 | 0 |
+| 310 | [rodneynanape-ui](https://github.com/rodneynanape-ui) <sub>&#64;rodneynanape-ui</sub> | **1** | 0 | 0 | 0 | 0 |
+| 311 | [Roland&#95;V](https://github.com/rvara) <sub>&#64;rvara</sub> | **1** | 0 | 0 | 0 | 0 |
+| 312 | [SaiLee](https://github.com/simonluke621-maker) <sub>&#64;simonluke621-maker</sub> | **1** | 0 | 0 | 0 | 0 |
+| 313 | [Smith KULINA](https://github.com/sksmith990-cyber) <sub>&#64;sksmith990-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
+| 314 | [Sherolyne Hinamwai Kalabus](https://github.com/sskalabus-tech) <sub>&#64;sskalabus-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 315 | [KAIJU](https://github.com/stevekarapakblvd) <sub>&#64;stevekarapakblvd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 316 | [Vincent Mala](https://github.com/vincentmala) <sub>&#64;vincentmala</sub> | **1** | 0 | 0 | 0 | 0 |
+| 317 | [Von](https://github.com/Walizopa) <sub>&#64;Walizopa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 318 | [Chris](https://github.com/yagichris06-lab) <sub>&#64;yagichris06-lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 319 | [ZP Creatives](https://github.com/zechariahpery53-a11y) <sub>&#64;zechariahpery53-a11y</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1219,8 +1220,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 760 of 761 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 761 of 761 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

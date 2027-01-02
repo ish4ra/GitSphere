@@ -753,11 +753,11 @@
 | 119 | [Denis Savitskiy](https://github.com/sadfuzzy) <sub>&#64;sadfuzzy</sub> | **58** | 112 | <sub>Yerevan, Armenia</sub> |
 | 120 | [Pouria Jahandideh](https://github.com/pjsofts) <sub>&#64;pjsofts</sub> | **58** | 69 | <sub>Yerevan</sub> |
 | 121 | [Vahe Evoyan](https://github.com/vahe-evoyan) <sub>&#64;vahe-evoyan</sub> | **58** | 23 | <sub>Yerevan, AM</sub> |
-| 122 | [Massoud Asadi](https://github.com/massoudasadi) <sub>&#64;massoudasadi</sub> | **58** | 7 | <sub>Yerevan, Armenia</sub> |
-| 123 | [Sergei Mironov](https://github.com/sergei-mironov) <sub>&#64;sergei-mironov</sub> | **57** | 129 | <sub>Yerevan, Armenia</sub> |
-| 124 | [Khachatur Ashotyan](https://github.com/lanycrost) <sub>&#64;lanycrost</sub> | **57** | 25 | <sub>Yerevan</sub> |
-| 125 | [Artyom Tonoyan](https://github.com/arttonoyan) <sub>&#64;arttonoyan</sub> | **57** | 22 | <sub>Yerevan, Armenia</sub> |
-| 126 | [Hossein Ebrahimi](https://github.com/hossein8360) <sub>&#64;hossein8360</sub> | **57** | 11 | <sub>Yerevan,Armenia</sub> |
+| 122 | [Sergei Mironov](https://github.com/sergei-mironov) <sub>&#64;sergei-mironov</sub> | **57** | 129 | <sub>Yerevan, Armenia</sub> |
+| 123 | [Khachatur Ashotyan](https://github.com/lanycrost) <sub>&#64;lanycrost</sub> | **57** | 25 | <sub>Yerevan</sub> |
+| 124 | [Artyom Tonoyan](https://github.com/arttonoyan) <sub>&#64;arttonoyan</sub> | **57** | 22 | <sub>Yerevan, Armenia</sub> |
+| 125 | [Hossein Ebrahimi](https://github.com/hossein8360) <sub>&#64;hossein8360</sub> | **57** | 11 | <sub>Yerevan,Armenia</sub> |
+| 126 | [Massoud Asadi](https://github.com/massoudasadi) <sub>&#64;massoudasadi</sub> | **57** | 7 | <sub>Yerevan, Armenia</sub> |
 | 127 | [RV](https://github.com/cricketnest) <sub>&#64;cricketnest</sub> | **56** | 87 | <sub>Armenia</sub> |
 | 128 | [Narek Babajanyan](https://github.com/narekb) <sub>&#64;narekb</sub> | **56** | 9 | <sub>Yerevan, Armenia</sub> |
 | 129 | [Romanov Maksim](https://github.com/RomanovM) <sub>&#64;RomanovM</sub> | **56** | 1 | <sub>Armenia</sub> |
@@ -1681,8 +1681,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,402 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 117 of 135 in round 1.
+- Organizations are excluded. 2,395 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 120 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

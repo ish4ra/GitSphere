@@ -863,20 +863,20 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/amasanagbe162-commits"><img src="https://avatars.githubusercontent.com/u/255330417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amasanagbe162-commits"><b>Amasa T Nagbe</b></a><br><sub>&#64;amasanagbe162-commits · 1 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">28</td>
+<td align="right">3</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/mandzukic259-rgb"><img src="https://avatars.githubusercontent.com/u/277328024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandzukic259-rgb"><b>Jethro Kwabena Gohi</b></a><br><sub>&#64;mandzukic259-rgb · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/amasanagbe162-commits"><img src="https://avatars.githubusercontent.com/u/255330417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amasanagbe162-commits"><b>Amasa T Nagbe</b></a><br><sub>&#64;amasanagbe162-commits · 1 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">27</td>
-<td align="right">3</td>
-<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1256,7 +1256,7 @@
 | 4 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **4** | #168 |
 | 5 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #11 |
 | 6 | [Prince M Gbolon](https://github.com/princegbolon3-debu) <sub>&#64;princegbolon3-debu</sub> | **2** | #76 |
-| 7 | [Amasa T Nagbe](https://github.com/amasanagbe162-commits) <sub>&#64;amasanagbe162-commits</sub> | **2** | #95 |
+| 7 | [Amasa T Nagbe](https://github.com/amasanagbe162-commits) <sub>&#64;amasanagbe162-commits</sub> | **2** | #94 |
 | 8 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #45 |
 | 9 | [Samuel Y. Kieh](https://github.com/kieh570) <sub>&#64;kieh570</sub> | **1** | #110 |
 

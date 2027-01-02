@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/yasserderbale"><img src="https://avatars.githubusercontent.com/u/164632388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasserderbale"><b>yasser</b></a><br><sub>&#64;yasserderbale</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">20</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/01walid"><img src="https://avatars.githubusercontent.com/u/983020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01walid"><b>Walid ZIOUCHE</b></a><br><sub>&#64;01walid</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>433</b></td>
 <td align="right">62</td>
 <td><sub>Annaba, Algeria</sub></td>
 </tr>
@@ -748,10 +748,10 @@
 | 114 | [Mohammed Benotmane](https://github.com/Mohammed-Benotmane) <sub>&#64;Mohammed-Benotmane</sub> | **139** | 52 | <sub>Oran,Algeria</sub> |
 | 115 | [Abdallah Mehiz](https://github.com/abdallahmehiz) <sub>&#64;abdallahmehiz</sub> | **139** | 29 | <sub>Algeria</sub> |
 | 116 | [Ayman Nedjmeddine](https://github.com/IOAyman) <sub>&#64;IOAyman</sub> | **138** | 118 | <sub>Algeria</sub> |
-| 117 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **137** | 5 | <sub>Algeria</sub> |
-| 118 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **136** | 41 | <sub>Algeria</sub> |
-| 119 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **136** | 16 | <sub>Algiers, Algeria</sub> |
-| 120 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **136** | 15 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
+| 117 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **137** | 15 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
+| 118 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **137** | 5 | <sub>Algeria</sub> |
+| 119 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **136** | 41 | <sub>Algeria</sub> |
+| 120 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **136** | 16 | <sub>Algiers, Algeria</sub> |
 | 121 | [Boucenna Chiraz](https://github.com/Chiraz-hub) <sub>&#64;Chiraz-hub</sub> | **136** | 13 | <sub>Alger, Algeria</sub> |
 | 122 | [Ray Den](https://github.com/abdorayden) <sub>&#64;abdorayden</sub> | **135** | 46 | <sub>Algeria/Oran</sub> |
 | 123 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
-- **Location discovery:** term 59 of 154 in round 1.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 20 followers.
+- **Location discovery:** term 62 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

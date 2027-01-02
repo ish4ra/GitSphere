@@ -750,25 +750,25 @@
 | 116 | [Tyler Keane](https://github.com/Tyler2692) <sub>&#64;Tyler2692</sub> | **5** | 22 | <sub>New Caleb Jersey</sub> |
 | 117 | [Vraj Dalal](https://github.com/vrajdalal4741) <sub>&#64;vrajdalal4741</sub> | **5** | 18 | <sub>Northeast New Jersey</sub> |
 | 118 | [Luca Jégard](https://github.com/Jegard) <sub>&#64;Jegard</sub> | **5** | 17 | <sub>Jersey</sub> |
-| 119 | [br1an.m0ran](https://github.com/brianmoran) <sub>&#64;brianmoran</sub> | **5** | 10 | <sub>South Jersey</sub> |
-| 120 | [Gary Feltham](https://github.com/garyfeltham) <sub>&#64;garyfeltham</sub> | **5** | 10 | <sub>Jersey</sub> |
-| 121 | [Roshan Sujith](https://github.com/justsomeon123) <sub>&#64;justsomeon123</sub> | **5** | 9 | <sub>somewhere in new jersey</sub> |
-| 122 | [Dave Graver](https://github.com/davegraver) <sub>&#64;davegraver</sub> | **5** | 8 | <sub>South New Jersey (near Philadel…</sub> |
-| 123 | [Avery Barrantes-Morris](https://github.com/AveryBM94) <sub>&#64;AveryBM94</sub> | **5** | 7 | <sub>New York City &amp; Central New Jer…</sub> |
-| 124 | [Sophie](https://github.com/goldbes5) <sub>&#64;goldbes5</sub> | **5** | 6 | <sub>The College of New Jersey</sub> |
-| 125 | [Andrew Miraglia](https://github.com/purp-rup) <sub>&#64;purp-rup</sub> | **5** | 6 | <sub>South Jersey</sub> |
-| 126 | [Mary Scotton](https://github.com/mscotton) <sub>&#64;mscotton</sub> | **5** | 5 | <sub>The Middle of New Jersey</sub> |
-| 127 | [Mark Union](https://github.com/illest13) <sub>&#64;illest13</sub> | **5** | 4 | <sub>Jersey</sub> |
-| 128 | [Dominic Samphier](https://github.com/wildgeodude) <sub>&#64;wildgeodude</sub> | **5** | 4 | <sub>Jersey</sub> |
-| 129 | [JohnSweeney](https://github.com/JohnSween44) <sub>&#64;JohnSween44</sub> | **5** | 3 | <sub>North Jersey</sub> |
-| 130 | [Jake Willis](https://github.com/jakeyboyo) <sub>&#64;jakeyboyo</sub> | **5** | 0 | <sub>Jersey</sub> |
-| 131 | [Maria Dev](https://github.com/maria-dev-rt) <sub>&#64;maria-dev-rt</sub> | **5** | 0 | <sub>Jersey City New Jersey</sub> |
-| 132 | [Aswathy Mohan](https://github.com/AswathyMohan89) <sub>&#64;AswathyMohan89</sub> | **4** | 52 | <sub>Edison New Jersey</sub> |
-| 133 | [repicij](https://github.com/repicij) <sub>&#64;repicij</sub> | **4** | 43 | <sub>The wilds of South Jersey</sub> |
-| 134 | [Dan](https://github.com/devdanio) <sub>&#64;devdanio</sub> | **4** | 21 | <sub>Jersey</sub> |
-| 135 | [Timothy Tse](https://github.com/ttse76) <sub>&#64;ttse76</sub> | **4** | 16 | <sub>Northern New Jersey</sub> |
-| 136 | [Levan Toturgul](https://github.com/Toturgul) <sub>&#64;Toturgul</sub> | **4** | 14 | <sub>Northern New Jersey</sub> |
-| 137 | [Francois Chesnay](https://github.com/chesnay) <sub>&#64;chesnay</sub> | **4** | 13 | <sub>Jersey (Channel Islands)</sub> |
+| 119 | [Francois Chesnay](https://github.com/chesnay) <sub>&#64;chesnay</sub> | **5** | 13 | <sub>Jersey (Channel Islands)</sub> |
+| 120 | [br1an.m0ran](https://github.com/brianmoran) <sub>&#64;brianmoran</sub> | **5** | 10 | <sub>South Jersey</sub> |
+| 121 | [Gary Feltham](https://github.com/garyfeltham) <sub>&#64;garyfeltham</sub> | **5** | 10 | <sub>Jersey</sub> |
+| 122 | [Roshan Sujith](https://github.com/justsomeon123) <sub>&#64;justsomeon123</sub> | **5** | 9 | <sub>somewhere in new jersey</sub> |
+| 123 | [Dave Graver](https://github.com/davegraver) <sub>&#64;davegraver</sub> | **5** | 8 | <sub>South New Jersey (near Philadel…</sub> |
+| 124 | [Avery Barrantes-Morris](https://github.com/AveryBM94) <sub>&#64;AveryBM94</sub> | **5** | 7 | <sub>New York City &amp; Central New Jer…</sub> |
+| 125 | [Sophie](https://github.com/goldbes5) <sub>&#64;goldbes5</sub> | **5** | 6 | <sub>The College of New Jersey</sub> |
+| 126 | [Andrew Miraglia](https://github.com/purp-rup) <sub>&#64;purp-rup</sub> | **5** | 6 | <sub>South Jersey</sub> |
+| 127 | [Mary Scotton](https://github.com/mscotton) <sub>&#64;mscotton</sub> | **5** | 5 | <sub>The Middle of New Jersey</sub> |
+| 128 | [Mark Union](https://github.com/illest13) <sub>&#64;illest13</sub> | **5** | 4 | <sub>Jersey</sub> |
+| 129 | [Dominic Samphier](https://github.com/wildgeodude) <sub>&#64;wildgeodude</sub> | **5** | 4 | <sub>Jersey</sub> |
+| 130 | [JohnSweeney](https://github.com/JohnSween44) <sub>&#64;JohnSween44</sub> | **5** | 3 | <sub>North Jersey</sub> |
+| 131 | [Jake Willis](https://github.com/jakeyboyo) <sub>&#64;jakeyboyo</sub> | **5** | 0 | <sub>Jersey</sub> |
+| 132 | [Maria Dev](https://github.com/maria-dev-rt) <sub>&#64;maria-dev-rt</sub> | **5** | 0 | <sub>Jersey City New Jersey</sub> |
+| 133 | [Aswathy Mohan](https://github.com/AswathyMohan89) <sub>&#64;AswathyMohan89</sub> | **4** | 52 | <sub>Edison New Jersey</sub> |
+| 134 | [repicij](https://github.com/repicij) <sub>&#64;repicij</sub> | **4** | 43 | <sub>The wilds of South Jersey</sub> |
+| 135 | [Dan](https://github.com/devdanio) <sub>&#64;devdanio</sub> | **4** | 21 | <sub>Jersey</sub> |
+| 136 | [Timothy Tse](https://github.com/ttse76) <sub>&#64;ttse76</sub> | **4** | 16 | <sub>Northern New Jersey</sub> |
+| 137 | [Levan Toturgul](https://github.com/Toturgul) <sub>&#64;Toturgul</sub> | **4** | 14 | <sub>Northern New Jersey</sub> |
 | 138 | [Dylan Dias](https://github.com/Dylan-Dias) <sub>&#64;Dylan-Dias</sub> | **4** | 13 | <sub>Morristown New Jersey</sub> |
 | 139 | [Josh Collis](https://github.com/JoshCollis) <sub>&#64;JoshCollis</sub> | **4** | 13 | <sub>Jersey</sub> |
 | 140 | [David Robles](https://github.com/robles) <sub>&#64;robles</sub> | **4** | 11 | <sub>South Jersey</sub> |
@@ -1393,7 +1393,7 @@
 | Southern New Jersey | 8 | ▉ | #27 <a href="https://github.com/cliftonbaldwin">&#64;cliftonbaldwin</a> |
 | North New Jersey | 8 | ▉ | #274 <a href="https://github.com/Condecker">&#64;Condecker</a> |
 | Dirty Jersey | 7 | ▊ | #10 <a href="https://github.com/Sun-Wukong">&#64;Sun-Wukong</a> |
-| Edison New Jersey | 7 | ▊ | #132 <a href="https://github.com/AswathyMohan89">&#64;AswathyMohan89</a> |
+| Edison New Jersey | 7 | ▊ | #133 <a href="https://github.com/AswathyMohan89">&#64;AswathyMohan89</a> |
 | Newark New Jersey | 7 | ▊ | #356 <a href="https://github.com/jason-devslopes">&#64;jason-devslopes</a> |
 | The College of New Jersey | 6 | ▋ | #110 <a href="https://github.com/kingm8">&#64;kingm8</a> |
 | St Helier | 5 | ▌ | #65 <a href="https://github.com/jordanwright">&#64;jordanwright</a> |

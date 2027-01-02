@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/katopz"><img src="https://avatars.githubusercontent.com/u/97060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katopz"><b>Todsaporn Banjerdkit</b></a><br><sub>&#64;katopz</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">424</td>
+<td align="right">426</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/zkan"><img src="https://avatars.githubusercontent.com/u/704794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkan"><b>Kan Ouivirach</b></a><br><sub>&#64;zkan</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">869</td>
-<td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/chanwit"><img src="https://avatars.githubusercontent.com/u/10666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chanwit"><b>Chanwit Kaewkasi</b></a><br><sub>&#64;chanwit</sub></td>
 <td align="right"><b>489</b></td>
 <td align="right">343</td>
 <td><sub>Nakhon Ratchasima</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/zkan"><img src="https://avatars.githubusercontent.com/u/704794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkan"><b>Kan Ouivirach</b></a><br><sub>&#64;zkan</sub></td>
+<td align="right"><b>488</b></td>
+<td align="right">869</td>
+<td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/abc3dz"><img src="https://avatars.githubusercontent.com/u/36600317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abc3dz"><b>ABC3Dz</b></a><br><sub>&#64;abc3dz</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">12</td>
 <td><sub>Maesai, Chiangrai, Thailand</sub></td>
 </tr>
@@ -1673,7 +1673,7 @@
 | Nonthaburi | 7 | ▏ | #137 <a href="https://github.com/ratiw">&#64;ratiw</a> |
 | BKK | 5 | ▏ | #61 <a href="https://github.com/tee4cute">&#64;tee4cute</a> |
 | Pathum Thani | 5 | ▏ | #96 <a href="https://github.com/CSaratakij">&#64;CSaratakij</a> |
-| Nakhon Ratchasima | 3 | ▏ | #36 <a href="https://github.com/chanwit">&#64;chanwit</a> |
+| Nakhon Ratchasima | 3 | ▏ | #35 <a href="https://github.com/chanwit">&#64;chanwit</a> |
 | Ratchaburi | 3 | ▏ | #224 <a href="https://github.com/lolipuru">&#64;lolipuru</a> |
 | ChiangMai | 3 | ▏ | #281 <a href="https://github.com/ThibaultJanBeyer">&#64;ThibaultJanBeyer</a> |
 
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

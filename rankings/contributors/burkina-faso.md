@@ -947,10 +947,10 @@
 | 111 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **97** | 68 | 7 | 6 | 0 |
 | 112 | [FiberNotes](https://github.com/FiberNotes) <sub>&#64;FiberNotes</sub> | **96** | 56 | 35 | 1 | 0 |
 | 113 | [Tadashi&#95;Hamada](https://github.com/SergeAlain96) <sub>&#64;SergeAlain96</sub> | **95** | 84 | 0 | 0 | 0 |
-| 114 | [ouang.E](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
-| 115 | [Frank Baowendsom KABORE](https://github.com/KABORE-DEV) <sub>&#64;KABORE-DEV</sub> | **91** | 80 | 2 | 0 | 0 |
-| 116 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **90** | 88 | 0 | 0 | 0 |
-| 117 | [Alain GANSONRE](https://github.com/Linho226) <sub>&#64;Linho226</sub> | **90** | 83 | 2 | 0 | 0 |
+| 114 | [Alain GANSONRE](https://github.com/Linho226) <sub>&#64;Linho226</sub> | **93** | 86 | 2 | 0 | 0 |
+| 115 | [ouang.E](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
+| 116 | [Frank Baowendsom KABORE](https://github.com/KABORE-DEV) <sub>&#64;KABORE-DEV</sub> | **91** | 80 | 2 | 0 | 0 |
+| 117 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **90** | 88 | 0 | 0 | 0 |
 | 118 | [Otniel TAMINI](https://github.com/otniel-tamini) <sub>&#64;otniel-tamini</sub> | **89** | 76 | 1 | 0 | 0 |
 | 119 | [Franck Marie Ghislain Sawadogo](https://github.com/FranckSAWADOGO099) <sub>&#64;FranckSAWADOGO099</sub> | **86** | 81 | 0 | 0 | 0 |
 | 120 | [Nameb Pacéré](https://github.com/namebpacere) <sub>&#64;namebpacere</sub> | **85** | 80 | 0 | 0 | 0 |

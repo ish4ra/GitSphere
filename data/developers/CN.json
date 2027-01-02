@@ -30,7 +30,7 @@
   {"rank":21,"id":"MDQ6VXNlcjE5MDg0Ng==","login":"RubyLouvre","name":"司徒正美","url":"https://github.com/RubyLouvre","avatarUrl":"https://avatars.githubusercontent.com/u/190846?s=80&v=4","followers":14718,"publicRepos":129,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":22,"id":"MDQ6VXNlcjM5MTE1NjUx","login":"eust-w","name":"SyberG","url":"https://github.com/eust-w","avatarUrl":"https://avatars.githubusercontent.com/u/39115651?s=80&v=4","followers":14530,"publicRepos":312,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":23,"id":"MDQ6VXNlcjgyNTU4MDA=","login":"521xueweihan","name":"削微寒","url":"https://github.com/521xueweihan","avatarUrl":"https://avatars.githubusercontent.com/u/8255800?s=80&v=4","followers":14530,"publicRepos":166,"location":"Beijing, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
-  {"rank":24,"id":"MDQ6VXNlcjg3ODQ3MTI=","login":"egoist","name":"EGOIST","url":"https://github.com/egoist","avatarUrl":"https://avatars.githubusercontent.com/u/8784712?s=80&v=4","followers":14267,"publicRepos":854,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
+  {"rank":24,"id":"MDQ6VXNlcjg3ODQ3MTI=","login":"egoist","name":"EGOIST","url":"https://github.com/egoist","avatarUrl":"https://avatars.githubusercontent.com/u/8784712?s=80&v=4","followers":14268,"publicRepos":854,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":25,"id":"U_kgDOB5zEJQ","login":"alchaincyf","name":"花叔","url":"https://github.com/alchaincyf","avatarUrl":"https://avatars.githubusercontent.com/u/127714341?s=80&v=4","followers":14175,"publicRepos":102,"location":"China","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":26,"id":"MDQ6VXNlcjI2MTE5MDUy","login":"fengdu78","name":"Huang Haiguang","url":"https://github.com/fengdu78","avatarUrl":"https://avatars.githubusercontent.com/u/26119052?s=80&v=4","followers":13877,"publicRepos":17,"location":"Qingdao,China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":27,"id":"MDQ6VXNlcjIwMjk3MjI3","login":"bailicangdu","name":"cangdu","url":"https://github.com/bailicangdu","avatarUrl":"https://avatars.githubusercontent.com/u/20297227?s=80&v=4","followers":13730,"publicRepos":22,"location":"Shanghai, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI2MjEzNTQ2","login":"Doragd","name":"Gordon Lee","url":"https://github.com/Doragd","avatarUrl":"https://avatars.githubusercontent.com/u/26213546?s=80&v=4","followers":774,"publicRepos":81,"location":"Shanghai, China","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":1000,"id":"MDQ6VXNlcjUwNDg3NTYz","login":"Ucas-HaoranWei","name":"WeiHaoran","url":"https://github.com/Ucas-HaoranWei","avatarUrl":"https://avatars.githubusercontent.com/u/50487563?s=80&v=4","followers":774,"publicRepos":15,"location":"Beijing","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-02"}
 ],
-"contentHash": "5742328f166cfac4",
-"updatedAt": "2027-01-02T05:34:03.264Z",
+"contentHash": "3bc0c340b6914db8",
+"updatedAt": "2027-01-02T06:12:13.258Z",
 "verifiedOn": "2027-01-02",
-"generatedAt": "2027-01-02T05:34:03.264Z"
+"generatedAt": "2027-01-02T06:12:13.258Z"
 }

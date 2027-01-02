@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/RollyObiang"><img src="https://avatars.githubusercontent.com/u/208954324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RollyObiang"><b>Rolly Obiang Mba</b></a><br><sub>&#64;RollyObiang · 1 followers</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">58</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/onelngoma-source"><img src="https://avatars.githubusercontent.com/u/245840401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onelngoma-source"><b>Onel M</b></a><br><sub>&#64;onelngoma-source · 0 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">59</td>
@@ -403,19 +412,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/PlatinumGab"><img src="https://avatars.githubusercontent.com/u/109208016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlatinumGab"><b>Noé Patrick M&#39;Bondoukwé</b></a><br><sub>&#64;PlatinumGab · 1 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">63</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/RollyObiang"><img src="https://avatars.githubusercontent.com/u/208954324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RollyObiang"><b>Rolly Obiang Mba</b></a><br><sub>&#64;RollyObiang · 1 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">56</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -440,6 +440,15 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/franckyessouba-ai"><img src="https://avatars.githubusercontent.com/u/228495284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franckyessouba-ai"><b>franckyessouba-ai</b></a><br><sub>&#64;franckyessouba-ai · 0 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">53</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/MKLS237"><img src="https://avatars.githubusercontent.com/u/183667958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKLS237"><b>MKLS237</b></a><br><sub>&#64;MKLS237 · 2 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">46</td>
@@ -448,19 +457,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/IngridGit24"><img src="https://avatars.githubusercontent.com/u/156076596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IngridGit24"><b>ingrid-github</b></a><br><sub>&#64;IngridGit24 · 2 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">40</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/franckyessouba-ai"><img src="https://avatars.githubusercontent.com/u/228495284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franckyessouba-ai"><b>franckyessouba-ai</b></a><br><sub>&#64;franckyessouba-ai · 0 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

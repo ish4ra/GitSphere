@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/SamDozer"><img src="https://avatars.githubusercontent.com/u/77494584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamDozer"><b>Hossam</b></a><br><sub>&#64;SamDozer</sub></td>
+<td align="right"><b>544</b></td>
+<td align="right">28</td>
+<td><sub>Egypt</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager</sub></td>
 <td align="right"><b>541</b></td>
 <td align="right">133</td>
 <td><sub>Cairo, Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/SamDozer"><img src="https://avatars.githubusercontent.com/u/77494584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamDozer"><b>Hossam</b></a><br><sub>&#64;SamDozer</sub></td>
-<td align="right"><b>541</b></td>
-<td align="right">28</td>
-<td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/MahmoudMabrok"><img src="https://avatars.githubusercontent.com/u/13488900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoudMabrok"><b>Mahmoud Mabrok Fouad</b></a><br><sub>&#64;MahmoudMabrok</sub></td>
 <td align="right"><b>437</b></td>
-<td align="right">373</td>
+<td align="right">374</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
@@ -570,24 +570,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/YANDERE3"><img src="https://avatars.githubusercontent.com/u/192837906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YANDERE3"><b>𝚻𝚨𝚼𝚶 𝚝𝚡 ㅤ ₊ ֹ</b></a><br><sub>&#64;YANDERE3</sub></td>
+<td align="right"><b>421</b></td>
+<td align="right">2</td>
+<td><sub>Cairo</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/BitTheByte"><img src="https://avatars.githubusercontent.com/u/16452985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BitTheByte"><b>Ahmed Ezzat</b></a><br><sub>&#64;BitTheByte</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">40</td>
 <td><sub>Cairo , Egypt</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Muhammad-Magdi"><img src="https://avatars.githubusercontent.com/u/22976625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Magdi"><b>Muhammad Magdi</b></a><br><sub>&#64;Muhammad-Magdi</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">27</td>
 <td><sub>Cairo, Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/YANDERE3"><img src="https://avatars.githubusercontent.com/u/192837906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YANDERE3"><b>𝚻𝚨𝚼𝚶 𝚝𝚡 ㅤ ₊ ֹ</b></a><br><sub>&#64;YANDERE3</sub></td>
-<td align="right"><b>418</b></td>
-<td align="right">2</td>
-<td><sub>Cairo</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

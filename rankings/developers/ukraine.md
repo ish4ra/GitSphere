@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv</sub></td>
 <td align="right"><b>531</b></td>
-<td align="right">141</td>
+<td align="right">144</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
@@ -542,16 +542,16 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web-padawan"><b>Serhii Kulykov</b></a><br><sub>&#64;web-padawan</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">109</td>
+<td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
+<td align="right"><b>497</b></td>
+<td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
+<td><a href="https://github.com/web-padawan"><img src="https://avatars.githubusercontent.com/u/10589913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web-padawan"><b>Serhii Kulykov</b></a><br><sub>&#64;web-padawan</sub></td>
 <td align="right"><b>496</b></td>
-<td align="right">9</td>
+<td align="right">109</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/ToyLess78"><img src="https://avatars.githubusercontent.com/u/121128928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ToyLess78"><b>Tania Bilenko</b></a><br><sub>&#64;ToyLess78</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">78</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/webtopcoder"><img src="https://avatars.githubusercontent.com/u/115404686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webtopcoder"><b>AI &#124; Full Stack Engineer &#124; DevOps</b></a><br><sub>&#64;webtopcoder</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">26</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/pavlohushuliak"><img src="https://avatars.githubusercontent.com/u/210390187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlohushuliak"><b>Pavlo Hushuliak</b></a><br><sub>&#64;pavlohushuliak</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">8</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -663,13 +663,13 @@
 <td align="right">92</td>
 <td><a href="https://github.com/SergeyPirogov"><img src="https://avatars.githubusercontent.com/u/4622856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeyPirogov"><b>Serhii Pirohov</b></a><br><sub>&#64;SergeyPirogov</sub></td>
 <td align="right"><b>412</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/msoedov"><img src="https://avatars.githubusercontent.com/u/1958116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msoedov"><b>Alexander Myasoedov</b></a><br><sub>&#64;msoedov</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>409</b></td>
 <td align="right">67</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

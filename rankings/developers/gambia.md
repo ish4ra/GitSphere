@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/turkbull"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turkbull"><b>RingoTheBeatle</b></a><br><sub>&#64;turkbull</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">9</td>
+<td><sub>Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/molaminJabbi"><img src="https://avatars.githubusercontent.com/u/178023784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molaminJabbi"><b>Muhammed Lamin Jabbi</b></a><br><sub>&#64;molaminJabbi</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Faraba, WCR, The Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/turkbull"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turkbull"><b>RingoTheBeatle</b></a><br><sub>&#64;turkbull</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">8</td>
-<td><sub>Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

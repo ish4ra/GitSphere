@@ -952,13 +952,13 @@
 | 116 | [Paxton](https://github.com/PaxtonPenguin) <sub>&#64;PaxtonPenguin</sub> | **89** | 78 | 0 | 0 | 6 |
 | 117 | [Li Kaiwen](https://github.com/Yutu0k) <sub>&#64;Yutu0k</sub> | **88** | 76 | 10 | 0 | 0 |
 | 118 | [Private Use](https://github.com/0x92) <sub>&#64;0x92</sub> | **88** | 65 | 8 | 0 | 1 |
-| 119 | [Nawin Ray Martin](https://github.com/cosalt) <sub>&#64;cosalt</sub> | **87** | 66 | 4 | 0 | 0 |
-| 120 | [qerathil](https://github.com/zen69542-ship-it) <sub>&#64;zen69542-ship-it</sub> | **86** | 71 | 0 | 0 | 0 |
-| 121 | [acb3688](https://github.com/acb3688) <sub>&#64;acb3688</sub> | **84** | 80 | 0 | 0 | 2 |
-| 122 | [Felix](https://github.com/eliasfelis) <sub>&#64;eliasfelis</sub> | **82** | 79 | 0 | 0 | 0 |
-| 123 | [FLUSIKS](https://github.com/FLUSIKS) <sub>&#64;FLUSIKS</sub> | **81** | 52 | 0 | 0 | 28 |
-| 124 | [Friday](https://github.com/synttx) <sub>&#64;synttx</sub> | **80** | 36 | 1 | 0 | 19 |
-| 125 | [R4SAS](https://github.com/r4sas) <sub>&#64;r4sas</sub> | **79** | 76 | 3 | 0 | 0 |
+| 119 | [qerathil](https://github.com/zen69542-ship-it) <sub>&#64;zen69542-ship-it</sub> | **86** | 71 | 0 | 0 | 0 |
+| 120 | [Nawin Ray Martin](https://github.com/cosalt) <sub>&#64;cosalt</sub> | **86** | 65 | 4 | 0 | 0 |
+| 121 | [R4SAS](https://github.com/r4sas) <sub>&#64;r4sas</sub> | **85** | 81 | 4 | 0 | 0 |
+| 122 | [acb3688](https://github.com/acb3688) <sub>&#64;acb3688</sub> | **84** | 80 | 0 | 0 | 2 |
+| 123 | [Felix](https://github.com/eliasfelis) <sub>&#64;eliasfelis</sub> | **82** | 79 | 0 | 0 | 0 |
+| 124 | [FLUSIKS](https://github.com/FLUSIKS) <sub>&#64;FLUSIKS</sub> | **81** | 52 | 0 | 0 | 28 |
+| 125 | [Friday](https://github.com/synttx) <sub>&#64;synttx</sub> | **80** | 36 | 1 | 0 | 19 |
 | 126 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **79** | 76 | 0 | 0 | 0 |
 | 127 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **79** | 71 | 0 | 0 | 0 |
 | 128 | [Ruadhan](https://github.com/RU4DH4N) <sub>&#64;RU4DH4N</sub> | **79** | 70 | 6 | 0 | 0 |

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/DIYgod"><img src="https://avatars.githubusercontent.com/u/8266075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DIYgod"><b>DIYgod</b></a><br><sub>&#64;DIYgod</sub></td>
-<td align="right"><b>16,179</b></td>
+<td align="right"><b>16,181</b></td>
 <td align="right">108</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/sonnylazuardi"><img src="https://avatars.githubusercontent.com/u/856609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonnylazuardi"><b>Sonny Lazuardi</b></a><br><sub>&#64;sonnylazuardi</sub></td>
-<td align="right"><b>2,802</b></td>
+<td align="right"><b>2,801</b></td>
 <td align="right">313</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -773,8 +773,8 @@
 | 139 | [Joway](https://github.com/joway) <sub>&#64;joway</sub> | **549** | 159 | <sub>Singapore</sub> |
 | 140 | [Zhu Liang](https://github.com/paradite) <sub>&#64;paradite</sub> | **547** | 144 | <sub>Singapore</sub> |
 | 141 | [Rach](https://github.com/justrach) <sub>&#64;justrach</sub> | **543** | 243 | <sub>Singapore / San Francisco</sub> |
-| 142 | [qcrao](https://github.com/qcrao) <sub>&#64;qcrao</sub> | **542** | 178 | <sub>singapore</sub> |
-| 143 | [skull](https://github.com/ddd) <sub>&#64;ddd</sub> | **539** | 6 | <sub>Singapore</sub> |
+| 142 | [qcrao](https://github.com/qcrao) <sub>&#64;qcrao</sub> | **543** | 178 | <sub>singapore</sub> |
+| 143 | [skull](https://github.com/ddd) <sub>&#64;ddd</sub> | **540** | 6 | <sub>Singapore</sub> |
 | 144 | [Dandy Weng](https://github.com/dandyweng) <sub>&#64;dandyweng</sub> | **532** | 0 | <sub>Singapore</sub> |
 | 145 | [Assimon](https://github.com/assimon) <sub>&#64;assimon</sub> | **526** | 8 | <sub>singapore</sub> |
 | 146 | [Kaihua Tang](https://github.com/KaihuaTang) <sub>&#64;KaihuaTang</sub> | **520** | 104 | <sub>Singapore</sub> |
@@ -806,8 +806,8 @@
 | 172 | [Joel Lovera](https://github.com/loverajoel) <sub>&#64;loverajoel</sub> | **451** | 38 | <sub>Singapore</sub> |
 | 173 | [Duc Mai](https://github.com/maitrungduc1410) <sub>&#64;maitrungduc1410</sub> | **447** | 120 | <sub>Singapore</sub> |
 | 174 | [Ziqi Huang](https://github.com/ziqihuangg) <sub>&#64;ziqihuangg</sub> | **443** | 8 | <sub>Singapore</sub> |
-| 175 | [Kevin Moe Myint Myat](https://github.com/m3yevn) <sub>&#64;m3yevn</sub> | **442** | 29 | <sub>Singapore</sub> |
-| 176 | [Vrijraj Singh](https://github.com/vrijraj) <sub>&#64;vrijraj</sub> | **441** | 179 | <sub>Singapore</sub> |
+| 175 | [Vrijraj Singh](https://github.com/vrijraj) <sub>&#64;vrijraj</sub> | **441** | 179 | <sub>Singapore</sub> |
+| 176 | [Kevin Moe Myint Myat](https://github.com/m3yevn) <sub>&#64;m3yevn</sub> | **440** | 29 | <sub>Singapore</sub> |
 | 177 | [Archer](https://github.com/qddegtya) <sub>&#64;qddegtya</sub> | **433** | 87 | <sub>Singapore / Shanghai</sub> |
 | 178 | [Zangwei Zheng](https://github.com/zhengzangw) <sub>&#64;zhengzangw</sub> | **433** | 36 | <sub>Singapore</sub> |
 | 179 | [Kent Yao](https://github.com/yaooqinn) <sub>&#64;yaooqinn</sub> | **430** | 15 | <sub>Singapore</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 90 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 90 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:37791054"},
 "termIndex": 72,
 "specIndex": 0,
-"active": {"term":"Tallinn","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-08T11:49:56Z","2024-08-03T05:48:14Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2017-05-15T23:53:17Z","2022-03-08T11:49:55Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T23:53:16Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T23:46:33.017Z","stats":{"splits":30,"leaves":28,"pages":101}},
+"active": {"term":"Tallinn","kind":"users","queue":[{"metric":[0,0],"created":["2019-10-11T17:51:37Z","2022-03-08T11:49:55Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2017-05-15T23:53:17Z","2019-10-11T17:51:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T23:53:16Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T23:46:33.017Z","stats":{"splits":31,"leaves":29,"pages":106}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":612,"pages":520,"accounts":15732},
+"stats": {"requests":618,"pages":525,"accounts":15960},
 "updatedAt": "2026-12-29T23:46:33.017Z"
 }

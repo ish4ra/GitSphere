@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-rodrigues"><b>Bruno Rodrigues</b></a><br><sub>&#64;b-rodrigues</sub></td>
 <td align="right"><b>473</b></td>
-<td align="right">228</td>
+<td align="right">231</td>
 <td><sub>Luxembourg-City, Luxembourg</sub></td>
 </tr>
 <tr>

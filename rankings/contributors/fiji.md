@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/lb290"><img src="https://avatars.githubusercontent.com/u/17759805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lb290"><b>libing</b></a><br><sub>&#64;lb290 · 3 followers</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">99</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/chen941503216"><img src="https://avatars.githubusercontent.com/u/43461243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chen941503216"><b>XiangYuChen</b></a><br><sub>&#64;chen941503216 · 1 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">83</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/NotPranshu"><img src="https://avatars.githubusercontent.com/u/95940915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NotPranshu"><b>Pranshu Ayush</b></a><br><sub>&#64;NotPranshu · 3 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">90</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/heyyyss"><img src="https://avatars.githubusercontent.com/u/29031715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyyyss"><b>heyyy</b></a><br><sub>&#64;heyyyss · 9 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">5</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/VanTam-CN"><img src="https://avatars.githubusercontent.com/u/129985080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VanTam-CN"><b>VanTam</b></a><br><sub>&#64;VanTam-CN · 2 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">20</td>
@@ -322,7 +331,7 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/huangyao110"><img src="https://avatars.githubusercontent.com/u/112932581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huangyao110"><b>huang yao</b></a><br><sub>&#64;huangyao110 · 4 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">99</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/xizil"><img src="https://avatars.githubusercontent.com/u/3032463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xizil"><b>sam</b></a><br><sub>&#64;xizil · 2 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">0</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/vikichand"><img src="https://avatars.githubusercontent.com/u/51986613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikichand"><b>Vikash Chand</b></a><br><sub>&#64;vikichand · 518 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">75</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/ShellBeen"><img src="https://avatars.githubusercontent.com/u/21292232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShellBeen"><b>Hubert</b></a><br><sub>&#64;ShellBeen · 4 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">0</td>
@@ -358,20 +367,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/neekhi9"><img src="https://avatars.githubusercontent.com/u/166902729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neekhi9"><b>Neekhil Kissun</b></a><br><sub>&#64;neekhi9 · 0 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">83</td>
 <td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/lb290"><img src="https://avatars.githubusercontent.com/u/17759805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lb290"><b>libing</b></a><br><sub>&#64;lb290 · 3 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">79</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -413,30 +413,30 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/mucsbr"><img src="https://avatars.githubusercontent.com/u/16913228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mucsbr"><b>beingS</b></a><br><sub>&#64;mucsbr · 29 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">5</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/my-project-droid"><img src="https://avatars.githubusercontent.com/u/238206673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/my-project-droid"><b>charley Yu</b></a><br><sub>&#64;my-project-droid · 1 followers</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">45</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ourcommunityapp1"><img src="https://avatars.githubusercontent.com/u/80008195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ourcommunityapp1"><b>Landon Whitlock</b></a><br><sub>&#64;ourcommunityapp1 · 1 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">58</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/mucsbr"><img src="https://avatars.githubusercontent.com/u/16913228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mucsbr"><b>beingS</b></a><br><sub>&#64;mucsbr · 29 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">5</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1247,7 +1247,7 @@
 | 🥇 | [Lueilwit](https://github.com/188867052) <sub>&#64;188867052</sub> | **527** | #2 |
 | 🥈 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **105** | #14 |
 | 🥉 | [Pew](https://github.com/Geekmaxxer) <sub>&#64;Geekmaxxer</sub> | **89** | #4 |
-| 4 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #33 |
+| 4 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #34 |
 | 5 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #6 |
 | 6 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **44** | #27 |
 | 7 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **40** | #12 |
@@ -1277,9 +1277,9 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **68** | #3 |
-| 🥈 | [charley Yu](https://github.com/my-project-droid) <sub>&#64;my-project-droid</sub> | **45** | #45 |
+| 🥈 | [charley Yu](https://github.com/my-project-droid) <sub>&#64;my-project-droid</sub> | **45** | #44 |
 | 🥉 | [suidong wu](https://github.com/kobeng) <sub>&#64;kobeng</sub> | **24** | #78 |
-| 4 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **22** | #33 |
+| 4 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **22** | #34 |
 | 5 | [xubo](https://github.com/helloxubo) <sub>&#64;helloxubo</sub> | **14** | #79 |
 | 6 | [Senitiki Rokocakau](https://github.com/senitiki) <sub>&#64;senitiki</sub> | **13** | #56 |
 | 7 | [Cooper](https://github.com/Amdeo) <sub>&#64;Amdeo</sub> | **6** | #1 |

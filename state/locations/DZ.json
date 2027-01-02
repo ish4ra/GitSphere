@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:03:28.920Z",
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
-"termIndex": 59,
+"termIndex": 62,
 "specIndex": 0,
-"active": {"term":"Tlemcen","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-02T03:44:33.474Z","stats":{"pages":3}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":607,"pages":519,"accounts":17482},
-"updatedAt": "2027-01-02T03:44:33.474Z"
+"stats": {"requests":613,"pages":525,"accounts":17580},
+"updatedAt": "2027-01-02T05:53:41.432Z"
 }

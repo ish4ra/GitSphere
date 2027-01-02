@@ -771,10 +771,10 @@
 | 137 | [PEKPELI kevin](https://github.com/its-kevin228) <sub>&#64;its-kevin228</sub> | **12** | 114 | <sub>Togo</sub> |
 | 138 | [Francis Alaphia](https://github.com/francis-tg) <sub>&#64;francis-tg</sub> | **12** | 102 | <sub>Lomé,Togo</sub> |
 | 139 | [Bryanskovich](https://github.com/bryanskovich) <sub>&#64;bryanskovich</sub> | **12** | 91 | <sub>Togo</sub> |
-| 140 | [Jules Zhou](https://github.com/iruzen-dono) <sub>&#64;iruzen-dono</sub> | **12** | 55 | <sub>Lomé, Togo</sub> |
-| 141 | [Leroy Mataa-Hewa Abiguime](https://github.com/leroyabiguime) <sub>&#64;leroyabiguime</sub> | **12** | 35 | <sub>Togo, Lomé</sub> |
-| 142 | [SOO Ulrich](https://github.com/soo-rich) <sub>&#64;soo-rich</sub> | **12** | 33 | <sub>Lomé, Togo</sub> |
-| 143 | [Abeni Bernard](https://github.com/abenibernard) <sub>&#64;abenibernard</sub> | **12** | 27 | <sub>Lomé, Togo</sub> |
+| 140 | [Leroy Mataa-Hewa Abiguime](https://github.com/leroyabiguime) <sub>&#64;leroyabiguime</sub> | **12** | 35 | <sub>Togo, Lomé</sub> |
+| 141 | [SOO Ulrich](https://github.com/soo-rich) <sub>&#64;soo-rich</sub> | **12** | 33 | <sub>Lomé, Togo</sub> |
+| 142 | [Abeni Bernard](https://github.com/abenibernard) <sub>&#64;abenibernard</sub> | **12** | 27 | <sub>Lomé, Togo</sub> |
+| 143 | [Jules Zhou](https://github.com/iruzen-dono) <sub>&#64;iruzen-dono</sub> | **12** | 26 | <sub>Lomé, Togo</sub> |
 | 144 | [Andre Developer](https://github.com/developerandre) <sub>&#64;developerandre</sub> | **12** | 19 | <sub>Lomé - TOGO</sub> |
 | 145 | [Claudy](https://github.com/jeanclaudesoft) <sub>&#64;jeanclaudesoft</sub> | **12** | 15 | <sub>Togo</sub> |
 | 146 | [KAO Alexandre Georges Essowedeou](https://github.com/Alexandre-Georges1) <sub>&#64;Alexandre-Georges1</sub> | **12** | 8 | <sub>Lomé-Togo</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../eswatini.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 380</sub> | <a href="../contributors/eswatini.md">🔥<br><sub>Contributors</sub><br><sub>🟢 161</sub></a> |
+| <a href="../eswatini.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 380</sub> | <a href="../contributors/eswatini.md">🔥<br><sub>Contributors</sub><br><sub>🟢 160</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -790,9 +790,9 @@
 | 156 | [Buhlebethu Mkhonta](https://github.com/Buhlebethu-Mkhonta) <sub>&#64;Buhlebethu-Mkhonta</sub> | **0** | 10 | <sub>Eswatini</sub> |
 | 157 | [Simangaliso Collin Mavuso](https://github.com/Collinsinc) <sub>&#64;Collinsinc</sub> | **0** | 10 | <sub>Eswatini</sub> |
 | 158 | [Themba Ezrome Dlamini](https://github.com/2025635) <sub>&#64;2025635</sub> | **0** | 9 | <sub>Eswatini</sub> |
-| 159 | [Thabo Zwane](https://github.com/jaydenzjaydot) <sub>&#64;jaydenzjaydot</sub> | **0** | 9 | <sub>Mbabane, Eswatini</sub> |
-| 160 | [Phiwokuhle Sdingo Kunene](https://github.com/Sdingo) <sub>&#64;Sdingo</sub> | **0** | 9 | <sub>Eswatini</sub> |
-| 161 | [anarhiangoodman](https://github.com/anarhiangoodman) <sub>&#64;anarhiangoodman</sub> | **0** | 8 | <sub>Eswatini (SZ)</sub> |
+| 159 | [anarhiangoodman](https://github.com/anarhiangoodman) <sub>&#64;anarhiangoodman</sub> | **0** | 9 | <sub>Eswatini (SZ)</sub> |
+| 160 | [Thabo Zwane](https://github.com/jaydenzjaydot) <sub>&#64;jaydenzjaydot</sub> | **0** | 9 | <sub>Mbabane, Eswatini</sub> |
+| 161 | [Phiwokuhle Sdingo Kunene](https://github.com/Sdingo) <sub>&#64;Sdingo</sub> | **0** | 9 | <sub>Eswatini</sub> |
 | 162 | [Lungelo Mamba](https://github.com/Lungelo-cloud) <sub>&#64;Lungelo-cloud</sub> | **0** | 8 | <sub>Eswatini</sub> |
 | 163 | [Samkelisiwe Dlamini](https://github.com/Nonthle) <sub>&#64;Nonthle</sub> | **0** | 8 | <sub>Matsapha, Eswatini</sub> |
 | 164 | [Sibongumuzi Tsabedze &#124;Full-Stack Develo…](https://github.com/sibongumuzitsabedze-collab) <sub>&#64;sibongumuzitsabedze-collab</sub> | **0** | 8 | <sub>Manzini,Eswatini</sub> |
@@ -1034,7 +1034,7 @@
 | Manzini | 40 | ████▉ | #1 <a href="https://github.com/wandilemawelela">&#64;wandilemawelela</a> |
 | Matsapha | 12 | █▌ | #44 <a href="https://github.com/leon-sihlongonyane">&#64;leon-sihlongonyane</a> |
 | Ezulwini | 7 | ▉ | #10 <a href="https://github.com/BrianMsane">&#64;BrianMsane</a> |
-| eSwatini (SZ) | 6 | ▊ | #161 <a href="https://github.com/anarhiangoodman">&#64;anarhiangoodman</a> |
+| eSwatini (SZ) | 6 | ▊ | #159 <a href="https://github.com/anarhiangoodman">&#64;anarhiangoodman</a> |
 | Mbabane Eswatini | 4 | ▌ | #53 <a href="https://github.com/nkosinathiekhathide-boop">&#64;nkosinathiekhathide-boop</a> |
 | Mbabane Swaziland | 3 | ▍ | #31 <a href="https://github.com/patiesoft">&#64;patiesoft</a> |
 | Nhlangano | 3 | ▍ | #33 <a href="https://github.com/Njinga">&#64;Njinga</a> |

@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/evenstensberg"><img src="https://avatars.githubusercontent.com/u/16735925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evenstensberg"><b>Even Stensberg</b></a><br><sub>&#64;evenstensberg</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">150</td>
 <td><sub>🇳🇴</sub></td>
 </tr>
@@ -578,22 +578,22 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/jurchiks33"><img src="https://avatars.githubusercontent.com/u/111147249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jurchiks33"><b>Juris Slisans</b></a><br><sub>&#64;jurchiks33</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">58</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/tobiasvl"><img src="https://avatars.githubusercontent.com/u/80824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobiasvl"><b>Tobias V. I. Langhoff</b></a><br><sub>&#64;tobiasvl</sub></td>
+<td><a href="https://github.com/fredgeorge"><img src="https://avatars.githubusercontent.com/u/28405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredgeorge"><b>Fred George</b></a><br><sub>&#64;fredgeorge</sub></td>
 <td align="right"><b>403</b></td>
-<td align="right">108</td>
+<td align="right">56</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/fredgeorge"><img src="https://avatars.githubusercontent.com/u/28405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredgeorge"><b>Fred George</b></a><br><sub>&#64;fredgeorge</sub></td>
-<td align="right"><b>403</b></td>
-<td align="right">56</td>
+<td><a href="https://github.com/tobiasvl"><img src="https://avatars.githubusercontent.com/u/80824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobiasvl"><b>Tobias V. I. Langhoff</b></a><br><sub>&#64;tobiasvl</sub></td>
+<td align="right"><b>402</b></td>
+<td align="right">108</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1152,28 +1152,28 @@
 | 502 | [Dewaldt van Rensburg](https://github.com/DewaldtVR) <sub>&#64;DewaldtVR</sub> | **1** | 2 | <sub>Windhoek</sub> |
 | 503 | [Dustin Washburn](https://github.com/dustinwa) <sub>&#64;dustinwa</sub> | **1** | 2 | <sub>Windhoek</sub> |
 | 504 | [Elao Aipanda](https://github.com/eaipanda) <sub>&#64;eaipanda</sub> | **1** | 2 | <sub>Windhoek</sub> |
-| 505 | [Given Sangwali](https://github.com/Gigz39) <sub>&#64;Gigz39</sub> | **1** | 2 | <sub>Windhoek, Namibia</sub> |
-| 506 | [Hertzog](https://github.com/Hertzog1987) <sub>&#64;Hertzog1987</sub> | **1** | 2 | <sub>Windhoek Namibia</sub> |
-| 507 | [Donovan Nauiseb](https://github.com/iconic101creator) <sub>&#64;iconic101creator</sub> | **1** | 2 | <sub>Windhoek, Namibia</sub> |
-| 508 | [jerryndugs](https://github.com/jerryndugs) <sub>&#64;jerryndugs</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 509 | [kyle](https://github.com/kk3050) <sub>&#64;kk3050</sub> | **1** | 2 | <sub>Aus</sub> |
-| 510 | [Lee Lenga](https://github.com/leedezins) <sub>&#64;leedezins</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 511 | [Mukuve Erastus](https://github.com/Mukuve-Erastus) <sub>&#64;Mukuve-Erastus</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 512 | [Oiva Nekwaya](https://github.com/OivaNekwaya) <sub>&#64;OivaNekwaya</sub> | **1** | 2 | <sub>windhoek, Namibia</sub> |
-| 513 | [Paul](https://github.com/paulc755) <sub>&#64;paulc755</sub> | **1** | 2 | <sub>Aus</sub> |
-| 514 | [Faizel Garoeb](https://github.com/piccojs) <sub>&#64;piccojs</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 515 | [Sidadi Gonteb](https://github.com/S-Gonteb) <sub>&#64;S-Gonteb</sub> | **1** | 2 | <sub>Windhoek</sub> |
-| 516 | [TAte-Ati Iigonda](https://github.com/Targis47) <sub>&#64;Targis47</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 517 | [Taskex](https://github.com/taskex) <sub>&#64;taskex</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 518 | [Wilka Igulu](https://github.com/wilkaigulu) <sub>&#64;wilkaigulu</sub> | **1** | 2 | <sub>Namibia</sub> |
-| 519 | [Veikko Ushona](https://github.com/226038017Ushona) <sub>&#64;226038017Ushona</sub> | **1** | 1 | <sub>Namibia Windhoek</sub> |
-| 520 | [mario](https://github.com/ainubisco-alt) <sub>&#64;ainubisco-alt</sub> | **1** | 1 | <sub>windhoek</sub> |
-| 521 | [Peter Links](https://github.com/AlgorithmExtraordinaire) <sub>&#64;AlgorithmExtraordinaire</sub> | **1** | 1 | <sub>Swakopmund, Namibia</sub> |
-| 522 | [Carthbert Mufahore](https://github.com/Carthbert) <sub>&#64;Carthbert</sub> | **1** | 1 | <sub>Namibia</sub> |
-| 523 | [CodeWithMar](https://github.com/CodeWitMar) <sub>&#64;CodeWitMar</sub> | **1** | 1 | <sub>Namibia, Windhoek</sub> |
-| 524 | [Marthinus Koekemoer](https://github.com/crYpto-bits) <sub>&#64;crYpto-bits</sub> | **1** | 1 | <sub>Okahanjda, Namibia</sub> |
-| 525 | [EatingSouls](https://github.com/EatingSouls-cmd) <sub>&#64;EatingSouls-cmd</sub> | **1** | 1 | <sub>Aus</sub> |
-| 526 | [franco](https://github.com/francoleff) <sub>&#64;francoleff</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 505 | [franco](https://github.com/francoleff) <sub>&#64;francoleff</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 506 | [Given Sangwali](https://github.com/Gigz39) <sub>&#64;Gigz39</sub> | **1** | 2 | <sub>Windhoek, Namibia</sub> |
+| 507 | [Hertzog](https://github.com/Hertzog1987) <sub>&#64;Hertzog1987</sub> | **1** | 2 | <sub>Windhoek Namibia</sub> |
+| 508 | [Donovan Nauiseb](https://github.com/iconic101creator) <sub>&#64;iconic101creator</sub> | **1** | 2 | <sub>Windhoek, Namibia</sub> |
+| 509 | [jerryndugs](https://github.com/jerryndugs) <sub>&#64;jerryndugs</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 510 | [kyle](https://github.com/kk3050) <sub>&#64;kk3050</sub> | **1** | 2 | <sub>Aus</sub> |
+| 511 | [Lee Lenga](https://github.com/leedezins) <sub>&#64;leedezins</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 512 | [Mukuve Erastus](https://github.com/Mukuve-Erastus) <sub>&#64;Mukuve-Erastus</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 513 | [Oiva Nekwaya](https://github.com/OivaNekwaya) <sub>&#64;OivaNekwaya</sub> | **1** | 2 | <sub>windhoek, Namibia</sub> |
+| 514 | [Paul](https://github.com/paulc755) <sub>&#64;paulc755</sub> | **1** | 2 | <sub>Aus</sub> |
+| 515 | [Faizel Garoeb](https://github.com/piccojs) <sub>&#64;piccojs</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 516 | [Sidadi Gonteb](https://github.com/S-Gonteb) <sub>&#64;S-Gonteb</sub> | **1** | 2 | <sub>Windhoek</sub> |
+| 517 | [TAte-Ati Iigonda](https://github.com/Targis47) <sub>&#64;Targis47</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 518 | [Taskex](https://github.com/taskex) <sub>&#64;taskex</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 519 | [Wilka Igulu](https://github.com/wilkaigulu) <sub>&#64;wilkaigulu</sub> | **1** | 2 | <sub>Namibia</sub> |
+| 520 | [Veikko Ushona](https://github.com/226038017Ushona) <sub>&#64;226038017Ushona</sub> | **1** | 1 | <sub>Namibia Windhoek</sub> |
+| 521 | [mario](https://github.com/ainubisco-alt) <sub>&#64;ainubisco-alt</sub> | **1** | 1 | <sub>windhoek</sub> |
+| 522 | [Peter Links](https://github.com/AlgorithmExtraordinaire) <sub>&#64;AlgorithmExtraordinaire</sub> | **1** | 1 | <sub>Swakopmund, Namibia</sub> |
+| 523 | [Carthbert Mufahore](https://github.com/Carthbert) <sub>&#64;Carthbert</sub> | **1** | 1 | <sub>Namibia</sub> |
+| 524 | [CodeWithMar](https://github.com/CodeWitMar) <sub>&#64;CodeWitMar</sub> | **1** | 1 | <sub>Namibia, Windhoek</sub> |
+| 525 | [Marthinus Koekemoer](https://github.com/crYpto-bits) <sub>&#64;crYpto-bits</sub> | **1** | 1 | <sub>Okahanjda, Namibia</sub> |
+| 526 | [EatingSouls](https://github.com/EatingSouls-cmd) <sub>&#64;EatingSouls-cmd</sub> | **1** | 1 | <sub>Aus</sub> |
 | 527 | [Tashinga Ryan Manunure](https://github.com/garandnounours) <sub>&#64;garandnounours</sub> | **1** | 1 | <sub>Windhoek Namibia</sub> |
 | 528 | [Geraldo Kandonga Fillipus](https://github.com/geraldomindsinaction) <sub>&#64;geraldomindsinaction</sub> | **1** | 1 | <sub>Windhoek, Namibia</sub> |
 | 529 | [Gregory](https://github.com/git4greg) <sub>&#64;git4greg</sub> | **1** | 1 | <sub>Aus</sub> |

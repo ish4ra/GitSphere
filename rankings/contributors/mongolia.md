@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 842</sub> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 843</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>842</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;105k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>843</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;105k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MN.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–842
+### Ranks 101–843
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1604,7 +1604,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–842</b></summary>
+<summary><b>Ranks 751–843</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1664,42 +1664,43 @@
 | 804 | [Chuluunkhuu](https://github.com/chuluunkhuudev) <sub>&#64;chuluunkhuudev</sub> | **1** | 0 | 0 | 0 | 0 |
 | 805 | [Harmogu](https://github.com/Harmogu) <sub>&#64;Harmogu</sub> | **1** | 0 | 0 | 0 | 0 |
 | 806 | [Munkhzul Boldbaatar](https://github.com/Munkhzulne) <sub>&#64;Munkhzulne</sub> | **1** | 0 | 0 | 0 | 1 |
-| 807 | [tsendsuren](https://github.com/ninjatunabn) <sub>&#64;ninjatunabn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 808 | [Tselmeeeg](https://github.com/tselmeg19) <sub>&#64;tselmeg19</sub> | **1** | 0 | 0 | 0 | 0 |
-| 809 | [Tumenjargal](https://github.com/tumenjargal) <sub>&#64;tumenjargal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 810 | [Myagmarsuren Baatarkhuu](https://github.com/angelmiigaa) <sub>&#64;angelmiigaa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 811 | [chinzoo](https://github.com/chinzoo0715) <sub>&#64;chinzoo0715</sub> | **1** | 0 | 0 | 1 | 0 |
-| 812 | [エルカ&#95;Erdenebulgan Sainkhishig](https://github.com/eblgn) <sub>&#64;eblgn</sub> | **1** | 0 | 0 | 0 | 1 |
-| 813 | [Gantulga](https://github.com/gangstarmn) <sub>&#64;gangstarmn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 814 | [Ethan](https://github.com/gn-gnaa) <sub>&#64;gn-gnaa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 815 | [GanaaClone](https://github.com/horror0110) <sub>&#64;horror0110</sub> | **1** | 0 | 0 | 0 | 0 |
-| 816 | [usukhbayar](https://github.com/info733) <sub>&#64;info733</sub> | **1** | 0 | 0 | 0 | 0 |
-| 817 | [Margad](https://github.com/Margadbt) <sub>&#64;Margadbt</sub> | **1** | 0 | 0 | 0 | 0 |
-| 818 | [nuzl](https://github.com/Nuzl) <sub>&#64;Nuzl</sub> | **1** | 0 | 0 | 0 | 0 |
-| 819 | [OyunbaatarB](https://github.com/oyunbaatarb) <sub>&#64;oyunbaatarb</sub> | **1** | 0 | 0 | 0 | 0 |
-| 820 | [tamirUMS](https://github.com/tamirUMS) <sub>&#64;tamirUMS</sub> | **1** | 0 | 0 | 0 | 0 |
-| 821 | [adiya](https://github.com/AK158) <sub>&#64;AK158</sub> | **1** | 0 | 0 | 0 | 0 |
-| 822 | [Tsengel Enkhbaatar](https://github.com/ballantine2021) <sub>&#64;ballantine2021</sub> | **1** | 0 | 0 | 0 | 0 |
-| 823 | [Bat-Itgel Ganbat](https://github.com/bat-itgel) <sub>&#64;bat-itgel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 824 | [Byambachuluun](https://github.com/bchuluun) <sub>&#64;bchuluun</sub> | **1** | 0 | 0 | 0 | 0 |
-| 825 | [daansran06](https://github.com/daansran06) <sub>&#64;daansran06</sub> | **1** | 0 | 0 | 0 | 0 |
-| 826 | [Danzkreig.](https://github.com/Danzkreig) <sub>&#64;Danzkreig</sub> | **1** | 0 | 0 | 0 | 0 |
-| 827 | [Dlgerma](https://github.com/Dlgerma) <sub>&#64;Dlgerma</sub> | **1** | 0 | 0 | 0 | 0 |
-| 828 | [Altanbagana](https://github.com/goldencolumn) <sub>&#64;goldencolumn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 829 | [Хосбаяр](https://github.com/Hosbayar061) <sub>&#64;Hosbayar061</sub> | **1** | 0 | 0 | 0 | 0 |
-| 830 | [Itgelt Bat-Ochir](https://github.com/itgelt-ctrl) <sub>&#64;itgelt-ctrl</sub> | **1** | 0 | 0 | 0 | 0 |
-| 831 | [Chinzorig Batsukh](https://github.com/joshua-mng) <sub>&#64;joshua-mng</sub> | **1** | 0 | 0 | 0 | 1 |
-| 832 | [Dulguun Gantulga](https://github.com/kodybnst) <sub>&#64;kodybnst</sub> | **1** | 0 | 0 | 0 | 0 |
-| 833 | [JGa](https://github.com/Lkhagvajargalp) <sub>&#64;Lkhagvajargalp</sub> | **1** | 0 | 0 | 0 | 0 |
-| 834 | [Temuujin CH](https://github.com/margus05) <sub>&#64;margus05</sub> | **1** | 0 | 0 | 0 | 0 |
-| 835 | [jantshitler](https://github.com/nikolotesla) <sub>&#64;nikolotesla</sub> | **1** | 0 | 0 | 0 | 0 |
-| 836 | [Bat-Orgil Otgontumur](https://github.com/Rhojizz) <sub>&#64;Rhojizz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 837 | [Саруулбат Амарсайхан](https://github.com/saruulbata) <sub>&#64;saruulbata</sub> | **1** | 0 | 0 | 0 | 0 |
-| 838 | [Доржсэмбэ](https://github.com/Sembe4) <sub>&#64;Sembe4</sub> | **1** | 0 | 0 | 0 | 0 |
-| 839 | [Mister Jantsan](https://github.com/sw10d222) <sub>&#64;sw10d222</sub> | **1** | 0 | 0 | 0 | 0 |
-| 840 | [Temuujin](https://github.com/temuujin-xcodes) <sub>&#64;temuujin-xcodes</sub> | **1** | 0 | 0 | 0 | 0 |
-| 841 | [Temka](https://github.com/Temuujin92) <sub>&#64;Temuujin92</sub> | **1** | 0 | 0 | 0 | 0 |
-| 842 | [Ulzii-Orshikh](https://github.com/ulziiorshikh-az) <sub>&#64;ulziiorshikh-az</sub> | **1** | 0 | 0 | 0 | 0 |
+| 807 | [NARAN](https://github.com/NarandrS) <sub>&#64;NarandrS</sub> | **1** | 0 | 1 | 0 | 0 |
+| 808 | [tsendsuren](https://github.com/ninjatunabn) <sub>&#64;ninjatunabn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 809 | [Tselmeeeg](https://github.com/tselmeg19) <sub>&#64;tselmeg19</sub> | **1** | 0 | 0 | 0 | 0 |
+| 810 | [Tumenjargal](https://github.com/tumenjargal) <sub>&#64;tumenjargal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 811 | [Myagmarsuren Baatarkhuu](https://github.com/angelmiigaa) <sub>&#64;angelmiigaa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 812 | [chinzoo](https://github.com/chinzoo0715) <sub>&#64;chinzoo0715</sub> | **1** | 0 | 0 | 1 | 0 |
+| 813 | [エルカ&#95;Erdenebulgan Sainkhishig](https://github.com/eblgn) <sub>&#64;eblgn</sub> | **1** | 0 | 0 | 0 | 1 |
+| 814 | [Gantulga](https://github.com/gangstarmn) <sub>&#64;gangstarmn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 815 | [Ethan](https://github.com/gn-gnaa) <sub>&#64;gn-gnaa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 816 | [GanaaClone](https://github.com/horror0110) <sub>&#64;horror0110</sub> | **1** | 0 | 0 | 0 | 0 |
+| 817 | [usukhbayar](https://github.com/info733) <sub>&#64;info733</sub> | **1** | 0 | 0 | 0 | 0 |
+| 818 | [Margad](https://github.com/Margadbt) <sub>&#64;Margadbt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 819 | [nuzl](https://github.com/Nuzl) <sub>&#64;Nuzl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 820 | [OyunbaatarB](https://github.com/oyunbaatarb) <sub>&#64;oyunbaatarb</sub> | **1** | 0 | 0 | 0 | 0 |
+| 821 | [tamirUMS](https://github.com/tamirUMS) <sub>&#64;tamirUMS</sub> | **1** | 0 | 0 | 0 | 0 |
+| 822 | [adiya](https://github.com/AK158) <sub>&#64;AK158</sub> | **1** | 0 | 0 | 0 | 0 |
+| 823 | [Tsengel Enkhbaatar](https://github.com/ballantine2021) <sub>&#64;ballantine2021</sub> | **1** | 0 | 0 | 0 | 0 |
+| 824 | [Bat-Itgel Ganbat](https://github.com/bat-itgel) <sub>&#64;bat-itgel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 825 | [Byambachuluun](https://github.com/bchuluun) <sub>&#64;bchuluun</sub> | **1** | 0 | 0 | 0 | 0 |
+| 826 | [daansran06](https://github.com/daansran06) <sub>&#64;daansran06</sub> | **1** | 0 | 0 | 0 | 0 |
+| 827 | [Danzkreig.](https://github.com/Danzkreig) <sub>&#64;Danzkreig</sub> | **1** | 0 | 0 | 0 | 0 |
+| 828 | [Dlgerma](https://github.com/Dlgerma) <sub>&#64;Dlgerma</sub> | **1** | 0 | 0 | 0 | 0 |
+| 829 | [Altanbagana](https://github.com/goldencolumn) <sub>&#64;goldencolumn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 830 | [Хосбаяр](https://github.com/Hosbayar061) <sub>&#64;Hosbayar061</sub> | **1** | 0 | 0 | 0 | 0 |
+| 831 | [Itgelt Bat-Ochir](https://github.com/itgelt-ctrl) <sub>&#64;itgelt-ctrl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 832 | [Chinzorig Batsukh](https://github.com/joshua-mng) <sub>&#64;joshua-mng</sub> | **1** | 0 | 0 | 0 | 1 |
+| 833 | [Dulguun Gantulga](https://github.com/kodybnst) <sub>&#64;kodybnst</sub> | **1** | 0 | 0 | 0 | 0 |
+| 834 | [JGa](https://github.com/Lkhagvajargalp) <sub>&#64;Lkhagvajargalp</sub> | **1** | 0 | 0 | 0 | 0 |
+| 835 | [Temuujin CH](https://github.com/margus05) <sub>&#64;margus05</sub> | **1** | 0 | 0 | 0 | 0 |
+| 836 | [jantshitler](https://github.com/nikolotesla) <sub>&#64;nikolotesla</sub> | **1** | 0 | 0 | 0 | 0 |
+| 837 | [Bat-Orgil Otgontumur](https://github.com/Rhojizz) <sub>&#64;Rhojizz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 838 | [Саруулбат Амарсайхан](https://github.com/saruulbata) <sub>&#64;saruulbata</sub> | **1** | 0 | 0 | 0 | 0 |
+| 839 | [Доржсэмбэ](https://github.com/Sembe4) <sub>&#64;Sembe4</sub> | **1** | 0 | 0 | 0 | 0 |
+| 840 | [Mister Jantsan](https://github.com/sw10d222) <sub>&#64;sw10d222</sub> | **1** | 0 | 0 | 0 | 0 |
+| 841 | [Temuujin](https://github.com/temuujin-xcodes) <sub>&#64;temuujin-xcodes</sub> | **1** | 0 | 0 | 0 | 0 |
+| 842 | [Temka](https://github.com/Temuujin92) <sub>&#64;Temuujin92</sub> | **1** | 0 | 0 | 0 | 0 |
+| 843 | [Ulzii-Orshikh](https://github.com/ulziiorshikh-az) <sub>&#64;ulziiorshikh-az</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1763,7 +1764,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,404 of 1,611 discovered developers (207 awaiting measurement).
+- **Measured:** 1,412 of 1,611 discovered developers (199 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

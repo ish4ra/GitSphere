@@ -6,9 +6,9 @@
 "terms": {"count":119,"fingerprint":"119:3a81d156"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Colombia","kind":"users","queue":[{"metric":[1,1],"created":["2022-02-08T16:30:53Z","2022-09-15T05:12:10Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[1,1],"created":["2017-04-27T11:00:35Z","2022-02-08T16:30:52Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:09.044Z","stats":{"splits":63,"leaves":60,"pages":544}},
+"active": {"term":"Colombia","kind":"users","queue":[{"metric":[1,1],"created":["2022-02-08T16:30:53Z","2022-09-15T05:12:10Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[1,1],"created":["2017-04-27T11:00:35Z","2022-02-08T16:30:52Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:09.044Z","stats":{"splits":63,"leaves":60,"pages":550}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":607,"pages":544,"accounts":25275},
+"stats": {"requests":613,"pages":550,"accounts":25575},
 "updatedAt": "2026-11-22T22:01:09.044Z"
 }

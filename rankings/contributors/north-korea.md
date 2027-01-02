@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/34r90i342iwefnwd"><img src="https://avatars.githubusercontent.com/u/240210017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/34r90i342iwefnwd"><b>7984578459u34rfugyhocfjh83492c n709283729784623iuhrhibfdhg7f823</b></a><br><sub>&#64;34r90i342iwefnwd · 0 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">80</td>
+<td align="right"><b>79</b></td>
+<td align="right">75</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -324,11 +324,11 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/back2era"><img src="https://avatars.githubusercontent.com/u/252774063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/back2era"><b>back2era</b></a><br><sub>&#64;back2era · 3 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">60</td>
+<td align="right"><b>74</b></td>
+<td align="right">61</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -351,8 +351,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Pigatronee"><img src="https://avatars.githubusercontent.com/u/201951740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pigatronee"><b>PigObsessedGameDev</b></a><br><sub>&#64;Pigatronee · 1 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">63</td>
+<td align="right"><b>63</b></td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -413,6 +413,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/ZuyuanTian"><img src="https://avatars.githubusercontent.com/u/104542431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZuyuanTian"><b>Z-one Tian</b></a><br><sub>&#64;ZuyuanTian · 1 followers</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">37</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/Help-How-Do-I-Code"><img src="https://avatars.githubusercontent.com/u/188911726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Help-How-Do-I-Code"><b>Help</b></a><br><sub>&#64;Help-How-Do-I-Code · 0 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">40</td>
@@ -421,20 +430,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/qunalpha"><img src="https://avatars.githubusercontent.com/u/194751071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qunalpha"><b>Quna</b></a><br><sub>&#64;qunalpha · 2 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">38</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/ZuyuanTian"><img src="https://avatars.githubusercontent.com/u/104542431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZuyuanTian"><b>Z-one Tian</b></a><br><sub>&#64;ZuyuanTian · 1 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">34</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -611,15 +611,6 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/lietcoin"><img src="https://avatars.githubusercontent.com/u/109925821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lietcoin"><b>ltecoin</b></a><br><sub>&#64;lietcoin · 0 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">17</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/aMiscreant"><img src="https://avatars.githubusercontent.com/u/183762394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aMiscreant"><b>Miscreant</b></a><br><sub>&#64;aMiscreant · 7 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">22</td>
@@ -628,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/LionelAluci"><img src="https://avatars.githubusercontent.com/u/203705404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LionelAluci"><b>Aluci</b></a><br><sub>&#64;LionelAluci · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">19</td>
@@ -637,11 +628,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/djyy2021"><img src="https://avatars.githubusercontent.com/u/112454807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djyy2021"><b>Steve Notch</b></a><br><sub>&#64;djyy2021 · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/lietcoin"><img src="https://avatars.githubusercontent.com/u/109925821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lietcoin"><b>ltecoin</b></a><br><sub>&#64;lietcoin · 0 followers</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">15</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -126,19 +126,19 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Machell1"><img src="https://avatars.githubusercontent.com/u/204967223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Machell1"><b>Jobsy</b></a><br><sub>&#64;Machell1 · 0 followers</sub></td>
-<td align="right"><b>792</b></td>
-<td align="right">621</td>
-<td align="right">160</td>
+<td align="right"><b>772</b></td>
+<td align="right">605</td>
+<td align="right">157</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/marchof"><img src="https://avatars.githubusercontent.com/u/1936262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marchof"><b>Marc R. Hoffmann</b></a><br><sub>&#64;marchof · 159 followers</sub></td>
-<td align="right"><b>736</b></td>
+<td align="right"><b>738</b></td>
 <td align="right">549</td>
 <td align="right">50</td>
-<td align="right">120</td>
+<td align="right">122</td>
 <td align="right">13</td>
 </tr>
 <tr>
@@ -161,6 +161,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/geo-afk"><img src="https://avatars.githubusercontent.com/u/66272637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geo-afk"><b>Geovanni Stewart</b></a><br><sub>&#64;geo-afk · 3 followers</sub></td>
+<td align="right"><b>690</b></td>
+<td align="right">657</td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/korerussbiz"><img src="https://avatars.githubusercontent.com/u/228898941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korerussbiz"><b>Korey D Russell</b></a><br><sub>&#64;korerussbiz · 0 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">679</td>
@@ -169,31 +178,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/geo-afk"><img src="https://avatars.githubusercontent.com/u/66272637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geo-afk"><b>Geovanni Stewart</b></a><br><sub>&#64;geo-afk · 3 followers</sub></td>
-<td align="right"><b>673</b></td>
-<td align="right">642</td>
-<td align="right">23</td>
+<td align="right">18</td>
+<td><a href="https://github.com/SirFitz"><img src="https://avatars.githubusercontent.com/u/14838725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirFitz"><b>Romario Fitzgerald</b></a><br><sub>&#64;SirFitz · 7 followers</sub></td>
+<td align="right"><b>643</b></td>
+<td align="right">514</td>
+<td align="right">125</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/JonCooperWorks"><img src="https://avatars.githubusercontent.com/u/2176510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonCooperWorks"><b>JonCooperWorks</b></a><br><sub>&#64;JonCooperWorks · 101 followers</sub></td>
 <td align="right"><b>629</b></td>
 <td align="right">497</td>
 <td align="right">121</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/SirFitz"><img src="https://avatars.githubusercontent.com/u/14838725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirFitz"><b>Romario Fitzgerald</b></a><br><sub>&#64;SirFitz · 7 followers</sub></td>
-<td align="right"><b>620</b></td>
-<td align="right">498</td>
-<td align="right">118</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1459,11 +1459,11 @@
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **307** | #14 |
 | 🥉 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **284** | #5 |
 | 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **255** | #10 |
-| 5 | [Jobsy](https://github.com/Machell1) <sub>&#64;Machell1</sub> | **160** | #12 |
+| 5 | [Jobsy](https://github.com/Machell1) <sub>&#64;Machell1</sub> | **157** | #12 |
 | 6 | [Willy London](https://github.com/willylondon) <sub>&#64;willylondon</sub> | **134** | #9 |
 | 7 | [Craig &quot;Craole&#39; Cole](https://github.com/craole-cc) <sub>&#64;craole-cc</sub> | **127** | #4 |
-| 8 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **121** | #18 |
-| 9 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **118** | #19 |
+| 8 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **125** | #18 |
+| 9 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **121** | #19 |
 | 10 | [Kevin Leyow](https://github.com/kleyow) <sub>&#64;kleyow</sub> | **106** | #47 |
 
 </details>
@@ -1475,7 +1475,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,610** | #1 |
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **159** | #14 |
-| 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **120** | #13 |
+| 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **122** | #13 |
 | 4 | [Violet Hansen](https://github.com/HotCakeX) <sub>&#64;HotCakeX</sub> | **86** | #6 |
 | 5 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **69** | #43 |
 | 6 | [Gevaun Grant](https://github.com/gevaun) <sub>&#64;gevaun</sub> | **65** | #98 |

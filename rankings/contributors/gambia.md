@@ -940,15 +940,15 @@
 | 104 | [Mustapha&#95;Darboe](https://github.com/mustaphaDarbo) <sub>&#64;mustaphaDarbo</sub> | **15** | 14 | 0 | 0 | 0 |
 | 105 | [Yaya Jallow](https://github.com/jallow12576) <sub>&#64;jallow12576</sub> | **15** | 14 | 0 | 0 | 0 |
 | 106 | [Mustafa Ibn Abdullah](https://github.com/LRMConsortium) <sub>&#64;LRMConsortium</sub> | **14** | 10 | 1 | 0 | 0 |
-| 107 | [njie lamin](https://github.com/njielam555) <sub>&#64;njielam555</sub> | **14** | 8 | 1 | 0 | 0 |
-| 108 | [Fatoumata Sanyang](https://github.com/FatoumataSanyang) <sub>&#64;FatoumataSanyang</sub> | **13** | 9 | 0 | 0 | 1 |
-| 109 | [Abdoulie Gaye](https://github.com/ab10gaye96-debug) <sub>&#64;ab10gaye96-debug</sub> | **12** | 11 | 0 | 0 | 0 |
-| 110 | [Muhammed Lahai](https://github.com/muhammedlahai28260-code) <sub>&#64;muhammedlahai28260-code</sub> | **12** | 9 | 0 | 0 | 0 |
-| 111 | [Sang Marie Colley](https://github.com/sang105) <sub>&#64;sang105</sub> | **11** | 11 | 0 | 0 | 0 |
-| 112 | [David Ladipo](https://github.com/deedevs) <sub>&#64;deedevs</sub> | **11** | 10 | 0 | 0 | 0 |
-| 113 | [MCodeManuel](https://github.com/Manuel3039) <sub>&#64;Manuel3039</sub> | **11** | 9 | 0 | 0 | 0 |
-| 114 | [Bubacarr M Jallow](https://github.com/bmjallow) <sub>&#64;bmjallow</sub> | **11** | 7 | 1 | 0 | 0 |
-| 115 | [RingoTheBeatle](https://github.com/turkbull) <sub>&#64;turkbull</sub> | **11** | 6 | 0 | 0 | 0 |
+| 107 | [Fatoumata Sanyang](https://github.com/FatoumataSanyang) <sub>&#64;FatoumataSanyang</sub> | **13** | 9 | 0 | 0 | 1 |
+| 108 | [njie lamin](https://github.com/njielam555) <sub>&#64;njielam555</sub> | **13** | 8 | 1 | 0 | 0 |
+| 109 | [RingoTheBeatle](https://github.com/turkbull) <sub>&#64;turkbull</sub> | **13** | 7 | 0 | 0 | 0 |
+| 110 | [Abdoulie Gaye](https://github.com/ab10gaye96-debug) <sub>&#64;ab10gaye96-debug</sub> | **12** | 11 | 0 | 0 | 0 |
+| 111 | [Muhammed Lahai](https://github.com/muhammedlahai28260-code) <sub>&#64;muhammedlahai28260-code</sub> | **12** | 9 | 0 | 0 | 0 |
+| 112 | [Sang Marie Colley](https://github.com/sang105) <sub>&#64;sang105</sub> | **11** | 11 | 0 | 0 | 0 |
+| 113 | [David Ladipo](https://github.com/deedevs) <sub>&#64;deedevs</sub> | **11** | 10 | 0 | 0 | 0 |
+| 114 | [MCodeManuel](https://github.com/Manuel3039) <sub>&#64;Manuel3039</sub> | **11** | 9 | 0 | 0 | 0 |
+| 115 | [Bubacarr M Jallow](https://github.com/bmjallow) <sub>&#64;bmjallow</sub> | **11** | 7 | 1 | 0 | 0 |
 | 116 | [Alhusainou Mi Bah](https://github.com/alhusainoumibah) <sub>&#64;alhusainoumibah</sub> | **11** | 5 | 0 | 0 | 0 |
 | 117 | [Ibrahim Ceesay](https://github.com/ibrahimceesay) <sub>&#64;ibrahimceesay</sub> | **11** | 4 | 1 | 0 | 0 |
 | 118 | [Khalil junior](https://github.com/khaliljunior10) <sub>&#64;khaliljunior10</sub> | **10** | 7 | 2 | 0 | 0 |

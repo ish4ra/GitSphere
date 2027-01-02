@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rakviyem"><img src="https://avatars.githubusercontent.com/u/205751150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakviyem"><b>probably a starscream fan</b></a><br><sub>&#64;rakviyem</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">1</td>
 <td><sub>always (semi) near the bakery or the transforme…</sub></td>
 </tr>
@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><a href="https://github.com/abrahamkoloboe27"><img src="https://avatars.githubusercontent.com/u/114146395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abrahamkoloboe27"><b>Abraham KOLOBOE</b></a><br><sub>&#64;abrahamkoloboe27</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>

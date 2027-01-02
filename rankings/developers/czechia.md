@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/filiptronicek"><img src="https://avatars.githubusercontent.com/u/29888641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filiptronicek"><b>Filip Troníček</b></a><br><sub>&#64;filiptronicek</sub></td>
-<td align="right"><b>492</b></td>
+<td align="right"><b>493</b></td>
 <td align="right">204</td>
 <td><sub>Prague, Czechia</sub></td>
 </tr>
@@ -749,7 +749,7 @@
 | 115 | [Farkhod Sadykov](https://github.com/TheR1D) <sub>&#64;TheR1D</sub> | **261** | 5 | <sub>Prague, Czech Republic</sub> |
 | 116 | [Vijay Jaisankar](https://github.com/vijay-jaisankar) <sub>&#64;vijay-jaisankar</sub> | **260** | 172 | <sub>Prague, Czech Republic</sub> |
 | 117 | [Roman Parak](https://github.com/rparak) <sub>&#64;rparak</sub> | **259** | 64 | <sub>Brno, Czech Republic</sub> |
-| 118 | [Sergey Iryupin](https://github.com/biblelamp) <sub>&#64;biblelamp</sub> | **258** | 35 | <sub>Czech Republic</sub> |
+| 118 | [Sergey Iryupin](https://github.com/biblelamp) <sub>&#64;biblelamp</sub> | **258** | 36 | <sub>Czech Republic</sub> |
 | 119 | [Michal Danilák](https://github.com/Mimino666) <sub>&#64;Mimino666</sub> | **258** | 17 | <sub>Czechia</sub> |
 | 120 | [Jan Vlnas](https://github.com/jnv) <sub>&#64;jnv</sub> | **257** | 181 | <sub>Prague, Czech Republic</sub> |
 | 121 | [SeshatCZ](https://github.com/SeshatCZ) <sub>&#64;SeshatCZ</sub> | **252** | 1 | <sub>Czech republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

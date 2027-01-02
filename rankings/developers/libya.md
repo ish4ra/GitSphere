@@ -458,31 +458,31 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/almontasser"><img src="https://avatars.githubusercontent.com/u/19656179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almontasser"><b>Mahmoud Almontasser</b></a><br><sub>&#64;almontasser</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">88</td>
-<td><sub>Misurata, Libya</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/Essam-Harrous"><img src="https://avatars.githubusercontent.com/u/53625910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Essam-Harrous"><b>Essam Harous</b></a><br><sub>&#64;Essam-Harrous</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">56</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/ebrahimmansur"><img src="https://avatars.githubusercontent.com/u/34646327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebrahimmansur"><b>Ebrahim Mansur</b></a><br><sub>&#64;ebrahimmansur</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
 <td><sub>Tripoli-libya</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/moneermasoud"><img src="https://avatars.githubusercontent.com/u/26126404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moneermasoud"><b>Moneer Masoud</b></a><br><sub>&#64;moneermasoud</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">7</td>
 <td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/almontasser"><img src="https://avatars.githubusercontent.com/u/19656179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almontasser"><b>Mahmoud Almontasser</b></a><br><sub>&#64;almontasser</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">88</td>
+<td><sub>Misurata, Libya</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1137,9 +1137,9 @@
 | 495 | [هاشم محمد](https://github.com/hashmmohmed466-wq) <sub>&#64;hashmmohmed466-wq</sub> | **2** | 22 | <sub>Libia</sub> |
 | 496 | [Dante.24](https://github.com/Mohamed-Ly) <sub>&#64;Mohamed-Ly</sub> | **2** | 22 | <sub>Libya</sub> |
 | 497 | [Saif Walid](https://github.com/saif-w) <sub>&#64;saif-w</sub> | **2** | 18 | <sub>Libya</sub> |
-| 498 | [Hasan](https://github.com/hasan21AP) <sub>&#64;hasan21AP</sub> | **2** | 16 | <sub>Libya, Misrataue</sub> |
-| 499 | [Abduarahman Bazena](https://github.com/abazena) <sub>&#64;abazena</sub> | **2** | 15 | <sub>Libya</sub> |
-| 500 | [Azzubair](https://github.com/azzubairx) <sub>&#64;azzubairx</sub> | **2** | 15 | <sub>Libya</sub> |
+| 498 | [Azzubair](https://github.com/azzubairx) <sub>&#64;azzubairx</sub> | **2** | 16 | <sub>Libya</sub> |
+| 499 | [Hasan](https://github.com/hasan21AP) <sub>&#64;hasan21AP</sub> | **2** | 16 | <sub>Libya, Misrataue</sub> |
+| 500 | [Abduarahman Bazena](https://github.com/abazena) <sub>&#64;abazena</sub> | **2** | 15 | <sub>Libya</sub> |
 
 </details>
 
@@ -1669,8 +1669,8 @@
 | Tripoli | 196 | ████████ | #1 <a href="https://github.com/tahaelfitouri">&#64;tahaelfitouri</a> |
 | Benghazi | 79 | ███▎ | #3 <a href="https://github.com/badriyahaddad">&#64;badriyahaddad</a> |
 | Tripoli - Libya | 26 | █ | #20 <a href="https://github.com/asonni">&#64;asonni</a> |
-| Tripoli-Libya | 19 | ▊ | #65 <a href="https://github.com/ebrahimmansur">&#64;ebrahimmansur</a> |
-| Misurata | 16 | ▋ | #63 <a href="https://github.com/almontasser">&#64;almontasser</a> |
+| Tripoli-Libya | 19 | ▊ | #64 <a href="https://github.com/ebrahimmansur">&#64;ebrahimmansur</a> |
+| Misurata | 16 | ▋ | #66 <a href="https://github.com/almontasser">&#64;almontasser</a> |
 | Tripoli Libya | 12 | ▌ | #50 <a href="https://github.com/AmeraAbdallah">&#64;AmeraAbdallah</a> |
 | Libya - Tripoli | 11 | ▌ | #49 <a href="https://github.com/lKryml">&#64;lKryml</a> |
 | Libya-Tripoli | 10 | ▍ | #105 <a href="https://github.com/Walid-Fahig">&#64;Walid-Fahig</a> |

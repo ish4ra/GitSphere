@@ -90,19 +90,19 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 723 followers</sub></td>
-<td align="right"><b>1,759</b></td>
-<td align="right">1,478</td>
-<td align="right">238</td>
+<td align="right"><b>1,733</b></td>
+<td align="right">1,455</td>
+<td align="right">235</td>
 <td align="right">9</td>
 <td align="right">20</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/MrSunshyne"><img src="https://avatars.githubusercontent.com/u/1721611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSunshyne"><b>Sandeep Ramgolam</b></a><br><sub>&#64;MrSunshyne · 112 followers</sub></td>
-<td align="right"><b>1,656</b></td>
-<td align="right">1,344</td>
-<td align="right">270</td>
-<td align="right">7</td>
+<td align="right"><b>1,556</b></td>
+<td align="right">1,254</td>
+<td align="right">261</td>
+<td align="right">6</td>
 <td align="right">12</td>
 </tr>
 <tr>
@@ -117,17 +117,17 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/RahviB"><img src="https://avatars.githubusercontent.com/u/10725710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahviB"><b>Rahvi Bichon</b></a><br><sub>&#64;RahviB · 0 followers</sub></td>
-<td align="right"><b>1,403</b></td>
-<td align="right">1,297</td>
-<td align="right">103</td>
+<td align="right"><b>1,432</b></td>
+<td align="right">1,318</td>
+<td align="right">111</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Abdul-Jalil1234"><img src="https://avatars.githubusercontent.com/u/265343747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdul-Jalil1234"><b>Abdul-Jalil Fuseini</b></a><br><sub>&#64;Abdul-Jalil1234 · 0 followers</sub></td>
-<td align="right"><b>1,288</b></td>
-<td align="right">1,234</td>
+<td align="right"><b>1,310</b></td>
+<td align="right">1,254</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -143,15 +143,6 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/xelab04"><img src="https://avatars.githubusercontent.com/u/61658620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xelab04"><b>Alex Bissessur</b></a><br><sub>&#64;xelab04 · 30 followers</sub></td>
-<td align="right"><b>1,045</b></td>
-<td align="right">952</td>
-<td align="right">42</td>
-<td align="right">1</td>
-<td align="right">40</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/Andriamahay11master"><img src="https://avatars.githubusercontent.com/u/48830551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andriamahay11master"><b>Andriamahay Henikaja IRIMANANA</b></a><br><sub>&#64;Andriamahay11master · 51 followers</sub></td>
 <td align="right"><b>1,040</b></td>
 <td align="right">1,024</td>
@@ -160,11 +151,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">15</td>
+<td><a href="https://github.com/xelab04"><img src="https://avatars.githubusercontent.com/u/61658620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xelab04"><b>Alex Bissessur</b></a><br><sub>&#64;xelab04 · 30 followers</sub></td>
+<td align="right"><b>1,039</b></td>
+<td align="right">946</td>
+<td align="right">42</td>
+<td align="right">1</td>
+<td align="right">40</td>
+</tr>
+<tr>
 <td align="right">16</td>
 <td><a href="https://github.com/JoottunAtish"><img src="https://avatars.githubusercontent.com/u/164630017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoottunAtish"><b>Atish Joottun</b></a><br><sub>&#64;JoottunAtish · 19 followers</sub></td>
-<td align="right"><b>1,020</b></td>
+<td align="right"><b>1,019</b></td>
 <td align="right">526</td>
-<td align="right">179</td>
+<td align="right">178</td>
 <td align="right">77</td>
 <td align="right">236</td>
 </tr>
@@ -1503,12 +1503,12 @@
 | 🥇 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **580** | #3 |
 | 🥈 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **494** | #4 |
 | 🥉 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **469** | #1 |
-| 4 | [Sandeep Ramgolam](https://github.com/MrSunshyne) <sub>&#64;MrSunshyne</sub> | **270** | #9 |
-| 5 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **238** | #8 |
+| 4 | [Sandeep Ramgolam](https://github.com/MrSunshyne) <sub>&#64;MrSunshyne</sub> | **261** | #9 |
+| 5 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **235** | #8 |
 | 6 | [hitesh](https://github.com/thhsie) <sub>&#64;thhsie</sub> | **229** | #39 |
 | 7 | [Dubs](https://github.com/masterdubs) <sub>&#64;masterdubs</sub> | **222** | #27 |
 | 8 | [Loganaden Velvindron](https://github.com/loganaden) <sub>&#64;loganaden</sub> | **211** | #55 |
-| 9 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **179** | #16 |
+| 9 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **178** | #16 |
 | 10 | [Pranav Seewoodharry](https://github.com/PranavSeew) <sub>&#64;PranavSeew</sub> | **160** | #49 |
 
 </details>
@@ -1544,7 +1544,7 @@
 | 6 | [Jain Ramchurn](https://github.com/k3ii) <sub>&#64;k3ii</sub> | **102** | #54 |
 | 7 | [Benson King&#39;ori](https://github.com/Virgo-Alpha) <sub>&#64;Virgo-Alpha</sub> | **86** | #68 |
 | 8 | [Kifah M](https://github.com/MaskyS) <sub>&#64;MaskyS</sub> | **65** | #28 |
-| 9 | [Alex Bissessur](https://github.com/xelab04) <sub>&#64;xelab04</sub> | **40** | #14 |
+| 9 | [Alex Bissessur](https://github.com/xelab04) <sub>&#64;xelab04</sub> | **40** | #15 |
 | 10 | [Johan Dahlborg](https://github.com/jdahlborg) <sub>&#64;jdahlborg</sub> | **32** | #73 |
 
 </details>

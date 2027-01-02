@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xushnudd"><b>Xushnud</b></a><br><sub>&#64;Xushnudd</sub></td>
+<td align="right"><b>526</b></td>
+<td align="right">23</td>
+<td><sub>Uzbekistan, Samarqand</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/sasomiddinov1"><img src="https://avatars.githubusercontent.com/u/87179972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasomiddinov1"><b>Sayfiddin</b></a><br><sub>&#64;sasomiddinov1</sub></td>
 <td align="right"><b>524</b></td>
 <td align="right">84</td>
 <td><sub>Tashkent/Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xushnudd"><b>Xushnud</b></a><br><sub>&#64;Xushnudd</sub></td>
-<td align="right"><b>523</b></td>
-<td align="right">23</td>
-<td><sub>Uzbekistan, Samarqand</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Abduraxmonnn"><img src="https://avatars.githubusercontent.com/u/90904737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduraxmonnn"><b>Abdurakhmon</b></a><br><sub>&#64;Abduraxmonnn</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">49</td>
 <td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
@@ -791,7 +791,7 @@
 | 157 | [Ulugbek](https://github.com/samigjonov) <sub>&#64;samigjonov</sub> | **89** | 10 | <sub>Tashkent, Uzbekistan</sub> |
 | 158 | [Jakhongir Mannonov](https://github.com/mannonov) <sub>&#64;mannonov</sub> | **88** | 59 | <sub>Tashkent</sub> |
 | 159 | [O&#39;tkirbek Abdumajidov](https://github.com/Abdumajidov2005) <sub>&#64;Abdumajidov2005</sub> | **87** | 194 | <sub>Uzbekistan Fergana</sub> |
-| 160 | [Elbek Khamdullaev](https://github.com/khamdullaevuz) <sub>&#64;khamdullaevuz</sub> | **87** | 122 | <sub>Tashkent</sub> |
+| 160 | [Elbek Khamdullaev](https://github.com/khamdullaevuz) <sub>&#64;khamdullaevuz</sub> | **87** | 123 | <sub>Tashkent</sub> |
 | 161 | [Yako](https://github.com/yakohere) <sub>&#64;yakohere</sub> | **87** | 26 | <sub>Uzbekistan</sub> |
 | 162 | [Dilshod Gaibnazarov](https://github.com/dilshod-gaibnazarov) <sub>&#64;dilshod-gaibnazarov</sub> | **87** | 2 | <sub>Tashkent, Uzbekistan</sub> |
 | 163 | [Arslonbek Alimbayev](https://github.com/arslonbekXX) <sub>&#64;arslonbekXX</sub> | **85** | 51 | <sub>Uzbekistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 19 followers.
 - **Location discovery:** term 26 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -611,6 +611,15 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/INDIGOAZUL"><img src="https://avatars.githubusercontent.com/u/126212617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INDIGOAZUL"><b>Narjell Ebanks</b></a><br><sub>&#64;INDIGOAZUL · 3 followers</sub></td>
+<td align="right"><b>414</b></td>
+<td align="right">310</td>
+<td align="right">29</td>
+<td align="right">47</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/kosail"><img src="https://avatars.githubusercontent.com/u/96837404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosail"><b>kosail</b></a><br><sub>&#64;kosail · 40 followers</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">381</td>
@@ -619,49 +628,40 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><a href="https://github.com/Kometha"><img src="https://avatars.githubusercontent.com/u/104808232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kometha"><b>Keneth Cubas</b></a><br><sub>&#64;Kometha · 7 followers</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">406</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">68</td>
-<td><a href="https://github.com/INDIGOAZUL"><img src="https://avatars.githubusercontent.com/u/126212617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/INDIGOAZUL"><b>Narjell Ebanks</b></a><br><sub>&#64;INDIGOAZUL · 3 followers</sub></td>
-<td align="right"><b>411</b></td>
-<td align="right">309</td>
-<td align="right">28</td>
-<td align="right">46</td>
-<td align="right">23</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/HaroruDa3"><img src="https://avatars.githubusercontent.com/u/108300262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaroruDa3"><b>Harol Morales - DEVSLS</b></a><br><sub>&#64;HaroruDa3 · 4 followers</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">394</td>
+<td align="right"><b>412</b></td>
+<td align="right">397</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/jarguetam"><img src="https://avatars.githubusercontent.com/u/64395740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarguetam"><b>Josue Emilio Argueta Medina</b></a><br><sub>&#64;jarguetam · 7 followers</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">328</td>
-<td align="right">64</td>
+<td align="right"><b>408</b></td>
+<td align="right">329</td>
+<td align="right">65</td>
 <td align="right">0</td>
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/johnalex97"><img src="https://avatars.githubusercontent.com/u/160298720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnalex97"><b>jonatan maradiaga</b></a><br><sub>&#64;johnalex97 · 2 followers</sub></td>
 <td align="right"><b>391</b></td>
 <td align="right">383</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/NelsonMilla"><img src="https://avatars.githubusercontent.com/u/54814879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NelsonMilla"><b>Nelson Milla</b></a><br><sub>&#64;NelsonMilla · 10 followers</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">278</td>
+<td align="right">107</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -674,12 +674,12 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/NelsonMilla"><img src="https://avatars.githubusercontent.com/u/54814879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NelsonMilla"><b>Nelson Milla</b></a><br><sub>&#64;NelsonMilla · 10 followers</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">271</td>
-<td align="right">105</td>
+<td><a href="https://github.com/Kometha"><img src="https://avatars.githubusercontent.com/u/104808232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kometha"><b>Keneth Cubas</b></a><br><sub>&#64;Kometha · 7 followers</sub></td>
+<td align="right"><b>384</b></td>
+<td align="right">378</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1851,8 +1851,8 @@
 | 🥇 | [Mauricio Siu](https://github.com/Siumauricio) <sub>&#64;Siumauricio</sub> | **464** | #3 |
 | 🥈 | [Azalia Flores](https://github.com/AzaliaFlores19) <sub>&#64;AzaliaFlores19</sub> | **89** | #83 |
 | 🥉 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **69** | #82 |
-| 4 | [Roy Umaña](https://github.com/RoyGeova07) <sub>&#64;RoyGeova07</sub> | **47** | #113 |
-| 5 | [Narjell Ebanks](https://github.com/INDIGOAZUL) <sub>&#64;INDIGOAZUL</sub> | **46** | #68 |
+| 4 | [Narjell Ebanks](https://github.com/INDIGOAZUL) <sub>&#64;INDIGOAZUL</sub> | **47** | #66 |
+| 5 | [Roy Umaña](https://github.com/RoyGeova07) <sub>&#64;RoyGeova07</sub> | **47** | #113 |
 | 6 | [Anthony Miranda](https://github.com/AnthonyEMF) <sub>&#64;AnthonyEMF</sub> | **45** | #123 |
 | 7 | [Ema Castellanos](https://github.com/EmaGaleas) <sub>&#64;EmaGaleas</sub> | **38** | #176 |
 | 8 | [Jose E. Martinez](https://github.com/je-martinez) <sub>&#64;je-martinez</sub> | **30** | #27 |

@@ -5,9 +5,9 @@
 "country": {"code":"SD","name":"Sudan","slug":"sudan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1458,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1452,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":106,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOC1jisQ","login":"sealsoro","name":"💫 soro , eve .","url":"https://github.com/sealsoro","avatarUrl":"https://avatars.githubusercontent.com/u/190374577?s=80&v=4","followers":446,"publicRepos":10,"location":"DW, FSKN, MCYT, or with oomfs °0°","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
+  {"rank":1,"id":"U_kgDOC1jisQ","login":"sealsoro","name":"💫 soro , eve .","url":"https://github.com/sealsoro","avatarUrl":"https://avatars.githubusercontent.com/u/190374577?s=80&v=4","followers":445,"publicRepos":10,"location":"DW, FSKN, MCYT, or with oomfs °0°","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-02"},
   {"rank":2,"id":"U_kgDODn-Gzw","login":"demonbell3","name":"❤️ . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ >ᴗ<","url":"https://github.com/demonbell3","avatarUrl":"https://avatars.githubusercontent.com/u/243238607?s=80&v=4","followers":390,"publicRepos":3,"location":"Hellaverse, Forsaken/DW, CRK or Fnaf ! | 🌈","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":3,"id":"U_kgDOCYRKmA","login":"Sapsfi","name":null,"url":"https://github.com/Sapsfi","avatarUrl":"https://avatars.githubusercontent.com/u/159664792?s=80&v=4","followers":364,"publicRepos":3,"location":"Spanish + Eng ノ mcyt/ DW / jjk /roblox ⠀ ⠀⠀⠀ ⠀⠀⠀⠀⠀ ⠀⠀⠀ ⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⚠︎ 𝐃𝐍𝐈: 𝐞𝐱𝐟𝐫𝐢𝐞𝐧𝐝𝐬 / 𝐠𝐫𝐨𝐨𝐦𝐢𝐧…","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":4,"id":"MDQ6VXNlcjg4NjAyMTI=","login":"semicode-ltd","name":"SemiCode Inc","url":"https://github.com/semicode-ltd","avatarUrl":"https://avatars.githubusercontent.com/u/8860212?s=80&v=4","followers":270,"publicRepos":17,"location":"Khartoum , Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCuOFGQ","login":"dreamsmokecmepthuk","name":null,"url":"https://github.com/dreamsmokecmepthuk","avatarUrl":"https://avatars.githubusercontent.com/u/182682905?s=80&v=4","followers":0,"publicRepos":5,"location":"Sudan (SD)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjgzMzAzMTg4","login":"ElfatihSaeed","name":"Elfatih Saeed","url":"https://github.com/ElfatihSaeed","avatarUrl":"https://avatars.githubusercontent.com/u/83303188?s=80&v=4","followers":0,"publicRepos":5,"location":"khartoum - Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "f05fd0065b60b96a",
-"updatedAt": "2027-01-02T05:34:03.264Z",
+"contentHash": "047dae444e576174",
+"updatedAt": "2027-01-02T06:12:13.258Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T05:34:03.264Z"
+"generatedAt": "2027-01-02T06:12:13.258Z"
 }
