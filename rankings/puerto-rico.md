@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/shawntabrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawntabrizi/substrate-package"><b>shawntabrizi/substrate-package</b></a> <sub>archived</sub><br><sub>Known working releases of the Substrate Node Template, Substrate Module Template, and Substrate UI.</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">48</td>
+<td align="right">47</td>
 <td>Rust</td>
 </tr>
 <tr>

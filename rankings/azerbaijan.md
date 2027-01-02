@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/epoint-sandbox"><b>martian56/epoint-sandbox</b></a><br><sub>epoint.az ödəniş gateway-inin lokal sandbox-u. Bir konteynerdə: API, ödəniş səhifəsi, callback-lər və dashboard.</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
@@ -409,36 +409,36 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/BiAtoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiAtoms/Socket.swift"><b>BiAtoms/Socket.swift</b></a><br><sub>A POSIX socket wrapper written in swift.</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">17</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/iamvaliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamvaliyev/MultiTabMenu"><b>iamvaliyev/MultiTabMenu</b></a><br><sub>Selectable MultiTabMenu</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">15</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/rafosw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafosw/APKdevastate"><b>rafosw/APKdevastate</b></a><br><sub>Advanced analysis software for APK payloads created by RATs.</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">10</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/ufazien"><b>martian56/ufazien</b></a><br><sub>Student platform for UFAZ: GPA and average calculators, blog, community with real-time chat, web hosting for student pr…</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">59</td>
+<td><img src="https://github.com/BiAtoms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BiAtoms/Socket.swift"><b>BiAtoms/Socket.swift</b></a><br><sub>A POSIX socket wrapper written in swift.</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">17</td>
+<td>Swift</td>
+</tr>
+<tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ismatBabirli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismatBabirli/pelmet"><b>ismatBabirli/pelmet</b></a><br><sub>Reclaim the macOS menu bar icons your MacBook notch hides. Pelmet is a free, open-source, permission-free menu bar orga…</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 44 stars; 150 attributed candidates are tracked.
 - 87 multi-repository owners are queued for expansion.
-- **Location discovery:** term 95 of 185 in round 1.
+- **Location discovery:** term 98 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

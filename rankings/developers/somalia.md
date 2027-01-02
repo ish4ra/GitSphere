@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SO.json">JSON</a>
 
 </div>
 
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/ahmedibra28"><img src="https://avatars.githubusercontent.com/u/54572773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedibra28"><b>Ahmed Ibrahim</b></a><br><sub>&#64;ahmedibra28</sub></td>
-<td align="right"><b>78</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">105</td>
 <td><sub>Mogadishu - Somalia</sub></td>
 </tr>
@@ -1012,8 +1012,8 @@
 | 370 | [Ahmed Khaliif Muumin](https://github.com/muuminbaargeele) <sub>&#64;muuminbaargeele</sub> | **6** | 16 | <sub>Mogadishu - Somalia</sub> |
 | 371 | [Eyman Abdulkadir](https://github.com/Eyman45) <sub>&#64;Eyman45</sub> | **6** | 15 | <sub>Mogadishu,Somalia</sub> |
 | 372 | [mohamuud mohamed](https://github.com/mohamuud) <sub>&#64;mohamuud</sub> | **6** | 13 | <sub>mogadishu</sub> |
-| 373 | [Ikram Abdi](https://github.com/Ikramabdi) <sub>&#64;Ikramabdi</sub> | **6** | 12 | <sub>Somalia</sub> |
-| 374 | [Abdiaziz Mohamed Sahal](https://github.com/binusahal) <sub>&#64;binusahal</sub> | **6** | 11 | <sub>Somalia</sub> |
+| 373 | [Abdiaziz Mohamed Sahal](https://github.com/binusahal) <sub>&#64;binusahal</sub> | **6** | 12 | <sub>Somalia</sub> |
+| 374 | [Ikram Abdi](https://github.com/Ikramabdi) <sub>&#64;Ikramabdi</sub> | **6** | 12 | <sub>Somalia</sub> |
 | 375 | [Abdiwahaab](https://github.com/0x1h3r) <sub>&#64;0x1h3r</sub> | **6** | 10 | <sub>somalia</sub> |
 | 376 | [Abdikadir Abdullahi](https://github.com/AkadirDirey) <sub>&#64;AkadirDirey</sub> | **6** | 10 | <sub>Mogadishu-Somalia</sub> |
 | 377 | [Cabdiraxmaan Cismaan Cali Aadan](https://github.com/maankajr) <sub>&#64;maankajr</sub> | **6** | 10 | <sub>mogadishu , somalia</sub> |
@@ -1497,11 +1497,11 @@
 | 839 | [Najma Mohamed](https://github.com/najmiii166) <sub>&#64;najmiii166</sub> | **1** | 14 | <sub>Mogadishu, Somalia</sub> |
 | 840 | [SayidCali-garas](https://github.com/amaanoA) <sub>&#64;amaanoA</sub> | **1** | 13 | <sub>Cabudwaq,Galgadud,Soomaaliya</sub> |
 | 841 | [Aweys AL-qarni](https://github.com/Aweys1) <sub>&#64;Aweys1</sub> | **1** | 13 | <sub>mogadisgu-somalia</sub> |
-| 842 | [Nima Fidar](https://github.com/Nimo-maker) <sub>&#64;Nimo-maker</sub> | **1** | 13 | <sub>Somalia</sub> |
-| 843 | [Nor Ali Adan](https://github.com/nuur252) <sub>&#64;nuur252</sub> | **1** | 13 | <sub>somalia</sub> |
-| 844 | [Abdibasid&#95;Moh&#95;0005](https://github.com/Abdibasid-Moh-aden0005) <sub>&#64;Abdibasid-Moh-aden0005</sub> | **1** | 12 | <sub>Borama District, Awdal, Somalil…</sub> |
-| 845 | [Adan Yusuf Salah](https://github.com/Adansomali) <sub>&#64;Adansomali</sub> | **1** | 12 | <sub>Somalia</sub> |
-| 846 | [Asayr](https://github.com/cadnaanahmed1) <sub>&#64;cadnaanahmed1</sub> | **1** | 12 | <sub>somalia</sub> |
+| 842 | [Asayr](https://github.com/cadnaanahmed1) <sub>&#64;cadnaanahmed1</sub> | **1** | 13 | <sub>somalia</sub> |
+| 843 | [Nima Fidar](https://github.com/Nimo-maker) <sub>&#64;Nimo-maker</sub> | **1** | 13 | <sub>Somalia</sub> |
+| 844 | [Nor Ali Adan](https://github.com/nuur252) <sub>&#64;nuur252</sub> | **1** | 13 | <sub>somalia</sub> |
+| 845 | [Abdibasid&#95;Moh&#95;0005](https://github.com/Abdibasid-Moh-aden0005) <sub>&#64;Abdibasid-Moh-aden0005</sub> | **1** | 12 | <sub>Borama District, Awdal, Somalil…</sub> |
+| 846 | [Adan Yusuf Salah](https://github.com/Adansomali) <sub>&#64;Adansomali</sub> | **1** | 12 | <sub>Somalia</sub> |
 | 847 | [EdPwn1](https://github.com/EdPwn1) <sub>&#64;EdPwn1</sub> | **1** | 12 | <sub>Somalia</sub> |
 | 848 | [Iman](https://github.com/iman0989) <sub>&#64;iman0989</sub> | **1** | 12 | <sub>somali</sub> |
 | 849 | [Abubakar Abdisalam](https://github.com/Islow2024) <sub>&#64;Islow2024</sub> | **1** | 12 | <sub>Somalia,Puntland,Bosaso</sub> |

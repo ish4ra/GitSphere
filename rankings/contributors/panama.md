@@ -1341,7 +1341,7 @@
 | 497 | [Leo Camino](https://github.com/NimbusParadox) <sub>&#64;NimbusParadox</sub> | **15** | 15 | 0 | 0 | 0 |
 | 498 | [Yamel Mauge](https://github.com/ymlmau) <sub>&#64;ymlmau</sub> | **15** | 13 | 0 | 0 | 0 |
 | 499 | [CATENACAP](https://github.com/catenacap) <sub>&#64;catenacap</sub> | **15** | 11 | 0 | 0 | 0 |
-| 500 | [Dimas modes](https://github.com/LaviejaD) <sub>&#64;LaviejaD</sub> | **15** | 10 | 1 | 0 | 0 |
+| 500 | [Nemanja Stancic](https://github.com/cws1121) <sub>&#64;cws1121</sub> | **15** | 10 | 1 | 0 | 0 |
 
 </details>
 
@@ -1350,21 +1350,21 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Nemanja Stancic](https://github.com/cws1121) <sub>&#64;cws1121</sub> | **15** | 10 | 1 | 0 | 0 |
-| 502 | [Chester Ivan Ferrer](https://github.com/ivandrago550) <sub>&#64;ivandrago550</sub> | **15** | 9 | 0 | 0 | 0 |
-| 503 | [Pedro Pascual](https://github.com/pp14z) <sub>&#64;pp14z</sub> | **15** | 1 | 7 | 4 | 1 |
-| 504 | [Edwin Toribio](https://github.com/Dreycko) <sub>&#64;Dreycko</sub> | **15** | 1 | 1 | 0 | 0 |
-| 505 | [Alejandro Concepción](https://github.com/alconor) <sub>&#64;alconor</sub> | **14** | 14 | 0 | 0 | 0 |
-| 506 | [Brandon kenneth M](https://github.com/Brandon780) <sub>&#64;Brandon780</sub> | **14** | 13 | 0 | 0 | 0 |
-| 507 | [anilysRodriguez](https://github.com/anilysRodriguez) <sub>&#64;anilysRodriguez</sub> | **14** | 12 | 0 | 0 | 0 |
-| 508 | [Ocean Guna Yala Tours](https://github.com/oceangunayalatours) <sub>&#64;oceangunayalatours</sub> | **14** | 12 | 0 | 0 | 0 |
-| 509 | [Oscar Vásquez](https://github.com/ovg-Code) <sub>&#64;ovg-Code</sub> | **14** | 12 | 0 | 0 | 0 |
-| 510 | [Isabela Simei](https://github.com/IsabelaSimei) <sub>&#64;IsabelaSimei</sub> | **14** | 11 | 0 | 0 | 0 |
-| 511 | [Omar David Montoya Gomez](https://github.com/codewithomarm) <sub>&#64;codewithomarm</sub> | **14** | 10 | 0 | 0 | 0 |
-| 512 | [Juan Leonel](https://github.com/Juanleonel03) <sub>&#64;Juanleonel03</sub> | **14** | 10 | 0 | 0 | 0 |
-| 513 | [Bernabé Quijada Abrego](https://github.com/abregoquijadabernabe-sudo) <sub>&#64;abregoquijadabernabe-sudo</sub> | **14** | 10 | 0 | 0 | 0 |
-| 514 | [Jaick De León](https://github.com/jaick-deleon-utp) <sub>&#64;jaick-deleon-utp</sub> | **14** | 10 | 0 | 0 | 0 |
-| 515 | [Mario Almengor](https://github.com/marioelias24) <sub>&#64;marioelias24</sub> | **14** | 10 | 2 | 0 | 0 |
+| 501 | [Chester Ivan Ferrer](https://github.com/ivandrago550) <sub>&#64;ivandrago550</sub> | **15** | 9 | 0 | 0 | 0 |
+| 502 | [Pedro Pascual](https://github.com/pp14z) <sub>&#64;pp14z</sub> | **15** | 1 | 7 | 4 | 1 |
+| 503 | [Edwin Toribio](https://github.com/Dreycko) <sub>&#64;Dreycko</sub> | **15** | 1 | 1 | 0 | 0 |
+| 504 | [Alejandro Concepción](https://github.com/alconor) <sub>&#64;alconor</sub> | **14** | 14 | 0 | 0 | 0 |
+| 505 | [Brandon kenneth M](https://github.com/Brandon780) <sub>&#64;Brandon780</sub> | **14** | 13 | 0 | 0 | 0 |
+| 506 | [anilysRodriguez](https://github.com/anilysRodriguez) <sub>&#64;anilysRodriguez</sub> | **14** | 12 | 0 | 0 | 0 |
+| 507 | [Ocean Guna Yala Tours](https://github.com/oceangunayalatours) <sub>&#64;oceangunayalatours</sub> | **14** | 12 | 0 | 0 | 0 |
+| 508 | [Oscar Vásquez](https://github.com/ovg-Code) <sub>&#64;ovg-Code</sub> | **14** | 12 | 0 | 0 | 0 |
+| 509 | [Isabela Simei](https://github.com/IsabelaSimei) <sub>&#64;IsabelaSimei</sub> | **14** | 11 | 0 | 0 | 0 |
+| 510 | [Omar David Montoya Gomez](https://github.com/codewithomarm) <sub>&#64;codewithomarm</sub> | **14** | 10 | 0 | 0 | 0 |
+| 511 | [Juan Leonel](https://github.com/Juanleonel03) <sub>&#64;Juanleonel03</sub> | **14** | 10 | 0 | 0 | 0 |
+| 512 | [Bernabé Quijada Abrego](https://github.com/abregoquijadabernabe-sudo) <sub>&#64;abregoquijadabernabe-sudo</sub> | **14** | 10 | 0 | 0 | 0 |
+| 513 | [Jaick De León](https://github.com/jaick-deleon-utp) <sub>&#64;jaick-deleon-utp</sub> | **14** | 10 | 0 | 0 | 0 |
+| 514 | [Mario Almengor](https://github.com/marioelias24) <sub>&#64;marioelias24</sub> | **14** | 10 | 2 | 0 | 0 |
+| 515 | [Dimas modes](https://github.com/LaviejaD) <sub>&#64;LaviejaD</sub> | **14** | 8 | 2 | 0 | 0 |
 | 516 | [Marcos Riley](https://github.com/marcosjoser155-star) <sub>&#64;marcosjoser155-star</sub> | **14** | 6 | 3 | 0 | 0 |
 | 517 | [Rodrigo de Diego](https://github.com/linuxreigns) <sub>&#64;linuxreigns</sub> | **14** | 4 | 1 | 0 | 0 |
 | 518 | [Fernando Villalobos](https://github.com/panregitt) <sub>&#64;panregitt</sub> | **14** | 3 | 4 | 0 | 0 |

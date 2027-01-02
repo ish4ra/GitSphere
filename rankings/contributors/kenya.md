@@ -1014,9 +1014,9 @@
 | 178 | [Alan Orth](https://github.com/alanorth) <sub>&#64;alanorth</sub> | **492** | 320 | 50 | 103 | 17 |
 | 179 | [Roggers Anguzu](https://github.com/roggersanguzu) <sub>&#64;roggersanguzu</sub> | **490** | 460 | 1 | 0 | 1 |
 | 180 | [WALLACE RALAK](https://github.com/WRalak) <sub>&#64;WRalak</sub> | **489** | 405 | 13 | 0 | 0 |
-| 181 | [Desmond Onam](https://github.com/Desmondonam) <sub>&#64;Desmondonam</sub> | **488** | 386 | 3 | 0 | 51 |
-| 182 | [Elijah Kimani](https://github.com/elikimz) <sub>&#64;elikimz</sub> | **486** | 463 | 4 | 0 | 0 |
-| 183 | [Ernest](https://github.com/Ernest12287) <sub>&#64;Ernest12287</sub> | **486** | 400 | 30 | 1 | 13 |
+| 181 | [Ernest](https://github.com/Ernest12287) <sub>&#64;Ernest12287</sub> | **488** | 402 | 31 | 1 | 11 |
+| 182 | [Desmond Onam](https://github.com/Desmondonam) <sub>&#64;Desmondonam</sub> | **488** | 386 | 3 | 0 | 51 |
+| 183 | [Elijah Kimani](https://github.com/elikimz) <sub>&#64;elikimz</sub> | **486** | 463 | 4 | 0 | 0 |
 | 184 | [Just Patrick](https://github.com/Patrick-web) <sub>&#64;Patrick-web</sub> | **479** | 372 | 78 | 0 | 23 |
 | 185 | [edward kaboi](https://github.com/kabwoyke) <sub>&#64;kabwoyke</sub> | **470** | 360 | 26 | 0 | 1 |
 | 186 | [Mark Otwane](https://github.com/MarkOtwane) <sub>&#64;MarkOtwane</sub> | **469** | 447 | 1 | 1 | 0 |
@@ -1119,17 +1119,17 @@
 | 275 | [lupamo Arnold](https://github.com/lupamo) <sub>&#64;lupamo</sub> | **300** | 239 | 30 | 0 | 1 |
 | 276 | [franklinokech](https://github.com/franklinokech) <sub>&#64;franklinokech</sub> | **300** | 202 | 44 | 0 | 5 |
 | 277 | [Kim Too](https://github.com/KimTooFlex) <sub>&#64;KimTooFlex</sub> | **298** | 286 | 5 | 0 | 0 |
-| 278 | [MamboBryan](https://github.com/MamboBryan) <sub>&#64;MamboBryan</sub> | **297** | 290 | 2 | 0 | 1 |
-| 279 | [Jack Ndegwer](https://github.com/jackdevs-lab) <sub>&#64;jackdevs-lab</sub> | **297** | 211 | 1 | 0 | 0 |
-| 280 | [Sidney Baraka Muriuki](https://github.com/mathncode-sid) <sub>&#64;mathncode-sid</sub> | **294** | 254 | 7 | 2 | 11 |
-| 281 | [Collins Omondi](https://github.com/C-o-m-o-n) <sub>&#64;C-o-m-o-n</sub> | **293** | 240 | 29 | 0 | 14 |
-| 282 | [Festus Ndeto](https://github.com/Ndet0) <sub>&#64;Ndet0</sub> | **293** | 215 | 39 | 0 | 0 |
-| 283 | [Ekisa Joseph Opurong&#39;o](https://github.com/Ekisa02) <sub>&#64;Ekisa02</sub> | **293** | 192 | 0 | 0 | 0 |
-| 284 | [Nyakio Maina](https://github.com/nyakiomaina) <sub>&#64;nyakiomaina</sub> | **293** | 181 | 83 | 13 | 0 |
-| 285 | [RICHARD KARANU](https://github.com/zaibaki) <sub>&#64;zaibaki</sub> | **292** | 272 | 0 | 0 | 0 |
-| 286 | [Shane](https://github.com/Maina-git) <sub>&#64;Maina-git</sub> | **292** | 240 | 26 | 1 | 0 |
-| 287 | [peter](https://github.com/peter-mghendi) <sub>&#64;peter-mghendi</sub> | **291** | 259 | 27 | 0 | 0 |
-| 288 | [Starnoh John](https://github.com/Starnoh254) <sub>&#64;Starnoh254</sub> | **291** | 237 | 5 | 0 | 2 |
+| 278 | [Starnoh John](https://github.com/Starnoh254) <sub>&#64;Starnoh254</sub> | **298** | 242 | 5 | 0 | 2 |
+| 279 | [MamboBryan](https://github.com/MamboBryan) <sub>&#64;MamboBryan</sub> | **297** | 290 | 2 | 0 | 1 |
+| 280 | [Jack Ndegwer](https://github.com/jackdevs-lab) <sub>&#64;jackdevs-lab</sub> | **297** | 211 | 1 | 0 | 0 |
+| 281 | [Sidney Baraka Muriuki](https://github.com/mathncode-sid) <sub>&#64;mathncode-sid</sub> | **294** | 254 | 7 | 2 | 11 |
+| 282 | [Collins Omondi](https://github.com/C-o-m-o-n) <sub>&#64;C-o-m-o-n</sub> | **293** | 240 | 29 | 0 | 14 |
+| 283 | [Festus Ndeto](https://github.com/Ndet0) <sub>&#64;Ndet0</sub> | **293** | 215 | 39 | 0 | 0 |
+| 284 | [Ekisa Joseph Opurong&#39;o](https://github.com/Ekisa02) <sub>&#64;Ekisa02</sub> | **293** | 192 | 0 | 0 | 0 |
+| 285 | [Nyakio Maina](https://github.com/nyakiomaina) <sub>&#64;nyakiomaina</sub> | **293** | 181 | 83 | 13 | 0 |
+| 286 | [RICHARD KARANU](https://github.com/zaibaki) <sub>&#64;zaibaki</sub> | **292** | 272 | 0 | 0 | 0 |
+| 287 | [Shane](https://github.com/Maina-git) <sub>&#64;Maina-git</sub> | **292** | 240 | 26 | 1 | 0 |
+| 288 | [peter](https://github.com/peter-mghendi) <sub>&#64;peter-mghendi</sub> | **291** | 259 | 27 | 0 | 0 |
 | 289 | [Emanuel Dickson Wanyonyi](https://github.com/ewanyonyi) <sub>&#64;ewanyonyi</sub> | **290** | 282 | 4 | 0 | 0 |
 | 290 | [Emmanuel Kipngeno](https://github.com/kkmanuu) <sub>&#64;kkmanuu</sub> | **290** | 278 | 3 | 0 | 0 |
 | 291 | [Max](https://github.com/maxwellharon) <sub>&#64;maxwellharon</sub> | **289** | 266 | 1 | 0 | 0 |
@@ -1537,13 +1537,13 @@
 | 685 | [Dennis Nzioki](https://github.com/DNXEMPIRE-1) <sub>&#64;DNXEMPIRE-1</sub> | **76** | 76 | 0 | 0 | 0 |
 | 686 | [Ezrqn Kemboi](https://github.com/ezkemboi) <sub>&#64;ezkemboi</sub> | **76** | 59 | 8 | 3 | 0 |
 | 687 | [L.M. Wambugu](https://github.com/lewys-miugo) <sub>&#64;lewys-miugo</sub> | **76** | 59 | 6 | 0 | 0 |
-| 688 | [Kyendy&#95;Gurama](https://github.com/Kyendy-Mauwi) <sub>&#64;Kyendy-Mauwi</sub> | **76** | 55 | 0 | 0 | 0 |
-| 689 | [Larry Kipkurui](https://github.com/LARRYKIPKURUI) <sub>&#64;LARRYKIPKURUI</sub> | **76** | 54 | 2 | 0 | 0 |
-| 690 | [Votez](https://github.com/wakoliVotes) <sub>&#64;wakoliVotes</sub> | **75** | 72 | 0 | 0 | 0 |
-| 691 | [Victor Kiprono](https://github.com/Kipronokirui) <sub>&#64;Kipronokirui</sub> | **75** | 72 | 0 | 0 | 0 |
-| 692 | [Ian Otsembo](https://github.com/otsembo) <sub>&#64;otsembo</sub> | **75** | 66 | 1 | 0 | 5 |
-| 693 | [Wamaitha](https://github.com/wamaithaNyamu) <sub>&#64;wamaithaNyamu</sub> | **75** | 65 | 0 | 0 | 0 |
-| 694 | [Sylvia Ndili](https://github.com/sndili) <sub>&#64;sndili</sub> | **75** | 63 | 0 | 0 | 0 |
+| 688 | [Larry Kipkurui](https://github.com/LARRYKIPKURUI) <sub>&#64;LARRYKIPKURUI</sub> | **76** | 54 | 2 | 0 | 0 |
+| 689 | [Votez](https://github.com/wakoliVotes) <sub>&#64;wakoliVotes</sub> | **75** | 72 | 0 | 0 | 0 |
+| 690 | [Victor Kiprono](https://github.com/Kipronokirui) <sub>&#64;Kipronokirui</sub> | **75** | 72 | 0 | 0 | 0 |
+| 691 | [Ian Otsembo](https://github.com/otsembo) <sub>&#64;otsembo</sub> | **75** | 66 | 1 | 0 | 5 |
+| 692 | [Wamaitha](https://github.com/wamaithaNyamu) <sub>&#64;wamaithaNyamu</sub> | **75** | 65 | 0 | 0 | 0 |
+| 693 | [Sylvia Ndili](https://github.com/sndili) <sub>&#64;sndili</sub> | **75** | 63 | 0 | 0 | 0 |
+| 694 | [Kyendy&#95;Gurama](https://github.com/Kyendy-Mauwi) <sub>&#64;Kyendy-Mauwi</sub> | **75** | 55 | 0 | 0 | 0 |
 | 695 | [Yuri Njathi](https://github.com/Yuri-Njathi) <sub>&#64;Yuri-Njathi</sub> | **75** | 55 | 13 | 0 | 0 |
 | 696 | [Aron](https://github.com/aron-net) <sub>&#64;aron-net</sub> | **75** | 54 | 13 | 0 | 0 |
 | 697 | [Duncan Kipkemoi](https://github.com/flawlesscode254) <sub>&#64;flawlesscode254</sub> | **75** | 33 | 9 | 0 | 0 |

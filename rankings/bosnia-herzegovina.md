@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;60k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;60k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BA.json">JSON</a>
 
 </div>
 
@@ -654,51 +654,51 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/MocLG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MocLG/Time-My-Galaxy"><b>MocLG/Time-My-Galaxy</b></a><br><sub>CVE-2026-98260 timerfd exploit with DirtyFrag support for the Samsung</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">23</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/miroslavvidovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miroslavvidovic/rofi-scripts"><b>miroslavvidovic/rofi-scripts</b></a><br><sub>Small scripts for rofi</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/inelpandzic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inelpandzic/imdgo"><b>inelpandzic/imdgo</b></a><br><sub>A simple In-Memory Data Grid in Go</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/BenjaminMahmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenjaminMahmic/Chat-App-UI"><b>BenjaminMahmic/Chat-App-UI</b></a></td>
 <td align="right"><b>73</b></td>
 <td align="right">30</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/awsbosnia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awsbosnia/devops-aws-mentorship-program"><b>awsbosnia/devops-aws-mentorship-program</b></a><br><sub>Repository used for AWS Community Bosnia DevOps Mentorship program</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">27</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/zoran-petrovic-87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zoran-petrovic-87/WebApiBoilerplate"><b>zoran-petrovic-87/WebApiBoilerplate</b></a><br><sub>Boilerplate project for ASP.NET Core WebAPI: user registration and authentication, localization, logging, sending email…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">14</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/BranislavLazic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BranislavLazic/spring-thymeleaf-pagination"><b>BranislavLazic/spring-thymeleaf-pagination</b></a><br><sub>Spring Boot application that demonstrates pagination with Thymeleaf template engine</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">37</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/awsbosnia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awsbosnia/devops-aws-mentorship-program"><b>awsbosnia/devops-aws-mentorship-program</b></a><br><sub>Repository used for AWS Community Bosnia DevOps Mentorship program</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">27</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/MocLG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MocLG/Time-My-Galaxy"><b>MocLG/Time-My-Galaxy</b></a><br><sub>CVE-2026-98260 timerfd exploit with DirtyFrag support for the Samsung</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">21</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | TypeScript | 20 | ████████ | 8.9k | #6 <a href="https://github.com/enisdenjo/graphql-ws">enisdenjo/graphql-ws</a> |
 | JavaScript | 12 | ████▊ | 2.8k | #16 <a href="https://github.com/nenadg/traquer">nenadg/traquer</a> |
 | Go | 10 | ████ | 17k | #1 <a href="https://github.com/adnanh/webhook">adnanh/webhook</a> |
-| Java | 10 | ████ | 2.1k | #23 <a href="https://github.com/xiprox/WaniKani-for-Android">xiprox/WaniKani-for-Android</a> |
+| Java | 9 | ███▋ | 2.0k | #23 <a href="https://github.com/xiprox/WaniKani-for-Android">xiprox/WaniKani-for-Android</a> |
 | C# | 8 | ███▎ | 9.1k | #3 <a href="https://github.com/borisdj/EFCore.BulkExtensions">borisdj/EFCore.BulkExtensions</a> |
 | Shell | 7 | ██▊ | 2.7k | #17 <a href="https://github.com/MS-WEB-BN/h4rpy">MS-WEB-BN/h4rpy</a> |
 | PHP | 5 | ██ | 1.7k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
@@ -747,13 +747,13 @@
 | Swift | 2 | ▊ | 571 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
 | HTML | 2 | ▊ | 281 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
 | Scala | 2 | ▊ | 191 | #69 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
+| C | 2 | ▊ | 147 | #91 <a href="https://github.com/MocLG/Time-My-Galaxy">MocLG/Time-My-Galaxy</a> |
 | PowerShell | 1 | ▍ | 613 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
 | Kotlin | 1 | ▍ | 558 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
 | CSS | 1 | ▍ | 302 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
 | C++ | 1 | ▍ | 267 | #40 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
 | Smarty | 1 | ▍ | 151 | #57 <a href="https://github.com/komljen/helm-charts">komljen/helm-charts</a> |
 | Ruby | 1 | ▍ | 82 | #84 <a href="https://github.com/komljen/ceph-salt">komljen/ceph-salt</a> |
-| C | 1 | ▍ | 71 | #99 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
 
 </details>
 

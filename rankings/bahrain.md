@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟢 721</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BH.json">JSON</a>
 
 </div>
 
@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/i3sam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i3sam/OrbitDrop"><b>i3sam/OrbitDrop</b></a><br><sub>Drag files in Windows Explorer, tap Shift, and pick an action from a radial wheel at your cursor. Convert, edit and man…</sub></td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Big AI models on your gaming PC, seriously fast. No shortcuts, no quality trade-offs, just exact math on an engine buil…</sub></td>
 <td align="right"><b>93</b></td>
+<td align="right">12</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/i3sam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i3sam/OrbitDrop"><b>i3sam/OrbitDrop</b></a><br><sub>Drag files in Windows Explorer, tap Shift, and pick an action from a radial wheel at your cursor. Convert, edit and man…</sub></td>
+<td align="right"><b>92</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/WebP-Converter"><b>iTroy0/WebP-Converter</b></a><br><sub>A simple, beautiful, and powerful tool to convert animated WebP images into videos (.mp4, .mkv, .webm, .gif).</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Big AI models on your gaming PC, seriously fast. No shortcuts, no quality trade-offs, just exact math on an engine buil…</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">10</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -746,7 +746,7 @@
 | Swift | 3 | █▎ | 30 | #53 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
 | TypeScript | 2 | ▊ | 21 | #50 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
 | AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
-| Rust | 1 | ▍ | 68 | #15 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Rust | 1 | ▍ | 93 | #13 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
 | Java | 1 | ▍ | 47 | #23 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
 | Solidity | 1 | ▍ | 22 | #33 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
 | Perl | 1 | ▍ | 16 | #42 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |

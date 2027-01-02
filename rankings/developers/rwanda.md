@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
 
 </div>
 
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/claranceliberi"><img src="https://avatars.githubusercontent.com/u/60586899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claranceliberi"><b>Clarance Liberiste Ntwari</b></a><br><sub>&#64;claranceliberi</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">163</td>
-<td><sub>Kigali,Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/elpacificmb"><img src="https://avatars.githubusercontent.com/u/62771569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpacificmb"><b>El Pacific Binagha</b></a><br><sub>&#64;elpacificmb</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">100</td>
 <td><sub>Kigali</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/claranceliberi"><img src="https://avatars.githubusercontent.com/u/60586899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claranceliberi"><b>Clarance Liberiste Ntwari</b></a><br><sub>&#64;claranceliberi</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">163</td>
+<td><sub>Kigali,Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/EE.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/visualGravitySense"><img src="https://avatars.githubusercontent.com/u/26278690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visualGravitySense"><b>Dmitri Gornakov</b></a><br><sub>&#64;visualGravitySense</sub></td>
-<td align="right"><b>3,904</b></td>
+<td align="right"><b>3,903</b></td>
 <td align="right">365</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -1329,7 +1329,7 @@
 | 679 | [Tarmo Johannes](https://github.com/tarmoj) <sub>&#64;tarmoj</sub> | **19** | 60 | <sub>Tallinn, Estonia</sub> |
 | 680 | [Jaak Laineste](https://github.com/jaakla) <sub>&#64;jaakla</sub> | **19** | 51 | <sub>Estonia</sub> |
 | 681 | [Ilayda Dastan](https://github.com/ilaydadastan) <sub>&#64;ilaydadastan</sub> | **19** | 48 | <sub>Tallinn, Estonia</sub> |
-| 682 | [Mario Metshein](https://github.com/metshein) <sub>&#64;metshein</sub> | **19** | 42 | <sub>Haapsalu</sub> |
+| 682 | [Mario Metshein](https://github.com/metshein) <sub>&#64;metshein</sub> | **19** | 43 | <sub>Haapsalu</sub> |
 | 683 | [MiX](https://github.com/iNViTiON) <sub>&#64;iNViTiON</sub> | **19** | 40 | <sub>Tallinn</sub> |
 | 684 | [Artem Halas](https://github.com/artem-galas) <sub>&#64;artem-galas</sub> | **19** | 39 | <sub>Estonia</sub> |
 | 685 | [Jevgeni Sillar](https://github.com/mudcrab) <sub>&#64;mudcrab</sub> | **19** | 38 | <sub>Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

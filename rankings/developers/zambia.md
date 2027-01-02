@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
 
 </div>
 
@@ -764,10 +764,10 @@
 | 130 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **33** | 79 | <sub>Lusaka, Zambia</sub> |
 | 131 | [Chimwemwe Mkandawire](https://github.com/chimwemwe007) <sub>&#64;chimwemwe007</sub> | **32** | 81 | <sub>Zambia, Lusaka.</sub> |
 | 132 | [Kacha Mukabe](https://github.com/kachaMukabe) <sub>&#64;kachaMukabe</sub> | **32** | 42 | <sub>Lusaka, Zambia</sub> |
-| 133 | [Innocent Mugwadi](https://github.com/innocent1105) <sub>&#64;innocent1105</sub> | **31** | 112 | <sub>Lusaka, Zambia</sub> |
-| 134 | [Butler Shimaluwani](https://github.com/butlermuwo) <sub>&#64;butlermuwo</sub> | **31** | 82 | <sub>Lusaka, Zambia.</sub> |
-| 135 | [Aaron Mbuzi](https://github.com/AaronMbuzi) <sub>&#64;AaronMbuzi</sub> | **31** | 49 | <sub>Lusaka Zambia</sub> |
-| 136 | [Rabboni Kabongo](https://github.com/Popstizzy03) <sub>&#64;Popstizzy03</sub> | **31** | 16 | <sub>Lusaka - Zambia</sub> |
+| 133 | [Rabboni Kabongo](https://github.com/Popstizzy03) <sub>&#64;Popstizzy03</sub> | **32** | 16 | <sub>Lusaka - Zambia</sub> |
+| 134 | [Innocent Mugwadi](https://github.com/innocent1105) <sub>&#64;innocent1105</sub> | **31** | 112 | <sub>Lusaka, Zambia</sub> |
+| 135 | [Butler Shimaluwani](https://github.com/butlermuwo) <sub>&#64;butlermuwo</sub> | **31** | 82 | <sub>Lusaka, Zambia.</sub> |
+| 136 | [Aaron Mbuzi](https://github.com/AaronMbuzi) <sub>&#64;AaronMbuzi</sub> | **31** | 49 | <sub>Lusaka Zambia</sub> |
 | 137 | [Taonga Nambela](https://github.com/Taonganambela) <sub>&#64;Taonganambela</sub> | **31** | 5 | <sub>Lusaka, Zambia</sub> |
 | 138 | [Richard Nsama](https://github.com/kasonde) <sub>&#64;kasonde</sub> | **30** | 57 | <sub>Zambia</sub> |
 | 139 | [Tamara Siansanda](https://github.com/SiansandaTamara) <sub>&#64;SiansandaTamara</sub> | **30** | 34 | <sub>Lusaka , Zambia</sub> |
@@ -1054,55 +1054,55 @@
 | 412 | [Vincent Lyondo](https://github.com/vincelyon) <sub>&#64;vincelyon</sub> | **8** | 20 | <sub>Lusaka, Zambia</sub> |
 | 413 | [Kaluba Mulela](https://github.com/davidjason270) <sub>&#64;davidjason270</sub> | **8** | 19 | <sub>Zambia</sub> |
 | 414 | [Alinani Sichone](https://github.com/ZadokUr) <sub>&#64;ZadokUr</sub> | **8** | 19 | <sub>Lusaka, Zambia</sub> |
-| 415 | [Reuben Mash](https://github.com/mashekwa) <sub>&#64;mashekwa</sub> | **8** | 17 | <sub>Zambia</sub> |
-| 416 | [Prince Kwesi](https://github.com/genthegreat) <sub>&#64;genthegreat</sub> | **8** | 16 | <sub>Zambia</sub> |
-| 417 | [Stephen zulu](https://github.com/szulucodx) <sub>&#64;szulucodx</sub> | **8** | 14 | <sub>Lusaka</sub> |
-| 418 | [Tulonga](https://github.com/Tulonga) <sub>&#64;Tulonga</sub> | **8** | 11 | <sub>Zambia, Choma</sub> |
-| 419 | [Alfred Twaambo Matakala](https://github.com/AlfiedTM) <sub>&#64;AlfiedTM</sub> | **8** | 10 | <sub>Lusaka, Zambia</sub> |
-| 420 | [Blessings Mwandira](https://github.com/Chile02) <sub>&#64;Chile02</sub> | **8** | 10 | <sub>Lusaka Zambia</sub> |
-| 421 | [David Lombe](https://github.com/eternapaddler5) <sub>&#64;eternapaddler5</sub> | **8** | 9 | <sub>Lusaka, Zambia</sub> |
-| 422 | [EvansBwalya](https://github.com/evans0909) <sub>&#64;evans0909</sub> | **8** | 7 | <sub>Zambia</sub> |
-| 423 | [Tresford Chilufya Kalunga](https://github.com/Trengatrust) <sub>&#64;Trengatrust</sub> | **8** | 7 | <sub>Lusaka, Zambia</sub> |
-| 424 | [John Mambwe](https://github.com/jayderb) <sub>&#64;jayderb</sub> | **8** | 5 | <sub>Lusaka, Zambia</sub> |
-| 425 | [Martin Tembo](https://github.com/martintembo1) <sub>&#64;martintembo1</sub> | **8** | 5 | <sub>Lusaka, Zambia</sub> |
-| 426 | [Wesley Choonde Chilangi](https://github.com/WESLEYCHILANGI) <sub>&#64;WESLEYCHILANGI</sub> | **8** | 5 | <sub>Lusaka, Zambia</sub> |
-| 427 | [Innocent M Sakala](https://github.com/Xenomorphims) <sub>&#64;Xenomorphims</sub> | **8** | 5 | <sub>Chililabombwe, Zambia</sub> |
-| 428 | [Kauma Mbewe](https://github.com/avatarthor) <sub>&#64;avatarthor</sub> | **8** | 3 | <sub>Lusaka</sub> |
-| 429 | [Gabri-El](https://github.com/Gabriel-Banda) <sub>&#64;Gabriel-Banda</sub> | **8** | 3 | <sub>Zambezi, Zambia</sub> |
-| 430 | [Ethel Ella](https://github.com/JustEthelElla) <sub>&#64;JustEthelElla</sub> | **8** | 3 | <sub>Lusaka, Zambia</sub> |
-| 431 | [Peter Tembo II](https://github.com/petertemboii) <sub>&#64;petertemboii</sub> | **8** | 3 | <sub>Lusaka, Zambia</sub> |
-| 432 | [Clarence Simukanzye](https://github.com/TheCSharpProgrammer) <sub>&#64;TheCSharpProgrammer</sub> | **8** | 3 | <sub>Zambia, Lusaka</sub> |
-| 433 | [pl daniel musukwa](https://github.com/Pldaniel) <sub>&#64;Pldaniel</sub> | **8** | 2 | <sub>zambia</sub> |
-| 434 | [ZYNLE TECHNOLOGIES LIMITED](https://github.com/zynle) <sub>&#64;zynle</sub> | **8** | 2 | <sub>Lusaka</sub> |
-| 435 | [Choolwe](https://github.com/Choolwe-nella) <sub>&#64;Choolwe-nella</sub> | **8** | 1 | <sub>Lusaka</sub> |
-| 436 | [LutLastic Fantastic](https://github.com/LutLas) <sub>&#64;LutLas</sub> | **7** | 96 | <sub>Lusaka, Zambia</sub> |
-| 437 | [Cephas Chapa](https://github.com/cephaschapa) <sub>&#64;cephaschapa</sub> | **7** | 93 | <sub>Zambia</sub> |
-| 438 | [Dominic Nshimba](https://github.com/domitechnshimba) <sub>&#64;domitechnshimba</sub> | **7** | 76 | <sub>Zambia</sub> |
-| 439 | [Jack Woods](https://github.com/jackinthewoods) <sub>&#64;jackinthewoods</sub> | **7** | 68 | <sub>lusaka, Zambia</sub> |
-| 440 | [Tony](https://github.com/ChisengaSol) <sub>&#64;ChisengaSol</sub> | **7** | 62 | <sub>Zambia</sub> |
-| 441 | [Lungu David](https://github.com/Lungdjos) <sub>&#64;Lungdjos</sub> | **7** | 57 | <sub>Lusaka, Lusaka</sub> |
-| 442 | [Nicholas Muchelemba](https://github.com/nicholas124) <sub>&#64;nicholas124</sub> | **7** | 55 | <sub>Zambia</sub> |
-| 443 | [Daniel Chanda](https://github.com/DanielC34) <sub>&#64;DanielC34</sub> | **7** | 50 | <sub>Solwezi, Zambia</sub> |
-| 444 | [Chungu Chipimo Chama](https://github.com/CHAMA18) <sub>&#64;CHAMA18</sub> | **7** | 48 | <sub>Lusaka, Zambia</sub> |
-| 445 | [Raphael Limbikani Mbewe](https://github.com/Raphaelmbewe) <sub>&#64;Raphaelmbewe</sub> | **7** | 43 | <sub>Lusaka, Zambia</sub> |
-| 446 | [chaampavictor](https://github.com/chaampavictor) <sub>&#64;chaampavictor</sub> | **7** | 42 | <sub>Lusaka</sub> |
-| 447 | [sichilima mulenga](https://github.com/sichi46) <sub>&#64;sichi46</sub> | **7** | 41 | <sub>Lusaka, zambia</sub> |
-| 448 | [Phiri Robert](https://github.com/RO35ERT) <sub>&#64;RO35ERT</sub> | **7** | 34 | <sub>Zambia</sub> |
-| 449 | [Emmanuel Chanda](https://github.com/chandae) <sub>&#64;chandae</sub> | **7** | 31 | <sub>Lusaka, Zambia</sub> |
-| 450 | [William Namabende](https://github.com/Shimapondo) <sub>&#64;Shimapondo</sub> | **7** | 29 | <sub>Lusaka, Zambia</sub> |
-| 451 | [Kalande&#95;Kapaya](https://github.com/Kalandekapaya) <sub>&#64;Kalandekapaya</sub> | **7** | 28 | <sub>Zambia</sub> |
-| 452 | [KellyCode](https://github.com/kundamwelwa) <sub>&#64;kundamwelwa</sub> | **7** | 28 | <sub>Lusaka,Zambia</sub> |
-| 453 | [Fackson Musa](https://github.com/Musa-dabwe) <sub>&#64;Musa-dabwe</sub> | **7** | 28 | <sub>Zambia</sub> |
-| 454 | [Chabby the Samurai](https://github.com/Chabbylupuuta) <sub>&#64;Chabbylupuuta</sub> | **7** | 27 | <sub>Lusaka, Zmbia</sub> |
-| 455 | [Kosamu](https://github.com/jdsllk7) <sub>&#64;jdsllk7</sub> | **7** | 27 | <sub>Lusaka Zambia</sub> |
-| 456 | [Francis Chiputa](https://github.com/francischiputa) <sub>&#64;francischiputa</sub> | **7** | 24 | <sub>Lusaka, Zambia</sub> |
-| 457 | [Mizeck Victor Tembo](https://github.com/Mizeck) <sub>&#64;Mizeck</sub> | **7** | 24 | <sub>Lusaka,zambia</sub> |
-| 458 | [Edward Manela Jr](https://github.com/Edward-Manela-jr) <sub>&#64;Edward-Manela-jr</sub> | **7** | 23 | <sub>Lusaka Zambia</sub> |
-| 459 | [Kenneth Nondo](https://github.com/keinny) <sub>&#64;keinny</sub> | **7** | 22 | <sub>Lusaka</sub> |
-| 460 | [Moonga Manongo](https://github.com/moonga-tech) <sub>&#64;moonga-tech</sub> | **7** | 22 | <sub>Zambia</sub> |
-| 461 | [Lushomo chimimba](https://github.com/Lushomochimimba) <sub>&#64;Lushomochimimba</sub> | **7** | 21 | <sub>Lusaka</sub> |
-| 462 | [Cloud](https://github.com/cloudkasalu) <sub>&#64;cloudkasalu</sub> | **7** | 20 | <sub>Lusaka ,Zambia</sub> |
-| 463 | [Desire Mungezi](https://github.com/DesireMungezi) <sub>&#64;DesireMungezi</sub> | **7** | 18 | <sub>Zambia /Lusaka</sub> |
+| 415 | [Prince Kwesi](https://github.com/genthegreat) <sub>&#64;genthegreat</sub> | **8** | 16 | <sub>Zambia</sub> |
+| 416 | [Stephen zulu](https://github.com/szulucodx) <sub>&#64;szulucodx</sub> | **8** | 14 | <sub>Lusaka</sub> |
+| 417 | [Tulonga](https://github.com/Tulonga) <sub>&#64;Tulonga</sub> | **8** | 11 | <sub>Zambia, Choma</sub> |
+| 418 | [Alfred Twaambo Matakala](https://github.com/AlfiedTM) <sub>&#64;AlfiedTM</sub> | **8** | 10 | <sub>Lusaka, Zambia</sub> |
+| 419 | [Blessings Mwandira](https://github.com/Chile02) <sub>&#64;Chile02</sub> | **8** | 10 | <sub>Lusaka Zambia</sub> |
+| 420 | [David Lombe](https://github.com/eternapaddler5) <sub>&#64;eternapaddler5</sub> | **8** | 9 | <sub>Lusaka, Zambia</sub> |
+| 421 | [EvansBwalya](https://github.com/evans0909) <sub>&#64;evans0909</sub> | **8** | 7 | <sub>Zambia</sub> |
+| 422 | [Tresford Chilufya Kalunga](https://github.com/Trengatrust) <sub>&#64;Trengatrust</sub> | **8** | 7 | <sub>Lusaka, Zambia</sub> |
+| 423 | [John Mambwe](https://github.com/jayderb) <sub>&#64;jayderb</sub> | **8** | 5 | <sub>Lusaka, Zambia</sub> |
+| 424 | [Martin Tembo](https://github.com/martintembo1) <sub>&#64;martintembo1</sub> | **8** | 5 | <sub>Lusaka, Zambia</sub> |
+| 425 | [Wesley Choonde Chilangi](https://github.com/WESLEYCHILANGI) <sub>&#64;WESLEYCHILANGI</sub> | **8** | 5 | <sub>Lusaka, Zambia</sub> |
+| 426 | [Innocent M Sakala](https://github.com/Xenomorphims) <sub>&#64;Xenomorphims</sub> | **8** | 5 | <sub>Chililabombwe, Zambia</sub> |
+| 427 | [Kauma Mbewe](https://github.com/avatarthor) <sub>&#64;avatarthor</sub> | **8** | 3 | <sub>Lusaka</sub> |
+| 428 | [Gabri-El](https://github.com/Gabriel-Banda) <sub>&#64;Gabriel-Banda</sub> | **8** | 3 | <sub>Zambezi, Zambia</sub> |
+| 429 | [Ethel Ella](https://github.com/JustEthelElla) <sub>&#64;JustEthelElla</sub> | **8** | 3 | <sub>Lusaka, Zambia</sub> |
+| 430 | [Peter Tembo II](https://github.com/petertemboii) <sub>&#64;petertemboii</sub> | **8** | 3 | <sub>Lusaka, Zambia</sub> |
+| 431 | [Clarence Simukanzye](https://github.com/TheCSharpProgrammer) <sub>&#64;TheCSharpProgrammer</sub> | **8** | 3 | <sub>Zambia, Lusaka</sub> |
+| 432 | [pl daniel musukwa](https://github.com/Pldaniel) <sub>&#64;Pldaniel</sub> | **8** | 2 | <sub>zambia</sub> |
+| 433 | [ZYNLE TECHNOLOGIES LIMITED](https://github.com/zynle) <sub>&#64;zynle</sub> | **8** | 2 | <sub>Lusaka</sub> |
+| 434 | [Choolwe](https://github.com/Choolwe-nella) <sub>&#64;Choolwe-nella</sub> | **8** | 1 | <sub>Lusaka</sub> |
+| 435 | [LutLastic Fantastic](https://github.com/LutLas) <sub>&#64;LutLas</sub> | **7** | 96 | <sub>Lusaka, Zambia</sub> |
+| 436 | [Cephas Chapa](https://github.com/cephaschapa) <sub>&#64;cephaschapa</sub> | **7** | 93 | <sub>Zambia</sub> |
+| 437 | [Dominic Nshimba](https://github.com/domitechnshimba) <sub>&#64;domitechnshimba</sub> | **7** | 76 | <sub>Zambia</sub> |
+| 438 | [Jack Woods](https://github.com/jackinthewoods) <sub>&#64;jackinthewoods</sub> | **7** | 68 | <sub>lusaka, Zambia</sub> |
+| 439 | [Tony](https://github.com/ChisengaSol) <sub>&#64;ChisengaSol</sub> | **7** | 62 | <sub>Zambia</sub> |
+| 440 | [Lungu David](https://github.com/Lungdjos) <sub>&#64;Lungdjos</sub> | **7** | 57 | <sub>Lusaka, Lusaka</sub> |
+| 441 | [Nicholas Muchelemba](https://github.com/nicholas124) <sub>&#64;nicholas124</sub> | **7** | 55 | <sub>Zambia</sub> |
+| 442 | [Daniel Chanda](https://github.com/DanielC34) <sub>&#64;DanielC34</sub> | **7** | 50 | <sub>Solwezi, Zambia</sub> |
+| 443 | [Chungu Chipimo Chama](https://github.com/CHAMA18) <sub>&#64;CHAMA18</sub> | **7** | 48 | <sub>Lusaka, Zambia</sub> |
+| 444 | [Raphael Limbikani Mbewe](https://github.com/Raphaelmbewe) <sub>&#64;Raphaelmbewe</sub> | **7** | 43 | <sub>Lusaka, Zambia</sub> |
+| 445 | [chaampavictor](https://github.com/chaampavictor) <sub>&#64;chaampavictor</sub> | **7** | 42 | <sub>Lusaka</sub> |
+| 446 | [sichilima mulenga](https://github.com/sichi46) <sub>&#64;sichi46</sub> | **7** | 41 | <sub>Lusaka, zambia</sub> |
+| 447 | [Phiri Robert](https://github.com/RO35ERT) <sub>&#64;RO35ERT</sub> | **7** | 34 | <sub>Zambia</sub> |
+| 448 | [Emmanuel Chanda](https://github.com/chandae) <sub>&#64;chandae</sub> | **7** | 31 | <sub>Lusaka, Zambia</sub> |
+| 449 | [William Namabende](https://github.com/Shimapondo) <sub>&#64;Shimapondo</sub> | **7** | 29 | <sub>Lusaka, Zambia</sub> |
+| 450 | [Kalande&#95;Kapaya](https://github.com/Kalandekapaya) <sub>&#64;Kalandekapaya</sub> | **7** | 28 | <sub>Zambia</sub> |
+| 451 | [KellyCode](https://github.com/kundamwelwa) <sub>&#64;kundamwelwa</sub> | **7** | 28 | <sub>Lusaka,Zambia</sub> |
+| 452 | [Fackson Musa](https://github.com/Musa-dabwe) <sub>&#64;Musa-dabwe</sub> | **7** | 28 | <sub>Zambia</sub> |
+| 453 | [Chabby the Samurai](https://github.com/Chabbylupuuta) <sub>&#64;Chabbylupuuta</sub> | **7** | 27 | <sub>Lusaka, Zmbia</sub> |
+| 454 | [Kosamu](https://github.com/jdsllk7) <sub>&#64;jdsllk7</sub> | **7** | 27 | <sub>Lusaka Zambia</sub> |
+| 455 | [Francis Chiputa](https://github.com/francischiputa) <sub>&#64;francischiputa</sub> | **7** | 24 | <sub>Lusaka, Zambia</sub> |
+| 456 | [Mizeck Victor Tembo](https://github.com/Mizeck) <sub>&#64;Mizeck</sub> | **7** | 24 | <sub>Lusaka,zambia</sub> |
+| 457 | [Edward Manela Jr](https://github.com/Edward-Manela-jr) <sub>&#64;Edward-Manela-jr</sub> | **7** | 23 | <sub>Lusaka Zambia</sub> |
+| 458 | [Kenneth Nondo](https://github.com/keinny) <sub>&#64;keinny</sub> | **7** | 22 | <sub>Lusaka</sub> |
+| 459 | [Moonga Manongo](https://github.com/moonga-tech) <sub>&#64;moonga-tech</sub> | **7** | 22 | <sub>Zambia</sub> |
+| 460 | [Lushomo chimimba](https://github.com/Lushomochimimba) <sub>&#64;Lushomochimimba</sub> | **7** | 21 | <sub>Lusaka</sub> |
+| 461 | [Cloud](https://github.com/cloudkasalu) <sub>&#64;cloudkasalu</sub> | **7** | 20 | <sub>Lusaka ,Zambia</sub> |
+| 462 | [Desire Mungezi](https://github.com/DesireMungezi) <sub>&#64;DesireMungezi</sub> | **7** | 18 | <sub>Zambia /Lusaka</sub> |
+| 463 | [Reuben Mash](https://github.com/mashekwa) <sub>&#64;mashekwa</sub> | **7** | 17 | <sub>Zambia</sub> |
 | 464 | [Micho Ngoma](https://github.com/Mich5) <sub>&#64;Mich5</sub> | **7** | 17 | <sub>Zambia</sub> |
 | 465 | [Davies Ikowa](https://github.com/ikowadavies) <sub>&#64;ikowadavies</sub> | **7** | 16 | <sub>Lusaka, Zambia</sub> |
 | 466 | [Amorim Caculo](https://github.com/Amorinold) <sub>&#64;Amorinold</sub> | **7** | 15 | <sub>Zambia</sub> |
@@ -1644,17 +1644,17 @@
 | 986 | [AMOS NG&#39;UNI](https://github.com/WannaCry-dev) <sub>&#64;WannaCry-dev</sub> | **2** | 7 | <sub>ZAMBIA</sub> |
 | 987 | [Mwenya Chibwe](https://github.com/Wen-pen) <sub>&#64;Wen-pen</sub> | **2** | 7 | <sub>Lusaka, Zambia</sub> |
 | 988 | [Ashel Kasamala](https://github.com/ashelkasamala) <sub>&#64;ashelkasamala</sub> | **2** | 6 | <sub>Lusaka</sub> |
-| 989 | [Bubenshi Mike](https://github.com/Codelup) <sub>&#64;Codelup</sub> | **2** | 6 | <sub>Lusaka, Zambia</sub> |
-| 990 | [Mumba K Mumba](https://github.com/donkeyrov) <sub>&#64;donkeyrov</sub> | **2** | 6 | <sub>Ndola Zambia</sub> |
-| 991 | [JA ON LU LE](https://github.com/Jaonlule) <sub>&#64;Jaonlule</sub> | **2** | 6 | <sub>NDOLA-ZAMBIA</sub> |
-| 992 | [Taonga JP Ngoma](https://github.com/JP-Tao) <sub>&#64;JP-Tao</sub> | **2** | 6 | <sub>Lusaka, Zambia.</sub> |
-| 993 | [Cy4nMada](https://github.com/Litso06) <sub>&#64;Litso06</sub> | **2** | 6 | <sub>Ndola, Zambia</sub> |
-| 994 | [mag305](https://github.com/mag305) <sub>&#64;mag305</sub> | **2** | 6 | <sub>Lusaka</sub> |
-| 995 | [Nezaiah Mwila Mumba](https://github.com/nezaiah) <sub>&#64;nezaiah</sub> | **2** | 6 | <sub>Lusaka</sub> |
-| 996 | [PR135T](https://github.com/PR135T1G1OUS) <sub>&#64;PR135T1G1OUS</sub> | **2** | 6 | <sub>Lusaka</sub> |
-| 997 | [Silas Chalwe](https://github.com/Silvnus) <sub>&#64;Silvnus</sub> | **2** | 6 | <sub>Zambia</sub> |
-| 998 | [Brian Lemba](https://github.com/Thewildfire) <sub>&#64;Thewildfire</sub> | **2** | 6 | <sub>Zambia</sub> |
-| 999 | [Bruce Nzala](https://github.com/brucenzala) <sub>&#64;brucenzala</sub> | **2** | 5 | <sub>Lusaka</sub> |
+| 989 | [Bruce Nzala](https://github.com/brucenzala) <sub>&#64;brucenzala</sub> | **2** | 6 | <sub>Lusaka</sub> |
+| 990 | [Bubenshi Mike](https://github.com/Codelup) <sub>&#64;Codelup</sub> | **2** | 6 | <sub>Lusaka, Zambia</sub> |
+| 991 | [Mumba K Mumba](https://github.com/donkeyrov) <sub>&#64;donkeyrov</sub> | **2** | 6 | <sub>Ndola Zambia</sub> |
+| 992 | [JA ON LU LE](https://github.com/Jaonlule) <sub>&#64;Jaonlule</sub> | **2** | 6 | <sub>NDOLA-ZAMBIA</sub> |
+| 993 | [Taonga JP Ngoma](https://github.com/JP-Tao) <sub>&#64;JP-Tao</sub> | **2** | 6 | <sub>Lusaka, Zambia.</sub> |
+| 994 | [Cy4nMada](https://github.com/Litso06) <sub>&#64;Litso06</sub> | **2** | 6 | <sub>Ndola, Zambia</sub> |
+| 995 | [mag305](https://github.com/mag305) <sub>&#64;mag305</sub> | **2** | 6 | <sub>Lusaka</sub> |
+| 996 | [Nezaiah Mwila Mumba](https://github.com/nezaiah) <sub>&#64;nezaiah</sub> | **2** | 6 | <sub>Lusaka</sub> |
+| 997 | [PR135T](https://github.com/PR135T1G1OUS) <sub>&#64;PR135T1G1OUS</sub> | **2** | 6 | <sub>Lusaka</sub> |
+| 998 | [Silas Chalwe](https://github.com/Silvnus) <sub>&#64;Silvnus</sub> | **2** | 6 | <sub>Zambia</sub> |
+| 999 | [Brian Lemba](https://github.com/Thewildfire) <sub>&#64;Thewildfire</sub> | **2** | 6 | <sub>Zambia</sub> |
 | 1000 | [Twabe Mwambazi](https://github.com/CrazyRazy) <sub>&#64;CrazyRazy</sub> | **2** | 5 | <sub>Lusaka, Zambia</sub> |
 
 </details>
@@ -1672,7 +1672,7 @@
 | Kitwe | 15 | ▎ | #306 <a href="https://github.com/Bibusa">&#64;Bibusa</a> |
 | Ndola Zambia | 4 | ▏ | #103 <a href="https://github.com/Kayonga99">&#64;Kayonga99</a> |
 | Copperbelt | 4 | ▏ | #332 <a href="https://github.com/malama996">&#64;malama996</a> |
-| Solwezi | 4 | ▏ | #443 <a href="https://github.com/DanielC34">&#64;DanielC34</a> |
+| Solwezi | 4 | ▏ | #442 <a href="https://github.com/DanielC34">&#64;DanielC34</a> |
 | Kitwe Zambia | 4 | ▏ | #502 <a href="https://github.com/KMusonda">&#64;KMusonda</a> |
 | Livingstone | 3 | ▏ | #41 <a href="https://github.com/Mutalenic">&#64;Mutalenic</a> |
 | Africa | 3 | ▏ | #104 <a href="https://github.com/Deewiliams">&#64;Deewiliams</a> |

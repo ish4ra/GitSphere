@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HT.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/uael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uael/sv"><b>uael/sv</b></a><br><sub>libsv - Public domain cross-platform semantic versioning in c99</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">7</td>
 <td>C</td>
 </tr>
@@ -740,7 +740,7 @@
 | TypeScript | 6 | █▌ | 809 | #2 <a href="https://github.com/chengsokdara/use-whisper">chengsokdara/use-whisper</a> |
 | Dart | 3 | ▊ | 19 | #17 <a href="https://github.com/didierganthier/track_covid">didierganthier/track&#95;covid</a> |
 | Ruby | 3 | ▊ | 14 | #31 <a href="https://github.com/certilremy/moncash_ruby">certilremy/moncash&#95;ruby</a> |
-| C | 2 | ▌ | 80 | #5 <a href="https://github.com/uael/sv">uael/sv</a> |
+| C | 2 | ▌ | 81 | #5 <a href="https://github.com/uael/sv">uael/sv</a> |
 | Java | 2 | ▌ | 21 | #9 <a href="https://github.com/ZOKOU-M/Zoukou">ZOKOU-M/Zoukou</a> |
 | Rust | 2 | ▌ | 15 | #28 <a href="https://github.com/KodekoStudios/trackerx">KodekoStudios/trackerx</a> |
 | PHP | 2 | ▌ | 10 | #36 <a href="https://github.com/dukenst2006/Bookkeeper">dukenst2006/Bookkeeper</a> |

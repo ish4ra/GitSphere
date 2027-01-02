@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:03:28.920Z",
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
-"termIndex": 58,
+"termIndex": 59,
 "specIndex": 0,
-"active": {"term":"Tizi Ouzou","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T20:40:15.288Z","stats":{"pages":1}},
+"active": {"term":"Tlemcen","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-02T03:44:33.474Z","stats":{"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":601,"pages":513,"accounts":17252},
-"updatedAt": "2027-01-01T20:40:15.288Z"
+"stats": {"requests":607,"pages":519,"accounts":17482},
+"updatedAt": "2027-01-02T03:44:33.474Z"
 }

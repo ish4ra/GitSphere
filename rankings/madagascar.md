@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MG.json">JSON</a>
 
 </div>
 
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/MJaonary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MJaonary/vueflow-chat-flow-builder"><b>MJaonary/vueflow-chat-flow-builder</b></a><br><sub>A Vue Flow implementation demonstrating dynamic node generation. Create and customize component structures at runtime w…</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">17</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/superviseur"><b>tsirysndr/superviseur</b></a> <sub>archived</sub><br><sub>Define and run multi-service applications on isolated environments with Nix or Docker ❄️🐋 🛠️ 💻 ✨</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">8</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/MJaonary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MJaonary/vueflow-chat-flow-builder"><b>MJaonary/vueflow-chat-flow-builder</b></a><br><sub>A Vue Flow implementation demonstrating dynamic node generation. Create and customize component structures at runtime w…</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">17</td>
+<td>Vue</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -746,7 +746,7 @@
 | Dart | 2 | ▊ | 41 | #85 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |
 | Shell | 1 | ▍ | 158 | #7 <a href="https://github.com/Ublimjo/Termux-login">Ublimjo/Termux-login</a> |
 | R | 1 | ▍ | 120 | #9 <a href="https://github.com/netZoo/netZooR">netZoo/netZooR</a> |
-| Vue | 1 | ▍ | 67 | #23 <a href="https://github.com/MJaonary/vueflow-chat-flow-builder">MJaonary/vueflow-chat-flow-builder</a> |
+| Vue | 1 | ▍ | 66 | #24 <a href="https://github.com/MJaonary/vueflow-chat-flow-builder">MJaonary/vueflow-chat-flow-builder</a> |
 | ASL | 1 | ▍ | 49 | #31 <a href="https://github.com/barijaona/OpenCore_GA-Z170X-Gaming5">barijaona/OpenCore&#95;GA-Z170X-Gaming5</a> |
 | SCSS | 1 | ▍ | 42 | #42 <a href="https://github.com/julkwel/bonane">julkwel/bonane</a> |
 | Astro | 1 | ▍ | 33 | #58 <a href="https://github.com/Kenainy-aizen/test-astro">Kenainy-aizen/test-astro</a> |

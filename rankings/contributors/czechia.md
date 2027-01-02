@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/VojtechBartos"><img src="https://avatars.githubusercontent.com/u/1526646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VojtechBartos"><b>Vojta Bartoš</b></a><br><sub>&#64;VojtechBartos · 49 followers</sub></td>
+<td><a href="https://github.com/VojtechBartos"><img src="https://avatars.githubusercontent.com/u/1526646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VojtechBartos"><b>Vojta Bartoš</b></a><br><sub>&#64;VojtechBartos · 50 followers</sub></td>
 <td align="right"><b>2,369</b></td>
 <td align="right">1,232</td>
 <td align="right">738</td>
@@ -1313,13 +1313,13 @@
 | 469 | [ScrewTSW](https://github.com/ScrewTSW) <sub>&#64;ScrewTSW</sub> | **501** | 235 | 85 | 53 | 112 |
 | 470 | [Martin Majlis](https://github.com/martin-majlis) <sub>&#64;martin-majlis</sub> | **500** | 220 | 208 | 67 | 3 |
 | 471 | [Viacheslav](https://github.com/lymagics) <sub>&#64;lymagics</sub> | **500** | 54 | 270 | 3 | 157 |
-| 472 | [Danol](https://github.com/CZDanol) <sub>&#64;CZDanol</sub> | **499** | 403 | 41 | 39 | 4 |
-| 473 | [Libor Ondrušek](https://github.com/librucha) <sub>&#64;librucha</sub> | **496** | 489 | 0 | 0 | 1 |
-| 474 | [Marek Melichar](https://github.com/marekmelichar) <sub>&#64;marekmelichar</sub> | **496** | 320 | 173 | 1 | 0 |
-| 475 | [radimous](https://github.com/radimous) <sub>&#64;radimous</sub> | **494** | 344 | 119 | 1 | 14 |
-| 476 | [Pavel Polívka](https://github.com/polivkadev) <sub>&#64;polivkadev</sub> | **493** | 474 | 3 | 0 | 0 |
-| 477 | [Ivan Osipchyk](https://github.com/i-osipchyk) <sub>&#64;i-osipchyk</sub> | **492** | 435 | 39 | 0 | 0 |
-| 478 | [Vladimír Chlup](https://github.com/jajik) <sub>&#64;jajik</sub> | **490** | 222 | 92 | 145 | 23 |
+| 472 | [Libor Ondrušek](https://github.com/librucha) <sub>&#64;librucha</sub> | **496** | 489 | 0 | 0 | 1 |
+| 473 | [Marek Melichar](https://github.com/marekmelichar) <sub>&#64;marekmelichar</sub> | **496** | 320 | 173 | 1 | 0 |
+| 474 | [radimous](https://github.com/radimous) <sub>&#64;radimous</sub> | **494** | 344 | 119 | 1 | 14 |
+| 475 | [Pavel Polívka](https://github.com/polivkadev) <sub>&#64;polivkadev</sub> | **493** | 474 | 3 | 0 | 0 |
+| 476 | [Ivan Osipchyk](https://github.com/i-osipchyk) <sub>&#64;i-osipchyk</sub> | **492** | 435 | 39 | 0 | 0 |
+| 477 | [Vladimír Chlup](https://github.com/jajik) <sub>&#64;jajik</sub> | **490** | 222 | 92 | 145 | 23 |
+| 478 | [Danol](https://github.com/CZDanol) <sub>&#64;CZDanol</sub> | **488** | 398 | 37 | 38 | 4 |
 | 479 | [Josef Cacek](https://github.com/kwart) <sub>&#64;kwart</sub> | **485** | 349 | 107 | 14 | 12 |
 | 480 | [David Duong](https://github.com/dqbd) <sub>&#64;dqbd</sub> | **485** | 291 | 83 | 106 | 1 |
 | 481 | [Tomas Holas](https://github.com/tomaash) <sub>&#64;tomaash</sub> | **483** | 475 | 4 | 0 | 0 |

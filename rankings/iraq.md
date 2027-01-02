@@ -291,30 +291,30 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/alselawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alselawi/apexo-flutter"><b>alselawi/apexo-flutter</b></a><br><sub>Dental clinic management software</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">30</td>
+<td align="right"><b>79</b></td>
+<td align="right">31</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/mo7AmMeD64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mo7AmMeD64/cloudSTREAM3"><b>mo7AmMeD64/cloudSTREAM3</b></a><br><sub>Cloudstream with Material 3 Expressive interface</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/is-L7N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/is-L7N/SignerPy"><b>is-L7N/SignerPy</b></a><br><sub>easy library to generate x-argus x-ladon x-gorgen x-khronos and params for tiktok</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Mhamad6000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mhamad6000/retroui-svelte"><b>Mhamad6000/retroui-svelte</b></a><br><sub>A retro-styled UI component library for Svelte applications.</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">4</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/mo7AmMeD64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mo7AmMeD64/cloudSTREAM3"><b>mo7AmMeD64/cloudSTREAM3</b></a><br><sub>Cloudstream with Material 3 Expressive interface</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">8</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/NoRecoil-CS2"><b>McDaived/NoRecoil-CS2</b></a><br><sub>A simple script AutoHotKey NoRecoil for CS2 &amp; CSGO</sub></td>
 <td align="right"><b>72</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/raf-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raf-4/kali-Linux-android"><b>raf-4/kali-Linux-android</b></a></td>
+<td align="right"><b>69</b></td>
+<td align="right">24</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/husseinphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/husseinphp/web-archive"><b>husseinphp/web-archive</b></a></td>
 <td align="right"><b>69</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/raf-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raf-4/kali-Linux-android"><b>raf-4/kali-Linux-android</b></a></td>
-<td align="right"><b>68</b></td>
-<td align="right">24</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -736,16 +736,16 @@
 | TypeScript | 14 | █████▍ | 9.1k | #1 <a href="https://github.com/PawanOsman/OpenCursor">PawanOsman/OpenCursor</a> |
 | Shell | 6 | ██▎ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
 | C# | 6 | ██▎ | 964 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
-| Dart | 6 | ██▎ | 872 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
-| No language detected | 6 | ██▎ | 564 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
-| JavaScript | 6 | ██▎ | 312 | #48 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |
+| Dart | 6 | ██▎ | 873 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
+| No language detected | 6 | ██▎ | 565 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
+| JavaScript | 6 | ██▎ | 312 | #49 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |
 | PHP | 5 | █▉ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | █▉ | 461 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
-| Kotlin | 5 | █▉ | 395 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
+| Kotlin | 5 | █▉ | 397 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▌ | 267 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▏ | 301 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
-| Svelte | 2 | ▊ | 110 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
+| Svelte | 2 | ▊ | 110 | #42 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
 | HTML | 2 | ▊ | 79 | #78 <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io">tatsumoto-ren/tatsumoto-ren.github.io</a> |
 | Rust | 1 | ▍ | 1.3k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
 | Objective-C | 1 | ▍ | 735 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |

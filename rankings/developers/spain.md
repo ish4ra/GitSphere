@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/murapadev"><img src="https://avatars.githubusercontent.com/u/10557163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murapadev"><b>Pablo RM</b></a><br><sub>&#64;murapadev</sub></td>
-<td align="right"><b>7,374</b></td>
+<td align="right"><b>7,376</b></td>
 <td align="right">23</td>
 <td><sub>Spain</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/antoniolg"><img src="https://avatars.githubusercontent.com/u/2178243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniolg"><b>Antonio Leiva</b></a><br><sub>&#64;antoniolg</sub></td>
-<td align="right"><b>5,555</b></td>
+<td align="right"><b>5,556</b></td>
 <td align="right">78</td>
 <td><sub>Madrid (Spain)</sub></td>
 </tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/x1xhlol"><img src="https://avatars.githubusercontent.com/u/185671340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x1xhlol"><b>Lucas Valbuena</b></a><br><sub>&#64;x1xhlol</sub></td>
-<td align="right"><b>3,888</b></td>
+<td align="right"><b>3,889</b></td>
 <td align="right">22</td>
 <td><sub>Spain</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/santifer"><img src="https://avatars.githubusercontent.com/u/256850418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santifer"><b>Santiago Fernández de Valderrama Aparicio</b></a><br><sub>&#64;santifer</sub></td>
-<td align="right"><b>3,517</b></td>
+<td align="right"><b>3,520</b></td>
 <td align="right">34</td>
 <td><sub>Seville, Spain</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

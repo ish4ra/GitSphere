@@ -52,7 +52,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇰🇪 [Kenya](./kenya.md) | 🟡 1,000 | 158k | <sub>&#64;JohnMwendwa · 47k</sub> |
-| 2 | 🇪🇬 [Egypt](./egypt.md) | 🟡 1,000 | 104k | <sub>&#64;AbdeenM · 8.4k</sub> |
+| 2 | 🇪🇬 [Egypt](./egypt.md) | 🟡 1,000 | 105k | <sub>&#64;AbdeenM · 8.4k</sub> |
 | 3 | 🇳🇬 [Nigeria](./nigeria.md) | 🟡 1,000 | 79k | <sub>&#64;OnyedikaBenjamin · 6.6k</sub> |
 | 4 | 🇲🇦 [Morocco](./morocco.md) | 🟡 1,000 | 59k | <sub>&#64;alaesic · 4.1k</sub> |
 | 5 | 🇿🇦 [South Africa](./south-africa.md) | 🟡 1,000 | 52k | <sub>&#64;Carrington-dev · 3.8k</sub> |
@@ -161,7 +161,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 6.1k | <sub>&#64;Lienol · 955</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟢 791 | 4.6k | <sub>&#64;kemal-atayev · 246</sub> |
 | 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.1k | <sub>&#64;RahimovAbdurahmon · 286</sub> |
-| 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 722</sub> |
+| 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.9k | <sub>&#64;walidshaari · 722</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 209</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 622</sub> |
 | 48 | 🇰🇵 [North Korea](./north-korea.md) | 🟢 582 | 1.8k | <sub>&#64;lijiaxing1997 · 219</sub> |
@@ -294,7 +294,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟢 1,000 | 13k | <sub>&#64;Frosmin · 2.5k</sub> |
 | 11 | 🇬🇾 [Guyana](./guyana.md) | 🟢 288 | 5.7k | <sub>&#64;evboMC · 536</sub> |
 | 12 | 🇸🇷 [Suriname](./suriname.md) | 🟢 270 | 1.2k | <sub>&#64;ragnarok22 · 118</sub> |
-| 13 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 83 | 1.0k | <sub>&#64;Equim-chan · 450</sub> |
+| 13 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 83 | 1.0k | <sub>&#64;Equim-chan · 451</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 19 | 16 | <sub>&#64;trrt54999 · 6</sub> |
 
 ### 🌏 Oceania

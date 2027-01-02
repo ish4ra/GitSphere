@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/asjrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asjrx/ASJTok"><b>asjrx/ASJTok</b></a><br><sub>Privacy, download and playback options for TikTok, in 53 languages. Add the source: https://apt.ahmadrashed.com</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
@@ -738,7 +738,7 @@
 | Swift | 7 | ██▏ | 452 | #24 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | TypeScript | 6 | █▉ | 5.3k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | JavaScript | 6 | █▉ | 680 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
-| No language detected | 4 | █▎ | 311 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
+| No language detected | 4 | █▎ | 312 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
 | C | 4 | █▎ | 226 | #44 <a href="https://github.com/MaaSTaaR/SSFS">MaaSTaaR/SSFS</a> |
 | Visual Basic | 3 | ▉ | 1.4k | #6 <a href="https://github.com/NYAN-x-CAT/Lime-RAT">NYAN-x-CAT/Lime-RAT</a> |
 | Kotlin | 3 | ▉ | 647 | #10 <a href="https://github.com/geniusforapp/fancyDialog">geniusforapp/fancyDialog</a> |

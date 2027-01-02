@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NA.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/blanq"><b>Eckhardt-D/blanq</b></a><br><sub>An opinionated Nuxt starter to avoid the boilerplate work and ship faster</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">5</td>
 <td>Vue</td>
 </tr>
@@ -743,7 +743,7 @@
 | Java | 4 | █▉ | 69 | #21 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
 | PHP | 3 | █▍ | 75 | #16 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
 | Shell | 3 | █▍ | 46 | #29 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
-| Vue | 2 | █ | 89 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
+| Vue | 2 | █ | 90 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
 | Vim Script | 1 | ▌ | 2.1k | #1 <a href="https://github.com/dolotech/ebook">dolotech/ebook</a> |
 | Go | 1 | ▌ | 176 | #3 <a href="https://github.com/dolotech/Texas-Hold-em-Poker">dolotech/Texas-Hold-em-Poker</a> |
 | C | 1 | ▌ | 35 | #18 <a href="https://github.com/rigred/BattlefieldRespawn">rigred/BattlefieldRespawn</a> |

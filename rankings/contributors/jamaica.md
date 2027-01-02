@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/darrylnoakes"><img src="https://avatars.githubusercontent.com/u/67335139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darrylnoakes"><b>Darryl Noakes</b></a><br><sub>&#64;darrylnoakes · 10 followers</sub></td>
+<td><a href="https://github.com/darrylnoakes"><img src="https://avatars.githubusercontent.com/u/67335139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darrylnoakes"><b>Darryl Noakes</b></a><br><sub>&#64;darrylnoakes · 9 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">160</td>
 <td align="right">17</td>

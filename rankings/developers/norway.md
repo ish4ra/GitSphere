@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NO.json">JSON</a>
 
 </div>
 
@@ -1167,23 +1167,23 @@
 | 517 | [Jørgen Kalsnes Hagen](https://github.com/Snailedlt) <sub>&#64;Snailedlt</sub> | **80** | 87 | <sub>Norway</sub> |
 | 518 | [Christoffer Tønnessen](https://github.com/cristeahub) <sub>&#64;cristeahub</sub> | **80** | 84 | <sub>Oslo, Norway</sub> |
 | 519 | [Benjamin Ricaud](https://github.com/bricaud) <sub>&#64;bricaud</sub> | **80** | 58 | <sub>Tromsø Norway</sub> |
-| 520 | [Olav Møyner](https://github.com/moyner) <sub>&#64;moyner</sub> | **80** | 44 | <sub>Oslo, Norway</sub> |
-| 521 | [David Samuel](https://github.com/davda54) <sub>&#64;davda54</sub> | **80** | 41 | <sub>Oslo, Norway</sub> |
-| 522 | [Kristian S. Stangeland](https://github.com/aadnk) <sub>&#64;aadnk</sub> | **80** | 35 | <sub>Norway</sub> |
-| 523 | [Christer Edvartsen](https://github.com/christeredvartsen) <sub>&#64;christeredvartsen</sub> | **80** | 21 | <sub>Norway</sub> |
-| 524 | [Alexander Pope](https://github.com/popeindustries) <sub>&#64;popeindustries</sub> | **80** | 0 | <sub>Oslo</sub> |
-| 525 | [Matúš Kalaš](https://github.com/matuskalas) <sub>&#64;matuskalas</sub> | **79** | 78 | <sub>Bergen, Norway</sub> |
-| 526 | [Odin Hørthe-Omdal Urdland](https://github.com/odinho) <sub>&#64;odinho</sub> | **79** | 67 | <sub>Stavanger / Norway</sub> |
-| 527 | [Asgeir](https://github.com/asgeir-s) <sub>&#64;asgeir-s</sub> | **79** | 61 | <sub>Norway</sub> |
-| 528 | [codetrotter](https://github.com/ctsrc) <sub>&#64;ctsrc</sub> | **79** | 51 | <sub>Norway</sub> |
-| 529 | [Daniel Mahal](https://github.com/danielmahal) <sub>&#64;danielmahal</sub> | **79** | 34 | <sub>Oslo</sub> |
-| 530 | [Gisle Vanem](https://github.com/gvanem) <sub>&#64;gvanem</sub> | **79** | 12 | <sub>Bergen, Norway</sub> |
-| 531 | [polyfjord](https://github.com/polyfjord) <sub>&#64;polyfjord</sub> | **79** | 7 | <sub>Norway</sub> |
-| 532 | [Bjorn Munch](https://github.com/bjornmu) <sub>&#64;bjornmu</sub> | **79** | 0 | <sub>Trondheim, Norway</sub> |
-| 533 | [panda&#95;killer2012](https://github.com/user28272727) <sub>&#64;user28272727</sub> | **79** | 0 | <sub>Norway, Oslo</sub> |
-| 534 | [Øyvind Kallstad](https://github.com/gravejester) <sub>&#64;gravejester</sub> | **78** | 54 | <sub>Norway</sub> |
-| 535 | [Christer van der Meeren](https://github.com/cmeeren) <sub>&#64;cmeeren</sub> | **78** | 48 | <sub>Bergen, Norway</sub> |
-| 536 | [Daniel S. Billing](https://github.com/dsbilling) <sub>&#64;dsbilling</sub> | **78** | 48 | <sub>Drammen, Norway</sub> |
+| 520 | [Daniel S. Billing](https://github.com/dsbilling) <sub>&#64;dsbilling</sub> | **80** | 48 | <sub>Drammen, Norway</sub> |
+| 521 | [Olav Møyner](https://github.com/moyner) <sub>&#64;moyner</sub> | **80** | 44 | <sub>Oslo, Norway</sub> |
+| 522 | [David Samuel](https://github.com/davda54) <sub>&#64;davda54</sub> | **80** | 41 | <sub>Oslo, Norway</sub> |
+| 523 | [Kristian S. Stangeland](https://github.com/aadnk) <sub>&#64;aadnk</sub> | **80** | 35 | <sub>Norway</sub> |
+| 524 | [Christer Edvartsen](https://github.com/christeredvartsen) <sub>&#64;christeredvartsen</sub> | **80** | 21 | <sub>Norway</sub> |
+| 525 | [Alexander Pope](https://github.com/popeindustries) <sub>&#64;popeindustries</sub> | **80** | 0 | <sub>Oslo</sub> |
+| 526 | [Matúš Kalaš](https://github.com/matuskalas) <sub>&#64;matuskalas</sub> | **79** | 78 | <sub>Bergen, Norway</sub> |
+| 527 | [Odin Hørthe-Omdal Urdland](https://github.com/odinho) <sub>&#64;odinho</sub> | **79** | 67 | <sub>Stavanger / Norway</sub> |
+| 528 | [Asgeir](https://github.com/asgeir-s) <sub>&#64;asgeir-s</sub> | **79** | 61 | <sub>Norway</sub> |
+| 529 | [codetrotter](https://github.com/ctsrc) <sub>&#64;ctsrc</sub> | **79** | 51 | <sub>Norway</sub> |
+| 530 | [Daniel Mahal](https://github.com/danielmahal) <sub>&#64;danielmahal</sub> | **79** | 34 | <sub>Oslo</sub> |
+| 531 | [Gisle Vanem](https://github.com/gvanem) <sub>&#64;gvanem</sub> | **79** | 12 | <sub>Bergen, Norway</sub> |
+| 532 | [polyfjord](https://github.com/polyfjord) <sub>&#64;polyfjord</sub> | **79** | 7 | <sub>Norway</sub> |
+| 533 | [Bjorn Munch](https://github.com/bjornmu) <sub>&#64;bjornmu</sub> | **79** | 0 | <sub>Trondheim, Norway</sub> |
+| 534 | [panda&#95;killer2012](https://github.com/user28272727) <sub>&#64;user28272727</sub> | **79** | 0 | <sub>Norway, Oslo</sub> |
+| 535 | [Øyvind Kallstad](https://github.com/gravejester) <sub>&#64;gravejester</sub> | **78** | 54 | <sub>Norway</sub> |
+| 536 | [Christer van der Meeren](https://github.com/cmeeren) <sub>&#64;cmeeren</sub> | **78** | 48 | <sub>Bergen, Norway</sub> |
 | 537 | [Adrian Dvergsdal](https://github.com/atmoz) <sub>&#64;atmoz</sub> | **78** | 41 | <sub>Bergen, Norway</sub> |
 | 538 | [Camilo G. Angarita](https://github.com/jcamiloangarita) <sub>&#64;jcamiloangarita</sub> | **78** | 13 | <sub>Norway</sub> |
 | 539 | [Andreas Åkre Solberg](https://github.com/andreassolberg) <sub>&#64;andreassolberg</sub> | **77** | 97 | <sub>Trondheim, Norway</sub> |

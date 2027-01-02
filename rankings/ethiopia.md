@@ -374,59 +374,59 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/khalidabdifetah9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalidabdifetah9/Velmore"><b>khalidabdifetah9/Velmore</b></a></td>
+<td align="right"><b>80</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/KhalidShikur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhalidShikur/OpenSUSE-Linux-Documentation"><b>KhalidShikur/OpenSUSE-Linux-Documentation</b></a><br><sub>Operating System and System Programming course Individual Assignment with System Call Implementation.</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Furniture-App-UI"><b>devefy/Flutter-Furniture-App-UI</b></a></td>
 <td align="right"><b>78</b></td>
 <td align="right">26</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/dagmawibabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dagmawibabi/TelegramCommunityGallery"><b>dagmawibabi/TelegramCommunityGallery</b></a></td>
 <td align="right"><b>77</b></td>
 <td align="right">18</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Samuel-Fikre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samuel-Fikre/birrjs"><b>Samuel-Fikre/birrjs</b></a><br><sub>Subscription billing for Ethiopian apps.</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Ab-Abu-21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ab-Abu-21/OSSP_Project"><b>Ab-Abu-21/OSSP&#95;Project</b></a><br><sub>This repo contains Elive OS installation and system call project documentation for OSSP</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/hannycodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hannycodes/OSSP-Assignment"><b>hannycodes/OSSP-Assignment</b></a><br><sub>Xubuntu OS - Hanan Seid &#124; BDU1601698</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/Login-registration-System-PHP-and-MYSQL"><b>codingWithElias/Login-registration-System-PHP-and-MYSQL</b></a><br><sub>Login-registration-System-PHP-and-MYSQL</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">59</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/khalidabdifetah9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khalidabdifetah9/Velmore"><b>khalidabdifetah9/Velmore</b></a></td>
-<td align="right"><b>76</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/Chat-Application-CPP"><b>YafetGetu/Chat-Application-CPP</b></a><br><sub>A multi-room chat application in C++ using Winsock. Supports real-time messaging, private chats, undo/redo, history, an…</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
@@ -739,8 +739,8 @@
 | Rust | 9 | ████▊ | 6.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | TypeScript | 9 | ████▊ | 1.0k | #12 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████▎ | 739 | #15 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
-| C++ | 6 | ███▎ | 376 | #65 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
-| JavaScript | 4 | ██▏ | 370 | #22 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| C++ | 6 | ███▎ | 377 | #65 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
+| JavaScript | 4 | ██▏ | 374 | #22 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 953 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #36 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
@@ -748,7 +748,7 @@
 | Emacs Lisp | 1 | ▌ | 156 | #26 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
 | Go | 1 | ▌ | 92 | #43 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #45 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
-| HTML | 1 | ▌ | 77 | #55 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
+| HTML | 1 | ▌ | 77 | #56 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
 | Shell | 1 | ▌ | 64 | #80 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
 | SCSS | 1 | ▌ | 58 | #96 <a href="https://github.com/Chapa-Et/ethiopianlogos">Chapa-Et/ethiopianlogos</a> |
 

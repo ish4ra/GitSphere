@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;125k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;125k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GR.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst</sub></td>
-<td align="right"><b>5,744</b></td>
+<td align="right"><b>5,745</b></td>
 <td align="right">330</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maldevel"><b>maldevel</b></a><br><sub>&#64;maldevel</sub></td>
-<td align="right"><b>1,410</b></td>
+<td align="right"><b>1,411</b></td>
 <td align="right">51</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -878,7 +878,7 @@
 | 244 | [John](https://github.com/johncodeos) <sub>&#64;johncodeos</sub> | **102** | 6 | <sub>Athens, Greece</sub> |
 | 245 | [Dionysis Grigoropoulos](https://github.com/Erethon) <sub>&#64;Erethon</sub> | **100** | 80 | <sub>Athens, Greece</sub> |
 | 246 | [Nick Triantafillidis](https://github.com/nitria) <sub>&#64;nitria</sub> | **100** | 47 | <sub>Greece</sub> |
-| 247 | [Harry Kinigopoulos](https://github.com/HarryKing87) <sub>&#64;HarryKing87</sub> | **100** | 32 | <sub>Thessaloniki, Greece</sub> |
+| 247 | [Harry Kinigopoulos](https://github.com/HarryKing87) <sub>&#64;HarryKing87</sub> | **100** | 33 | <sub>Thessaloniki, Greece</sub> |
 | 248 | [Nikolas Psaroudakis](https://github.com/okinp) <sub>&#64;okinp</sub> | **99** | 104 | <sub>Greece</sub> |
 | 249 | [George Tsiolis](https://github.com/gtsiolis) <sub>&#64;gtsiolis</sub> | **99** | 49 | <sub>Athens, Greece</sub> |
 | 250 | [Christos Dukakis](https://github.com/chrisdukakis) <sub>&#64;chrisdukakis</sub> | **99** | 25 | <sub>Greece</sub> |

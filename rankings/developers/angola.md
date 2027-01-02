@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
 
 </div>
 
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/Silvano-Paulino"><img src="https://avatars.githubusercontent.com/u/108142022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Silvano-Paulino"><b>Silvano Paulino</b></a><br><sub>&#64;Silvano-Paulino</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">22</td>
+<td><sub>Talatona, Luanda - Angola</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/alberto-rj"><img src="https://avatars.githubusercontent.com/u/160677568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alberto-rj"><b>Alberto José</b></a><br><sub>&#64;alberto-rj</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">39</td>
 <td><sub>Luanda, Angola</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/Silvano-Paulino"><img src="https://avatars.githubusercontent.com/u/108142022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Silvano-Paulino"><b>Silvano Paulino</b></a><br><sub>&#64;Silvano-Paulino</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">22</td>
-<td><sub>Talatona, Luanda - Angola</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1020,7 +1020,7 @@
 | 378 | [Roger Reis](https://github.com/Nossir-blue) <sub>&#64;Nossir-blue</sub> | **18** | 88 | <sub>Luanda, Angola</sub> |
 | 379 | [Francisco João Pedro](https://github.com/franciscojoaopedro) <sub>&#64;franciscojoaopedro</sub> | **18** | 86 | <sub>Angola</sub> |
 | 380 | [Sebastião de Sousa Moniz](https://github.com/Cientista-Avogadro) <sub>&#64;Cientista-Avogadro</sub> | **18** | 78 | <sub>Rua Manuel das Neves, Hoji ya H…</sub> |
-| 381 | [Tiago Matias](https://github.com/tiagomatias930) <sub>&#64;tiagomatias930</sub> | **18** | 69 | <sub>Luanda-Talatona</sub> |
+| 381 | [Tiago Matias](https://github.com/tiagomatias930) <sub>&#64;tiagomatias930</sub> | **18** | 70 | <sub>Luanda-Talatona</sub> |
 | 382 | [Justino Soares](https://github.com/JustinoSoares) <sub>&#64;JustinoSoares</sub> | **18** | 59 | <sub>Luanda, Angola</sub> |
 | 383 | [RookieToNinja](https://github.com/iamcelestino) <sub>&#64;iamcelestino</sub> | **18** | 57 | <sub>Angola</sub> |
 | 384 | [Mariano Capiliku](https://github.com/Mariano1994) <sub>&#64;Mariano1994</sub> | **18** | 55 | <sub>Lobito</sub> |
@@ -1672,7 +1672,7 @@
 | Angola-Luanda | 26 | ▌ | #40 <a href="https://github.com/DVS2000">&#64;DVS2000</a> |
 | Angola - Luanda | 17 | ▍ | #25 <a href="https://github.com/tavaresevaristo">&#64;tavaresevaristo</a> |
 | Luanda Angola | 11 | ▎ | #36 <a href="https://github.com/matiasdev30">&#64;matiasdev30</a> |
-| Talatona | 8 | ▏ | #61 <a href="https://github.com/Silvano-Paulino">&#64;Silvano-Paulino</a> |
+| Talatona | 8 | ▏ | #60 <a href="https://github.com/Silvano-Paulino">&#64;Silvano-Paulino</a> |
 | Benguela | 7 | ▏ | #199 <a href="https://github.com/juliaokataleko">&#64;juliaokataleko</a> |
 | Huambo | 7 | ▏ | #220 <a href="https://github.com/ngomaf">&#64;ngomaf</a> |
 | Lobito | 6 | ▏ | #112 <a href="https://github.com/misaellopes01">&#64;misaellopes01</a> |

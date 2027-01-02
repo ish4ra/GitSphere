@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/timneutkens"><img src="https://avatars.githubusercontent.com/u/6324199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timneutkens"><b>Tim Neutkens</b></a><br><sub>&#64;timneutkens</sub></td>
-<td align="right"><b>6,188</b></td>
+<td align="right"><b>6,189</b></td>
 <td align="right">271</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/frenck"><img src="https://avatars.githubusercontent.com/u/195327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frenck"><b>Franck Nijhof</b></a><br><sub>&#64;frenck</sub></td>
-<td align="right"><b>5,323</b></td>
-<td align="right">1,032</td>
+<td align="right"><b>5,324</b></td>
+<td align="right">1,033</td>
 <td><sub>Enschede, The Netherlands</sub></td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/stevietv"><img src="https://avatars.githubusercontent.com/u/1117625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevietv"><b>StevieTV</b></a><br><sub>&#64;stevietv</sub></td>
-<td align="right"><b>4,555</b></td>
+<td align="right"><b>4,559</b></td>
 <td align="right">107</td>
 <td><sub>Friesland, Netherlands</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/JuliusBrussee"><img src="https://avatars.githubusercontent.com/u/104168679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuliusBrussee"><b>Julius Brussee</b></a><br><sub>&#64;JuliusBrussee</sub></td>
-<td align="right"><b>3,197</b></td>
+<td align="right"><b>3,199</b></td>
 <td align="right">24</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MaartenGr"><img src="https://avatars.githubusercontent.com/u/25746895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaartenGr"><b>Maarten Grootendorst</b></a><br><sub>&#64;MaartenGr</sub></td>
-<td align="right"><b>3,159</b></td>
+<td align="right"><b>3,160</b></td>
 <td align="right">33</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/KenneyNL"><img src="https://avatars.githubusercontent.com/u/6953026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KenneyNL"><b>Kenney</b></a><br><sub>&#64;KenneyNL</sub></td>
-<td align="right"><b>2,932</b></td>
+<td align="right"><b>2,934</b></td>
 <td align="right">14</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soxoj"><b>Soxoj</b></a><br><sub>&#64;soxoj</sub></td>
-<td align="right"><b>2,563</b></td>
+<td align="right"><b>2,568</b></td>
 <td align="right">116</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -787,9 +787,9 @@
 | 153 | [Andrey Tikhonov](https://github.com/Tishka17) <sub>&#64;Tishka17</sub> | **678** | 53 | <sub>Netherlands</sub> |
 | 154 | [R Max Espinoza](https://github.com/rmax) <sub>&#64;rmax</sub> | **675** | 98 | <sub>Amsterdam, The Netherlands</sub> |
 | 155 | [Paul Larsen](https://github.com/PaulSonOfLars) <sub>&#64;PaulSonOfLars</sub> | **675** | 47 | <sub>Amsterdam, NL</sub> |
-| 156 | [Jolanda Verhoef](https://github.com/JolandaVerhoef) <sub>&#64;JolandaVerhoef</sub> | **660** | 32 | <sub>The Netherlands</sub> |
-| 157 | [Norbert de Langen](https://github.com/ndelangen) <sub>&#64;ndelangen</sub> | **659** | 201 | <sub>Netherlands</sub> |
-| 158 | [Raymond Penners](https://github.com/pennersr) <sub>&#64;pennersr</sub> | **659** | 76 | <sub>The Netherlands</sub> |
+| 156 | [Raymond Penners](https://github.com/pennersr) <sub>&#64;pennersr</sub> | **660** | 76 | <sub>The Netherlands</sub> |
+| 157 | [Jolanda Verhoef](https://github.com/JolandaVerhoef) <sub>&#64;JolandaVerhoef</sub> | **660** | 32 | <sub>The Netherlands</sub> |
+| 158 | [Norbert de Langen](https://github.com/ndelangen) <sub>&#64;ndelangen</sub> | **659** | 201 | <sub>Netherlands</sub> |
 | 159 | [Cees-Jan Kiewiet](https://github.com/WyriHaximus) <sub>&#64;WyriHaximus</sub> | **658** | 541 | <sub>Broek op Langedijk, The Netherl…</sub> |
 | 160 | [Waldek Mastykarz](https://github.com/waldekmastykarz) <sub>&#64;waldekmastykarz</sub> | **653** | 219 | <sub>The Netherlands</sub> |
 | 161 | [Chillout](https://github.com/jilleb) <sub>&#64;jilleb</sub> | **651** | 22 | <sub>the Netherlands</sub> |
@@ -1556,16 +1556,16 @@
 | 898 | [Rutger van Bergen](https://github.com/rbergen) <sub>&#64;rbergen</sub> | **154** | 36 | <sub>Netherlands</sub> |
 | 899 | [Atsamaz Gatsoev](https://github.com/1M50RRY) <sub>&#64;1M50RRY</sub> | **154** | 21 | <sub>Netherlands, Rotterdam</sub> |
 | 900 | [Mamadou Babaei](https://github.com/NuLL3rr0r) <sub>&#64;NuLL3rr0r</sub> | **153** | 132 | <sub>/dev/earth0/Nederland</sub> |
-| 901 | [Alireza Sheikholmolouki](https://github.com/Alireza29675) <sub>&#64;Alireza29675</sub> | **153** | 118 | <sub>Amsterdam, Netherlands</sub> |
-| 902 | [Tommy van der Vorst](https://github.com/pixelspark) <sub>&#64;pixelspark</sub> | **153** | 64 | <sub>The Netherlands</sub> |
-| 903 | [Lunaphied](https://github.com/Lunaphied) <sub>&#64;Lunaphied</sub> | **153** | 51 | <sub>Netherlands</sub> |
-| 904 | [Luuk de Gram](https://github.com/Luukdegram) <sub>&#64;Luukdegram</sub> | **153** | 36 | <sub>The Netherlands</sub> |
-| 905 | [Léon Gersen](https://github.com/leongersen) <sub>&#64;leongersen</sub> | **153** | 23 | <sub>The Netherlands</sub> |
-| 906 | [Andrei Panov](https://github.com/AndreyPanov) <sub>&#64;AndreyPanov</sub> | **153** | 22 | <sub>Amsterdam, Netherlands</sub> |
-| 907 | [Marc Lelijveld](https://github.com/marclelijveld) <sub>&#64;marclelijveld</sub> | **153** | 18 | <sub>The Netherlands</sub> |
-| 908 | [oguzalb](https://github.com/oguzalb) <sub>&#64;oguzalb</sub> | **153** | 16 | <sub>Amsterdam, Netherlands</sub> |
-| 909 | [Matijs van Zuijlen](https://github.com/mvz) <sub>&#64;mvz</sub> | **152** | 160 | <sub>Amsterdam, The Netherlands</sub> |
-| 910 | [Chris Coutinho](https://github.com/cbcoutinho) <sub>&#64;cbcoutinho</sub> | **152** | 140 | <sub>The Netherlands</sub> |
+| 901 | [Tommy van der Vorst](https://github.com/pixelspark) <sub>&#64;pixelspark</sub> | **153** | 64 | <sub>The Netherlands</sub> |
+| 902 | [Lunaphied](https://github.com/Lunaphied) <sub>&#64;Lunaphied</sub> | **153** | 51 | <sub>Netherlands</sub> |
+| 903 | [Luuk de Gram](https://github.com/Luukdegram) <sub>&#64;Luukdegram</sub> | **153** | 36 | <sub>The Netherlands</sub> |
+| 904 | [Léon Gersen](https://github.com/leongersen) <sub>&#64;leongersen</sub> | **153** | 23 | <sub>The Netherlands</sub> |
+| 905 | [Andrei Panov](https://github.com/AndreyPanov) <sub>&#64;AndreyPanov</sub> | **153** | 22 | <sub>Amsterdam, Netherlands</sub> |
+| 906 | [Marc Lelijveld](https://github.com/marclelijveld) <sub>&#64;marclelijveld</sub> | **153** | 18 | <sub>The Netherlands</sub> |
+| 907 | [oguzalb](https://github.com/oguzalb) <sub>&#64;oguzalb</sub> | **153** | 16 | <sub>Amsterdam, Netherlands</sub> |
+| 908 | [Matijs van Zuijlen](https://github.com/mvz) <sub>&#64;mvz</sub> | **152** | 160 | <sub>Amsterdam, The Netherlands</sub> |
+| 909 | [Chris Coutinho](https://github.com/cbcoutinho) <sub>&#64;cbcoutinho</sub> | **152** | 140 | <sub>The Netherlands</sub> |
+| 910 | [Alireza Sheikholmolouki](https://github.com/Alireza29675) <sub>&#64;Alireza29675</sub> | **152** | 118 | <sub>Amsterdam, Netherlands</sub> |
 | 911 | [Maythee Anegboonlap](https://github.com/llun) <sub>&#64;llun</sub> | **152** | 68 | <sub>Bennekom, Netherlands</sub> |
 | 912 | [Vlad Beskrovny](https://github.com/vlad20012) <sub>&#64;vlad20012</sub> | **152** | 34 | <sub>The Hague, Netherlands</sub> |
 | 913 | [Kees](https://github.com/Sicos1977) <sub>&#64;Sicos1977</sub> | **152** | 31 | <sub>Netherlands</sub> |

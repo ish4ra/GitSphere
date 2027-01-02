@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/ebrahimHakimuddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebrahimHakimuddin/aniview"><b>ebrahimHakimuddin/aniview</b></a></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
@@ -748,7 +748,7 @@
 | Rust | 1 | ▎ | 283 | #16 <a href="https://github.com/MaarifaMaarifa/series-troxide">MaarifaMaarifa/series-troxide</a> |
 | C# | 1 | ▎ | 253 | #18 <a href="https://github.com/NASA-AMMOS/Unity3DTiles">NASA-AMMOS/Unity3DTiles</a> |
 | Shell | 1 | ▎ | 75 | #53 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |
-| Dart | 1 | ▎ | 71 | #55 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
+| Dart | 1 | ▎ | 72 | #55 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
 | GDScript | 1 | ▎ | 70 | #56 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
 | C++ | 1 | ▎ | 37 | #94 <a href="https://github.com/mtangoo/wxDatabase">mtangoo/wxDatabase</a> |
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟢 947</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟢 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/QA.json">JSON</a>
 
 </div>
 
@@ -318,24 +318,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/jnh12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnh12/doomer-agent"><b>jnh12/doomer-agent</b></a><br><sub>Let your agent enjoy scrolling some reels too</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/Bewinxed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bewinxed/svetch"><b>Bewinxed/svetch</b></a><br><sub>Auto-Generated typesafe client &amp; API docs generator for your Serverless Application (Svelte First)</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/SublimeKnitr"><b>andrewheiss/SublimeKnitr</b></a><br><sub>Plugin that adds knitr Markdown and LaTeX support in Sublime Text 2 and 3</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/jnh12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnh12/doomer-agent"><b>jnh12/doomer-agent</b></a><br><sub>Let your agent enjoy scrolling some reels too</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">3</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -738,7 +738,7 @@
 | Jupyter Notebook | 8 | ██▋ | 740 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
 | JavaScript | 6 | ██ | 616 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
 | HTML | 6 | ██ | 535 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
-| No language detected | 6 | ██ | 356 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
+| No language detected | 6 | ██ | 361 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
 | R | 5 | █▋ | 398 | #19 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |
 | Java | 5 | █▋ | 369 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
 | C# | 4 | █▍ | 184 | #59 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |

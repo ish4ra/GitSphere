@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/mizani"><b>has2k1/mizani</b></a><br><sub>A scales package for python</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">26</td>
+<td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/GrayMamoru"><img src="https://avatars.githubusercontent.com/u/161590789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrayMamoru"><b>GrayMamoru</b></a><br><sub>&#64;GrayMamoru</sub></td>
-<td align="right"><b>5,185</b></td>
+<td align="right"><b>5,184</b></td>
 <td align="right">5</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bodrovis"><img src="https://avatars.githubusercontent.com/u/646942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bodrovis"><b>Elijah S. Krukowski</b></a><br><sub>&#64;bodrovis</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">84</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -557,23 +557,23 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/RobzLegz"><img src="https://avatars.githubusercontent.com/u/62758448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobzLegz"><b>Robert</b></a><br><sub>&#64;RobzLegz</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">87</td>
+<td align="right"><b>69</b></td>
+<td align="right">89</td>
 <td><sub>Riga Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/andris-silis"><img src="https://avatars.githubusercontent.com/u/473871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andris-silis"><b>Andris Sīlis</b></a><br><sub>&#64;andris-silis</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">51</td>
+<td><sub>Riga, Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/AlexeyBuzdin"><img src="https://avatars.githubusercontent.com/u/1146622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexeyBuzdin"><b>Alexey Buzdin</b></a><br><sub>&#64;AlexeyBuzdin</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">49</td>
 <td><sub>Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/andris-silis"><img src="https://avatars.githubusercontent.com/u/473871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andris-silis"><b>Andris Sīlis</b></a><br><sub>&#64;andris-silis</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">51</td>
-<td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -591,31 +591,31 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/ElmurodovJavohir"><img src="https://avatars.githubusercontent.com/u/49311773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElmurodovJavohir"><b>Javohir Elmurodov</b></a><br><sub>&#64;ElmurodovJavohir</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">18</td>
+<td><sub>Riga, Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/vleushin"><img src="https://avatars.githubusercontent.com/u/781553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vleushin"><b>Valery Leushin</b></a><br><sub>&#64;vleushin</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">57</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/FylmTM"><img src="https://avatars.githubusercontent.com/u/626772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FylmTM"><b>Dmitry Vrublevsky</b></a><br><sub>&#64;FylmTM</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">40</td>
 <td><sub>Latvia, Riga</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/victory-sokolov"><img src="https://avatars.githubusercontent.com/u/11943459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victory-sokolov"><b>Viktor Sokolov</b></a><br><sub>&#64;victory-sokolov</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">20</td>
 <td><sub>Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/ElmurodovJavohir"><img src="https://avatars.githubusercontent.com/u/49311773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElmurodovJavohir"><b>Javohir Elmurodov</b></a><br><sub>&#64;ElmurodovJavohir</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">18</td>
-<td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -640,23 +640,23 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/Kenan7"><img src="https://avatars.githubusercontent.com/u/11595462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenan7"><b>Mirkenan Kazimzade</b></a><br><sub>&#64;Kenan7</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">104</td>
-<td><sub>Riga</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/rolandinsh"><img src="https://avatars.githubusercontent.com/u/108597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolandinsh"><b>Rolands</b></a><br><sub>&#64;rolandinsh</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">162</td>
 <td><sub>Gudenieki / Kuldiga / Riga, Latvia</sub></td>
 </tr>
 <tr>
+<td align="right">90</td>
+<td><a href="https://github.com/Kenan7"><img src="https://avatars.githubusercontent.com/u/11595462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenan7"><b>Mirkenan Kazimzade</b></a><br><sub>&#64;Kenan7</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">104</td>
+<td><sub>Riga</sub></td>
+</tr>
+<tr>
 <td align="right">91</td>
-<td><a href="https://github.com/justgook"><img src="https://avatars.githubusercontent.com/u/306976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justgook"><b>Romāns Potašovs</b></a><br><sub>&#64;justgook</sub></td>
+<td><a href="https://github.com/zxpower"><img src="https://avatars.githubusercontent.com/u/280848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zxpower"><b>Reinholds Zviedris</b></a><br><sub>&#64;zxpower</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">133</td>
+<td align="right">99</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
@@ -668,9 +668,9 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/zxpower"><img src="https://avatars.githubusercontent.com/u/280848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zxpower"><b>Reinholds Zviedris</b></a><br><sub>&#64;zxpower</sub></td>
+<td><a href="https://github.com/justgook"><img src="https://avatars.githubusercontent.com/u/306976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justgook"><b>Romāns Potašovs</b></a><br><sub>&#64;justgook</sub></td>
 <td align="right"><b>58</b></td>
-<td align="right">99</td>
+<td align="right">134</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
@@ -738,15 +738,15 @@
 | 104 | [Valdis Vitolins](https://github.com/valdisvi) <sub>&#64;valdisvi</sub> | **53** | 18 | <sub>Latvia</sub> |
 | 105 | [Uldis Bojārs](https://github.com/CaptSolo) <sub>&#64;CaptSolo</sub> | **52** | 53 | <sub>Latvia</sub> |
 | 106 | [Verners](https://github.com/grzibovskis) <sub>&#64;grzibovskis</sub> | **51** | 22 | <sub>Riga, Latvia</sub> |
-| 107 | [Arturs Jansons](https://github.com/iegik) <sub>&#64;iegik</sub> | **50** | 154 | <sub>Riga, Latvia</sub> |
-| 108 | [Jurijs Fadejevs](https://github.com/groovy-sky) <sub>&#64;groovy-sky</sub> | **50** | 98 | <sub>Latvia</sub> |
-| 109 | [Hiruna Gayashan](https://github.com/Hirunagrad) <sub>&#64;Hirunagrad</sub> | **50** | 91 | <sub>Riga, Latvia</sub> |
-| 110 | [Antons Kranga](https://github.com/akranga) <sub>&#64;akranga</sub> | **50** | 47 | <sub>Latvia</sub> |
-| 111 | [Kaspars Jaudzems](https://github.com/kasparsj) <sub>&#64;kasparsj</sub> | **49** | 177 | <sub>Riga</sub> |
+| 107 | [Kaspars Jaudzems](https://github.com/kasparsj) <sub>&#64;kasparsj</sub> | **50** | 173 | <sub>Riga</sub> |
+| 108 | [Arturs Jansons](https://github.com/iegik) <sub>&#64;iegik</sub> | **50** | 154 | <sub>Riga, Latvia</sub> |
+| 109 | [Jurijs Fadejevs](https://github.com/groovy-sky) <sub>&#64;groovy-sky</sub> | **50** | 98 | <sub>Latvia</sub> |
+| 110 | [Hiruna Gayashan](https://github.com/Hirunagrad) <sub>&#64;Hirunagrad</sub> | **50** | 91 | <sub>Riga, Latvia</sub> |
+| 111 | [Antons Kranga](https://github.com/akranga) <sub>&#64;akranga</sub> | **50** | 47 | <sub>Latvia</sub> |
 | 112 | [Reinis Veips](https://github.com/festlv) <sub>&#64;festlv</sub> | **48** | 85 | <sub>Riga, Latvia</sub> |
 | 113 | [Andrew](https://github.com/andrewmy) <sub>&#64;andrewmy</sub> | **48** | 70 | <sub>Riga, Latvia</sub> |
-| 114 | [Martins Upitis](https://github.com/martinsh) <sub>&#64;martinsh</sub> | **48** | 22 | <sub>Riga, Latvia</sub> |
-| 115 | [racenis](https://github.com/racenis) <sub>&#64;racenis</sub> | **47** | 41 | <sub>Riga, Latvia</sub> |
+| 114 | [racenis](https://github.com/racenis) <sub>&#64;racenis</sub> | **47** | 41 | <sub>Riga, Latvia</sub> |
+| 115 | [Martins Upitis](https://github.com/martinsh) <sub>&#64;martinsh</sub> | **47** | 22 | <sub>Riga, Latvia</sub> |
 | 116 | [Valters](https://github.com/valters-tomsons) <sub>&#64;valters-tomsons</sub> | **46** | 40 | <sub>Latvia</sub> |
 | 117 | [Ingus Skaistkalns](https://github.com/IngusSkaistkalns) <sub>&#64;IngusSkaistkalns</sub> | **46** | 22 | <sub>Latvia</sub> |
 | 118 | [FalseSharing](https://github.com/FalseSharing) <sub>&#64;FalseSharing</sub> | **46** | 20 | <sub>Latvia</sub> |
@@ -1458,7 +1458,7 @@
 | 800 | [Ards](https://github.com/ards) <sub>&#64;ards</sub> | **8** | 37 | <sub>Latvia</sub> |
 | 801 | [Deniss Celuiko](https://github.com/denissceluiko) <sub>&#64;denissceluiko</sub> | **8** | 35 | <sub>Riga, Latvia</sub> |
 | 802 | [Armands Leimanis](https://github.com/armn) <sub>&#64;armn</sub> | **8** | 34 | <sub>Riga, Latvia</sub> |
-| 803 | [Alberts Liepiņš](https://github.com/borderss) <sub>&#64;borderss</sub> | **8** | 33 | <sub>Riga, Latvia</sub> |
+| 803 | [Alberts Liepiņš](https://github.com/borderss) <sub>&#64;borderss</sub> | **8** | 34 | <sub>Riga, Latvia</sub> |
 | 804 | [LINARDS L.](https://github.com/llinards) <sub>&#64;llinards</sub> | **8** | 33 | <sub>Latvia</sub> |
 | 805 | [Sandra Jurberga-Šaudine](https://github.com/TrakaMeitene) <sub>&#64;TrakaMeitene</sub> | **8** | 33 | <sub>Latvia</sub> |
 | 806 | [Artjoms Travkovs](https://github.com/atravkovs) <sub>&#64;atravkovs</sub> | **8** | 30 | <sub>Riga, Latvia</sub> |
@@ -1549,7 +1549,7 @@
 | 891 | [Andis Cirulis](https://github.com/acirulis) <sub>&#64;acirulis</sub> | **7** | 31 | <sub>Latvia</sub> |
 | 892 | [Fleksis](https://github.com/Fleksis) <sub>&#64;Fleksis</sub> | **7** | 31 | <sub>Latvia</sub> |
 | 893 | [modo&#95;lv](https://github.com/modo-lv) <sub>&#64;modo-lv</sub> | **7** | 31 | <sub>Latvia</sub> |
-| 894 | [Nils Kristians Ramps-Rampans](https://github.com/SafeShows) <sub>&#64;SafeShows</sub> | **7** | 30 | <sub>Latvia</sub> |
+| 894 | [SafeShows](https://github.com/SafeShows) <sub>&#64;SafeShows</sub> | **7** | 30 | <sub>Latvia</sub> |
 | 895 | [Dmitrijs Čornobiļs](https://github.com/chornobils) <sub>&#64;chornobils</sub> | **7** | 29 | <sub>Latvia</sub> |
 | 896 | [Aleksei Larkov](https://github.com/gmlexx) <sub>&#64;gmlexx</sub> | **7** | 29 | <sub>Riga</sub> |
 | 897 | [David Verrier](https://github.com/dverrier) <sub>&#64;dverrier</sub> | **7** | 27 | <sub>Riga, Latvia</sub> |

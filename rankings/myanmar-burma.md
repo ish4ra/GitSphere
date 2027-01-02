@@ -339,38 +339,38 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/thixpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thixpin/agentic-basic"><b>thixpin/agentic-basic</b></a><br><sub>AGENTIC CODING Basic for Junior Developers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">6</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/react-book"><b>eimg/react-book</b></a><br><sub>Source code for React book written by Ei Maung</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">25</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/GUI_UAC_bypassX"><b>sailay1996/GUI&#95;UAC&#95;bypassX</b></a><br><sub>gui uac bypass (netplwiz.exe)</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/HiveOracle"><b>sailay1996/HiveOracle</b></a><br><sub>Raw NTFS volume oracle: locked-file read and offline SAM hashes without LSASS</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">9</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/trhura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trhura/clojure-term-colors"><b>trhura/clojure-term-colors</b></a><br><sub>clojure ASCII color formatting for terminal output</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">7</td>
 <td>Clojure</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/thixpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thixpin/agentic-basic"><b>thixpin/agentic-basic</b></a><br><sub>AGENTIC CODING Basic for Junior Developers</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">6</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 16 | ████████ | 1.3k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
 | TypeScript | 13 | ██████▌ | 1.2k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
-| Python | 12 | ██████ | 810 | #14 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| Python | 12 | ██████ | 809 | #14 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
 | JavaScript | 10 | █████ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
 | C | 7 | ███▌ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | Java | 5 | ██▌ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
@@ -750,7 +750,7 @@
 | Go | 1 | ▌ | 901 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
 | VBScript | 1 | ▌ | 603 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
 | Swift | 1 | ▌ | 68 | #45 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
-| Clojure | 1 | ▌ | 65 | #50 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
+| Clojure | 1 | ▌ | 65 | #49 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
 | CSS | 1 | ▌ | 45 | #72 <a href="https://github.com/eimg/tinymvc">eimg/tinymvc</a> |
 | C# | 1 | ▌ | 41 | #78 <a href="https://github.com/sannlynnhtun-coding/DotNetTrainingBatch4">sannlynnhtun-coding/DotNetTrainingBatch4</a> |
 | Batchfile | 1 | ▌ | 38 | #84 <a href="https://github.com/sailay1996/SECOMN_EoP">sailay1996/SECOMN&#95;EoP</a> |

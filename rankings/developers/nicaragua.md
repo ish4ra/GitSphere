@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
 
 </div>
 
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/DavidGDA"><img src="https://avatars.githubusercontent.com/u/138391657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidGDA"><b>David Gabriel Álvarez Delgadillo</b></a><br><sub>&#64;DavidGDA</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">3</td>
+<td align="right">1</td>
 <td><sub>Managua, Managua, Nicaragua</sub></td>
 </tr>
 <tr>
@@ -1531,10 +1531,10 @@
 | 873 | [Kenneth Teller](https://github.com/KennethT2014) <sub>&#64;KennethT2014</sub> | **2** | 25 | <sub>Nicaragua</sub> |
 | 874 | [Pavel Rodriguez](https://github.com/PavelR31) <sub>&#64;PavelR31</sub> | **2** | 25 | <sub>León, Nicaragua.</sub> |
 | 875 | [Alex Yanez](https://github.com/Rubio45) <sub>&#64;Rubio45</sub> | **2** | 25 | <sub>Managua, Nicaragua</sub> |
-| 876 | [Carlos Poveda](https://github.com/carlosp0veda) <sub>&#64;carlosp0veda</sub> | **2** | 24 | <sub>Nicaragua</sub> |
-| 877 | [Jose Luis Matus](https://github.com/jlmatus) <sub>&#64;jlmatus</sub> | **2** | 24 | <sub>Nicaragua</sub> |
-| 878 | [Josué Bermúdez](https://github.com/JosueProgrammer) <sub>&#64;JosueProgrammer</sub> | **2** | 24 | <sub>Nicaragua</sub> |
-| 879 | [MrCruz+](https://github.com/carloscruzespinoza) <sub>&#64;carloscruzespinoza</sub> | **2** | 23 | <sub>Nicaragua</sub> |
+| 876 | [MrCruz+](https://github.com/carloscruzespinoza) <sub>&#64;carloscruzespinoza</sub> | **2** | 24 | <sub>Nicaragua</sub> |
+| 877 | [Carlos Poveda](https://github.com/carlosp0veda) <sub>&#64;carlosp0veda</sub> | **2** | 24 | <sub>Nicaragua</sub> |
+| 878 | [Jose Luis Matus](https://github.com/jlmatus) <sub>&#64;jlmatus</sub> | **2** | 24 | <sub>Nicaragua</sub> |
+| 879 | [Josué Bermúdez](https://github.com/JosueProgrammer) <sub>&#64;JosueProgrammer</sub> | **2** | 24 | <sub>Nicaragua</sub> |
 | 880 | [Juan Ubau](https://github.com/juanu96) <sub>&#64;juanu96</sub> | **2** | 23 | <sub>Nicaragua</sub> |
 | 881 | [Roberto Sanchez](https://github.com/StraightUpCode) <sub>&#64;StraightUpCode</sub> | **2** | 23 | <sub>Masaya, Nicaragua</sub> |
 | 882 | [Alexis Alvarez](https://github.com/Alexis-Alvarez-R) <sub>&#64;Alexis-Alvarez-R</sub> | **2** | 21 | <sub>Nicaragua/Managua</sub> |

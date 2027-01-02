@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;66k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UZ.json">JSON</a>
 
 </div>
 
@@ -1005,7 +1005,7 @@
 | 363 | [Davron Sulaymonov](https://github.com/Davronnnn) <sub>&#64;Davronnnn</sub> | **41** | 76 | <sub>Tashkent Uzbekistan</sub> |
 | 364 | [Davlatshoh](https://github.com/Davlatshoh6275) <sub>&#64;Davlatshoh6275</sub> | **41** | 67 | <sub>Samarqand</sub> |
 | 365 | [Abdusalomov A&#39;zamjon](https://github.com/abdoosalomov) <sub>&#64;abdoosalomov</sub> | **41** | 48 | <sub>Uzbekistan, Tashkent</sub> |
-| 366 | [Nazarbek Baltabaev](https://github.com/archon1999) <sub>&#64;archon1999</sub> | **41** | 44 | <sub>Urgench, Uzbekistan</sub> |
+| 366 | [Nazarbek Baltabaev](https://github.com/archon1999) <sub>&#64;archon1999</sub> | **41** | 45 | <sub>Urgench, Uzbekistan</sub> |
 | 367 | [Mukhammadsaid Mamasaidov](https://github.com/Mukhammadsaid19) <sub>&#64;Mukhammadsaid19</sub> | **41** | 35 | <sub>Tashkent, Uzbekistan</sub> |
 | 368 | [Norbek Hamidov](https://github.com/hamidovnorbek) <sub>&#64;hamidovnorbek</sub> | **41** | 29 | <sub>Uzbekistan Bukhara</sub> |
 | 369 | [Amir Mullagaliev](https://github.com/electrofocus) <sub>&#64;electrofocus</sub> | **41** | 23 | <sub>Tashkent, Uzbekistan</sub> |

@@ -992,9 +992,9 @@
 | 156 | [Devlin Duldulao](https://github.com/devlinduldulao) <sub>&#64;devlinduldulao</sub> | **2,038** | 1,997 | 10 | 2 | 0 |
 | 157 | [Marius Antonsen](https://github.com/antnsn) <sub>&#64;antnsn</sub> | **2,012** | 1,263 | 728 | 1 | 2 |
 | 158 | [Mikita Pilinka](https://github.com/mineralsfree) <sub>&#64;mineralsfree</sub> | **2,003** | 1,159 | 268 | 573 | 0 |
-| 159 | [Nils Andreas Svee](https://github.com/Lochnair) <sub>&#64;Lochnair</sub> | **1,955** | 1,731 | 187 | 3 | 3 |
-| 160 | [Øyvind Raddum Berg](https://github.com/oyvindberg) <sub>&#64;oyvindberg</sub> | **1,948** | 1,594 | 291 | 5 | 55 |
-| 161 | [Christer](https://github.com/Codehagen) <sub>&#64;Codehagen</sub> | **1,942** | 1,733 | 169 | 0 | 4 |
+| 159 | [Christer](https://github.com/Codehagen) <sub>&#64;Codehagen</sub> | **1,956** | 1,742 | 174 | 0 | 4 |
+| 160 | [Nils Andreas Svee](https://github.com/Lochnair) <sub>&#64;Lochnair</sub> | **1,955** | 1,731 | 187 | 3 | 3 |
+| 161 | [Øyvind Raddum Berg](https://github.com/oyvindberg) <sub>&#64;oyvindberg</sub> | **1,948** | 1,594 | 291 | 5 | 55 |
 | 162 | [Matthias Mittner](https://github.com/ihrke) <sub>&#64;ihrke</sub> | **1,935** | 1,926 | 2 | 0 | 2 |
 | 163 | [egil10](https://github.com/egil10) <sub>&#64;egil10</sub> | **1,926** | 1,833 | 8 | 0 | 0 |
 | 164 | [Aleksander Heintz](https://github.com/Alxandr) <sub>&#64;Alxandr</sub> | **1,921** | 1,025 | 565 | 203 | 118 |
@@ -1016,7 +1016,7 @@
 | 180 | [Joakim L. Engeset](https://github.com/joakimen) <sub>&#64;joakimen</sub> | **1,677** | 1,199 | 470 | 6 | 0 |
 | 181 | [Ken Sørevåge](https://github.com/ken-guru) <sub>&#64;ken-guru</sub> | **1,661** | 961 | 171 | 0 | 522 |
 | 182 | [Olivia (Zoe)](https://github.com/LunarWatcher) <sub>&#64;LunarWatcher</sub> | **1,634** | 1,581 | 7 | 0 | 24 |
-| 183 | [Glenn Bitar](https://github.com/glennib) <sub>&#64;glennib</sub> | **1,578** | 1,312 | 226 | 4 | 12 |
+| 183 | [Glenn Bitar](https://github.com/glennib) <sub>&#64;glennib</sub> | **1,628** | 1,352 | 234 | 5 | 12 |
 | 184 | [Elvis Nunez](https://github.com/3lvis) <sub>&#64;3lvis</sub> | **1,575** | 1,305 | 254 | 0 | 13 |
 | 185 | [Nicholas](https://github.com/skykanin) <sub>&#64;skykanin</sub> | **1,572** | 687 | 272 | 597 | 7 |
 | 186 | [Martin Kvisvik Larsen](https://github.com/markvilar) <sub>&#64;markvilar</sub> | **1,562** | 943 | 379 | 29 | 202 |
@@ -1144,11 +1144,11 @@
 | 300 | [Knut Olav Bøhmer](https://github.com/knobo) <sub>&#64;knobo</sub> | **771** | 460 | 241 | 6 | 45 |
 | 301 | [Kent Daleng](https://github.com/chinatsu) <sub>&#64;chinatsu</sub> | **767** | 572 | 85 | 102 | 4 |
 | 302 | [nwgat](https://github.com/nwgat) <sub>&#64;nwgat</sub> | **767** | 458 | 261 | 0 | 16 |
-| 303 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **758** | 641 | 25 | 25 | 50 |
-| 304 | [Marius](https://github.com/PMariusf) <sub>&#64;PMariusf</sub> | **752** | 717 | 23 | 0 | 0 |
-| 305 | [Even Holthe](https://github.com/evenh) <sub>&#64;evenh</sub> | **750** | 485 | 71 | 188 | 1 |
-| 306 | [Ulf Bertilsson](https://github.com/djayuffe) <sub>&#64;djayuffe</sub> | **749** | 663 | 24 | 0 | 9 |
-| 307 | [Trond Norbye](https://github.com/trondn) <sub>&#64;trondn</sub> | **747** | 735 | 5 | 3 | 0 |
+| 303 | [Trond Norbye](https://github.com/trondn) <sub>&#64;trondn</sub> | **766** | 754 | 5 | 3 | 0 |
+| 304 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **758** | 641 | 25 | 25 | 50 |
+| 305 | [Marius](https://github.com/PMariusf) <sub>&#64;PMariusf</sub> | **752** | 717 | 23 | 0 | 0 |
+| 306 | [Even Holthe](https://github.com/evenh) <sub>&#64;evenh</sub> | **750** | 485 | 71 | 188 | 1 |
+| 307 | [Ulf Bertilsson](https://github.com/djayuffe) <sub>&#64;djayuffe</sub> | **749** | 663 | 24 | 0 | 9 |
 | 308 | [Henry Elendheim](https://github.com/HenryElendheim) <sub>&#64;HenryElendheim</sub> | **747** | 680 | 6 | 7 | 0 |
 | 309 | [Sondre Grønås](https://github.com/sondregronas) <sub>&#64;sondregronas</sub> | **747** | 652 | 49 | 0 | 44 |
 | 310 | [Morten Lied Johansen](https://github.com/mortenlj) <sub>&#64;mortenlj</sub> | **739** | 657 | 39 | 11 | 26 |

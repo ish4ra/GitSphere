@@ -6,9 +6,9 @@
 "terms": {"count":98,"fingerprint":"98:a1ab058f"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"UAE","kind":"users","queue":[{"metric":[0,0],"created":["2026-09-09T04:35:02Z","2026-12-28T00:05:05Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2026-05-22T09:04:57Z","2026-09-09T04:35:01Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-10-14T18:04:47Z","2026-05-22T09:04:56Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-08-01T12:04:28Z","2025-10-14T18:04:46Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-03-07T00:03:50Z","2024-08-01T12:04:27Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-15T00:02:33Z","2022-03-07T00:03:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T00:02:32Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T00:05:05.515Z","stats":{"splits":36,"leaves":30,"pages":146}},
+"active": {"term":"UAE","kind":"users","queue":[{"metric":[0,0],"created":["2026-05-22T09:04:57Z","2026-09-09T04:35:01Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2025-10-14T18:04:47Z","2026-05-22T09:04:56Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-08-01T12:04:28Z","2025-10-14T18:04:46Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-03-07T00:03:50Z","2024-08-01T12:04:27Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-15T00:02:33Z","2022-03-07T00:03:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T00:02:32Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T00:05:05.515Z","stats":{"splits":36,"leaves":31,"pages":152}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":601,"pages":496,"accounts":21231},
+"stats": {"requests":607,"pages":502,"accounts":21518},
 "updatedAt": "2026-12-28T00:05:05.515Z"
 }

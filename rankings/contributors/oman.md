@@ -1262,23 +1262,23 @@
 | 418 | [Imran Shaukat](https://github.com/ImranShaukat2575) <sub>&#64;ImranShaukat2575</sub> | **31** | 23 | 0 | 0 | 0 |
 | 419 | [Mehdi](https://github.com/zygard8io7-cloud) <sub>&#64;zygard8io7-cloud</sub> | **31** | 21 | 0 | 0 | 0 |
 | 420 | [MUKTAR &#39;ABDALLAH AL BATTASHI](https://github.com/MukhtarAlbattashi) <sub>&#64;MukhtarAlbattashi</sub> | **30** | 29 | 0 | 0 | 0 |
-| 421 | [Mohammed](https://github.com/mohmmedkhaled) <sub>&#64;mohmmedkhaled</sub> | **30** | 23 | 0 | 0 | 0 |
-| 422 | [Amirali Jalalvand](https://github.com/uiamirali) <sub>&#64;uiamirali</sub> | **30** | 22 | 0 | 0 | 0 |
-| 423 | [Jaifar Al Shizawi](https://github.com/jaifar530) <sub>&#64;jaifar530</sub> | **30** | 16 | 0 | 0 | 9 |
-| 424 | [Liwayway Castro](https://github.com/liwaydcastro) <sub>&#64;liwaydcastro</sub> | **29** | 27 | 0 | 0 | 0 |
-| 425 | [Ali Ibrahim](https://github.com/aliibrahim21) <sub>&#64;aliibrahim21</sub> | **29** | 26 | 0 | 0 | 0 |
-| 426 | [Dilwar Islam Mazumder](https://github.com/DilwarIMazumder) <sub>&#64;DilwarIMazumder</sub> | **29** | 26 | 0 | 0 | 0 |
-| 427 | [Abdullah Al-Kharusi](https://github.com/Abdullah-Kharusi) <sub>&#64;Abdullah-Kharusi</sub> | **29** | 26 | 0 | 0 | 0 |
-| 428 | [Hossain Mahmud](https://github.com/Hossain-Mahmud00) <sub>&#64;Hossain-Mahmud00</sub> | **29** | 26 | 0 | 0 | 0 |
-| 429 | [Mohanad](https://github.com/mohanad747) <sub>&#64;mohanad747</sub> | **29** | 25 | 0 | 0 | 1 |
-| 430 | [Finnred Fernandes](https://github.com/finnferns23) <sub>&#64;finnferns23</sub> | **29** | 24 | 0 | 0 | 0 |
-| 431 | [Ahmed Musbah](https://github.com/ahmedalimosbah) <sub>&#64;ahmedalimosbah</sub> | **29** | 22 | 3 | 0 | 0 |
-| 432 | [Saeid Saebi](https://github.com/SaeidSaebi) <sub>&#64;SaeidSaebi</sub> | **29** | 5 | 0 | 0 | 0 |
-| 433 | [Siavash Golchoobian](https://github.com/SiavashGolchoobian) <sub>&#64;SiavashGolchoobian</sub> | **28** | 25 | 1 | 0 | 0 |
-| 434 | [Ghassan Mansi](https://github.com/IoTGates) <sub>&#64;IoTGates</sub> | **28** | 24 | 1 | 0 | 0 |
-| 435 | [Eman Tahir](https://github.com/EmanTahir255) <sub>&#64;EmanTahir255</sub> | **28** | 24 | 0 | 0 | 0 |
-| 436 | [Prince Chisomaga](https://github.com/chibuikemprince) <sub>&#64;chibuikemprince</sub> | **28** | 22 | 0 | 0 | 0 |
-| 437 | [Ashiq Johns](https://github.com/AshiqJohns) <sub>&#64;AshiqJohns</sub> | **28** | 22 | 0 | 0 | 0 |
+| 421 | [Amirali Jalalvand](https://github.com/uiamirali) <sub>&#64;uiamirali</sub> | **30** | 22 | 0 | 0 | 0 |
+| 422 | [Jaifar Al Shizawi](https://github.com/jaifar530) <sub>&#64;jaifar530</sub> | **30** | 16 | 0 | 0 | 9 |
+| 423 | [Liwayway Castro](https://github.com/liwaydcastro) <sub>&#64;liwaydcastro</sub> | **29** | 27 | 0 | 0 | 0 |
+| 424 | [Ali Ibrahim](https://github.com/aliibrahim21) <sub>&#64;aliibrahim21</sub> | **29** | 26 | 0 | 0 | 0 |
+| 425 | [Dilwar Islam Mazumder](https://github.com/DilwarIMazumder) <sub>&#64;DilwarIMazumder</sub> | **29** | 26 | 0 | 0 | 0 |
+| 426 | [Abdullah Al-Kharusi](https://github.com/Abdullah-Kharusi) <sub>&#64;Abdullah-Kharusi</sub> | **29** | 26 | 0 | 0 | 0 |
+| 427 | [Hossain Mahmud](https://github.com/Hossain-Mahmud00) <sub>&#64;Hossain-Mahmud00</sub> | **29** | 26 | 0 | 0 | 0 |
+| 428 | [Mohanad](https://github.com/mohanad747) <sub>&#64;mohanad747</sub> | **29** | 25 | 0 | 0 | 1 |
+| 429 | [Finnred Fernandes](https://github.com/finnferns23) <sub>&#64;finnferns23</sub> | **29** | 24 | 0 | 0 | 0 |
+| 430 | [Ahmed Musbah](https://github.com/ahmedalimosbah) <sub>&#64;ahmedalimosbah</sub> | **29** | 22 | 3 | 0 | 0 |
+| 431 | [Saeid Saebi](https://github.com/SaeidSaebi) <sub>&#64;SaeidSaebi</sub> | **29** | 5 | 0 | 0 | 0 |
+| 432 | [Siavash Golchoobian](https://github.com/SiavashGolchoobian) <sub>&#64;SiavashGolchoobian</sub> | **28** | 25 | 1 | 0 | 0 |
+| 433 | [Ghassan Mansi](https://github.com/IoTGates) <sub>&#64;IoTGates</sub> | **28** | 24 | 1 | 0 | 0 |
+| 434 | [Eman Tahir](https://github.com/EmanTahir255) <sub>&#64;EmanTahir255</sub> | **28** | 24 | 0 | 0 | 0 |
+| 435 | [Prince Chisomaga](https://github.com/chibuikemprince) <sub>&#64;chibuikemprince</sub> | **28** | 22 | 0 | 0 | 0 |
+| 436 | [Ashiq Johns](https://github.com/AshiqJohns) <sub>&#64;AshiqJohns</sub> | **28** | 22 | 0 | 0 | 0 |
+| 437 | [Mohammed](https://github.com/mohmmedkhaled) <sub>&#64;mohmmedkhaled</sub> | **28** | 22 | 0 | 0 | 0 |
 | 438 | [Humoud Al Harthy](https://github.com/HumoudAlHarthy) <sub>&#64;HumoudAlHarthy</sub> | **28** | 21 | 0 | 0 | 0 |
 | 439 | [Mathla Alwahaibi](https://github.com/MathlaAlwahaibi) <sub>&#64;MathlaAlwahaibi</sub> | **28** | 18 | 9 | 0 | 0 |
 | 440 | [Shaon Ahamed](https://github.com/shaonahamed0) <sub>&#64;shaonahamed0</sub> | **28** | 10 | 9 | 1 | 3 |

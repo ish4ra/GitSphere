@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/sudoba222"><img src="https://avatars.githubusercontent.com/u/200580625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoba222"><b>Sudoba Mirzozoda</b></a><br><sub>&#64;sudoba222 · 7 followers</sub></td>
+<td><a href="https://github.com/sudoba222"><img src="https://avatars.githubusercontent.com/u/200580625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoba222"><b>Sudoba Mirzozoda</b></a><br><sub>&#64;sudoba222 · 8 followers</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">384</td>
 <td align="right">21</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/juraev-exe"><img src="https://avatars.githubusercontent.com/u/183206082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juraev-exe"><b>JA</b></a><br><sub>&#64;juraev-exe · 9 followers</sub></td>
+<td><a href="https://github.com/juraev-exe"><img src="https://avatars.githubusercontent.com/u/183206082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juraev-exe"><b>JA</b></a><br><sub>&#64;juraev-exe · 10 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">333</td>
 <td align="right">22</td>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/beckortikov"><img src="https://avatars.githubusercontent.com/u/33110540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beckortikov"><b>Bekhzod Ortikov</b></a><br><sub>&#64;beckortikov · 12 followers</sub></td>
+<td><a href="https://github.com/beckortikov"><img src="https://avatars.githubusercontent.com/u/33110540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beckortikov"><b>Bekhzod Ortikov</b></a><br><sub>&#64;beckortikov · 9 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">325</td>
 <td align="right">2</td>

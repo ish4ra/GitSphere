@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HR.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,601</b></td>
+<td align="right"><b>37,602</b></td>
 <td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/stamparm"><img src="https://avatars.githubusercontent.com/u/921555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stamparm"><b>Miroslav Stampar</b></a><br><sub>&#64;stamparm</sub></td>
-<td align="right"><b>2,963</b></td>
+<td align="right"><b>2,965</b></td>
 <td align="right">24</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -839,7 +839,7 @@
 | 205 | [Tomislav Filipcic](https://github.com/tomislav) <sub>&#64;tomislav</sub> | **50** | 12 | <sub>Croatia</sub> |
 | 206 | [Dario Radečić](https://github.com/daradecic) <sub>&#64;daradecic</sub> | **50** | 4 | <sub>Zagreb</sub> |
 | 207 | [Ivica Batinić](https://github.com/isBatak) <sub>&#64;isBatak</sub> | **49** | 93 | <sub>Croatia</sub> |
-| 208 | [Udovicic](https://github.com/udovicic) <sub>&#64;udovicic</sub> | **49** | 31 | <sub>Croatia</sub> |
+| 208 | [Udovicic](https://github.com/udovicic) <sub>&#64;udovicic</sub> | **49** | 32 | <sub>Croatia</sub> |
 | 209 | [Luka Blašković](https://github.com/lblasc) <sub>&#64;lblasc</sub> | **49** | 24 | <sub>Zagreb</sub> |
 | 210 | [Luka Brecic](https://github.com/lbrecic) <sub>&#64;lbrecic</sub> | **49** | 12 | <sub>Osijek, Croatia</sub> |
 | 211 | [Matija Stepanic](https://github.com/stepanic) <sub>&#64;stepanic</sub> | **48** | 122 | <sub>Zagreb, Croatia</sub> |
@@ -871,14 +871,14 @@
 | 237 | [Aleksandar Toplek](https://github.com/AleksandarDev) <sub>&#64;AleksandarDev</sub> | **43** | 69 | <sub>Zagreb, Croatia</sub> |
 | 238 | [Josip Krnjic](https://github.com/itsJoKr) <sub>&#64;itsJoKr</sub> | **43** | 56 | <sub>Croatia</sub> |
 | 239 | [Ivo Ugrina](https://github.com/iugrina) <sub>&#64;iugrina</sub> | **43** | 25 | <sub>Croatia</sub> |
-| 240 | [fj](https://github.com/0xf1a) <sub>&#64;0xf1a</sub> | **43** | 9 | <sub>Zagreb, Croatia</sub> |
-| 241 | [Matija Kovaček](https://github.com/mkovacek) <sub>&#64;mkovacek</sub> | **42** | 121 | <sub>Varaždin, Croatia</sub> |
-| 242 | [Gaurish Thakkar](https://github.com/thak123) <sub>&#64;thak123</sub> | **42** | 80 | <sub>Zagreb</sub> |
-| 243 | [Nikola Begedin](https://github.com/begedin) <sub>&#64;begedin</sub> | **42** | 71 | <sub>Croatia</sub> |
-| 244 | [Viktor Pocedulić](https://github.com/okvik) <sub>&#64;okvik</sub> | **42** | 37 | <sub>Croatia</sub> |
-| 245 | [DenisPav](https://github.com/DenisPav) <sub>&#64;DenisPav</sub> | **42** | 18 | <sub>Zagreb, Croatia</sub> |
-| 246 | [David Takač](https://github.com/davidtakac) <sub>&#64;davidtakac</sub> | **42** | 17 | <sub>Osijek, Croatia</sub> |
-| 247 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **42** | 16 | <sub>Croatia</sub> |
+| 240 | [Sandi Fatic](https://github.com/chefsale) <sub>&#64;chefsale</sub> | **43** | 16 | <sub>Croatia</sub> |
+| 241 | [fj](https://github.com/0xf1a) <sub>&#64;0xf1a</sub> | **43** | 9 | <sub>Zagreb, Croatia</sub> |
+| 242 | [Matija Kovaček](https://github.com/mkovacek) <sub>&#64;mkovacek</sub> | **42** | 121 | <sub>Varaždin, Croatia</sub> |
+| 243 | [Gaurish Thakkar](https://github.com/thak123) <sub>&#64;thak123</sub> | **42** | 80 | <sub>Zagreb</sub> |
+| 244 | [Nikola Begedin](https://github.com/begedin) <sub>&#64;begedin</sub> | **42** | 71 | <sub>Croatia</sub> |
+| 245 | [Viktor Pocedulić](https://github.com/okvik) <sub>&#64;okvik</sub> | **42** | 37 | <sub>Croatia</sub> |
+| 246 | [DenisPav](https://github.com/DenisPav) <sub>&#64;DenisPav</sub> | **42** | 18 | <sub>Zagreb, Croatia</sub> |
+| 247 | [David Takač](https://github.com/davidtakac) <sub>&#64;davidtakac</sub> | **42** | 17 | <sub>Osijek, Croatia</sub> |
 | 248 | [Benjamin Alijagić](https://github.com/benpixel) <sub>&#64;benpixel</sub> | **42** | 9 | <sub>Rijeka, Croatia</sub> |
 | 249 | [Dominik Tomicevic](https://github.com/dtomicevic) <sub>&#64;dtomicevic</sub> | **42** | 9 | <sub>Zagreb, Croatia</sub> |
 | 250 | [Miroslav](https://github.com/schlos) <sub>&#64;schlos</sub> | **41** | 418 | <sub>Zagreb, Croatia</sub> |

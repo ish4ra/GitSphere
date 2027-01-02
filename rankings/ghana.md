@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/champ3oy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/champ3oy/MobileView"><b>champ3oy/MobileView</b></a><br><sub>MobileView is a VS-Code extension that opens a responsive mobile view for testing your apps and websites directly in vs…</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>77</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/abeldzan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abeldzan/harbor"><b>abeldzan/harbor</b></a><br><sub>Docker, Kubernetes, Linux and Windows 11 on your Mac, in one native app.</sub></td>
-<td align="right"><b>71</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
@@ -741,7 +741,7 @@
 | Python | 7 | ████ | 2.2k | #4 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ████ | 828 | #12 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | CSS | 4 | ██▎ | 244 | #48 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
-| C++ | 3 | █▊ | 422 | #15 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
+| C++ | 3 | █▊ | 424 | #15 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | Go | 3 | █▊ | 316 | #36 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | HTML | 2 | █▏ | 182 | #41 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #37 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |

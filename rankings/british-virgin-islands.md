@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/hot-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hot-dao/hot-sdk-js"><b>hot-dao/hot-sdk-js</b></a><br><sub>hot-sdk-js</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">12</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/testnets"><b>OmniFlix/testnets</b></a><br><sub>OmniFlix testnet resources</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">1,221</td>
+<td align="right">1,220</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><img src="https://github.com/flayerlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flayerlabs/flaunchgg-contracts"><b>flayerlabs/flaunchgg-contracts</b></a><br><sub>The ƒlaunch protocol is an innovative platform designed to revolutionize the way memecoins are launched and traded.</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Solidity</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/hot-dao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hot-dao/hot-sdk-js"><b>hot-dao/hot-sdk-js</b></a><br><sub>hot-sdk-js</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -732,12 +732,12 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 25 | ████████ | 411 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
+| TypeScript | 25 | ████████ | 410 | #10 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
 | JavaScript | 16 | █████▏ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
 | Rust | 14 | ████▌ | 331 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
 | No language detected | 9 | ██▉ | 268 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
 | Solidity | 7 | ██▎ | 279 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
-| Shell | 5 | █▋ | 101 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
+| Shell | 5 | █▋ | 101 | #8 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
 | Go | 4 | █▎ | 102 | #12 <a href="https://github.com/OmniFlix/omniflixhub">OmniFlix/omniflixhub</a> |
 | Python | 4 | █▎ | 50 | #18 <a href="https://github.com/OmniFlix/docs">OmniFlix/docs</a> |
 | Java | 2 | ▋ | 30 | #27 <a href="https://github.com/Shadow-Government/MinestomLauncher">Shadow-Government/MinestomLauncher</a> |

@@ -381,59 +381,59 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/yuzhang-zhong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuzhang-zhong/roblox-style-video"><b>yuzhang-zhong/roblox-style-video</b></a><br><sub>Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI…</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">14</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/ERNIEBotHelper"><b>1595901624/ERNIEBotHelper</b></a><br><sub>文心一言助手（油猴脚本）</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/chenjy16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenjy16/go-grpc-kit"><b>chenjy16/go-grpc-kit</b></a><br><sub>A gRPC framework for Go that provides out-of-the-box gRPC service development experience.</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">9</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/HeCC928.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeCC928/shanghai-news-insight"><b>HeCC928/shanghai-news-insight</b></a><br><sub>Interactive Shanghai A-share research terminal with DeepSeek agents, evidence-linked news analysis, and a reproducible…</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/doesprintfwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doesprintfwork/All-in-one-Vanilla-AMD-Hackintosh-Guide"><b>doesprintfwork/All-in-one-Vanilla-AMD-Hackintosh-Guide</b></a><br><sub>The Github Repo of the All-in-one Vanilla AMD Hackintosh Guide</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">13</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/chenjy16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenjy16/gts"><b>chenjy16/gts</b></a><br><sub>全局事务管理</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">37</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/RyanKung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RyanKung/stack"><b>RyanKung/stack</b></a><br><sub>The Python Tool stack (unstable)</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/chunyangnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chunyangnet/ComicPlus_Pure"><b>chunyangnet/ComicPlus&#95;Pure</b></a> <sub>archived</sub><br><sub>A local-first Android comic reader built with Jetpack Compose.</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/yuzhang-zhong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuzhang-zhong/roblox-style-video"><b>yuzhang-zhong/roblox-style-video</b></a><br><sub>Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI…</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">14</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -745,9 +745,9 @@
 | Rust | 2 | ▊ | 860 | #7 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | Makefile | 1 | ▍ | 86 | #48 <a href="https://github.com/Lienol/openwrt-packages">Lienol/openwrt-packages</a> |
 | MATLAB | 1 | ▍ | 83 | #50 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
-| Go | 1 | ▍ | 79 | #53 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
-| Java | 1 | ▍ | 75 | #56 <a href="https://github.com/chenjy16/gts">chenjy16/gts</a> |
-| Kotlin | 1 | ▍ | 71 | #58 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
+| Go | 1 | ▍ | 79 | #54 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
+| Java | 1 | ▍ | 75 | #57 <a href="https://github.com/chenjy16/gts">chenjy16/gts</a> |
+| Kotlin | 1 | ▍ | 71 | #59 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
 | R | 1 | ▍ | 63 | #67 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
 | PHP | 1 | ▍ | 55 | #79 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
 

@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tortuvshin"><b>Turtuvshin Byambaa</b></a><br><sub>&#64;tortuvshin · 1,660 followers</sub></td>
+<td><a href="https://github.com/tortuvshin"><img src="https://avatars.githubusercontent.com/u/9257227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tortuvshin"><b>Turtuvshin Byambaa</b></a><br><sub>&#64;tortuvshin · 1,659 followers</sub></td>
 <td align="right"><b>3,354</b></td>
 <td align="right">3,039</td>
 <td align="right">221</td>
@@ -818,15 +818,6 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/qgmbek"><img src="https://avatars.githubusercontent.com/u/100270972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qgmbek"><b>Qogambek</b></a><br><sub>&#64;qgmbek · 1 followers</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">266</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/Syntax404-coder"><img src="https://avatars.githubusercontent.com/u/111761717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syntax404-coder"><b>Domenic Taganahan</b></a><br><sub>&#64;Syntax404-coder · 3 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">257</td>
@@ -835,11 +826,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Cowrib-maker"><img src="https://avatars.githubusercontent.com/u/313514816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cowrib-maker"><b>Dulguun Erdenebayr</b></a><br><sub>&#64;Cowrib-maker · 0 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">244</td>
 <td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/qgmbek"><img src="https://avatars.githubusercontent.com/u/100270972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qgmbek"><b>Qogambek</b></a><br><sub>&#64;qgmbek · 1 followers</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">264</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

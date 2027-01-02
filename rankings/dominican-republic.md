@@ -545,7 +545,7 @@
 <td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/PocketDex"><b>sgermosen/PocketDex</b></a><br><sub>This is a demo Project of a sample of a pokedex, on this sample, you have: &#42;Backend: Where you create your pokemons, up…</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">43</td>
-<td>Assembly</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by C# (30 repositories)</summary>
+<summary><b>23 languages</b> — led by C# (30 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -744,17 +744,16 @@
 | Shell | 2 | ▌ | 674 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
 | Dart | 2 | ▌ | 188 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
+| Java | 2 | ▌ | 171 | #56 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
 | HTML | 1 | ▎ | 376 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
 | PowerShell | 1 | ▎ | 183 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
 | Objective-C | 1 | ▎ | 162 | #33 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
 | Batchfile | 1 | ▎ | 149 | #34 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
 | Dockerfile | 1 | ▎ | 110 | #48 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |
-| Java | 1 | ▎ | 99 | #56 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
 | Elixir | 1 | ▎ | 95 | #58 <a href="https://github.com/elixirprogrammer/InstagramClonePETAL">elixirprogrammer/InstagramClonePETAL</a> |
 | MQL5 | 1 | ▎ | 87 | #61 <a href="https://github.com/carlosrod723/MQL5-Trading-Bot">carlosrod723/MQL5-Trading-Bot</a> |
 | VBA | 1 | ▎ | 84 | #65 <a href="https://github.com/ws-garcia/VBA-CSV-interface">ws-garcia/VBA-CSV-interface</a> |
 | Kotlin | 1 | ▎ | 74 | #73 <a href="https://github.com/Animetailapp/AniTail">Animetailapp/AniTail</a> |
-| Assembly | 1 | ▎ | 72 | #75 <a href="https://github.com/sgermosen/PocketDex">sgermosen/PocketDex</a> |
 | MAXScript | 1 | ▎ | 65 | #84 <a href="https://github.com/piXelicidio/pxMaxScript">piXelicidio/pxMaxScript</a> |
 
 </details>

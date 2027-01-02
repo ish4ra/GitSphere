@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/cdharris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdharris/flutter_duration_picker"><b>cdharris/flutter&#95;duration&#95;picker</b></a><br><sub>A Flutter Widget for allowing a user to pick a duration (e.g. 5mins, 1h 30mins, etc)</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">48</td>
 <td>Dart</td>
 </tr>
@@ -748,7 +748,7 @@
 | Kotlin | 1 | ▎ | 528 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
 | Jupyter Notebook | 1 | ▎ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
 | TeX | 1 | ▎ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |
-| Dart | 1 | ▎ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |
+| Dart | 1 | ▎ | 76 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |
 | C++ | 1 | ▎ | 46 | #52 <a href="https://github.com/gnosis/dex-zksnarks">gnosis/dex-zksnarks</a> |
 | Nix | 1 | ▎ | 34 | #69 <a href="https://github.com/Holo-Host/hds-releases">Holo-Host/hds-releases</a> |
 | Java | 1 | ▎ | 28 | #82 <a href="https://github.com/quedexnet/java-market-maker">quedexnet/java-market-maker</a> |

@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsirysndr"><b>Tsiry Sandratraina</b></a><br><sub>&#64;tsirysndr · 618 followers</sub></td>
+<td><a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsirysndr"><b>Tsiry Sandratraina</b></a><br><sub>&#64;tsirysndr · 617 followers</sub></td>
 <td align="right"><b>8,673</b></td>
 <td align="right">8,372</td>
 <td align="right">168</td>
@@ -944,7 +944,7 @@
 | 108 | [andrianjaka.tony](https://github.com/Andrianjaka-Tony) <sub>&#64;Andrianjaka-Tony</sub> | **555** | 521 | 21 | 0 | 1 |
 | 109 | [RAMBOLIARISOA Tsihoarana Hasinarivo Bry…](https://github.com/Ram-Bryan) <sub>&#64;Ram-Bryan</sub> | **552** | 507 | 17 | 0 | 0 |
 | 110 | [Steeven](https://github.com/5teeve) <sub>&#64;5teeve</sub> | **551** | 421 | 105 | 2 | 0 |
-| 111 | [CedricRabarijohn](https://github.com/cedricrabarijohn) <sub>&#64;cedricrabarijohn</sub> | **548** | 529 | 0 | 2 | 2 |
+| 111 | [CedricRabarijohn](https://github.com/cedricrabarijohn) <sub>&#64;cedricrabarijohn</sub> | **550** | 530 | 0 | 2 | 2 |
 | 112 | [Sandy Raveloarisoa](https://github.com/Voninkazo) <sub>&#64;Voninkazo</sub> | **546** | 453 | 90 | 0 | 0 |
 | 113 | [Fitiavana Sambatra](https://github.com/GhosTHaise) <sub>&#64;GhosTHaise</sub> | **545** | 401 | 120 | 1 | 0 |
 | 114 | [Djenidi Simple](https://github.com/djenidisimple) <sub>&#64;djenidisimple</sub> | **540** | 445 | 20 | 0 | 45 |
@@ -1055,8 +1055,8 @@
 | 219 | [Sylvio Faneva Randrianarisata](https://github.com/SylvioRand) <sub>&#64;SylvioRand</sub> | **301** | 292 | 0 | 0 | 0 |
 | 220 | [Sullivan Joro RAKOTONIAINA](https://github.com/Sullivan1301) <sub>&#64;Sullivan1301</sub> | **300** | 270 | 25 | 0 | 0 |
 | 221 | [Tomefy Ny Soa Andry Tsiresy Andriamboni…](https://github.com/Tomefy5) <sub>&#64;Tomefy5</sub> | **299** | 287 | 5 | 0 | 0 |
-| 222 | [RASAMIARAMANANA Bryan](https://github.com/bryanRasamy) <sub>&#64;bryanRasamy</sub> | **299** | 226 | 53 | 0 | 0 |
-| 223 | [Antsa](https://github.com/Nyndow) <sub>&#64;Nyndow</sub> | **298** | 264 | 10 | 0 | 5 |
+| 222 | [Antsa](https://github.com/Nyndow) <sub>&#64;Nyndow</sub> | **298** | 264 | 10 | 0 | 5 |
+| 223 | [RASAMIARAMANANA Bryan](https://github.com/bryanRasamy) <sub>&#64;bryanRasamy</sub> | **298** | 225 | 53 | 0 | 0 |
 | 224 | [RAKOTOVAO Safidison Jean](https://github.com/safidison) <sub>&#64;safidison</sub> | **292** | 292 | 0 | 0 | 0 |
 | 225 | [RAKOTONIRINA Manankasina Nomentsoa](https://github.com/Nouments) <sub>&#64;Nouments</sub> | **292** | 255 | 24 | 0 | 0 |
 | 226 | [Herimamy Naval](https://github.com/Herimamy12) <sub>&#64;Herimamy12</sub> | **289** | 276 | 6 | 0 | 0 |

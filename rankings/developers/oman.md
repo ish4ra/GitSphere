@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
 
 </div>
 
@@ -1022,9 +1022,9 @@
 | 380 | [Mohammed](https://github.com/UncCodes) <sub>&#64;UncCodes</sub> | **5** | 3 | <sub>Muscat, Oman</sub> |
 | 381 | [Hamed Al-Shukri](https://github.com/hamed-alshukri) <sub>&#64;hamed-alshukri</sub> | **5** | 1 | <sub>Muscat, Oman</sub> |
 | 382 | [Maher Al Shokry](https://github.com/MaherAlShokry) <sub>&#64;MaherAlShokry</sub> | **5** | 1 | <sub>Oman</sub> |
-| 383 | [omar-alsuleimani](https://github.com/omar-alsuleimani) <sub>&#64;omar-alsuleimani</sub> | **5** | 1 | <sub>Oman</sub> |
-| 384 | [Trans Gulf Information Technology](https://github.com/TGIT-OMAN) <sub>&#64;TGIT-OMAN</sub> | **5** | 1 | <sub>Oman</sub> |
-| 385 | [Khalid Ahmed Abdul Rahman Al Zidjali](https://github.com/khalidaou) <sub>&#64;khalidaou</sub> | **5** | 0 | <sub>Oman, Muscat</sub> |
+| 383 | [Trans Gulf Information Technology](https://github.com/TGIT-OMAN) <sub>&#64;TGIT-OMAN</sub> | **5** | 1 | <sub>Oman</sub> |
+| 384 | [Khalid Ahmed Abdul Rahman Al Zidjali](https://github.com/khalidaou) <sub>&#64;khalidaou</sub> | **5** | 0 | <sub>Oman, Muscat</sub> |
+| 385 | [omar-alsuleimani](https://github.com/omar-alsuleimani) <sub>&#64;omar-alsuleimani</sub> | **5** | 0 | <sub>Oman</sub> |
 | 386 | [Khaild alhadi](https://github.com/khaildalhadil) <sub>&#64;khaildalhadil</sub> | **4** | 170 | <sub>Oman</sub> |
 | 387 | [Wala Almawali](https://github.com/WalaAlmawali) <sub>&#64;WalaAlmawali</sub> | **4** | 61 | <sub>Oman</sub> |
 | 388 | [Hajar Alfarsi](https://github.com/Hajar2000Alfarsi) <sub>&#64;Hajar2000Alfarsi</sub> | **4** | 59 | <sub>Oman</sub> |

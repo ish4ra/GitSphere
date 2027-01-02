@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KP.json">JSON</a>
 
 </div>
 
@@ -138,13 +138,13 @@
 <td align="right">17</td>
 <td><img src="https://github.com/EwingYangs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EwingYangs/notion-flomo"><b>EwingYangs/notion-flomo</b></a><br><sub>flomo同步到notion</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/lijiaxing1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lijiaxing1997/AIPPT"><b>lijiaxing1997/AIPPT</b></a><br><sub>vibe coding 一天搓出来的利用nano创作PPT的小工具。</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
@@ -740,7 +740,7 @@
 | C | 4 | █▎ | 18 | #61 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
 | Kotlin | 3 | ▉ | 270 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
 | Rust | 3 | ▉ | 139 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
-| TypeScript | 3 | ▉ | 86 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
+| TypeScript | 3 | ▉ | 87 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
 | HTML | 3 | ▉ | 15 | #57 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |
 | Objective-C | 2 | ▋ | 375 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
 | C++ | 2 | ▋ | 97 | #12 <a href="https://github.com/94q/valorant-internal">94q/valorant-internal</a> |

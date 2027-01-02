@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>695</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>695</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LA.json">JSON</a>
 
 </div>
 
@@ -1033,34 +1033,34 @@
 | 391 | [Nilun Vanhnala](https://github.com/LunNinG23) <sub>&#64;LunNinG23</sub> | **1** | 1 | <sub>Laos, Vientiane</sub> |
 | 392 | [Mirai Code Studio](https://github.com/miraicodestudio) <sub>&#64;miraicodestudio</sub> | **1** | 1 | <sub>Vientiane, Laos</sub> |
 | 393 | [Molydar](https://github.com/Molydar) <sub>&#64;Molydar</sub> | **1** | 1 | <sub>Laos</sub> |
-| 394 | [namkhongn](https://github.com/namkhongn) <sub>&#64;namkhongn</sub> | **1** | 1 | <sub>Laos</sub> |
-| 395 | [phailin](https://github.com/phailin1994) <sub>&#64;phailin1994</sub> | **1** | 1 | <sub>laos</sub> |
-| 396 | [kitahata](https://github.com/revlaos) <sub>&#64;revlaos</sub> | **1** | 1 | <sub>champasak, laos</sub> |
-| 397 | [Sengsol](https://github.com/Sengsouly5749) <sub>&#64;Sengsouly5749</sub> | **1** | 1 | <sub>Laos</sub> |
-| 398 | [somphounvang](https://github.com/somphounvang) <sub>&#64;somphounvang</sub> | **1** | 1 | <sub>Vientiane</sub> |
-| 399 | [Sonemexai](https://github.com/Sonemexai) <sub>&#64;Sonemexai</sub> | **1** | 1 | <sub>Vientiane</sub> |
-| 400 | [Thavone](https://github.com/Tawom) <sub>&#64;Tawom</sub> | **1** | 1 | <sub>Laos</sub> |
-| 401 | [Touher&#95;programing](https://github.com/touher) <sub>&#64;touher</sub> | **1** | 1 | <sub>Laos</sub> |
-| 402 | [tuebels](https://github.com/tuebels) <sub>&#64;tuebels</sub> | **1** | 1 | <sub>Vientiane</sub> |
-| 403 | [Jib Vilaphone B](https://github.com/vilaphone) <sub>&#64;vilaphone</sub> | **1** | 1 | <sub>Vientiane, Laos</sub> |
-| 404 | [xengya](https://github.com/XengyaTONGXENG) <sub>&#64;XengyaTONGXENG</sub> | **1** | 1 | <sub>laos</sub> |
-| 405 | [Lomon Sihalath](https://github.com/arnfar) <sub>&#64;arnfar</sub> | **1** | 0 | <sub>Laos</sub> |
-| 406 | [Adam Eve](https://github.com/avaradam2020) <sub>&#64;avaradam2020</sub> | **1** | 0 | <sub>Laos</sub> |
-| 407 | [Tita](https://github.com/ayongta-oss) <sub>&#64;ayongta-oss</sub> | **1** | 0 | <sub>Laos</sub> |
-| 408 | [Bounlald20199](https://github.com/Bounlald20199) <sub>&#64;Bounlald20199</sub> | **1** | 0 | <sub>Vientiane Laos</sub> |
-| 409 | [C-t-p-h-w72bot](https://github.com/C-t-p-h-w72bot) <sub>&#64;C-t-p-h-w72bot</sub> | **1** | 0 | <sub>Laos</sub> |
-| 410 | [ClashDarZar](https://github.com/ClashDarzar) <sub>&#64;ClashDarzar</sub> | **1** | 0 | <sub>Laos</sub> |
-| 411 | [Golf ✅](https://github.com/Golf-klk) <sub>&#64;Golf-klk</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
-| 412 | [Jimmy Inthavong](https://github.com/jimmintha) <sub>&#64;jimmintha</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
-| 413 | [Jupiter Tech Laos](https://github.com/jupiterlaos) <sub>&#64;jupiterlaos</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
-| 414 | [matsaya](https://github.com/khamsytha) <sub>&#64;khamsytha</sub> | **1** | 0 | <sub>LAOS</sub> |
-| 415 | [Lao Mobile Money Developer](https://github.com/laomobilemoney) <sub>&#64;laomobilemoney</sub> | **1** | 0 | <sub>Vientiane</sub> |
-| 416 | [laooddoo](https://github.com/laooddoo) <sub>&#64;laooddoo</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
-| 417 | [LyLy](https://github.com/lyly5313) <sub>&#64;lyly5313</sub> | **1** | 0 | <sub>Laos</sub> |
-| 418 | [MNDz](https://github.com/Mawinith) <sub>&#64;Mawinith</sub> | **1** | 0 | <sub>Muang Hongsa, Laos</sub> |
-| 419 | [MBL Derek](https://github.com/MBL-derek) <sub>&#64;MBL-derek</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
-| 420 | [mm1398](https://github.com/most-1398) <sub>&#64;most-1398</sub> | **1** | 0 | <sub>laos</sub> |
-| 421 | [MTonz-2](https://github.com/MTonz-2) <sub>&#64;MTonz-2</sub> | **1** | 0 | <sub>LAOS</sub> |
+| 394 | [MTonz-2](https://github.com/MTonz-2) <sub>&#64;MTonz-2</sub> | **1** | 1 | <sub>LAOS</sub> |
+| 395 | [namkhongn](https://github.com/namkhongn) <sub>&#64;namkhongn</sub> | **1** | 1 | <sub>Laos</sub> |
+| 396 | [phailin](https://github.com/phailin1994) <sub>&#64;phailin1994</sub> | **1** | 1 | <sub>laos</sub> |
+| 397 | [kitahata](https://github.com/revlaos) <sub>&#64;revlaos</sub> | **1** | 1 | <sub>champasak, laos</sub> |
+| 398 | [Sengsol](https://github.com/Sengsouly5749) <sub>&#64;Sengsouly5749</sub> | **1** | 1 | <sub>Laos</sub> |
+| 399 | [somphounvang](https://github.com/somphounvang) <sub>&#64;somphounvang</sub> | **1** | 1 | <sub>Vientiane</sub> |
+| 400 | [Sonemexai](https://github.com/Sonemexai) <sub>&#64;Sonemexai</sub> | **1** | 1 | <sub>Vientiane</sub> |
+| 401 | [Thavone](https://github.com/Tawom) <sub>&#64;Tawom</sub> | **1** | 1 | <sub>Laos</sub> |
+| 402 | [Touher&#95;programing](https://github.com/touher) <sub>&#64;touher</sub> | **1** | 1 | <sub>Laos</sub> |
+| 403 | [tuebels](https://github.com/tuebels) <sub>&#64;tuebels</sub> | **1** | 1 | <sub>Vientiane</sub> |
+| 404 | [Jib Vilaphone B](https://github.com/vilaphone) <sub>&#64;vilaphone</sub> | **1** | 1 | <sub>Vientiane, Laos</sub> |
+| 405 | [xengya](https://github.com/XengyaTONGXENG) <sub>&#64;XengyaTONGXENG</sub> | **1** | 1 | <sub>laos</sub> |
+| 406 | [Lomon Sihalath](https://github.com/arnfar) <sub>&#64;arnfar</sub> | **1** | 0 | <sub>Laos</sub> |
+| 407 | [Adam Eve](https://github.com/avaradam2020) <sub>&#64;avaradam2020</sub> | **1** | 0 | <sub>Laos</sub> |
+| 408 | [Tita](https://github.com/ayongta-oss) <sub>&#64;ayongta-oss</sub> | **1** | 0 | <sub>Laos</sub> |
+| 409 | [Bounlald20199](https://github.com/Bounlald20199) <sub>&#64;Bounlald20199</sub> | **1** | 0 | <sub>Vientiane Laos</sub> |
+| 410 | [C-t-p-h-w72bot](https://github.com/C-t-p-h-w72bot) <sub>&#64;C-t-p-h-w72bot</sub> | **1** | 0 | <sub>Laos</sub> |
+| 411 | [ClashDarZar](https://github.com/ClashDarzar) <sub>&#64;ClashDarzar</sub> | **1** | 0 | <sub>Laos</sub> |
+| 412 | [Golf ✅](https://github.com/Golf-klk) <sub>&#64;Golf-klk</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
+| 413 | [Jimmy Inthavong](https://github.com/jimmintha) <sub>&#64;jimmintha</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
+| 414 | [Jupiter Tech Laos](https://github.com/jupiterlaos) <sub>&#64;jupiterlaos</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
+| 415 | [matsaya](https://github.com/khamsytha) <sub>&#64;khamsytha</sub> | **1** | 0 | <sub>LAOS</sub> |
+| 416 | [Lao Mobile Money Developer](https://github.com/laomobilemoney) <sub>&#64;laomobilemoney</sub> | **1** | 0 | <sub>Vientiane</sub> |
+| 417 | [laooddoo](https://github.com/laooddoo) <sub>&#64;laooddoo</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
+| 418 | [LyLy](https://github.com/lyly5313) <sub>&#64;lyly5313</sub> | **1** | 0 | <sub>Laos</sub> |
+| 419 | [MNDz](https://github.com/Mawinith) <sub>&#64;Mawinith</sub> | **1** | 0 | <sub>Muang Hongsa, Laos</sub> |
+| 420 | [MBL Derek](https://github.com/MBL-derek) <sub>&#64;MBL-derek</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
+| 421 | [mm1398](https://github.com/most-1398) <sub>&#64;most-1398</sub> | **1** | 0 | <sub>laos</sub> |
 | 422 | [Sang](https://github.com/Oudomsing34) <sub>&#64;Oudomsing34</sub> | **1** | 0 | <sub>Laos</sub> |
 | 423 | [Palamy Changleuxai](https://github.com/Palamychang) <sub>&#64;Palamychang</sub> | **1** | 0 | <sub>Vientiane, Laos</sub> |
 | 424 | [Pelez Kung](https://github.com/pelez59) <sub>&#64;pelez59</sub> | **1** | 0 | <sub>Laos</sub> |

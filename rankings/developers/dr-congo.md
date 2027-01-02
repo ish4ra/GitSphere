@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CD.json">JSON</a>
 
 </div>
 
@@ -1001,7 +1001,7 @@
 | 359 | [PatriceKalwira](https://github.com/PatriceRoot) <sub>&#64;PatriceRoot</sub> | **7** | 27 | <sub>Goma, DRC</sub> |
 | 360 | [Yanice](https://github.com/yanicemdl04) <sub>&#64;yanicemdl04</sub> | **7** | 27 | <sub>Kinshasa\DRC</sub> |
 | 361 | [Benjamin Tondase](https://github.com/BenNdase) <sub>&#64;BenNdase</sub> | **7** | 26 | <sub>Kinshasa, DR Congo</sub> |
-| 362 | [Yohanan Miteo](https://github.com/elYoha17) <sub>&#64;elYoha17</sub> | **7** | 24 | <sub>Kinshasa</sub> |
+| 362 | [Yohanan Miteo](https://github.com/elYoha17) <sub>&#64;elYoha17</sub> | **7** | 25 | <sub>Kinshasa</sub> |
 | 363 | [Vankembo](https://github.com/medivankembo) <sub>&#64;medivankembo</sub> | **7** | 24 | <sub>Kinshasa/DRC</sub> |
 | 364 | [StifflerPino](https://github.com/JospinKanane) <sub>&#64;JospinKanane</sub> | **7** | 22 | <sub>Gome DRC</sub> |
 | 365 | [MichMav](https://github.com/hakashimav) <sub>&#64;hakashimav</sub> | **7** | 21 | <sub>RD Congo / Kinshasa</sub> |
@@ -1353,11 +1353,11 @@
 | 703 | [Henock BARAKAEL](https://github.com/henockbarakael) <sub>&#64;henockbarakael</sub> | **2** | 23 | <sub>Kinshasa-DRC</sub> |
 | 704 | [nehemie](https://github.com/nehemie98) <sub>&#64;nehemie98</sub> | **2** | 22 | <sub>butembo DRC</sub> |
 | 705 | [Abdoullah MAYUNDO](https://github.com/Abdoullahmayundo) <sub>&#64;Abdoullahmayundo</sub> | **2** | 21 | <sub>Kinshasa</sub> |
-| 706 | [Bertin Selendo](https://github.com/bertinselendo) <sub>&#64;bertinselendo</sub> | **2** | 21 | <sub>Kinshasa</sub> |
-| 707 | [Jonathan Bowa (JLesuperb)](https://github.com/JLesuperb) <sub>&#64;JLesuperb</sub> | **2** | 21 | <sub>Kinshasa</sub> |
-| 708 | [Victoire Seburiri](https://github.com/victoire-sebu) <sub>&#64;victoire-sebu</sub> | **2** | 21 | <sub>Kinshasa/RDC</sub> |
-| 709 | [Isaac Onek](https://github.com/isaaconekongalobobo) <sub>&#64;isaaconekongalobobo</sub> | **2** | 20 | <sub>Kinshasa</sub> |
-| 710 | [Benjamin Kabeya](https://github.com/Benjamin-Bukasa) <sub>&#64;Benjamin-Bukasa</sub> | **2** | 19 | <sub>Kinshasa</sub> |
+| 706 | [Benjamin Kabeya](https://github.com/Benjamin-Bukasa) <sub>&#64;Benjamin-Bukasa</sub> | **2** | 21 | <sub>Kinshasa</sub> |
+| 707 | [Bertin Selendo](https://github.com/bertinselendo) <sub>&#64;bertinselendo</sub> | **2** | 21 | <sub>Kinshasa</sub> |
+| 708 | [Isaac Onek](https://github.com/isaaconekongalobobo) <sub>&#64;isaaconekongalobobo</sub> | **2** | 21 | <sub>Kinshasa</sub> |
+| 709 | [Jonathan Bowa (JLesuperb)](https://github.com/JLesuperb) <sub>&#64;JLesuperb</sub> | **2** | 21 | <sub>Kinshasa</sub> |
+| 710 | [Victoire Seburiri](https://github.com/victoire-sebu) <sub>&#64;victoire-sebu</sub> | **2** | 21 | <sub>Kinshasa/RDC</sub> |
 | 711 | [Ely Kik](https://github.com/ElyxKik) <sub>&#64;ElyxKik</sub> | **2** | 19 | <sub>Kinshasa</sub> |
 | 712 | [Mbiya-Ngandu Luboya, Henri](https://github.com/hmbiyangandu) <sub>&#64;hmbiyangandu</sub> | **2** | 19 | <sub>Kinshasa/Ngaliema</sub> |
 | 713 | [JOSUE BONDO](https://github.com/Josuebondo) <sub>&#64;Josuebondo</sub> | **2** | 19 | <sub>kinshasa</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;9.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CI.json">JSON</a>
 
 </div>
 
@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/detygon"><img src="https://avatars.githubusercontent.com/u/25983025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detygon"><b>Salomon Dion</b></a><br><sub>&#64;detygon</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">5</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/Sedrickgael"><img src="https://avatars.githubusercontent.com/u/36696703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sedrickgael"><b>Sédrick Gael KOUAGNI</b></a><br><sub>&#64;Sedrickgael</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">93</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yaya12085"><b>Yaya Mohamed</b></a><br><sub>&#64;Yaya12085</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">45</td>
 <td><sub>Côte d&#39;Ivoire, Abidjan</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/detygon"><img src="https://avatars.githubusercontent.com/u/25983025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detygon"><b>Salomon Dion</b></a><br><sub>&#64;detygon</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">5</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Bino26"><img src="https://avatars.githubusercontent.com/u/81714858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bino26"><b>M&#39;BAYI YANN BANGAH(BINO)</b></a><br><sub>&#64;Bino26</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">63</td>
 <td><sub>Abidjan, Côte D’Ivoire</sub></td>
 </tr>

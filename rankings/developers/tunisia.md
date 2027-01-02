@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TN.json">JSON</a>
 
 </div>
 
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi</sub></td>
-<td align="right"><b>3,629</b></td>
+<td align="right"><b>3,628</b></td>
 <td align="right">57</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,294</b></td>
+<td align="right"><b>3,293</b></td>
 <td align="right">97</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/mn-youssef"><img src="https://avatars.githubusercontent.com/u/30174428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mn-youssef"><b>mansouri youssef</b></a><br><sub>&#64;mn-youssef</sub></td>
-<td align="right"><b>643</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">91</td>
 <td><sub>tunisia</sub></td>
 </tr>
@@ -779,7 +779,7 @@
 | 145 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **104** | 49 | <sub>Tunisia</sub> |
 | 146 | [Eya Laouini](https://github.com/Eya-Laouini) <sub>&#64;Eya-Laouini</sub> | **104** | 19 | <sub>Tunisia</sub> |
 | 147 | [bettaieb](https://github.com/medalibettaieb) <sub>&#64;medalibettaieb</sub> | **103** | 251 | <sub>Tunis</sub> |
-| 148 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **102** | 43 | <sub>Tunis, Tunisia</sub> |
+| 148 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **102** | 40 | <sub>Tunis, Tunisia</sub> |
 | 149 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
 | 150 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 518 | <sub>Tunisia</sub> |
 | 151 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **101** | 44 | <sub>Tunisia</sub> |
@@ -1232,40 +1232,40 @@
 | 582 | [Ghali](https://github.com/ghaliano) <sub>&#64;ghaliano</sub> | **28** | 62 | <sub>Tunisia</sub> |
 | 583 | [Khaled Adrani](https://github.com/khaledadrani) <sub>&#64;khaledadrani</sub> | **28** | 58 | <sub>Aryanah, Tunisia</sub> |
 | 584 | [Hichem AL-ABBASSI , هشام العبّاسي](https://github.com/Hichem-elAbassi) <sub>&#64;Hichem-elAbassi</sub> | **28** | 56 | <sub>Tunis,Tunisia</sub> |
-| 585 | [Iheb khaldi](https://github.com/khaldi505) <sub>&#64;khaldi505</sub> | **28** | 51 | <sub>Tunisia</sub> |
-| 586 | [Ahmed bel haj boubaker](https://github.com/Ahmed-bel-haj-boubaker) <sub>&#64;Ahmed-bel-haj-boubaker</sub> | **28** | 50 | <sub>Tunis</sub> |
-| 587 | [Wassim](https://github.com/Wassim-Rached) <sub>&#64;Wassim-Rached</sub> | **28** | 50 | <sub>Tunisia</sub> |
-| 588 | [RK-Hub](https://github.com/RaedKharrat) <sub>&#64;RaedKharrat</sub> | **28** | 43 | <sub>Tunisia</sub> |
-| 589 | [MoezKouni](https://github.com/MoezKouni) <sub>&#64;MoezKouni</sub> | **28** | 42 | <sub>Tunisia</sub> |
-| 590 | [Ghassen Ahmed](https://github.com/GhassenAhmed) <sub>&#64;GhassenAhmed</sub> | **28** | 38 | <sub>Tunisia</sub> |
-| 591 | [Mehdi Khalfallah](https://github.com/Mehdi-KHALFALLAH) <sub>&#64;Mehdi-KHALFALLAH</sub> | **28** | 37 | <sub>Tunisia</sub> |
-| 592 | [saif eddine romdhane](https://github.com/saifEddineR) <sub>&#64;saifEddineR</sub> | **28** | 33 | <sub>Monastir, Tunisia</sub> |
-| 593 | [B.Karim](https://github.com/Karim-bz) <sub>&#64;Karim-bz</sub> | **28** | 31 | <sub>Tunisia</sub> |
-| 594 | [Aziz benhmida](https://github.com/Aziz-bh) <sub>&#64;Aziz-bh</sub> | **28** | 30 | <sub>Tunisia ,Tunis</sub> |
-| 595 | [LEBIAN Wilfried](https://github.com/LebianWill) <sub>&#64;LebianWill</sub> | **28** | 29 | <sub>Tunisia</sub> |
-| 596 | [houda](https://github.com/Houdalar) <sub>&#64;Houdalar</sub> | **28** | 28 | <sub>tunisia</sub> |
-| 597 | [Baha Manai](https://github.com/BahaManai) <sub>&#64;BahaManai</sub> | **28** | 26 | <sub>Tunis, Tunisia</sub> |
-| 598 | [Mohamed Adem Bel Hadj Amor](https://github.com/MedAdemBHA) <sub>&#64;MedAdemBHA</sub> | **28** | 25 | <sub>Tunisia</sub> |
-| 599 | [Mohamed Ben Attia](https://github.com/mohamedbenattia99) <sub>&#64;mohamedbenattia99</sub> | **28** | 25 | <sub>Tunisia</sub> |
-| 600 | [Abdelwaheb Bouchahwa](https://github.com/Abdelwahebbch) <sub>&#64;Abdelwahebbch</sub> | **28** | 24 | <sub>Sfax, Tunisia</sub> |
-| 601 | [anas cherni](https://github.com/anas-cherni) <sub>&#64;anas-cherni</sub> | **28** | 21 | <sub>Tunisia</sub> |
-| 602 | [Mouhib Ben nasser](https://github.com/meowhib) <sub>&#64;meowhib</sub> | **28** | 19 | <sub>Tunisia</sub> |
-| 603 | [Chedly Hammami](https://github.com/ChedlyHammami) <sub>&#64;ChedlyHammami</sub> | **28** | 15 | <sub>Tunisia</sub> |
-| 604 | [Ahmed Aouinti](https://github.com/ahmed-aouinti) <sub>&#64;ahmed-aouinti</sub> | **28** | 14 | <sub>Tunisia</sub> |
-| 605 | [Mohamed Amine Jabou](https://github.com/MeDjb10) <sub>&#64;MeDjb10</sub> | **28** | 8 | <sub>Tunis, Tunisia</sub> |
-| 606 | [Raouf Rhimi](https://github.com/Raouf-Rhimi) <sub>&#64;Raouf-Rhimi</sub> | **28** | 5 | <sub>Tunis</sub> |
-| 607 | [Nesrine Marouani](https://github.com/Nessrinee) <sub>&#64;Nessrinee</sub> | **28** | 4 | <sub>Tunisia</sub> |
-| 608 | [toutouastro](https://github.com/toutouastro) <sub>&#64;toutouastro</sub> | **28** | 3 | <sub>Tunisia</sub> |
-| 609 | [hollowcoder](https://github.com/asma-rezgui-prog) <sub>&#64;asma-rezgui-prog</sub> | **28** | 0 | <sub>Tunis,Tunisia</sub> |
-| 610 | [Youssef Omar Bouden](https://github.com/blacksoxx) <sub>&#64;blacksoxx</sub> | **27** | 158 | <sub>Tunis, Tunisia</sub> |
-| 611 | [Azer Ben Azzouz](https://github.com/Azerbenazzouz) <sub>&#64;Azerbenazzouz</sub> | **27** | 146 | <sub>tunisia,ben&#95;arous,madina&#95;jadida1</sub> |
-| 612 | [Azouzi Sofien](https://github.com/Sofdroid) <sub>&#64;Sofdroid</sub> | **27** | 120 | <sub>tunisia</sub> |
-| 613 | [Rayen Mehrez](https://github.com/rayenmehrez77) <sub>&#64;rayenmehrez77</sub> | **27** | 111 | <sub>Tunisia</sub> |
-| 614 | [FirasLatrech](https://github.com/FirasLatrech) <sub>&#64;FirasLatrech</sub> | **27** | 88 | <sub>Tunisia</sub> |
-| 615 | [Ronice Yemeli](https://github.com/roniceyemeli) <sub>&#64;roniceyemeli</sub> | **27** | 81 | <sub>Tunisia</sub> |
-| 616 | [Anas](https://github.com/anasbn3issa) <sub>&#64;anasbn3issa</sub> | **27** | 71 | <sub>Tunisia</sub> |
-| 617 | [ImedZenned](https://github.com/ImedZnd) <sub>&#64;ImedZnd</sub> | **27** | 60 | <sub>Tunisia</sub> |
-| 618 | [Ines](https://github.com/chanbiines) <sub>&#64;chanbiines</sub> | **27** | 51 | <sub>Tunisia</sub> |
+| 585 | [Ahmed bel haj boubaker](https://github.com/Ahmed-bel-haj-boubaker) <sub>&#64;Ahmed-bel-haj-boubaker</sub> | **28** | 50 | <sub>Tunis</sub> |
+| 586 | [Wassim](https://github.com/Wassim-Rached) <sub>&#64;Wassim-Rached</sub> | **28** | 50 | <sub>Tunisia</sub> |
+| 587 | [RK-Hub](https://github.com/RaedKharrat) <sub>&#64;RaedKharrat</sub> | **28** | 43 | <sub>Tunisia</sub> |
+| 588 | [MoezKouni](https://github.com/MoezKouni) <sub>&#64;MoezKouni</sub> | **28** | 42 | <sub>Tunisia</sub> |
+| 589 | [Ghassen Ahmed](https://github.com/GhassenAhmed) <sub>&#64;GhassenAhmed</sub> | **28** | 38 | <sub>Tunisia</sub> |
+| 590 | [Mehdi Khalfallah](https://github.com/Mehdi-KHALFALLAH) <sub>&#64;Mehdi-KHALFALLAH</sub> | **28** | 37 | <sub>Tunisia</sub> |
+| 591 | [saif eddine romdhane](https://github.com/saifEddineR) <sub>&#64;saifEddineR</sub> | **28** | 33 | <sub>Monastir, Tunisia</sub> |
+| 592 | [B.Karim](https://github.com/Karim-bz) <sub>&#64;Karim-bz</sub> | **28** | 31 | <sub>Tunisia</sub> |
+| 593 | [Aziz benhmida](https://github.com/Aziz-bh) <sub>&#64;Aziz-bh</sub> | **28** | 30 | <sub>Tunisia ,Tunis</sub> |
+| 594 | [LEBIAN Wilfried](https://github.com/LebianWill) <sub>&#64;LebianWill</sub> | **28** | 29 | <sub>Tunisia</sub> |
+| 595 | [houda](https://github.com/Houdalar) <sub>&#64;Houdalar</sub> | **28** | 28 | <sub>tunisia</sub> |
+| 596 | [Baha Manai](https://github.com/BahaManai) <sub>&#64;BahaManai</sub> | **28** | 26 | <sub>Tunis, Tunisia</sub> |
+| 597 | [Mohamed Adem Bel Hadj Amor](https://github.com/MedAdemBHA) <sub>&#64;MedAdemBHA</sub> | **28** | 25 | <sub>Tunisia</sub> |
+| 598 | [Mohamed Ben Attia](https://github.com/mohamedbenattia99) <sub>&#64;mohamedbenattia99</sub> | **28** | 25 | <sub>Tunisia</sub> |
+| 599 | [Abdelwaheb Bouchahwa](https://github.com/Abdelwahebbch) <sub>&#64;Abdelwahebbch</sub> | **28** | 24 | <sub>Sfax, Tunisia</sub> |
+| 600 | [anas cherni](https://github.com/anas-cherni) <sub>&#64;anas-cherni</sub> | **28** | 21 | <sub>Tunisia</sub> |
+| 601 | [Mouhib Ben nasser](https://github.com/meowhib) <sub>&#64;meowhib</sub> | **28** | 19 | <sub>Tunisia</sub> |
+| 602 | [Chedly Hammami](https://github.com/ChedlyHammami) <sub>&#64;ChedlyHammami</sub> | **28** | 15 | <sub>Tunisia</sub> |
+| 603 | [Ahmed Aouinti](https://github.com/ahmed-aouinti) <sub>&#64;ahmed-aouinti</sub> | **28** | 14 | <sub>Tunisia</sub> |
+| 604 | [Mohamed Amine Jabou](https://github.com/MeDjb10) <sub>&#64;MeDjb10</sub> | **28** | 8 | <sub>Tunis, Tunisia</sub> |
+| 605 | [Raouf Rhimi](https://github.com/Raouf-Rhimi) <sub>&#64;Raouf-Rhimi</sub> | **28** | 5 | <sub>Tunis</sub> |
+| 606 | [Nesrine Marouani](https://github.com/Nessrinee) <sub>&#64;Nessrinee</sub> | **28** | 4 | <sub>Tunisia</sub> |
+| 607 | [toutouastro](https://github.com/toutouastro) <sub>&#64;toutouastro</sub> | **28** | 3 | <sub>Tunisia</sub> |
+| 608 | [hollowcoder](https://github.com/asma-rezgui-prog) <sub>&#64;asma-rezgui-prog</sub> | **28** | 0 | <sub>Tunis,Tunisia</sub> |
+| 609 | [Youssef Omar Bouden](https://github.com/blacksoxx) <sub>&#64;blacksoxx</sub> | **27** | 158 | <sub>Tunis, Tunisia</sub> |
+| 610 | [Azer Ben Azzouz](https://github.com/Azerbenazzouz) <sub>&#64;Azerbenazzouz</sub> | **27** | 146 | <sub>tunisia,ben&#95;arous,madina&#95;jadida1</sub> |
+| 611 | [Azouzi Sofien](https://github.com/Sofdroid) <sub>&#64;Sofdroid</sub> | **27** | 120 | <sub>tunisia</sub> |
+| 612 | [Rayen Mehrez](https://github.com/rayenmehrez77) <sub>&#64;rayenmehrez77</sub> | **27** | 111 | <sub>Tunisia</sub> |
+| 613 | [FirasLatrech](https://github.com/FirasLatrech) <sub>&#64;FirasLatrech</sub> | **27** | 88 | <sub>Tunisia</sub> |
+| 614 | [Ronice Yemeli](https://github.com/roniceyemeli) <sub>&#64;roniceyemeli</sub> | **27** | 81 | <sub>Tunisia</sub> |
+| 615 | [Anas](https://github.com/anasbn3issa) <sub>&#64;anasbn3issa</sub> | **27** | 71 | <sub>Tunisia</sub> |
+| 616 | [ImedZenned](https://github.com/ImedZnd) <sub>&#64;ImedZnd</sub> | **27** | 60 | <sub>Tunisia</sub> |
+| 617 | [Ines](https://github.com/chanbiines) <sub>&#64;chanbiines</sub> | **27** | 51 | <sub>Tunisia</sub> |
+| 618 | [Iheb khaldi](https://github.com/khaldi505) <sub>&#64;khaldi505</sub> | **27** | 51 | <sub>Tunisia</sub> |
 | 619 | [Yassine Mathlouthi](https://github.com/yassine-mathlouthi) <sub>&#64;yassine-mathlouthi</sub> | **27** | 47 | <sub>Tunis</sub> |
 | 620 | [mouhib](https://github.com/mmouhib) <sub>&#64;mmouhib</sub> | **27** | 43 | <sub>tunis</sub> |
 | 621 | [adam chiha](https://github.com/ChihaAdam) <sub>&#64;ChihaAdam</sub> | **27** | 42 | <sub>tunisia</sub> |
@@ -1480,8 +1480,8 @@
 | 822 | [Mohamed Amine Bouali](https://github.com/CASANOVA660) <sub>&#64;CASANOVA660</sub> | **20** | 39 | <sub>Tunisia</sub> |
 | 823 | [Ahmed Mlaouhia](https://github.com/ahmedmlaouhia) <sub>&#64;ahmedmlaouhia</sub> | **20** | 38 | <sub>Tunisia</sub> |
 | 824 | [Raid Thabet](https://github.com/RaidThabet) <sub>&#64;RaidThabet</sub> | **20** | 38 | <sub>Tunisia</sub> |
-| 825 | [Anas](https://github.com/AnasGhrab) <sub>&#64;AnasGhrab</sub> | **20** | 32 | <sub>Tunis</sub> |
-| 826 | [Sami RAJICHI](https://github.com/sami-rajichi) <sub>&#64;sami-rajichi</sub> | **20** | 32 | <sub>Mahdia, Tunisia</sub> |
+| 825 | [Sami RAJICHI](https://github.com/sami-rajichi) <sub>&#64;sami-rajichi</sub> | **20** | 33 | <sub>Mahdia, Tunisia</sub> |
+| 826 | [Anas](https://github.com/AnasGhrab) <sub>&#64;AnasGhrab</sub> | **20** | 32 | <sub>Tunis</sub> |
 | 827 | [Mohamed Ali Chakhari](https://github.com/medalichakhari) <sub>&#64;medalichakhari</sub> | **20** | 30 | <sub>Tunisia</sub> |
 | 828 | [Mokhles Benna](https://github.com/MokhlesBenna) <sub>&#64;MokhlesBenna</sub> | **20** | 30 | <sub>Tunisia</sub> |
 | 829 | [Azlouk Ahmed](https://github.com/Azlouk-Ahmed) <sub>&#64;Azlouk-Ahmed</sub> | **20** | 29 | <sub>tunisia</sub> |

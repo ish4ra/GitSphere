@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,121 followers</sub></td>
+<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,120 followers</sub></td>
 <td align="right"><b>13,143</b></td>
 <td align="right">9,408</td>
 <td align="right">2,019</td>
@@ -1195,20 +1195,20 @@
 | 351 | [Kənan İdayatov](https://github.com/kenan805) <sub>&#64;kenan805</sub> | **114** | 72 | 41 | 0 | 0 |
 | 352 | [csongorcsongorcsongorcsongor](https://github.com/csongorcsongorcsongorcsongor) <sub>&#64;csongorcsongorcsongorcsongor</sub> | **113** | 32 | 23 | 0 | 46 |
 | 353 | [Jalil](https://github.com/JalilAbdullayev) <sub>&#64;JalilAbdullayev</sub> | **112** | 104 | 0 | 0 | 1 |
-| 354 | [Dunay Qüdrətli](https://github.com/Gudratliishere) <sub>&#64;Gudratliishere</sub> | **111** | 101 | 0 | 0 | 0 |
-| 355 | [Ilqar](https://github.com/HuseynliIlqar) <sub>&#64;HuseynliIlqar</sub> | **111** | 99 | 1 | 0 | 1 |
-| 356 | [Taghiyev Mahammad](https://github.com/TaghiyevMahammad) <sub>&#64;TaghiyevMahammad</sub> | **111** | 93 | 0 | 0 | 0 |
-| 357 | [Ali Abbasov](https://github.com/al1abb) <sub>&#64;al1abb</sub> | **110** | 106 | 3 | 0 | 0 |
-| 358 | [Tamerlan Imanov](https://github.com/arch1tect1) <sub>&#64;arch1tect1</sub> | **110** | 103 | 1 | 0 | 0 |
-| 359 | [Aykhan Huseyn](https://github.com/aykhanhuseyn) <sub>&#64;aykhanhuseyn</sub> | **110** | 98 | 1 | 0 | 8 |
-| 360 | [Leyla Badalzada](https://github.com/leylabadalzada) <sub>&#64;leylabadalzada</sub> | **110** | 87 | 4 | 0 | 0 |
-| 361 | [Nijat Aliyev](https://github.com/Developer-Nijat) <sub>&#64;Developer-Nijat</sub> | **108** | 99 | 0 | 0 | 0 |
-| 362 | [Zaur Huseynzade](https://github.com/zaur94) <sub>&#64;zaur94</sub> | **106** | 72 | 22 | 0 | 0 |
-| 363 | [Nihad](https://github.com/nihad05) <sub>&#64;nihad05</sub> | **105** | 90 | 5 | 0 | 0 |
-| 364 | [Mecid](https://github.com/cybermjd) <sub>&#64;cybermjd</sub> | **105** | 86 | 0 | 0 | 0 |
-| 365 | [Gulnar Naghiyeva](https://github.com/gnaghiyeva) <sub>&#64;gnaghiyeva</sub> | **104** | 76 | 24 | 0 | 0 |
-| 366 | [Elxan](https://github.com/elxanoffical) <sub>&#64;elxanoffical</sub> | **103** | 101 | 0 | 0 | 0 |
-| 367 | [Emil Abbasov](https://github.com/emilabbasov06) <sub>&#64;emilabbasov06</sub> | **103** | 96 | 0 | 0 | 0 |
+| 354 | [Emil Abbasov](https://github.com/emilabbasov06) <sub>&#64;emilabbasov06</sub> | **111** | 104 | 0 | 0 | 0 |
+| 355 | [Dunay Qüdrətli](https://github.com/Gudratliishere) <sub>&#64;Gudratliishere</sub> | **111** | 101 | 0 | 0 | 0 |
+| 356 | [Ilqar](https://github.com/HuseynliIlqar) <sub>&#64;HuseynliIlqar</sub> | **111** | 99 | 1 | 0 | 1 |
+| 357 | [Taghiyev Mahammad](https://github.com/TaghiyevMahammad) <sub>&#64;TaghiyevMahammad</sub> | **111** | 93 | 0 | 0 | 0 |
+| 358 | [Ali Abbasov](https://github.com/al1abb) <sub>&#64;al1abb</sub> | **110** | 106 | 3 | 0 | 0 |
+| 359 | [Tamerlan Imanov](https://github.com/arch1tect1) <sub>&#64;arch1tect1</sub> | **110** | 103 | 1 | 0 | 0 |
+| 360 | [Aykhan Huseyn](https://github.com/aykhanhuseyn) <sub>&#64;aykhanhuseyn</sub> | **110** | 98 | 1 | 0 | 8 |
+| 361 | [Leyla Badalzada](https://github.com/leylabadalzada) <sub>&#64;leylabadalzada</sub> | **110** | 87 | 4 | 0 | 0 |
+| 362 | [Nijat Aliyev](https://github.com/Developer-Nijat) <sub>&#64;Developer-Nijat</sub> | **108** | 99 | 0 | 0 | 0 |
+| 363 | [Zaur Huseynzade](https://github.com/zaur94) <sub>&#64;zaur94</sub> | **106** | 72 | 22 | 0 | 0 |
+| 364 | [Nihad](https://github.com/nihad05) <sub>&#64;nihad05</sub> | **105** | 90 | 5 | 0 | 0 |
+| 365 | [Mecid](https://github.com/cybermjd) <sub>&#64;cybermjd</sub> | **105** | 86 | 0 | 0 | 0 |
+| 366 | [Gulnar Naghiyeva](https://github.com/gnaghiyeva) <sub>&#64;gnaghiyeva</sub> | **104** | 76 | 24 | 0 | 0 |
+| 367 | [Elxan](https://github.com/elxanoffical) <sub>&#64;elxanoffical</sub> | **103** | 101 | 0 | 0 | 0 |
 | 368 | [Kamil Sadigov](https://github.com/Sadigov26) <sub>&#64;Sadigov26</sub> | **103** | 76 | 22 | 0 | 0 |
 | 369 | [Dashgin Khudiyev](https://github.com/dashgin) <sub>&#64;dashgin</sub> | **102** | 92 | 1 | 0 | 2 |
 | 370 | [Sabuhi](https://github.com/sabuhish) <sub>&#64;sabuhish</sub> | **102** | 79 | 16 | 0 | 3 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,350 of 2,497 discovered developers (1,147 awaiting measurement).
+- **Measured:** 1,349 of 2,496 discovered developers (1,147 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 95 of 185 in round 1.
+- **Location discovery:** term 98 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

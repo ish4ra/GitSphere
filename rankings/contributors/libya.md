@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mo7ammedXD"><b>MOHAMMED&#95;XD</b></a><br><sub>&#64;Mo7ammedXD · 36 followers</sub></td>
+<td><a href="https://github.com/Mo7ammedXD"><img src="https://avatars.githubusercontent.com/u/141755868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mo7ammedXD"><b>MOHAMMED&#95;XD</b></a><br><sub>&#64;Mo7ammedXD · 37 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">113</td>
 <td align="right">10</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/QusayDiaf"><img src="https://avatars.githubusercontent.com/u/115181638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QusayDiaf"><b>Diaf&#95;Qusay</b></a><br><sub>&#64;QusayDiaf · 0 followers</sub></td>
+<td><a href="https://github.com/QusayDiaf"><img src="https://avatars.githubusercontent.com/u/115181638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QusayDiaf"><b>Diaf&#95;Qusay</b></a><br><sub>&#64;QusayDiaf · 1 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">106</td>
 <td align="right">0</td>

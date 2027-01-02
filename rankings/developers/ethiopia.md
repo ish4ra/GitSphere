@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ET.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;84k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ET.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yonana-sahile"><img src="https://avatars.githubusercontent.com/u/196822720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonana-sahile"><b>Yonas Sahile Weldetsadik</b></a><br><sub>&#64;yonana-sahile</sub></td>
-<td align="right"><b>3,435</b></td>
+<td align="right"><b>3,432</b></td>
 <td align="right">15</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -767,7 +767,7 @@
 | 133 | [Sifhoran Regassa](https://github.com/sidocoder) <sub>&#64;sidocoder</sub> | **104** | 26 | <sub>Adama,Ethiopia</sub> |
 | 134 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **103** | 40 | <sub>ethiopia</sub> |
 | 135 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **102** | 86 | <sub>Addis Ababa, Ethiopia</sub> |
-| 136 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **102** | 72 | <sub>Ethiopia</sub> |
+| 136 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **102** | 73 | <sub>Ethiopia</sub> |
 | 137 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
 | 138 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **100** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
 | 139 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **100** | 19 | <sub>Ethiopia</sub> |
@@ -902,11 +902,11 @@
 | 260 | [Berhanu Baye](https://github.com/BranBayou) <sub>&#64;BranBayou</sub> | **60** | 73 | <sub>Addis Ababa</sub> |
 | 261 | [Anaol Atinafu](https://github.com/anaol216) <sub>&#64;anaol216</sub> | **60** | 65 | <sub>Addis Ababa, Ethiopia</sub> |
 | 262 | [Mekdelawit Abadina](https://github.com/Mekdi-kassa) <sub>&#64;Mekdi-kassa</sub> | **60** | 63 | <sub>Addis Ababa,Ethiopia</sub> |
-| 263 | [Abel Shibabaw](https://github.com/abel-cosmic) <sub>&#64;abel-cosmic</sub> | **60** | 60 | <sub>Ethiopia, Addis Ababa</sub> |
-| 264 | [Ibsa Abraham](https://github.com/ibsa21) <sub>&#64;ibsa21</sub> | **60** | 21 | <sub>Addis Ababa</sub> |
-| 265 | [Tesfamichael](https://github.com/enariyah) <sub>&#64;enariyah</sub> | **60** | 15 | <sub>Ethiopia</sub> |
-| 266 | [Etsub](https://github.com/etsubgezhagne-tech) <sub>&#64;etsubgezhagne-tech</sub> | **60** | 6 | <sub>Ethiopia</sub> |
-| 267 | [Zewdu Anley](https://github.com/zewdu444) <sub>&#64;zewdu444</sub> | **59** | 73 | <sub>Ethiopia,addis ababa</sub> |
+| 263 | [Ibsa Abraham](https://github.com/ibsa21) <sub>&#64;ibsa21</sub> | **60** | 21 | <sub>Addis Ababa</sub> |
+| 264 | [Tesfamichael](https://github.com/enariyah) <sub>&#64;enariyah</sub> | **60** | 15 | <sub>Ethiopia</sub> |
+| 265 | [Etsub](https://github.com/etsubgezhagne-tech) <sub>&#64;etsubgezhagne-tech</sub> | **60** | 6 | <sub>Ethiopia</sub> |
+| 266 | [Zewdu Anley](https://github.com/zewdu444) <sub>&#64;zewdu444</sub> | **59** | 73 | <sub>Ethiopia,addis ababa</sub> |
+| 267 | [Abel Shibabaw](https://github.com/abel-cosmic) <sub>&#64;abel-cosmic</sub> | **59** | 60 | <sub>Ethiopia, Addis Ababa</sub> |
 | 268 | [Wendirad Demelash](https://github.com/wendirad) <sub>&#64;wendirad</sub> | **59** | 37 | <sub>Ethiopia, Adama</sub> |
 | 269 | [nathenapse](https://github.com/nathenapse) <sub>&#64;nathenapse</sub> | **59** | 28 | <sub>Addis Ababa , Ethiopia</sub> |
 | 270 | [Ali Sherief](https://github.com/ZenulAbidin) <sub>&#64;ZenulAbidin</sub> | **58** | 143 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1608,7 +1608,7 @@
 | 950 | [Tamirat(Ethan)Guda Ali](https://github.com/Ammen1) <sub>&#64;Ammen1</sub> | **21** | 70 | <sub>Ethiopia</sub> |
 | 951 | [Natnael Girma](https://github.com/NathyG2524) <sub>&#64;NathyG2524</sub> | **21** | 63 | <sub>Addis Ababa, Ethiopia</sub> |
 | 952 | [Abraham Shimekt](https://github.com/abrahamshimekt) <sub>&#64;abrahamshimekt</sub> | **21** | 61 | <sub>Addis Ababa</sub> |
-| 953 | [Hiruy Legesse Adane](https://github.com/hiruy72) <sub>&#64;hiruy72</sub> | **21** | 60 | <sub>Addis Ababa, Ethiopia</sub> |
+| 953 | [Hiruy Legesse Adane](https://github.com/hiruy72) <sub>&#64;hiruy72</sub> | **21** | 61 | <sub>Addis Ababa, Ethiopia</sub> |
 | 954 | [Nohi Tesfaye](https://github.com/NohiTesfaye) <sub>&#64;NohiTesfaye</sub> | **21** | 60 | <sub>ADDIS ABABA</sub> |
 | 955 | [Yididya andualem](https://github.com/Jeyididya) <sub>&#64;Jeyididya</sub> | **21** | 58 | <sub>Addis Abeba, Ethiopia</sub> |
 | 956 | [Yoseph Addisu](https://github.com/yosaddis) <sub>&#64;yosaddis</sub> | **21** | 57 | <sub>Addis Ababa , Ethiopia</sub> |
@@ -1653,9 +1653,9 @@
 | 995 | [Dema Amano](https://github.com/demamano) <sub>&#64;demamano</sub> | **20** | 63 | <sub>Ethiopia , Addis Ababa</sub> |
 | 996 | [Natnael Tamiru](https://github.com/natitam1) <sub>&#64;natitam1</sub> | **20** | 63 | <sub>Addis Ababa</sub> |
 | 997 | [Mike](https://github.com/miketorreno) <sub>&#64;miketorreno</sub> | **20** | 61 | <sub>Addis Ababa, Ethiopia</sub> |
-| 998 | [Degaga Wolde](https://github.com/degagawolde) <sub>&#64;degagawolde</sub> | **20** | 60 | <sub>Addis Ababa, Ethiopia</sub> |
-| 999 | [Samuel Lemma](https://github.com/sam2if) <sub>&#64;sam2if</sub> | **20** | 57 | <sub>Ethiopia</sub> |
-| 1000 | [Mubarek Hussen Endris](https://github.com/MubarekHussen) <sub>&#64;MubarekHussen</sub> | **20** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
+| 998 | [Samuel Lemma](https://github.com/sam2if) <sub>&#64;sam2if</sub> | **20** | 57 | <sub>Ethiopia</sub> |
+| 999 | [Mubarek Hussen Endris](https://github.com/MubarekHussen) <sub>&#64;MubarekHussen</sub> | **20** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
+| 1000 | [Abduselam Tesfaye](https://github.com/abudi47) <sub>&#64;abudi47</sub> | **20** | 50 | <sub>Addis ababa ,Ethiopia</sub> |
 
 </details>
 

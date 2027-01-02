@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GD.json">JSON</a>
 
 </div>
 
@@ -1124,10 +1124,10 @@
 | 482 | [slvkel](https://github.com/skvkel) <sub>&#64;skvkel</sub> | **5** | 16 | <sub>Granada</sub> |
 | 483 | [Cristobal](https://github.com/cr13) <sub>&#64;cr13</sub> | **5** | 15 | <sub>Granada</sub> |
 | 484 | [Antonio Espínola Ramírez](https://github.com/elkataDev) <sub>&#64;elkataDev</sub> | **5** | 14 | <sub>Granada</sub> |
-| 485 | [albertogalvez-dev](https://github.com/albertogalvez-dev) <sub>&#64;albertogalvez-dev</sub> | **5** | 13 | <sub>Granada</sub> |
-| 486 | [Dani Lopez Garcia](https://github.com/daniL16) <sub>&#64;daniL16</sub> | **5** | 13 | <sub>Granada</sub> |
-| 487 | [jsh.dev](https://github.com/Edixlk) <sub>&#64;Edixlk</sub> | **5** | 13 | <sub>Grenada</sub> |
-| 488 | [David Salguero García](https://github.com/nebirous) <sub>&#64;nebirous</sub> | **5** | 13 | <sub>Granada</sub> |
+| 485 | [David Salguero García](https://github.com/nebirous) <sub>&#64;nebirous</sub> | **5** | 14 | <sub>Granada</sub> |
+| 486 | [albertogalvez-dev](https://github.com/albertogalvez-dev) <sub>&#64;albertogalvez-dev</sub> | **5** | 13 | <sub>Granada</sub> |
+| 487 | [Dani Lopez Garcia](https://github.com/daniL16) <sub>&#64;daniL16</sub> | **5** | 13 | <sub>Granada</sub> |
+| 488 | [jsh.dev](https://github.com/Edixlk) <sub>&#64;Edixlk</sub> | **5** | 13 | <sub>Grenada</sub> |
 | 489 | [Sixto Coca Cruz](https://github.com/SixtoCoca) <sub>&#64;SixtoCoca</sub> | **5** | 12 | <sub>Granada</sub> |
 | 490 | [David Ruiz Vallejo](https://github.com/DavidRVi) <sub>&#64;DavidRVi</sub> | **5** | 10 | <sub>Granada</sub> |
 | 491 | [Martina Kienberger](https://github.com/martinakienberger) <sub>&#64;martinakienberger</sub> | **5** | 10 | <sub>Granada</sub> |

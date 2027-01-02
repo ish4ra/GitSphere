@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;23k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;23k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JO.json">JSON</a>
 
 </div>
 
@@ -577,16 +577,16 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/ialbluwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ialbluwi/psut-algorithms"><b>ialbluwi/psut-algorithms</b></a><br><sub>Material for the Design and Analysis of Algorithms course taught at Princess Sumaya University for Technology</sub></td>
+<td><img src="https://github.com/jordanopensource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordanopensource/awesome-jordan"><b>jordanopensource/awesome-jordan</b></a><br><sub>Awesome open source projects in Jordan</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">6</td>
+<td align="right">36</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/jordanopensource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordanopensource/awesome-jordan"><b>jordanopensource/awesome-jordan</b></a><br><sub>Awesome open source projects in Jordan</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">36</td>
+<td><img src="https://github.com/ialbluwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ialbluwi/psut-algorithms"><b>ialbluwi/psut-algorithms</b></a><br><sub>Material for the Design and Analysis of Algorithms course taught at Princess Sumaya University for Technology</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | TypeScript | 11 | █████▌ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | JavaScript | 10 | █████ | 1.8k | #13 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
-| No language detected | 6 | ███ | 929 | #21 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| No language detected | 6 | ███ | 930 | #21 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Rust | 5 | ██▌ | 3.4k | #3 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | Java | 5 | ██▌ | 1.4k | #19 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #65 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
