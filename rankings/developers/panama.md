@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟢 824</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟢 823</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1072,12 +1072,12 @@
 | 430 | [Robotic Punk](https://github.com/roboticpunk) <sub>&#64;roboticpunk</sub> | **4** | 2 | <sub>Panama</sub> |
 | 431 | [Juan Jose Saldana-Barrios](https://github.com/saldana83) <sub>&#64;saldana83</sub> | **4** | 2 | <sub>Panama</sub> |
 | 432 | [Emilio Sempris](https://github.com/EmilioSempris) <sub>&#64;EmilioSempris</sub> | **4** | 1 | <sub>Panama</sub> |
-| 433 | [orlandolopez](https://github.com/orlandolopez) <sub>&#64;orlandolopez</sub> | **4** | 1 | <sub>Panama</sub> |
-| 434 | [Rafael Arosemena](https://github.com/rafaaro) <sub>&#64;rafaaro</sub> | **4** | 1 | <sub>Panama</sub> |
-| 435 | [3D-imagine](https://github.com/tecnoxd) <sub>&#64;tecnoxd</sub> | **4** | 1 | <sub>PANAMA</sub> |
-| 436 | [Glenn Pringle](https://github.com/gpringl) <sub>&#64;gpringl</sub> | **4** | 0 | <sub>Panama</sub> |
-| 437 | [Mario Gongora](https://github.com/Kiruma) <sub>&#64;Kiruma</sub> | **4** | 0 | <sub>Panama City, Panama</sub> |
-| 438 | [Luis Ricardo Sanchez](https://github.com/luissanchez0305) <sub>&#64;luissanchez0305</sub> | **4** | 0 | <sub>Panama</sub> |
+| 433 | [Luis Ricardo Sanchez](https://github.com/luissanchez0305) <sub>&#64;luissanchez0305</sub> | **4** | 1 | <sub>Panama</sub> |
+| 434 | [orlandolopez](https://github.com/orlandolopez) <sub>&#64;orlandolopez</sub> | **4** | 1 | <sub>Panama</sub> |
+| 435 | [Rafael Arosemena](https://github.com/rafaaro) <sub>&#64;rafaaro</sub> | **4** | 1 | <sub>Panama</sub> |
+| 436 | [3D-imagine](https://github.com/tecnoxd) <sub>&#64;tecnoxd</sub> | **4** | 1 | <sub>PANAMA</sub> |
+| 437 | [Glenn Pringle](https://github.com/gpringl) <sub>&#64;gpringl</sub> | **4** | 0 | <sub>Panama</sub> |
+| 438 | [Mario Gongora](https://github.com/Kiruma) <sub>&#64;Kiruma</sub> | **4** | 0 | <sub>Panama City, Panama</sub> |
 | 439 | [Nic Devos](https://github.com/nicdevos) <sub>&#64;nicdevos</sub> | **4** | 0 | <sub>Panama</sub> |
 | 440 | [Susan Herrera](https://github.com/sueher) <sub>&#64;sueher</sub> | **4** | 0 | <sub>Panama</sub> |
 | 441 | [Waldo Marais](https://github.com/MantisWare) <sub>&#64;MantisWare</sub> | **3** | 559 | <sub>Panama</sub> |

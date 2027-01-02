@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sghr-sdqi"><img src="https://avatars.githubusercontent.com/u/345816476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sghr-sdqi"><b>Saghar Sadeqi</b></a><br><sub>&#64;sghr-sdqi</sub></td>
-<td align="right"><b>942</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">4</td>
 <td><sub>Afghanistan-Herat</sub></td>
 </tr>
@@ -807,7 +807,7 @@
 | 173 | [Najibullah Khoda Rahim](https://github.com/najibkr) <sub>&#64;najibkr</sub> | **28** | 28 | <sub>Kabul, Afghanistan</sub> |
 | 174 | [Hanifullah Jamalzai](https://github.com/HanifullahJamalzai) <sub>&#64;HanifullahJamalzai</sub> | **28** | 20 | <sub>Kabul, Afghanistan</sub> |
 | 175 | [Abdullah Qasemi](https://github.com/abdullahqasemi) <sub>&#64;abdullahqasemi</sub> | **28** | 7 | <sub>Kabul, Afghanistan</sub> |
-| 176 | [Masouma Modarresi](https://github.com/Masouma96) <sub>&#64;Masouma96</sub> | **27** | 73 | <sub>Kabul- Afghanistan</sub> |
+| 176 | [Masouma Modarresi](https://github.com/Masouma96) <sub>&#64;Masouma96</sub> | **27** | 74 | <sub>Kabul- Afghanistan</sub> |
 | 177 | [Lima Sherzad](https://github.com/LimaShirzad) <sub>&#64;LimaShirzad</sub> | **27** | 56 | <sub>Afghanistan</sub> |
 | 178 | [Suliman Hakimi](https://github.com/SulimanHakimi) <sub>&#64;SulimanHakimi</sub> | **27** | 54 | <sub>kabul afghanistan</sub> |
 | 179 | [Nilab Khwajazada](https://github.com/nilab-khwaja) <sub>&#64;nilab-khwaja</sub> | **27** | 48 | <sub>Afghanistan</sub> |

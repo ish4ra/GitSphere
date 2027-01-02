@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 596</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 595</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Godot-Lens-Flare-Plugin"><b>SIsilicon/Godot-Lens-Flare-Plugin</b></a></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">10</td>
 <td>GDScript</td>
 </tr>
@@ -735,7 +735,7 @@
 | JavaScript | 19 | ████████ | 5.7k | #2 <a href="https://github.com/ntfargo/Relapse-Exploit">ntfargo/Relapse-Exploit</a> |
 | C# | 16 | ██████▊ | 6.3k | #1 <a href="https://github.com/HotCakeX/Harden-Windows-Security">HotCakeX/Harden-Windows-Security</a> |
 | Python | 10 | ████▎ | 797 | #26 <a href="https://github.com/0xNslabs/CanaryTokenScanner">0xNslabs/CanaryTokenScanner</a> |
-| GDScript | 8 | ███▍ | 894 | #8 <a href="https://github.com/SIsilicon/Godot-Volumetrics-Plugin">SIsilicon/Godot-Volumetrics-Plugin</a> |
+| GDScript | 8 | ███▍ | 895 | #8 <a href="https://github.com/SIsilicon/Godot-Volumetrics-Plugin">SIsilicon/Godot-Volumetrics-Plugin</a> |
 | TypeScript | 7 | ███ | 1.2k | #6 <a href="https://github.com/SIsilicon/WorldEdit-BE">SIsilicon/WorldEdit-BE</a> |
 | Jupyter Notebook | 6 | ██▌ | 546 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
 | HTML | 4 | █▋ | 1.4k | #3 <a href="https://github.com/marchof/java-almanac">marchof/java-almanac</a> |

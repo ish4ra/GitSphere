@@ -60,21 +60,21 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HectorDanielAyarachiFuentes"><img src="https://avatars.githubusercontent.com/u/135895299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorDanielAyarachiFuentes"><b>Ayarachi Fuentes Hector Daniel</b></a><br><sub>&#64;HectorDanielAyarachiFuentes</sub></td>
-<td align="right"><b>2,216</b></td>
+<td align="right"><b>2,214</b></td>
 <td align="right">313</td>
 <td><sub>Neuquen-Neuquen</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/gerMdz"><img src="https://avatars.githubusercontent.com/u/59092100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerMdz"><b>gerMdz</b></a><br><sub>&#64;gerMdz</sub></td>
-<td align="right"><b>1,986</b></td>
+<td align="right"><b>1,987</b></td>
 <td align="right">92</td>
 <td><sub>Argentina / Mendoza</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/FrMahon"><img src="https://avatars.githubusercontent.com/u/169620028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrMahon"><b>Francisco Mahon</b></a><br><sub>&#64;FrMahon</sub></td>
-<td align="right"><b>1,833</b></td>
+<td align="right"><b>1,835</b></td>
 <td align="right">8</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jaglux12"><img src="https://avatars.githubusercontent.com/u/83303348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaglux12"><b>Jaglux12</b></a><br><sub>&#64;jaglux12</sub></td>
-<td align="right"><b>1,519</b></td>
+<td align="right"><b>1,520</b></td>
 <td align="right">52</td>
 <td><sub>Tostado, Santa Fe</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MarianoVilla"><img src="https://avatars.githubusercontent.com/u/44660612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarianoVilla"><b>Mariano Villa</b></a><br><sub>&#64;MarianoVilla</sub></td>
-<td align="right"><b>1,043</b></td>
+<td align="right"><b>1,044</b></td>
 <td align="right">45</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -899,8 +899,8 @@
 | 257 | [Caos binario](https://github.com/caosbinario) <sub>&#64;caosbinario</sub> | **164** | 10 | <sub>Buenos Aires, Argentina</sub> |
 | 258 | [Emmanuel R.](https://github.com/Emmanuel-Rojas) <sub>&#64;Emmanuel-Rojas</sub> | **164** | 4 | <sub>Paraná, Entre Ríos, Argentina</sub> |
 | 259 | [Javier Balonga (MetalitoDev)](https://github.com/JavierBalonga) <sub>&#64;JavierBalonga</sub> | **163** | 37 | <sub>Buenos Aires - Argentina</sub> |
-| 260 | [Raul E. Lopez Briega](https://github.com/relopezbriega) <sub>&#64;relopezbriega</sub> | **163** | 12 | <sub>Buenos Aires, Argentina</sub> |
-| 261 | [Matias Vallejos](https://github.com/mativallej) <sub>&#64;mativallej</sub> | **162** | 32 | <sub>Argentina</sub> |
+| 260 | [Matias Vallejos](https://github.com/mativallej) <sub>&#64;mativallej</sub> | **163** | 32 | <sub>Argentina</sub> |
+| 261 | [Raul E. Lopez Briega](https://github.com/relopezbriega) <sub>&#64;relopezbriega</sub> | **163** | 12 | <sub>Buenos Aires, Argentina</sub> |
 | 262 | [Ramiro Olivencia](https://github.com/rolivencia) <sub>&#64;rolivencia</sub> | **162** | 31 | <sub>Santa Fe de la Vera Cruz, Argen…</sub> |
 | 263 | [DaniLlano](https://github.com/DaniLlano) <sub>&#64;DaniLlano</sub> | **161** | 20 | <sub>Buenos Aires, Argentina</sub> |
 | 264 | [Martín Lucas Golini](https://github.com/SpartanJ) <sub>&#64;SpartanJ</sub> | **161** | 20 | <sub>Argentina</sub> |

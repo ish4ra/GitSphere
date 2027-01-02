@@ -33,13 +33,13 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/alkhachatryan"><img src="https://avatars.githubusercontent.com/u/22774727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alkhachatryan"><b>Alexey</b></a><br><sub>&#64;alkhachatryan</sub></td>
 <td align="right"><b>1,171</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Erevan</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/vardan444"><img src="https://avatars.githubusercontent.com/u/119045624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vardan444"><b>vardan444</b></a><br><sub>&#64;vardan444</sub></td>
-<td align="right"><b>1,101</b></td>
+<td align="right"><b>1,102</b></td>
 <td align="right">604</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Gor-Hoveyan"><img src="https://avatars.githubusercontent.com/u/89770925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gor-Hoveyan"><b>Gor Hoveyan</b></a><br><sub>&#64;Gor-Hoveyan</sub></td>
-<td align="right"><b>928</b></td>
+<td align="right"><b>927</b></td>
 <td align="right">17</td>
 <td><sub>Armenia</sub></td>
 </tr>

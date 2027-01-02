@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>917</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;90k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>917</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;90k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MW.json">JSON</a>
 
 </div>
 
@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,895 followers</sub></td>
+<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,897 followers</sub></td>
 <td align="right"><b>1,856</b></td>
 <td align="right">1,770</td>
 <td align="right">0</td>
@@ -1094,11 +1094,11 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 251 | [GERALD MSAMPHA](https://github.com/Grzzlyartist) <sub>&#64;Grzzlyartist</sub> | **64** | 59 | 0 | 0 | 0 |
 | 252 | [Daniel Hika](https://github.com/DANHIKA) <sub>&#64;DANHIKA</sub> | **64** | 59 | 0 | 0 | 1 |
-| 253 | [Edmond Mandalasi](https://github.com/Edypain) <sub>&#64;Edypain</sub> | **64** | 58 | 0 | 0 | 0 |
-| 254 | [Iankapida](https://github.com/iankapida) <sub>&#64;iankapida</sub> | **64** | 58 | 0 | 0 | 0 |
-| 255 | [Innocencia Ndembera](https://github.com/sheC0der) <sub>&#64;sheC0der</sub> | **64** | 52 | 3 | 0 | 0 |
-| 256 | [Wiston Kautsa](https://github.com/Wiston-Kautsa) <sub>&#64;Wiston-Kautsa</sub> | **63** | 59 | 1 | 0 | 0 |
-| 257 | [Augustine Kasolota](https://github.com/zangastan) <sub>&#64;zangastan</sub> | **63** | 58 | 0 | 0 | 0 |
+| 253 | [Iankapida](https://github.com/iankapida) <sub>&#64;iankapida</sub> | **64** | 58 | 0 | 0 | 0 |
+| 254 | [Innocencia Ndembera](https://github.com/sheC0der) <sub>&#64;sheC0der</sub> | **64** | 52 | 3 | 0 | 0 |
+| 255 | [Wiston Kautsa](https://github.com/Wiston-Kautsa) <sub>&#64;Wiston-Kautsa</sub> | **63** | 59 | 1 | 0 | 0 |
+| 256 | [Augustine Kasolota](https://github.com/zangastan) <sub>&#64;zangastan</sub> | **63** | 58 | 0 | 0 | 0 |
+| 257 | [Edmond Mandalasi](https://github.com/Edypain) <sub>&#64;Edypain</sub> | **62** | 57 | 0 | 0 | 0 |
 | 258 | [Moses Aaron Makunganya](https://github.com/Mozjr1303) <sub>&#64;Mozjr1303</sub> | **62** | 47 | 2 | 0 | 0 |
 | 259 | [Phillip Mtalika](https://github.com/PhillipMtalika) <sub>&#64;PhillipMtalika</sub> | **62** | 46 | 5 | 0 | 2 |
 | 260 | [Victor Mlongoti](https://github.com/zerodev-victor) <sub>&#64;zerodev-victor</sub> | **61** | 60 | 0 | 0 | 0 |

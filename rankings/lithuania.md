@@ -220,45 +220,45 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/lustewart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lustewart/plogue-bidule"><b>lustewart/plogue-bidule</b></a><br><sub>Plogue Bidule is a modular audio and MIDI patching environment for building custom signal routing and generative setups…</sub></td>
+<td align="right"><b>872</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
 <td align="right"><b>854</b></td>
 <td align="right">66</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/objgraph"><b>mgedmin/objgraph</b></a><br><sub>Visually explore Python object graphs</sub></td>
 <td align="right"><b>841</b></td>
 <td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/boxbilling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boxbilling/boxbilling"><b>boxbilling/boxbilling</b></a> <sub>archived</sub><br><sub>BoxBilling - Open source billing and client management software</sub></td>
 <td align="right"><b>831</b></td>
 <td align="right">367</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/vkuznecovas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vkuznecovas/mouthful"><b>vkuznecovas/mouthful</b></a><br><sub>Mouthful is a self-hosted alternative to Disqus</sub></td>
 <td align="right"><b>777</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/CreativeIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreativeIT/material-dashboard-lite"><b>CreativeIT/material-dashboard-lite</b></a><br><sub>A free dashboard template with material design lite</sub></td>
 <td align="right"><b>755</b></td>
 <td align="right">216</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/lustewart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lustewart/plogue-bidule"><b>lustewart/plogue-bidule</b></a><br><sub>Plogue Bidule is a modular audio and MIDI patching environment for building custom signal routing and generative setups…</sub></td>
-<td align="right"><b>752</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -739,11 +739,11 @@
 | Python | 7 | ████ | 4.5k | #23 <a href="https://github.com/ivelum/djangoql">ivelum/djangoql</a> |
 | Go | 6 | ███▍ | 14k | #2 <a href="https://github.com/DATA-DOG/go-sqlmock">DATA-DOG/go-sqlmock</a> |
 | JavaScript | 5 | ██▉ | 4.9k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |
-| Rust | 5 | ██▉ | 2.6k | #34 <a href="https://github.com/lustewart/plogue-bidule">lustewart/plogue-bidule</a> |
+| Rust | 5 | ██▉ | 2.8k | #29 <a href="https://github.com/lustewart/plogue-bidule">lustewart/plogue-bidule</a> |
 | No language detected | 5 | ██▉ | 2.1k | #41 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
 | Vue | 4 | ██▎ | 19k | #1 <a href="https://github.com/epicmaxco/vuestic-admin">epicmaxco/vuestic-admin</a> |
 | C# | 3 | █▊ | 5.6k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
-| HTML | 3 | █▊ | 1.6k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
+| HTML | 3 | █▊ | 1.6k | #34 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |
 | Nix | 3 | █▊ | 1.3k | #53 <a href="https://github.com/gytis-ivaskevicius/flake-utils-plus">gytis-ivaskevicius/flake-utils-plus</a> |
 | C | 2 | █▏ | 2.7k | #14 <a href="https://github.com/aras-p/glsl-optimizer">aras-p/glsl-optimizer</a> |
 | Dart | 2 | █▏ | 2.4k | #13 <a href="https://github.com/mkobuolys/flutter-design-patterns">mkobuolys/flutter-design-patterns</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 306 stars; 150 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 63 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

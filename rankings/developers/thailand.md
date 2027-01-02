@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
-<td align="right"><b>1,334</b></td>
+<td align="right"><b>1,333</b></td>
 <td align="right">369</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohmiler"><b>miler</b></a><br><sub>&#64;ohmiler</sub></td>
-<td align="right"><b>989</b></td>
+<td align="right"><b>990</b></td>
 <td align="right">439</td>
 <td><sub>Bangkok Thailand</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/shahriarsajeeb"><img src="https://avatars.githubusercontent.com/u/87035691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahriarsajeeb"><b>Shahriar Sajeeb</b></a><br><sub>&#64;shahriarsajeeb</sub></td>
-<td align="right"><b>895</b></td>
+<td align="right"><b>894</b></td>
 <td align="right">31</td>
 <td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
@@ -757,8 +757,8 @@
 | 123 | [Thada Wangthammang](https://github.com/mildronize) <sub>&#64;mildronize</sub> | **187** | 278 | <sub>Hatyai, Songkhla, Thailand</sub> |
 | 124 | [Anuchit Prasertsang](https://github.com/AnuchitO) <sub>&#64;AnuchitO</sub> | **186** | 553 | <sub>Kalasin, Thailand</sub> |
 | 125 | [Kai jiang](https://github.com/jiangqizheng) <sub>&#64;jiangqizheng</sub> | **186** | 432 | <sub>Bangkok</sub> |
-| 126 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **186** | 99 | <sub>Koh Samui, Thailand</sub> |
-| 127 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **185** | 225 | <sub>Chiang Mai, Thailand</sub> |
+| 126 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **185** | 225 | <sub>Chiang Mai, Thailand</sub> |
+| 127 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **185** | 99 | <sub>Koh Samui, Thailand</sub> |
 | 128 | [Thammarat Thamma](https://github.com/thammarat-ai) <sub>&#64;thammarat-ai</sub> | **185** | 91 | <sub>Phayao, Thailand</sub> |
 | 129 | [Andreas Tiefenthaler](https://github.com/pxlpnk) <sub>&#64;pxlpnk</sub> | **183** | 83 | <sub>Bangkok</sub> |
 | 130 | [Oleg Proskurin](https://github.com/usulpro) <sub>&#64;usulpro</sub> | **182** | 122 | <sub>Glob, Thailand, Remote</sub> |

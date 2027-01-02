@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟢 670</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 670</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1577,16 +1577,16 @@
 | 919 | [Youssef Murcia](https://github.com/YoussefMUAA) <sub>&#64;YoussefMUAA</sub> | **1** | 8 | <sub>Granada</sub> |
 | 920 | [Alejandro Chica](https://github.com/Alejandroochica) <sub>&#64;Alejandroochica</sub> | **1** | 7 | <sub>Granada</sub> |
 | 921 | [Carlos Servillera Hernandez](https://github.com/carlosservi) <sub>&#64;carlosservi</sub> | **1** | 7 | <sub>Granada</sub> |
-| 922 | [Devonte St Louis](https://github.com/Devontez) <sub>&#64;Devontez</sub> | **1** | 7 | <sub>Grenada</sub> |
-| 923 | [Manuel Castro Ruiz](https://github.com/manuelcaru) <sub>&#64;manuelcaru</sub> | **1** | 7 | <sub>Granada</sub> |
-| 924 | [Esteban Romero](https://github.com/polisea) <sub>&#64;polisea</sub> | **1** | 7 | <sub>Granada</sub> |
-| 925 | [Kevin Gómez](https://github.com/REXVIN1) <sub>&#64;REXVIN1</sub> | **1** | 7 | <sub>Granada</sub> |
-| 926 | [Saturnino Escolano López](https://github.com/saturescolano) <sub>&#64;saturescolano</sub> | **1** | 7 | <sub>GRANADA</sub> |
-| 927 | [Samuel](https://github.com/Sherrera910) <sub>&#64;Sherrera910</sub> | **1** | 7 | <sub>Granada</sub> |
-| 928 | [Alvaro Carmona](https://github.com/alvarocarmona6) <sub>&#64;alvarocarmona6</sub> | **1** | 6 | <sub>GRANADA</sub> |
-| 929 | [Ane Anta Iriondo](https://github.com/aneanta) <sub>&#64;aneanta</sub> | **1** | 6 | <sub>Granada</sub> |
-| 930 | [Claudio Rivas](https://github.com/ClaudioDevv) <sub>&#64;ClaudioDevv</sub> | **1** | 6 | <sub>Granada</sub> |
-| 931 | [Damione Darbeau](https://github.com/DamioneJDARBEAU) <sub>&#64;DamioneJDARBEAU</sub> | **1** | 6 | <sub>Grenada</sub> |
+| 922 | [Damione Darbeau](https://github.com/DamioneJDARBEAU) <sub>&#64;DamioneJDARBEAU</sub> | **1** | 7 | <sub>Grenada</sub> |
+| 923 | [Devonte St Louis](https://github.com/Devontez) <sub>&#64;Devontez</sub> | **1** | 7 | <sub>Grenada</sub> |
+| 924 | [Manuel Castro Ruiz](https://github.com/manuelcaru) <sub>&#64;manuelcaru</sub> | **1** | 7 | <sub>Granada</sub> |
+| 925 | [Esteban Romero](https://github.com/polisea) <sub>&#64;polisea</sub> | **1** | 7 | <sub>Granada</sub> |
+| 926 | [Kevin Gómez](https://github.com/REXVIN1) <sub>&#64;REXVIN1</sub> | **1** | 7 | <sub>Granada</sub> |
+| 927 | [Saturnino Escolano López](https://github.com/saturescolano) <sub>&#64;saturescolano</sub> | **1** | 7 | <sub>GRANADA</sub> |
+| 928 | [Samuel](https://github.com/Sherrera910) <sub>&#64;Sherrera910</sub> | **1** | 7 | <sub>Granada</sub> |
+| 929 | [Alvaro Carmona](https://github.com/alvarocarmona6) <sub>&#64;alvarocarmona6</sub> | **1** | 6 | <sub>GRANADA</sub> |
+| 930 | [Ane Anta Iriondo](https://github.com/aneanta) <sub>&#64;aneanta</sub> | **1** | 6 | <sub>Granada</sub> |
+| 931 | [Claudio Rivas](https://github.com/ClaudioDevv) <sub>&#64;ClaudioDevv</sub> | **1** | 6 | <sub>Granada</sub> |
 | 932 | [Dalia Chitterman](https://github.com/dchitterman) <sub>&#64;dchitterman</sub> | **1** | 6 | <sub>Grenada</sub> |
 | 933 | [Enrico](https://github.com/enkirro) <sub>&#64;enkirro</sub> | **1** | 6 | <sub>Granada</sub> |
 | 934 | [Fernando Anel](https://github.com/fernandoanel) <sub>&#64;fernandoanel</sub> | **1** | 6 | <sub>Granada</sub> |
@@ -1664,7 +1664,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,372 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,400 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

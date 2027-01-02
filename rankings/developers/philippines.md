@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Hazy019"><img src="https://avatars.githubusercontent.com/u/171913359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hazy019"><b>Kyrell Santillan</b></a><br><sub>&#64;Hazy019</sub></td>
-<td align="right"><b>2,518</b></td>
+<td align="right"><b>2,520</b></td>
 <td align="right">17</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -53,21 +53,21 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/xchanmolx"><img src="https://avatars.githubusercontent.com/u/16154263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xchanmolx"><b>Chiantine P. Manigos</b></a><br><sub>&#64;xchanmolx</sub></td>
-<td align="right"><b>1,987</b></td>
+<td align="right"><b>1,986</b></td>
 <td align="right">56</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bryllim"><img src="https://avatars.githubusercontent.com/u/37092544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryllim"><b>Bryl Lim</b></a><br><sub>&#64;bryllim</sub></td>
-<td align="right"><b>1,672</b></td>
+<td align="right"><b>1,673</b></td>
 <td align="right">21</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ianpurif"><img src="https://avatars.githubusercontent.com/u/125583681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianpurif"><b>IAN PURIFICACION</b></a><br><sub>&#64;ianpurif</sub></td>
-<td align="right"><b>1,656</b></td>
+<td align="right"><b>1,657</b></td>
 <td align="right">55</td>
 <td><sub>Sariaya, Quezon, Philippines</sub></td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/joebertcerezo"><img src="https://avatars.githubusercontent.com/u/104471296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joebertcerezo"><b>Joebert Cerezo</b></a><br><sub>&#64;joebertcerezo</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>966</b></td>
 <td align="right">55</td>
 <td><sub>Cebu City, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/grwth404"><img src="https://avatars.githubusercontent.com/u/32352182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grwth404"><b>Ace200</b></a><br><sub>&#64;grwth404</sub></td>
-<td align="right"><b>946</b></td>
+<td align="right"><b>949</b></td>
 <td align="right">16</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -1135,11 +1135,11 @@
 | 493 | [Marvin Coloma](https://github.com/marvin-abella-coloma) <sub>&#64;marvin-abella-coloma</sub> | **72** | 7 | <sub>Philippines</sub> |
 | 494 | [Joshua Padilla](https://github.com/anderson895) <sub>&#64;anderson895</sub> | **71** | 270 | <sub>Philippines</sub> |
 | 495 | [Matthew Jericho Sy](https://github.com/jerichosy) <sub>&#64;jerichosy</sub> | **71** | 78 | <sub>Metro Manila, Philippines</sub> |
-| 496 | [adrianabelarde](https://github.com/adrianabelarde) <sub>&#64;adrianabelarde</sub> | **71** | 46 | <sub>Manila, Philippines</sub> |
-| 497 | [Roland Amoguis](https://github.com/saintlyxcode) <sub>&#64;saintlyxcode</sub> | **71** | 40 | <sub>Philippines</sub> |
-| 498 | [Mohamad Ali Calanda](https://github.com/MohamadAli20) <sub>&#64;MohamadAli20</sub> | **71** | 19 | <sub>Philippines</sub> |
-| 499 | [Jabez Ian Chris Peñalver](https://github.com/jipenalver) <sub>&#64;jipenalver</sub> | **71** | 9 | <sub>Cebu City, Philippines</sub> |
-| 500 | [Rian Barriga](https://github.com/CasualEngineerZombie) <sub>&#64;CasualEngineerZombie</sub> | **71** | 5 | <sub>Philippines</sub> |
+| 496 | [Kevin M. Gallarin](https://github.com/kgallarin) <sub>&#64;kgallarin</sub> | **71** | 48 | <sub>Manila, Philippines</sub> |
+| 497 | [adrianabelarde](https://github.com/adrianabelarde) <sub>&#64;adrianabelarde</sub> | **71** | 46 | <sub>Manila, Philippines</sub> |
+| 498 | [Roland Amoguis](https://github.com/saintlyxcode) <sub>&#64;saintlyxcode</sub> | **71** | 40 | <sub>Philippines</sub> |
+| 499 | [Mohamad Ali Calanda](https://github.com/MohamadAli20) <sub>&#64;MohamadAli20</sub> | **71** | 19 | <sub>Philippines</sub> |
+| 500 | [Jabez Ian Chris Peñalver](https://github.com/jipenalver) <sub>&#64;jipenalver</sub> | **71** | 9 | <sub>Cebu City, Philippines</sub> |
 
 </details>
 
@@ -1148,10 +1148,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [azel](https://github.com/analyticalharmony) <sub>&#64;analyticalharmony</sub> | **71** | 1 | <sub>philippines</sub> |
-| 502 | [Jay Are Galinada](https://github.com/jayaregalinada) <sub>&#64;jayaregalinada</sub> | **70** | 125 | <sub>Philippines</sub> |
-| 503 | [Ryan Vergara](https://github.com/rvvergara) <sub>&#64;rvvergara</sub> | **70** | 93 | <sub>Manila, Philippines</sub> |
-| 504 | [Kevin M. Gallarin](https://github.com/kgallarin) <sub>&#64;kgallarin</sub> | **70** | 48 | <sub>Manila, Philippines</sub> |
+| 501 | [Rian Barriga](https://github.com/CasualEngineerZombie) <sub>&#64;CasualEngineerZombie</sub> | **71** | 5 | <sub>Philippines</sub> |
+| 502 | [azel](https://github.com/analyticalharmony) <sub>&#64;analyticalharmony</sub> | **71** | 1 | <sub>philippines</sub> |
+| 503 | [Jay Are Galinada](https://github.com/jayaregalinada) <sub>&#64;jayaregalinada</sub> | **70** | 125 | <sub>Philippines</sub> |
+| 504 | [Ryan Vergara](https://github.com/rvvergara) <sub>&#64;rvvergara</sub> | **70** | 93 | <sub>Manila, Philippines</sub> |
 | 505 | [eduardo.](https://github.com/wardvisual) <sub>&#64;wardvisual</sub> | **69** | 92 | <sub>Philippines</sub> |
 | 506 | [Peter John Alvarado](https://github.com/redjoker011) <sub>&#64;redjoker011</sub> | **69** | 69 | <sub>Philippines</sub> |
 | 507 | [Rolly Calma](https://github.com/Ghraven) <sub>&#64;Ghraven</sub> | **69** | 53 | <sub>Philippines</sub> |

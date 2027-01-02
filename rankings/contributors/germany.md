@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.3M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.3M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
 
 </div>
 
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/probonopd"><img src="https://avatars.githubusercontent.com/u/2480569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/probonopd"><b>probonopd</b></a><br><sub>&#64;probonopd · 1,926 followers</sub></td>
+<td><a href="https://github.com/probonopd"><img src="https://avatars.githubusercontent.com/u/2480569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/probonopd"><b>probonopd</b></a><br><sub>&#64;probonopd · 1,927 followers</sub></td>
 <td align="right"><b>20,407</b></td>
 <td align="right">10,077</td>
 <td align="right">9,978</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/crmne"><img src="https://avatars.githubusercontent.com/u/106617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crmne"><b>Carmine Paolino</b></a><br><sub>&#64;crmne · 1,144 followers</sub></td>
+<td><a href="https://github.com/crmne"><img src="https://avatars.githubusercontent.com/u/106617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crmne"><b>Carmine Paolino</b></a><br><sub>&#64;crmne · 1,147 followers</sub></td>
 <td align="right"><b>13,201</b></td>
 <td align="right">10,790</td>
 <td align="right">1,844</td>
@@ -1514,7 +1514,7 @@
 | 662 | [Sandra Parsick](https://github.com/sparsick) <sub>&#64;sparsick</sub> | **424** | 199 | 46 | 92 | 85 |
 | 663 | [Der&#95;Googler](https://github.com/DerGoogler) <sub>&#64;DerGoogler</sub> | **423** | 407 | 6 | 0 | 2 |
 | 664 | [Thomas Heller](https://github.com/thheller) <sub>&#64;thheller</sub> | **419** | 415 | 0 | 0 | 1 |
-| 665 | [Robin Böhm](https://github.com/robinboehm) <sub>&#64;robinboehm</sub> | **417** | 398 | 12 | 0 | 0 |
+| 665 | [Robin Böhm](https://github.com/robinboehm) <sub>&#64;robinboehm</sub> | **416** | 397 | 12 | 0 | 0 |
 | 666 | [Peter Schröder](https://github.com/phoet) <sub>&#64;phoet</sub> | **414** | 367 | 28 | 11 | 7 |
 | 667 | [Eugen Mayer](https://github.com/EugenMayer) <sub>&#64;EugenMayer</sub> | **413** | 332 | 29 | 7 | 29 |
 | 668 | [Josh Moore](https://github.com/joshmoore) <sub>&#64;joshmoore</sub> | **413** | 277 | 15 | 81 | 31 |

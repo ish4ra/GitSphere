@@ -444,16 +444,16 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/corderogerardo"><img src="https://avatars.githubusercontent.com/u/8060450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corderogerardo"><b>Gerardo Cordero</b></a><br><sub>&#64;corderogerardo</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">58</td>
+<td><a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samueru-sama"><b>Samuel</b></a><br><sub>&#64;Samueru-sama</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">230</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samueru-sama"><b>Samuel</b></a><br><sub>&#64;Samueru-sama</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">230</td>
+<td><a href="https://github.com/corderogerardo"><img src="https://avatars.githubusercontent.com/u/8060450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corderogerardo"><b>Gerardo Cordero</b></a><br><sub>&#64;corderogerardo</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">58</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>

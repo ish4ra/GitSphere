@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,629** developers ranked
+**250** countries and territories · **168,631** developers ranked
 
 <sub>🟢 180 published · 🟡 70 provisional</sub>
 
@@ -158,11 +158,11 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 39 | 🇴🇲 [Oman](./oman.md) | 🟢 1,000 | 8.9k | <sub>&#64;Aslemammad · 895</sub> |
 | 40 | 🇸🇾 [Syria](./syria.md) | 🟢 1,000 | 8.6k | <sub>&#64;meory101 · 733</sub> |
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟢 1,000 | 7.5k | <sub>&#64;tortuvshin · 1.7k</sub> |
-| 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 6.1k | <sub>&#64;Lienol · 955</sub> |
+| 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 6.1k | <sub>&#64;Lienol · 956</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟢 791 | 4.6k | <sub>&#64;kemal-atayev · 246</sub> |
 | 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.1k | <sub>&#64;RahimovAbdurahmon · 286</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.9k | <sub>&#64;walidshaari · 722</sub> |
-| 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 209</sub> |
+| 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 889 | 3.5k | <sub>&#64;CustomIcon · 209</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 622</sub> |
 | 48 | 🇰🇵 [North Korea](./north-korea.md) | 🟢 582 | 1.8k | <sub>&#64;lijiaxing1997 · 219</sub> |
 | 49 | 🇧🇹 [Bhutan](./bhutan.md) | 🟢 798 | 1.7k | <sub>&#64;kinleyrabgay · 139</sub> |
@@ -193,7 +193,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 16 | 🇧🇪 [Belgium](./belgium.md) | 🟡 1,000 | 109k | <sub>&#64;folke · 11k</sub> |
 | 17 | 🇳🇴 [Norway](./norway.md) | 🟡 1,000 | 104k | <sub>&#64;jonhoo · 14k</sub> |
 | 18 | 🇮🇪 [Ireland](./ireland.md) | 🟡 1,000 | 98k | <sub>&#64;xcontcom · 13k</sub> |
-| 19 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟡 1,000 | 89k | <sub>&#64;ggerganov · 22k</sub> |
+| 19 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟡 1,000 | 88k | <sub>&#64;ggerganov · 22k</sub> |
 | 20 | 🇷🇴 [Romania](./romania.md) | 🟡 1,000 | 85k | <sub>&#64;florinpop17 · 16k</sub> |
 | 21 | 🇨🇿 [Czechia](./czechia.md) | 🟡 1,000 | 83k | <sub>&#64;george0st · 14k</sub> |
 | 22 | 🇭🇷 [Croatia](./croatia.md) | 🟡 1,000 | 74k | <sub>&#64;adrianhajdin · 38k</sub> |
@@ -212,7 +212,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 35 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟢 1,000 | 15k | <sub>&#64;qdm12 · 863</sub> |
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟢 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
-| 38 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟢 1,000 | 10.0k | <sub>&#64;marjanovicbrane · 967</sub> |
+| 38 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟢 1,000 | 10.0k | <sub>&#64;marjanovicbrane · 968</sub> |
 | 39 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟢 1,000 | 10.0k | <sub>&#64;henryruhs · 650</sub> |
 | 40 | 🇲🇪 [Montenegro](./montenegro.md) | 🟢 1,000 | 7.6k | <sub>&#64;therustmonk · 798</sub> |
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟢 508 | 5.6k | <sub>&#64;AlexAltea · 955</sub> |

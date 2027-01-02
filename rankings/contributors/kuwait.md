@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>679</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;109k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>679</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;109k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KW.json">JSON</a>
 
 </div>
 
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Mello21century"><img src="https://avatars.githubusercontent.com/u/4740180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mello21century"><b>Ahmed Safaa</b></a><br><sub>&#64;Mello21century · 14 followers</sub></td>
+<td><a href="https://github.com/Mello21century"><img src="https://avatars.githubusercontent.com/u/4740180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mello21century"><b>Ahmed Safaa</b></a><br><sub>&#64;Mello21century · 15 followers</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">345</td>
 <td align="right">5</td>

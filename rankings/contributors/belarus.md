@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>718</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;192k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>718</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;192k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -369,9 +369,9 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/vbuyel"><img src="https://avatars.githubusercontent.com/u/199084997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vbuyel"><b>Vlad Buyel</b></a><br><sub>&#64;vbuyel · 5 followers</sub></td>
-<td align="right"><b>904</b></td>
-<td align="right">835</td>
-<td align="right">37</td>
+<td align="right"><b>917</b></td>
+<td align="right">846</td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -639,8 +639,8 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/ZhukovLabs"><img src="https://avatars.githubusercontent.com/u/49492348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhukovLabs"><b>Denis Zhukov</b></a><br><sub>&#64;ZhukovLabs · 4 followers</sub></td>
-<td align="right"><b>526</b></td>
-<td align="right">510</td>
+<td align="right"><b>527</b></td>
+<td align="right">511</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -710,21 +710,21 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/revus05"><img src="https://avatars.githubusercontent.com/u/55350373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revus05"><b>Maksim Skrynnik</b></a><br><sub>&#64;revus05 · 3 followers</sub></td>
-<td align="right"><b>477</b></td>
-<td align="right">449</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/npupko"><img src="https://avatars.githubusercontent.com/u/5938539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/npupko"><b>Nick Pupko</b></a><br><sub>&#64;npupko · 34 followers</sub></td>
 <td align="right"><b>461</b></td>
 <td align="right">403</td>
 <td align="right">40</td>
 <td align="right">0</td>
 <td align="right">9</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/revus05"><img src="https://avatars.githubusercontent.com/u/55350373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revus05"><b>Maksim Skrynnik</b></a><br><sub>&#64;revus05 · 3 followers</sub></td>
+<td align="right"><b>457</b></td>
+<td align="right">430</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">79</td>

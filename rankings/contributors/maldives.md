@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟢 887</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 370</sub> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟢 889</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 370</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>370</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>370</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
 
 </div>
 
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/ayarse"><img src="https://avatars.githubusercontent.com/u/1739113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayarse"><b>ayaz</b></a><br><sub>&#64;ayarse · 41 followers</sub></td>
+<td><a href="https://github.com/ayarse"><img src="https://avatars.githubusercontent.com/u/1739113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayarse"><b>ayaz</b></a><br><sub>&#64;ayarse · 40 followers</sub></td>
 <td align="right"><b>885</b></td>
 <td align="right">870</td>
 <td align="right">8</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500 · 23 followers</sub></td>
+<td><a href="https://github.com/Ghoul4500"><img src="https://avatars.githubusercontent.com/u/93819845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghoul4500"><b>Ahmed Yaseen</b></a><br><sub>&#64;Ghoul4500 · 24 followers</sub></td>
 <td align="right"><b>585</b></td>
 <td align="right">390</td>
 <td align="right">47</td>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/hailam"><img src="https://avatars.githubusercontent.com/u/1132869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hailam"><b>Mohamed Hailam Ahmed</b></a><br><sub>&#64;hailam · 20 followers</sub></td>
+<td><a href="https://github.com/hailam"><img src="https://avatars.githubusercontent.com/u/1132869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hailam"><b>Mohamed Hailam Ahmed</b></a><br><sub>&#64;hailam · 21 followers</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">306</td>
 <td align="right">5</td>
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Abaans"><img src="https://avatars.githubusercontent.com/u/68607600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abaans"><b>Stevu</b></a><br><sub>&#64;Abaans · 7 followers</sub></td>
+<td><a href="https://github.com/Abaans"><img src="https://avatars.githubusercontent.com/u/68607600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abaans"><b>Mohamed Abaan</b></a><br><sub>&#64;Abaans · 10 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">147</td>
 <td align="right">1</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/aish8la"><img src="https://avatars.githubusercontent.com/u/64914670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aish8la"><b>Aish Waheed</b></a><br><sub>&#64;aish8la · 20 followers</sub></td>
+<td><a href="https://github.com/aish8la"><img src="https://avatars.githubusercontent.com/u/64914670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aish8la"><b>Aish Waheed</b></a><br><sub>&#64;aish8la · 21 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">123</td>
 <td align="right">0</td>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/majudhu"><img src="https://avatars.githubusercontent.com/u/19705475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majudhu"><b>Majudhu</b></a><br><sub>&#64;majudhu · 34 followers</sub></td>
+<td><a href="https://github.com/majudhu"><img src="https://avatars.githubusercontent.com/u/19705475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majudhu"><b>Majudhu</b></a><br><sub>&#64;majudhu · 35 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">113</td>
 <td align="right">0</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/ZzAyyn"><img src="https://avatars.githubusercontent.com/u/144617506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZzAyyn"><b>ZzAyyn</b></a><br><sub>&#64;ZzAyyn · 6 followers</sub></td>
+<td><a href="https://github.com/ZzAyyn"><img src="https://avatars.githubusercontent.com/u/144617506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZzAyyn"><b>ZzAyyn</b></a><br><sub>&#64;ZzAyyn · 7 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">86</td>
 <td align="right">1</td>
@@ -1274,8 +1274,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 887 of 887 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 887 of 889 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

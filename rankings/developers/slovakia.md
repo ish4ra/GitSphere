@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/dpino"><img src="https://avatars.githubusercontent.com/u/11567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpino"><b>Diego Pino</b></a><br><sub>&#64;dpino</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">95</td>
 <td><sub>Košice, Slovakia</sub></td>
 </tr>

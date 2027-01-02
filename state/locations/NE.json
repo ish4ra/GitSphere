@@ -6,11 +6,11 @@
 "terms": {"count":65,"fingerprint":"65:10a23f60"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Niger","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T19:50:50.165Z","stats":{"pages":12}},
+"active": {"term":"Niger","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T19:50:50.165Z","stats":{"pages":13}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-24T01:04:00.487Z","completedAt":"2026-12-18T19:11:54.752Z","terms":65,"unresolved":0}
 ],
-"stats": {"requests":162,"pages":162,"accounts":1745},
+"stats": {"requests":163,"pages":163,"accounts":1795},
 "updatedAt": "2026-12-18T16:30:42.524Z"
 }

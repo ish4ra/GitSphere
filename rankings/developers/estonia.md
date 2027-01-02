@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,360</b></td>
+<td align="right"><b>1,369</b></td>
 <td align="right">243</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -758,10 +758,10 @@
 | 124 | [Mohammad-Reza Azizi](https://github.com/mrazizi) <sub>&#64;mrazizi</sub> | **82** | 42 | <sub>Estonia</sub> |
 | 125 | [zhaoyiming0803](https://github.com/zhaoyiming0803) <sub>&#64;zhaoyiming0803</sub> | **82** | 21 | <sub>Estonia</sub> |
 | 126 | [Pius John](https://github.com/jbrainz) <sub>&#64;jbrainz</sub> | **81** | 68 | <sub>Estonia</sub> |
-| 127 | [Andreas Tasoulas](https://github.com/atas76) <sub>&#64;atas76</sub> | **81** | 35 | <sub>Tallinn</sub> |
-| 128 | [rinigus](https://github.com/rinigus) <sub>&#64;rinigus</sub> | **80** | 126 | <sub>Estonia</sub> |
-| 129 | [Joosep Pata](https://github.com/jpata) <sub>&#64;jpata</sub> | **80** | 112 | <sub>Tallinn, Estonia</sub> |
-| 130 | [ieviev](https://github.com/ieviev) <sub>&#64;ieviev</sub> | **80** | 71 | <sub>Tallinn, Estonia</sub> |
+| 127 | [rinigus](https://github.com/rinigus) <sub>&#64;rinigus</sub> | **80** | 126 | <sub>Estonia</sub> |
+| 128 | [Joosep Pata](https://github.com/jpata) <sub>&#64;jpata</sub> | **80** | 112 | <sub>Tallinn, Estonia</sub> |
+| 129 | [ieviev](https://github.com/ieviev) <sub>&#64;ieviev</sub> | **80** | 71 | <sub>Tallinn, Estonia</sub> |
+| 130 | [Andreas Tasoulas](https://github.com/atas76) <sub>&#64;atas76</sub> | **80** | 35 | <sub>Tallinn</sub> |
 | 131 | [YsnSTGL](https://github.com/yasinsutoglu) <sub>&#64;yasinsutoglu</sub> | **78** | 48 | <sub>Estonia</sub> |
 | 132 | [Joshua Alpuerto](https://github.com/joshuaalpuerto) <sub>&#64;joshuaalpuerto</sub> | **77** | 49 | <sub>Tallinn, Estonia</sub> |
 | 133 | [Braffolk](https://github.com/Braffolk) <sub>&#64;Braffolk</sub> | **77** | 24 | <sub>Estonia</sub> |
@@ -841,7 +841,7 @@
 | 207 | [Raul Tambre](https://github.com/tambry) <sub>&#64;tambry</sub> | **57** | 6 | <sub>Estonia</sub> |
 | 208 | [Johannes Kadak](https://github.com/boxmein) <sub>&#64;boxmein</sub> | **56** | 84 | <sub>Estonia</sub> |
 | 209 | [Janne Hietamäki](https://github.com/jannehietamaki) <sub>&#64;jannehietamaki</sub> | **56** | 60 | <sub>Tallinn, Estonia</sub> |
-| 210 | [Lars Eckart](https://github.com/LarsEckart) <sub>&#64;LarsEckart</sub> | **55** | 254 | <sub>Tartu, Estonia</sub> |
+| 210 | [Lars Eckart](https://github.com/LarsEckart) <sub>&#64;LarsEckart</sub> | **55** | 255 | <sub>Tartu, Estonia</sub> |
 | 211 | [Isabek Tashiev](https://github.com/isabek) <sub>&#64;isabek</sub> | **55** | 156 | <sub>Tallinn, Estonia</sub> |
 | 212 | [Ahmed Aboumalwa](https://github.com/ahmedengu) <sub>&#64;ahmedengu</sub> | **55** | 99 | <sub>Tallinn, Estonia</sub> |
 | 213 | [Vladimir Sobolev](https://github.com/350d) <sub>&#64;350d</sub> | **55** | 62 | <sub>Tallinn</sub> |

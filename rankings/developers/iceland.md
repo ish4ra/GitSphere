@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,515</b></td>
+<td align="right"><b>2,519</b></td>
 <td align="right">9</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 | 105 | [Eddie Welker](https://github.com/edwelker) <sub>&#64;edwelker</sub> | **92** | 73 | <sub>Maryland or Long Island</sub> |
 | 106 | [Emanuel Borsboom](https://github.com/borsboom) <sub>&#64;borsboom</sub> | **92** | 70 | <sub>SḴŦAḴ, unceded territory of the…</sub> |
 | 107 | [Nukeeater6968](https://github.com/Nukeeater6968) <sub>&#64;Nukeeater6968</sub> | **91** | 2 | <sub>Most mainly, 1st and 2nd forsak…</sub> |
-| 108 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **89** | 157 | <sub>On the byte-sized island</sub> |
+| 108 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **89** | 159 | <sub>On the byte-sized island</sub> |
 | 109 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **89** | 77 | <sub>Iceland</sub> |
 | 110 | [limbanjang](https://github.com/farm32df1) <sub>&#64;farm32df1</sub> | **89** | 12 | <sub>hippie&#39;s island</sub> |
 | 111 | [NetOnJM](https://github.com/netonjm) <sub>&#64;netonjm</sub> | **87** | 137 | <sub>Monkey Island</sub> |

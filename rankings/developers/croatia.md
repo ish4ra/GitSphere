@@ -793,8 +793,8 @@
 | 159 | [Matija Luketin](https://github.com/m-luketin) <sub>&#64;m-luketin</sub> | **64** | 45 | <sub>Split,Croatia</sub> |
 | 160 | [Slavica Skorić](https://github.com/SlavicaSkoric) <sub>&#64;SlavicaSkoric</sub> | **64** | 34 | <sub>Croatia</sub> |
 | 161 | [Ivana Vasilj](https://github.com/ivana) <sub>&#64;ivana</sub> | **63** | 17 | <sub>Zagreb, Croatia</sub> |
-| 162 | [Mario Kostelac](https://github.com/mariokostelac) <sub>&#64;mariokostelac</sub> | **62** | 60 | <sub>Zagreb, Croatia</sub> |
-| 163 | [Bruno Babic](https://github.com/aesqe) <sub>&#64;aesqe</sub> | **61** | 65 | <sub>Zagreb, Croatia</sub> |
+| 162 | [Bruno Babic](https://github.com/aesqe) <sub>&#64;aesqe</sub> | **62** | 65 | <sub>Zagreb, Croatia</sub> |
+| 163 | [Mario Kostelac](https://github.com/mariokostelac) <sub>&#64;mariokostelac</sub> | **62** | 60 | <sub>Zagreb, Croatia</sub> |
 | 164 | [Lovro Predovan](https://github.com/lpredova) <sub>&#64;lpredova</sub> | **61** | 30 | <sub>Zagreb, Croatia</sub> |
 | 165 | [Krunoslav Husak](https://github.com/h00s) <sub>&#64;h00s</sub> | **61** | 22 | <sub>Daruvar, Croatia</sub> |
 | 166 | [Mihovil Santek](https://github.com/miha2010) <sub>&#64;miha2010</sub> | **61** | 14 | <sub>Varazdin, Croatia</sub> |

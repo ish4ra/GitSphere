@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asciimoo"><b>Adam Tauber</b></a><br><sub>&#64;asciimoo</sub></td>
-<td align="right"><b>1,547</b></td>
+<td align="right"><b>1,549</b></td>
 <td align="right">79</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagikazarmark"><b>Márk Sági-Kazár</b></a><br><sub>&#64;sagikazarmark</sub></td>
 <td align="right"><b>1,407</b></td>
-<td align="right">396</td>
+<td align="right">398</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/relatedcode"><img src="https://avatars.githubusercontent.com/u/5425762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/relatedcode"><b>Related Code</b></a><br><sub>&#64;relatedcode</sub></td>
-<td align="right"><b>1,242</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">7</td>
 <td><sub>Budapest</sub></td>
 </tr>
@@ -802,7 +802,7 @@
 | 168 | [Adam Berecz](https://github.com/adamberecz) <sub>&#64;adamberecz</sub> | **87** | 10 | <sub>Budapest, Hungary</sub> |
 | 169 | [Balazs Harangi Ph.D.](https://github.com/Harabali) <sub>&#64;Harabali</sub> | **87** | 6 | <sub>Hungary, Debrecen</sub> |
 | 170 | [András Tóth](https://github.com/tothandras) <sub>&#64;tothandras</sub> | **85** | 74 | <sub>Budapest, Hungary</sub> |
-| 171 | [Arnold Gálovics](https://github.com/galovics) <sub>&#64;galovics</sub> | **84** | 50 | <sub>Budapest, Hungary</sub> |
+| 171 | [Arnold Gálovics](https://github.com/galovics) <sub>&#64;galovics</sub> | **85** | 50 | <sub>Budapest, Hungary</sub> |
 | 172 | [FémLol Stúdió](https://github.com/FemLolStudio) <sub>&#64;FemLolStudio</sub> | **84** | 22 | <sub>Hungary</sub> |
 | 173 | [Maxim](https://github.com/Big-Shark) <sub>&#64;Big-Shark</sub> | **83** | 121 | <sub>Budapest, Hungary</sub> |
 | 174 | [Resike](https://github.com/Resike) <sub>&#64;Resike</sub> | **83** | 83 | <sub>Hungary</sub> |
@@ -1463,7 +1463,7 @@
 | 805 | [József Pallagi](https://github.com/PJozeph) <sub>&#64;PJozeph</sub> | **21** | 59 | <sub>Hungary, Budapest</sub> |
 | 806 | [Sándor Juhász](https://github.com/lonalore) <sub>&#64;lonalore</sub> | **21** | 57 | <sub>Budapest, Hungary</sub> |
 | 807 | [Zoltan Varady](https://github.com/drifteaur) <sub>&#64;drifteaur</sub> | **21** | 55 | <sub>Budapest, Hungary</sub> |
-| 808 | [Deé Gábor](https://github.com/dtechsrv) <sub>&#64;dtechsrv</sub> | **21** | 50 | <sub>Orosháza, Hungary</sub> |
+| 808 | [Deé Gábor](https://github.com/dtechsrv) <sub>&#64;dtechsrv</sub> | **21** | 52 | <sub>Orosháza, Hungary</sub> |
 | 809 | [Janos Tassy](https://github.com/janost) <sub>&#64;janost</sub> | **21** | 50 | <sub>Budapest, Hungary</sub> |
 | 810 | [verebelyicsaba](https://github.com/rannien) <sub>&#64;rannien</sub> | **21** | 44 | <sub>Hungary</sub> |
 | 811 | [Xeretis](https://github.com/Xeretis) <sub>&#64;Xeretis</sub> | **21** | 42 | <sub>Hungary</sub> |

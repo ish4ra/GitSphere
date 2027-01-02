@@ -1389,12 +1389,12 @@
 | 739 | [Marina](https://github.com/marinagjorgjievski) <sub>&#64;marinagjorgjievski</sub> | **5** | 16 | <sub>Veles, Macedonia</sub> |
 | 740 | [Valentina Angelovska](https://github.com/ValentinaAng) <sub>&#64;ValentinaAng</sub> | **5** | 16 | <sub>Bitola</sub> |
 | 741 | [Viktor Mileski](https://github.com/viksamiles77) <sub>&#64;viksamiles77</sub> | **5** | 16 | <sub>Macedonia</sub> |
-| 742 | [Amar Jahiji](https://github.com/amarjahiji) <sub>&#64;amarjahiji</sub> | **5** | 15 | <sub>North Macedonia</sub> |
-| 743 | [Angelov0Angel](https://github.com/Angelov0Angel) <sub>&#64;Angelov0Angel</sub> | **5** | 15 | <sub>Skopje, North Macedonia</sub> |
-| 744 | [Ervin Abedin](https://github.com/ErvinAB) <sub>&#64;ErvinAB</sub> | **5** | 15 | <sub>Skopje</sub> |
-| 745 | [Marina Najdoska](https://github.com/maririna) <sub>&#64;maririna</sub> | **5** | 15 | <sub>Skopje, Macedonia</sub> |
-| 746 | [Taulant Sela](https://github.com/TaulantSela) <sub>&#64;TaulantSela</sub> | **5** | 15 | <sub>Struga, North Macedonia</sub> |
-| 747 | [Petar Velikov](https://github.com/VelikovPetar) <sub>&#64;VelikovPetar</sub> | **5** | 15 | <sub>Skopje, Republic of Macedonia</sub> |
+| 742 | [Angelov0Angel](https://github.com/Angelov0Angel) <sub>&#64;Angelov0Angel</sub> | **5** | 15 | <sub>Skopje, North Macedonia</sub> |
+| 743 | [Ervin Abedin](https://github.com/ErvinAB) <sub>&#64;ErvinAB</sub> | **5** | 15 | <sub>Skopje</sub> |
+| 744 | [Marina Najdoska](https://github.com/maririna) <sub>&#64;maririna</sub> | **5** | 15 | <sub>Skopje, Macedonia</sub> |
+| 745 | [Taulant Sela](https://github.com/TaulantSela) <sub>&#64;TaulantSela</sub> | **5** | 15 | <sub>Struga, North Macedonia</sub> |
+| 746 | [Petar Velikov](https://github.com/VelikovPetar) <sub>&#64;VelikovPetar</sub> | **5** | 15 | <sub>Skopje, Republic of Macedonia</sub> |
+| 747 | [Amar Jahiji](https://github.com/amarjahiji) <sub>&#64;amarjahiji</sub> | **5** | 14 | <sub>North Macedonia</sub> |
 | 748 | [Gjorgji Noveski](https://github.com/Gjorgji-Noveski) <sub>&#64;Gjorgji-Noveski</sub> | **5** | 13 | <sub>Skopje, Macedonia</sub> |
 | 749 | [Jovan Papalazoski](https://github.com/JovanPapi) <sub>&#64;JovanPapi</sub> | **5** | 13 | <sub>Macedonia, Krusevo</sub> |
 | 750 | [Marjan Kolev](https://github.com/marjankolev) <sub>&#64;marjankolev</sub> | **5** | 13 | <sub>Skopje, Macedonia</sub> |

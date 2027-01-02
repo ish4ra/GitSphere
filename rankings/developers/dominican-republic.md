@@ -33,13 +33,13 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/gavilanch"><img src="https://avatars.githubusercontent.com/u/2516407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavilanch"><b>Felipe Gavilán</b></a><br><sub>&#64;gavilanch</sub></td>
 <td align="right"><b>1,276</b></td>
-<td align="right">173</td>
+<td align="right">174</td>
 <td><sub>República Dominicana</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/johansitoweb"><img src="https://avatars.githubusercontent.com/u/147890607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johansitoweb"><b>Johan Antonio</b></a><br><sub>&#64;johansitoweb</sub></td>
-<td align="right"><b>937</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">1,024</td>
 <td><sub>Dominican republic</sub></td>
 </tr>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Rodolfo Rodriguez Girbes](https://github.com/OctAg0nO) <sub>&#64;OctAg0nO</sub> | **52** | 2,419 | <sub>Dominican Republic</sub> |
-| 102 | [Francis Fulgencio](https://github.com/ffulgencio) <sub>&#64;ffulgencio</sub> | **52** | 74 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 103 | [x4n3ku](https://github.com/thacuber2a03) <sub>&#64;thacuber2a03</sub> | **52** | 59 | <sub>Dominican Republic</sub> |
-| 104 | [Andy Santana](https://github.com/andydev404) <sub>&#64;andydev404</sub> | **52** | 48 | <sub>Dominican Republic</sub> |
+| 101 | [Francis Fulgencio](https://github.com/ffulgencio) <sub>&#64;ffulgencio</sub> | **52** | 74 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 102 | [x4n3ku](https://github.com/thacuber2a03) <sub>&#64;thacuber2a03</sub> | **52** | 59 | <sub>Dominican Republic</sub> |
+| 103 | [Andy Santana](https://github.com/andydev404) <sub>&#64;andydev404</sub> | **52** | 48 | <sub>Dominican Republic</sub> |
+| 104 | [Rodolfo Rodriguez Girbes](https://github.com/OctAg0nO) <sub>&#64;OctAg0nO</sub> | **51** | 2,446 | <sub>Dominican Republic</sub> |
 | 105 | [Cesar Parra](https://github.com/cesarParra) <sub>&#64;cesarParra</sub> | **51** | 43 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 106 | [José Omar Rosado Bueno](https://github.com/joseomarrb) <sub>&#64;joseomarrb</sub> | **51** | 28 | <sub>República Dominicana</sub> |
 | 107 | [UrpirioDev](https://github.com/Urpirio) <sub>&#64;Urpirio</sub> | **50** | 109 | <sub>Dominican Republic</sub> |
@@ -749,7 +749,7 @@
 | 115 | [Emmanuel Ramírez Fricá](https://github.com/emmanuelrf) <sub>&#64;emmanuelrf</sub> | **48** | 2 | <sub>Puerto Plata, Dominican Republic</sub> |
 | 116 | [Brayan Munoz V.](https://github.com/BrayanMnz) <sub>&#64;BrayanMnz</sub> | **47** | 28 | <sub>Santiago, Dominican Republic</sub> |
 | 117 | [Denys Almaral](https://github.com/piXelicidio) <sub>&#64;piXelicidio</sub> | **47** | 11 | <sub>Dominican Republic</sub> |
-| 118 | [git-ittechca-com](https://github.com/dev-ittechca-com) <sub>&#64;dev-ittechca-com</sub> | **46** | 557 | <sub>Dominican Republic</sub> |
+| 118 | [git-ittechca-com](https://github.com/dev-ittechca-com) <sub>&#64;dev-ittechca-com</sub> | **46** | 572 | <sub>Dominican Republic</sub> |
 | 119 | [Denis Lafontant](https://github.com/icebox827) <sub>&#64;icebox827</sub> | **46** | 119 | <sub>Santiago de los Caballeros, Dom…</sub> |
 | 120 | [Jose Espinal](https://github.com/josespinal) <sub>&#64;josespinal</sub> | **46** | 31 | <sub>Dominican Republic</sub> |
 | 121 | [BEcraft](https://github.com/BEcraft) <sub>&#64;BEcraft</sub> | **46** | 7 | <sub>Dominican Republic</sub> |

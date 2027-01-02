@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/kerryjanes"><img src="https://avatars.githubusercontent.com/u/217045730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerryjanes"><b>Kerry</b></a><br><sub>&#64;kerryjanes</sub></td>
-<td align="right"><b>1,130</b></td>
+<td align="right"><b>1,129</b></td>
 <td align="right">58</td>
 <td><sub>Belgrade</sub></td>
 </tr>
@@ -865,13 +865,13 @@
 | 231 | [Daniil Lipatkin](https://github.com/nt4f04uNd) <sub>&#64;nt4f04uNd</sub> | **74** | 42 | <sub>Belgrade, Serbia</sub> |
 | 232 | [Dmitry Ishkov](https://github.com/TheRusskiy) <sub>&#64;TheRusskiy</sub> | **73** | 98 | <sub>Serbia / Remote</sub> |
 | 233 | [Ramiz Šabović](https://github.com/W1nt3rR) <sub>&#64;W1nt3rR</sub> | **73** | 43 | <sub>Serbia</sub> |
-| 234 | [Goran Rakic](https://github.com/grakic) <sub>&#64;grakic</sub> | **73** | 16 | <sub>Belgrade, Serbia</sub> |
-| 235 | [Nikola Djurkovic](https://github.com/skitala) <sub>&#64;skitala</sub> | **73** | 12 | <sub>Belgrade, Serbia</sub> |
-| 236 | [Marina Prokofeva](https://github.com/m-prokofevae) <sub>&#64;m-prokofevae</sub> | **73** | 3 | <sub>Serbia, Belgrade</sub> |
-| 237 | [Mihajlo Milojević](https://github.com/MihajloMilojevic) <sub>&#64;MihajloMilojevic</sub> | **72** | 54 | <sub>Novi Sad &amp; Kraljevo, Serbia</sub> |
-| 238 | [Petr Mironychev](https://github.com/Palm1r) <sub>&#64;Palm1r</sub> | **72** | 51 | <sub>Serbia, Novi Sad</sub> |
-| 239 | [Miloš Bunčić](https://github.com/psyhomb) <sub>&#64;psyhomb</sub> | **72** | 38 | <sub>Belgrade, Serbia</sub> |
-| 240 | [Marko Arsić](https://github.com/marsicdev) <sub>&#64;marsicdev</sub> | **72** | 27 | <sub>Belgrade, Republic of Serbia</sub> |
+| 234 | [Marko Arsić](https://github.com/marsicdev) <sub>&#64;marsicdev</sub> | **73** | 27 | <sub>Belgrade, Republic of Serbia</sub> |
+| 235 | [Goran Rakic](https://github.com/grakic) <sub>&#64;grakic</sub> | **73** | 16 | <sub>Belgrade, Serbia</sub> |
+| 236 | [Nikola Djurkovic](https://github.com/skitala) <sub>&#64;skitala</sub> | **73** | 12 | <sub>Belgrade, Serbia</sub> |
+| 237 | [Marina Prokofeva](https://github.com/m-prokofevae) <sub>&#64;m-prokofevae</sub> | **73** | 3 | <sub>Serbia, Belgrade</sub> |
+| 238 | [Mihajlo Milojević](https://github.com/MihajloMilojevic) <sub>&#64;MihajloMilojevic</sub> | **72** | 54 | <sub>Novi Sad &amp; Kraljevo, Serbia</sub> |
+| 239 | [Petr Mironychev](https://github.com/Palm1r) <sub>&#64;Palm1r</sub> | **72** | 51 | <sub>Serbia, Novi Sad</sub> |
+| 240 | [Miloš Bunčić](https://github.com/psyhomb) <sub>&#64;psyhomb</sub> | **72** | 38 | <sub>Belgrade, Serbia</sub> |
 | 241 | [Aleksa Siriški](https://github.com/aleksasiriski) <sub>&#64;aleksasiriski</sub> | **72** | 26 | <sub>Novi Sad, Serbia</sub> |
 | 242 | [Bogdan Habic](https://github.com/BogdanHabic) <sub>&#64;BogdanHabic</sub> | **72** | 19 | <sub>Serbia</sub> |
 | 243 | [Ivan Kalinin](https://github.com/Rexagon) <sub>&#64;Rexagon</sub> | **71** | 140 | <sub>Belgrade, Serbia</sub> |

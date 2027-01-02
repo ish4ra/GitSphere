@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/avict18"><img src="https://avatars.githubusercontent.com/u/153264648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avict18"><b>Aaron Vic</b></a><br><sub>&#64;avict18</sub></td>
-<td align="right"><b>1,024</b></td>
+<td align="right"><b>1,025</b></td>
 <td align="right">48</td>
 <td><sub>Tanzania</sub></td>
 </tr>
@@ -444,31 +444,31 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/Shija-cmd"><img src="https://avatars.githubusercontent.com/u/82152746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shija-cmd"><b>Shija</b></a><br><sub>&#64;Shija-cmd</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">35</td>
+<td><sub>TANZANIA</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/Mdsoln"><img src="https://avatars.githubusercontent.com/u/129853045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mdsoln"><b>Muddy Fakih</b></a><br><sub>&#64;Mdsoln</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">26</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/genie360s"><img src="https://avatars.githubusercontent.com/u/84270692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genie360s"><b>Alex Mkwizu</b></a><br><sub>&#64;genie360s</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">53</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/devmpemba"><img src="https://avatars.githubusercontent.com/u/105650566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmpemba"><b>Salym Mbisse</b></a><br><sub>&#64;devmpemba</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">40</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Shija-cmd"><img src="https://avatars.githubusercontent.com/u/82152746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shija-cmd"><b>Shija</b></a><br><sub>&#64;Shija-cmd</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">35</td>
-<td><sub>TANZANIA</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/zuck30"><img src="https://avatars.githubusercontent.com/u/155255765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuck30"><b>Shadrackovsky Takakura</b></a><br><sub>&#64;zuck30</sub></td>
 <td align="right"><b>76</b></td>
-<td align="right">141</td>
+<td align="right">145</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/Mloweedgar"><img src="https://avatars.githubusercontent.com/u/12539814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mloweedgar"><b>Edgar Vitus Mlowe</b></a><br><sub>&#64;Mloweedgar</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">114</td>
+<td><sub>Dar es salaam, Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/mkumbobeaty"><img src="https://avatars.githubusercontent.com/u/20818269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkumbobeaty"><b>Beatrice Mkumbo</b></a><br><sub>&#64;mkumbobeaty</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">38</td>
 <td><sub>Dar es salaam</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/Mloweedgar"><img src="https://avatars.githubusercontent.com/u/12539814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mloweedgar"><b>Edgar Vitus Mlowe</b></a><br><sub>&#64;Mloweedgar</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">114</td>
-<td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

@@ -1117,7 +1117,7 @@
 | 475 | [넌 이미 죽어 있다 !](https://github.com/Jeonyunhoe) <sub>&#64;Jeonyunhoe</sub> | **0** | 0 | <sub>North Korea</sub> |
 | 476 | [Jking](https://github.com/JIEKING05) <sub>&#64;JIEKING05</sub> | **0** | 0 | <sub>Shan Dong</sub> |
 | 477 | [JJOaz](https://github.com/JJoaz) <sub>&#64;JJoaz</sub> | **0** | 0 | <sub>north korea</sub> |
-| 478 | [ᵃ ᐟ ˢ](https://github.com/jllvlv) <sub>&#64;jllvlv</sub> | **0** | 0 | <sub>North Korea</sub> |
+| 478 | [JlV](https://github.com/jllvlv) <sub>&#64;jllvlv</sub> | **0** | 0 | <sub>North Korea</sub> |
 | 479 | [JodiBrown1998-C](https://github.com/JodiBrown1998-C) <sub>&#64;JodiBrown1998-C</sub> | **0** | 0 | <sub>Pyongyang</sub> |
 | 480 | [Joe](https://github.com/Joe-Biden-Is-Jesus) <sub>&#64;Joe-Biden-Is-Jesus</sub> | **0** | 0 | <sub>North Korea</sub> |
 | 481 | [john doe](https://github.com/johnnygreenNK) <sub>&#64;johnnygreenNK</sub> | **0** | 0 | <sub>North Korea</sub> |

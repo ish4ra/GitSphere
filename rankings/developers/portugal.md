@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/guithepc"><img src="https://avatars.githubusercontent.com/u/77997696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guithepc"><b>Guilherme Pessoa</b></a><br><sub>&#64;guithepc</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,535</b></td>
 <td align="right">11</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/honeydatax"><img src="https://avatars.githubusercontent.com/u/16432726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honeydatax"><b>MOTA</b></a><br><sub>&#64;honeydatax</sub></td>
-<td align="right"><b>1,267</b></td>
+<td align="right"><b>1,277</b></td>
 <td align="right">167</td>
 <td><sub>lisbon portugal</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/sikozonpc"><img src="https://avatars.githubusercontent.com/u/20475266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sikozonpc"><b>Tiago</b></a><br><sub>&#64;sikozonpc</sub></td>
-<td align="right"><b>1,230</b></td>
+<td align="right"><b>1,229</b></td>
 <td align="right">102</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/jokeyhter"><img src="https://avatars.githubusercontent.com/u/16211337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jokeyhter"><b>Joke</b></a><br><sub>&#64;jokeyhter</sub></td>
-<td align="right"><b>1,136</b></td>
-<td align="right">65</td>
-<td><sub>Azores</sub></td>
+<td><a href="https://github.com/marciofelicioo"><img src="https://avatars.githubusercontent.com/u/94942168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marciofelicioo"><b>Márcio Felício</b></a><br><sub>&#64;marciofelicioo</sub></td>
+<td align="right"><b>1,143</b></td>
+<td align="right">16</td>
+<td><sub>🇵🇹 8900-335</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/marciofelicioo"><img src="https://avatars.githubusercontent.com/u/94942168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marciofelicioo"><b>Márcio Felício</b></a><br><sub>&#64;marciofelicioo</sub></td>
-<td align="right"><b>1,131</b></td>
-<td align="right">16</td>
-<td><sub>🇵🇹 8900-335</sub></td>
+<td><a href="https://github.com/jokeyhter"><img src="https://avatars.githubusercontent.com/u/16211337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jokeyhter"><b>Joke</b></a><br><sub>&#64;jokeyhter</sub></td>
+<td align="right"><b>1,135</b></td>
+<td align="right">65</td>
+<td><sub>Azores</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/searadacunha"><img src="https://avatars.githubusercontent.com/u/224324153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/searadacunha"><b>🐸 ☕</b></a><br><sub>&#64;searadacunha</sub></td>
-<td align="right"><b>1,060</b></td>
+<td align="right"><b>1,058</b></td>
 <td align="right">6</td>
 <td><sub>Miami Beach / Cascais, Portugal</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/diogocarrola"><img src="https://avatars.githubusercontent.com/u/94233657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diogocarrola"><b>Diogo Carrola</b></a><br><sub>&#64;diogocarrola</sub></td>
-<td align="right"><b>1,030</b></td>
+<td align="right"><b>1,031</b></td>
 <td align="right">53</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>

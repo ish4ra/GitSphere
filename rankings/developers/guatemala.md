@@ -914,7 +914,7 @@
 | 272 | [Moises Gonzalez](https://github.com/bmoisesg) <sub>&#64;bmoisesg</sub> | **19** | 33 | <sub>Guatemala</sub> |
 | 273 | [Angela Pinelo](https://github.com/AngelaPinelo) <sub>&#64;AngelaPinelo</sub> | **19** | 29 | <sub>Guatemala, Guatemala City</sub> |
 | 274 | [Sebastian Vásquez](https://github.com/sebas-v-c) <sub>&#64;sebas-v-c</sub> | **19** | 28 | <sub>Guatemala</sub> |
-| 275 | [Kevin Ramirez](https://github.com/AlfaRojo) <sub>&#64;AlfaRojo</sub> | **19** | 24 | <sub>Guatemala</sub> |
+| 275 | [Kevin Ramirez](https://github.com/AlfaRojo) <sub>&#64;AlfaRojo</sub> | **19** | 25 | <sub>Guatemala</sub> |
 | 276 | [Sofía Alejandra Quintana Gutiérrez](https://github.com/SofiaQuintana) <sub>&#64;SofiaQuintana</sub> | **19** | 24 | <sub>Guatemala</sub> |
 | 277 | [Kevin García](https://github.com/keviingarciah) <sub>&#64;keviingarciah</sub> | **19** | 23 | <sub>Guatemala</sub> |
 | 278 | [Carlos Ramirez](https://github.com/carlosramirezmg) <sub>&#64;carlosramirezmg</sub> | **19** | 7 | <sub>Guatemala</sub> |

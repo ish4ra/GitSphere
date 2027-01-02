@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>689</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>689</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/MahmudovMZ"><img src="https://avatars.githubusercontent.com/u/233121698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmudovMZ"><b>Muhammad</b></a><br><sub>&#64;MahmudovMZ · 12 followers</sub></td>
+<td><a href="https://github.com/MahmudovMZ"><img src="https://avatars.githubusercontent.com/u/233121698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmudovMZ"><b>Muhammad</b></a><br><sub>&#64;MahmudovMZ · 10 followers</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">221</td>
 <td align="right">74</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/SharifzodaIbrohim"><img src="https://avatars.githubusercontent.com/u/246934907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharifzodaIbrohim"><b>Sharifzoda Ibrohim</b></a><br><sub>&#64;SharifzodaIbrohim · 61 followers</sub></td>
+<td><a href="https://github.com/SharifzodaIbrohim"><img src="https://avatars.githubusercontent.com/u/246934907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharifzodaIbrohim"><b>Sharifzoda Ibrohim</b></a><br><sub>&#64;SharifzodaIbrohim · 64 followers</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">200</td>
 <td align="right">3</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/nek-yoqubov"><img src="https://avatars.githubusercontent.com/u/217422336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nek-yoqubov"><b>NEKRUZ YOQUBOV</b></a><br><sub>&#64;nek-yoqubov · 5 followers</sub></td>
+<td><a href="https://github.com/nek-yoqubov"><img src="https://avatars.githubusercontent.com/u/217422336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nek-yoqubov"><b>NEKRUZ YOQUBOV</b></a><br><sub>&#64;nek-yoqubov · 4 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">196</td>
 <td align="right">2</td>

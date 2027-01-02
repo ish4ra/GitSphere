@@ -1630,32 +1630,32 @@
 | 972 | [TECS Group](https://github.com/TECSGroup) <sub>&#64;TECSGroup</sub> | **2** | 0 | <sub>Tegucigalpa, Honduras</sub> |
 | 973 | [TheKevinGDX](https://github.com/TheKevinGDX) <sub>&#64;TheKevinGDX</sub> | **2** | 0 | <sub>Honduras</sub> |
 | 974 | [Gerardo Perez](https://github.com/gperezunitec) <sub>&#64;gperezunitec</sub> | **1** | 67 | <sub>Tegucigalpa</sub> |
-| 975 | [Allan Castro](https://github.com/Allan021) <sub>&#64;Allan021</sub> | **1** | 53 | <sub>Honduras El Progreso, Yoro</sub> |
-| 976 | [Jorge Girón](https://github.com/jorgefgiron) <sub>&#64;jorgefgiron</sub> | **1** | 53 | <sub>Tegucigalpa, Honduras</sub> |
-| 977 | [Christian Vasquez](https://github.com/VasqCD) <sub>&#64;VasqCD</sub> | **1** | 53 | <sub>Honduras</sub> |
-| 978 | [Gian Carlo Holmes Ortez](https://github.com/M3rsy) <sub>&#64;M3rsy</sub> | **1** | 44 | <sub>SAN PEDRO SULA</sub> |
-| 979 | [David Mejía Flores](https://github.com/davidflores8) <sub>&#64;davidflores8</sub> | **1** | 43 | <sub>Tegucigalpa, Honduras</sub> |
-| 980 | [Jacob Ramirez](https://github.com/Lerik) <sub>&#64;Lerik</sub> | **1** | 41 | <sub>Honduras</sub> |
-| 981 | [Adalberto Hernandez Vega](https://github.com/ahvega) <sub>&#64;ahvega</sub> | **1** | 38 | <sub>Honduras</sub> |
-| 982 | [Alejandro López](https://github.com/alejandrolomac) <sub>&#64;alejandrolomac</sub> | **1** | 37 | <sub>Honduras</sub> |
-| 983 | [Elias Estrada](https://github.com/eliasestrada) <sub>&#64;eliasestrada</sub> | **1** | 37 | <sub>Honduras</sub> |
-| 984 | [Leonardo Banegas](https://github.com/LeonardoBanegas99) <sub>&#64;LeonardoBanegas99</sub> | **1** | 36 | <sub>Tegucigalpa, Honduras</sub> |
-| 985 | [Viviana Bedoya Castro](https://github.com/vbedoyac4) <sub>&#64;vbedoyac4</sub> | **1** | 35 | <sub>San Pedro Sula, Honduras</sub> |
-| 986 | [Alejandro Díaz](https://github.com/alejandrojosue) <sub>&#64;alejandrojosue</sub> | **1** | 34 | <sub>Honduras</sub> |
-| 987 | [Grupo Innova](https://github.com/Innovahn) <sub>&#64;Innovahn</sub> | **1** | 32 | <sub>Honduras</sub> |
-| 988 | [Gabriel Zuniga](https://github.com/OrangeDev22) <sub>&#64;OrangeDev22</sub> | **1** | 32 | <sub>Honduras, Tegucigalpa</sub> |
-| 989 | [Daniel Giron](https://github.com/DanielGiron20) <sub>&#64;DanielGiron20</sub> | **1** | 30 | <sub>SPS Honduras</sub> |
-| 990 | [Nery Abinadi](https://github.com/neryortez) <sub>&#64;neryortez</sub> | **1** | 30 | <sub>Honduras</sub> |
-| 991 | [Fernando E. Gómez Fú](https://github.com/Fer421331) <sub>&#64;Fer421331</sub> | **1** | 28 | <sub>Honduras</sub> |
-| 992 | [Alejandro Mármol](https://github.com/marmola90) <sub>&#64;marmola90</sub> | **1** | 28 | <sub>Honduras</sub> |
-| 993 | [Dr. Roberto Chang](https://github.com/rchang-1) <sub>&#64;rchang-1</sub> | **1** | 28 | <sub>Honduras</sub> |
-| 994 | [Nelson A. Nelson](https://github.com/AstorSkywalker) <sub>&#64;AstorSkywalker</sub> | **1** | 26 | <sub>Tegucigalpa, Honduras</sub> |
-| 995 | [Gustavo Rivera](https://github.com/gadriv) <sub>&#64;gadriv</sub> | **1** | 26 | <sub>Honduras</sub> |
-| 996 | [Jose Guillermo Avila Griffin](https://github.com/Slyther) <sub>&#64;Slyther</sub> | **1** | 26 | <sub>San Pedro Sula, Honduras</sub> |
-| 997 | [Adela I. Garay](https://github.com/AdeslaGray) <sub>&#64;AdeslaGray</sub> | **1** | 25 | <sub>Tegucigalpa,HN</sub> |
-| 998 | [Daniel Mejia](https://github.com/jdmc-unah) <sub>&#64;jdmc-unah</sub> | **1** | 25 | <sub>Honduras</sub> |
-| 999 | [Katie Chiu](https://github.com/KatieChiu) <sub>&#64;KatieChiu</sub> | **1** | 25 | <sub>Honduras</sub> |
-| 1000 | [Laurel Xiomara Cerrato Ramírez](https://github.com/laurelcerrato) <sub>&#64;laurelcerrato</sub> | **1** | 25 | <sub>Honduras</sub> |
+| 975 | [José David Gonzalez](https://github.com/jdg03) <sub>&#64;jdg03</sub> | **1** | 62 | <sub>Tegucigalpa</sub> |
+| 976 | [Allan Castro](https://github.com/Allan021) <sub>&#64;Allan021</sub> | **1** | 53 | <sub>Honduras El Progreso, Yoro</sub> |
+| 977 | [Jorge Girón](https://github.com/jorgefgiron) <sub>&#64;jorgefgiron</sub> | **1** | 53 | <sub>Tegucigalpa, Honduras</sub> |
+| 978 | [Christian Vasquez](https://github.com/VasqCD) <sub>&#64;VasqCD</sub> | **1** | 53 | <sub>Honduras</sub> |
+| 979 | [Gian Carlo Holmes Ortez](https://github.com/M3rsy) <sub>&#64;M3rsy</sub> | **1** | 44 | <sub>SAN PEDRO SULA</sub> |
+| 980 | [David Mejía Flores](https://github.com/davidflores8) <sub>&#64;davidflores8</sub> | **1** | 43 | <sub>Tegucigalpa, Honduras</sub> |
+| 981 | [Jacob Ramirez](https://github.com/Lerik) <sub>&#64;Lerik</sub> | **1** | 41 | <sub>Honduras</sub> |
+| 982 | [Adalberto Hernandez Vega](https://github.com/ahvega) <sub>&#64;ahvega</sub> | **1** | 38 | <sub>Honduras</sub> |
+| 983 | [Alejandro López](https://github.com/alejandrolomac) <sub>&#64;alejandrolomac</sub> | **1** | 37 | <sub>Honduras</sub> |
+| 984 | [Elias Estrada](https://github.com/eliasestrada) <sub>&#64;eliasestrada</sub> | **1** | 37 | <sub>Honduras</sub> |
+| 985 | [Leonardo Banegas](https://github.com/LeonardoBanegas99) <sub>&#64;LeonardoBanegas99</sub> | **1** | 36 | <sub>Tegucigalpa, Honduras</sub> |
+| 986 | [Viviana Bedoya Castro](https://github.com/vbedoyac4) <sub>&#64;vbedoyac4</sub> | **1** | 35 | <sub>San Pedro Sula, Honduras</sub> |
+| 987 | [Alejandro Díaz](https://github.com/alejandrojosue) <sub>&#64;alejandrojosue</sub> | **1** | 34 | <sub>Honduras</sub> |
+| 988 | [Grupo Innova](https://github.com/Innovahn) <sub>&#64;Innovahn</sub> | **1** | 32 | <sub>Honduras</sub> |
+| 989 | [Gabriel Zuniga](https://github.com/OrangeDev22) <sub>&#64;OrangeDev22</sub> | **1** | 32 | <sub>Honduras, Tegucigalpa</sub> |
+| 990 | [Daniel Giron](https://github.com/DanielGiron20) <sub>&#64;DanielGiron20</sub> | **1** | 30 | <sub>SPS Honduras</sub> |
+| 991 | [Nery Abinadi](https://github.com/neryortez) <sub>&#64;neryortez</sub> | **1** | 30 | <sub>Honduras</sub> |
+| 992 | [Fernando E. Gómez Fú](https://github.com/Fer421331) <sub>&#64;Fer421331</sub> | **1** | 28 | <sub>Honduras</sub> |
+| 993 | [Alejandro Mármol](https://github.com/marmola90) <sub>&#64;marmola90</sub> | **1** | 28 | <sub>Honduras</sub> |
+| 994 | [Dr. Roberto Chang](https://github.com/rchang-1) <sub>&#64;rchang-1</sub> | **1** | 28 | <sub>Honduras</sub> |
+| 995 | [Nelson A. Nelson](https://github.com/AstorSkywalker) <sub>&#64;AstorSkywalker</sub> | **1** | 26 | <sub>Tegucigalpa, Honduras</sub> |
+| 996 | [Gustavo Rivera](https://github.com/gadriv) <sub>&#64;gadriv</sub> | **1** | 26 | <sub>Honduras</sub> |
+| 997 | [Jose Guillermo Avila Griffin](https://github.com/Slyther) <sub>&#64;Slyther</sub> | **1** | 26 | <sub>San Pedro Sula, Honduras</sub> |
+| 998 | [Adela I. Garay](https://github.com/AdeslaGray) <sub>&#64;AdeslaGray</sub> | **1** | 25 | <sub>Tegucigalpa,HN</sub> |
+| 999 | [Daniel Mejia](https://github.com/jdmc-unah) <sub>&#64;jdmc-unah</sub> | **1** | 25 | <sub>Honduras</sub> |
+| 1000 | [Katie Chiu](https://github.com/KatieChiu) <sub>&#64;KatieChiu</sub> | **1** | 25 | <sub>Honduras</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Tegucigalpa | 198 | ████████ | #8 <a href="https://github.com/DavidBrionesFF">&#64;DavidBrionesFF</a> |
+| Tegucigalpa | 199 | ████████ | #8 <a href="https://github.com/DavidBrionesFF">&#64;DavidBrionesFF</a> |
 | San Pedro Sula | 120 | ████▉ | #4 <a href="https://github.com/Turupawn">&#64;Turupawn</a> |
 | Siguatepeque | 12 | ▌ | #112 <a href="https://github.com/IngCaf">&#64;IngCaf</a> |
 | Comayagua | 11 | ▌ | #31 <a href="https://github.com/ajomuch92">&#64;ajomuch92</a> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,528 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,527 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

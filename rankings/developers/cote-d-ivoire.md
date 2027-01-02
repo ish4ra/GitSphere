@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/eaedk"><img src="https://avatars.githubusercontent.com/u/28601730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eaedk"><b>Emmanuel KOUPOH</b></a><br><sub>&#64;eaedk</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>

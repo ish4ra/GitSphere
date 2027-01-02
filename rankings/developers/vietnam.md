@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/anonystick"><img src="https://avatars.githubusercontent.com/u/48472372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonystick"><b>AnonyStick</b></a><br><sub>&#64;anonystick</sub></td>
-<td align="right"><b>2,157</b></td>
+<td align="right"><b>2,158</b></td>
 <td align="right">94</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/duongminh318"><img src="https://avatars.githubusercontent.com/u/78397137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duongminh318"><b>duongminh318</b></a><br><sub>&#64;duongminh318</sub></td>
-<td align="right"><b>2,149</b></td>
+<td align="right"><b>2,150</b></td>
 <td align="right">73</td>
 <td><sub>CanTho City, Viet Nam</sub></td>
 </tr>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/maxrave-dev"><img src="https://avatars.githubusercontent.com/u/113747128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxrave-dev"><b>Nguyễn Đức Tuấn Minh</b></a><br><sub>&#64;maxrave-dev</sub></td>
-<td align="right"><b>1,825</b></td>
+<td align="right"><b>1,830</b></td>
 <td align="right">50</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/trietptm"><img src="https://avatars.githubusercontent.com/u/526959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trietptm"><b>Minh-Triet Pham Tran</b></a><br><sub>&#64;trietptm</sub></td>
-<td align="right"><b>1,675</b></td>
+<td align="right"><b>1,676</b></td>
 <td align="right">231</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/huanchain"><img src="https://avatars.githubusercontent.com/u/13021427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huanchain"><b>Huan Capital</b></a><br><sub>&#64;huanchain</sub></td>
-<td align="right"><b>1,546</b></td>
+<td align="right"><b>1,551</b></td>
 <td align="right">188</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/techyay"><img src="https://avatars.githubusercontent.com/u/31954453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techyay"><b>techyay</b></a><br><sub>&#64;techyay</sub></td>
-<td align="right"><b>1,285</b></td>
+<td align="right"><b>1,284</b></td>
 <td align="right">2</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Landon153"><img src="https://avatars.githubusercontent.com/u/43365714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Landon153"><b>Nguyễn Thành Đạt - Landon</b></a><br><sub>&#64;Landon153</sub></td>
-<td align="right"><b>1,185</b></td>
+<td align="right"><b>1,186</b></td>
 <td align="right">93</td>
 <td><sub>Ho Chi Minh City</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/qnblackcat"><img src="https://avatars.githubusercontent.com/u/52943116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qnblackcat"><b>Nguyễn Đạt</b></a><br><sub>&#64;qnblackcat</sub></td>
-<td align="right"><b>1,045</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">90</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/NamesMT"><img src="https://avatars.githubusercontent.com/u/23612546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NamesMT"><b>Trung Dang</b></a><br><sub>&#64;NamesMT</sub></td>
-<td align="right"><b>910</b></td>
-<td align="right">137</td>
+<td align="right"><b>909</b></td>
+<td align="right">138</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Cyber-Dioxide"><img src="https://avatars.githubusercontent.com/u/93708296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyber-Dioxide"><b>ZZZzzz</b></a><br><sub>&#64;Cyber-Dioxide</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">34</td>
 <td><sub>Vietnam</sub></td>
 </tr>

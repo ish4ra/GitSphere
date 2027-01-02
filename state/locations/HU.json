@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:398facee"},
 "termIndex": 23,
 "specIndex": 0,
-"active": {"term":"Budapest","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T21:19:41.673Z","stats":{"splits":1}},
+"active": {"term":"Budapest","kind":"users","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T21:19:41.673Z","stats":{"splits":4,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":600,"pages":522,"accounts":21093},
+"stats": {"requests":606,"pages":525,"accounts":21093},
 "updatedAt": "2027-01-01T21:19:41.673Z"
 }

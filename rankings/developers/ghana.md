@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ortonb110"><img src="https://avatars.githubusercontent.com/u/32983314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ortonb110"><b>Bright Kobe Orton</b></a><br><sub>&#64;ortonb110</sub></td>
-<td align="right"><b>1,575</b></td>
+<td align="right"><b>1,576</b></td>
 <td align="right">137</td>
 <td><sub>Accra Ghana</sub></td>
 </tr>
@@ -792,9 +792,9 @@
 | 158 | [Robert Loterh](https://github.com/rloterh) <sub>&#64;rloterh</sub> | **98** | 88 | <sub>Accra Ghana</sub> |
 | 159 | [Kwabena Twumasi](https://github.com/angelotheman) <sub>&#64;angelotheman</sub> | **98** | 72 | <sub>Accra, Ghana</sub> |
 | 160 | [augustine](https://github.com/augustineayeh) <sub>&#64;augustineayeh</sub> | **97** | 25 | <sub>Tema, Ghana</sub> |
-| 161 | [Samuel Dwomoh](https://github.com/Samuel-Dwomoh) <sub>&#64;Samuel-Dwomoh</sub> | **97** | 4 | <sub>Accra, Ghana</sub> |
-| 162 | [boybenson](https://github.com/boybenson) <sub>&#64;boybenson</sub> | **96** | 16 | <sub>Accra, Ghana</sub> |
-| 163 | [Collins Nyame](https://github.com/kofinyame-py) <sub>&#64;kofinyame-py</sub> | **96** | 6 | <sub>Ghana</sub> |
+| 161 | [boybenson](https://github.com/boybenson) <sub>&#64;boybenson</sub> | **96** | 16 | <sub>Accra, Ghana</sub> |
+| 162 | [Collins Nyame](https://github.com/kofinyame-py) <sub>&#64;kofinyame-py</sub> | **96** | 6 | <sub>Ghana</sub> |
+| 163 | [Samuel Dwomoh](https://github.com/Samuel-Dwomoh) <sub>&#64;Samuel-Dwomoh</sub> | **96** | 5 | <sub>Accra, Ghana</sub> |
 | 164 | [Kennedy Owusu](https://github.com/kennedyowusu) <sub>&#64;kennedyowusu</sub> | **95** | 147 | <sub>Accra, Ghana</sub> |
 | 165 | [Stephen Annor](https://github.com/braincee) <sub>&#64;braincee</sub> | **95** | 59 | <sub>Accra, Ghana</sub> |
 | 166 | [cirlorm](https://github.com/champ3oy) <sub>&#64;champ3oy</sub> | **95** | 33 | <sub>Ghana</sub> |

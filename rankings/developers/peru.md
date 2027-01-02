@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/bastndev"><img src="https://avatars.githubusercontent.com/u/113950039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastndev"><b>bastndev</b></a><br><sub>&#64;bastndev</sub></td>
 <td align="right"><b>1,381</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td><sub>Perú</sub></td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jaderytm"><img src="https://avatars.githubusercontent.com/u/44056860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaderytm"><b>Jade</b></a><br><sub>&#64;jaderytm</sub></td>
-<td align="right"><b>1,163</b></td>
+<td align="right"><b>1,162</b></td>
 <td align="right">62</td>
 <td><sub>Lima</sub></td>
 </tr>

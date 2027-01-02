@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/Android-FlagSecure-Disabler"><b>BlassGO/Android-FlagSecure-Disabler</b></a><br><sub>Magisk - KSU module to disable FLAG&#95;SECURE and Screenshot Observer of any Android device</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">14</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/YartexBot-MD"><b>GataNina-Li/YartexBot-MD</b></a><br><sub>✨️YartexBot-MD, Bot hecho por fans para fans.</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">166</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/Android-FlagSecure-Disabler"><b>BlassGO/Android-FlagSecure-Disabler</b></a><br><sub>Magisk - KSU module to disable FLAG&#95;SECURE and Screenshot Observer of any Android device</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">14</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">95</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟢 887</sub></a> | <a href="./contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟢 370</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟢 889</sub></a> | <a href="./contributors/maldives.md">🔥<br><sub>Contributors</sub><br><sub>🟡 370</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/islandboymv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/islandboymv/devtop"><b>islandboymv/devtop</b></a><br><sub>Press Start, and your whole project runs. A free Mac app for local development: HTTPS .test domains, logs, email, datab…</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">5</td>
+<td align="right">8</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -171,24 +171,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/CustomIcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CustomIcon/LyndaRobot"><b>CustomIcon/LyndaRobot</b></a><br><sub>A Next-Gen modular Python3 Telegram-Bot with Anime Theme to it.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/aharen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aharen/thaana-keyboard"><b>aharen/thaana-keyboard</b></a><br><sub>Thaana keyboard replaces latin text to thaana (dhivehi) unicode characters using JavaScript</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -570,157 +570,157 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/Abaans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abaans/hemoglyph"><b>Abaans/hemoglyph</b></a><br><sub>Free, open source icon maker for humans and AI agents. 10,431 animated SVG and Lottie icons that match, an agent skill…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/andho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andho/podman-proxy"><b>andho/podman-proxy</b></a><br><sub>A super simple dynamic proxy for podman based development</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/dhivehi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhivehi/maps"><b>dhivehi/maps</b></a><br><sub>Dhivehi Maps</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/eyaadh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyaadh/seedrBlackHole"><b>eyaadh/seedrBlackHole</b></a><br><sub>The project has been done with the mindset of creating a butler/bot to a Media Management Project for a VOD Service - w…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Ifah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ifah/PHP-Like-Button"><b>Ifah/PHP-Like-Button</b></a><br><sub>Create a working like button and allow users to like statuses, articles, anything! Flexible so it can be integrated int…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/DhivehiAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DhivehiAI/DhivehiAI.github.io"><b>DhivehiAI/DhivehiAI.github.io</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Raais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raais/fm"><b>Raais/fm</b></a><br><sub>🇲🇻 FisaMatrix: Fully-Local Personal Finance Insights</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Maldicore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maldicore/silverstripe-clientexport"><b>Maldicore/silverstripe-clientexport</b></a><br><sub>Exports all files and folders in the assets directory or database to a ZIP file in the CMS.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/n4ff4h.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n4ff4h/tasbeeh_counter"><b>n4ff4h/tasbeeh&#95;counter</b></a><br><sub>Simple tasbeeh counter app made with Flutter.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/naxeem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naxeem/Pikaday-Material"><b>naxeem/Pikaday-Material</b></a><br><sub>A Material Design version of Pikaday javascript datepicker</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Javaabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javaabu/javaabu-thaana-plugin"><b>Javaabu/javaabu-thaana-plugin</b></a><br><sub>WordPress Plugin to convert any RTL supported theme to Thaana</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/MaldivianDevelopers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaldivianDevelopers/portal"><b>MaldivianDevelopers/portal</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/menixator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menixator/lancache.nix"><b>menixator/lancache.nix</b></a><br><sub>lancache module for nixos</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/oreofreakshake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oreofreakshake/mnu-elf-bot"><b>oreofreakshake/mnu-elf-bot</b></a><br><sub>Unofficial bot of MNU for students</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Dharisd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dharisd/bml_notifier"><b>Dharisd/bml&#95;notifier</b></a><br><sub>Notifications for incoming transactions using bml web api</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/oreofreakshake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oreofreakshake/thaana"><b>oreofreakshake/thaana</b></a><br><sub>Shadcn registry for dhivehi components</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Z3d0X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3d0X/laravel-dhiraagu-sms"><b>Z3d0X/laravel-dhiraagu-sms</b></a><br><sub>Dhiraagu Bulk SMS Service API Wrapper for laravel</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/infosecjunky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecjunky/FreePBX-2.10.0---Elastix-2.2.0---Remote-Code-Execution"><b>infosecjunky/FreePBX-2.10.0---Elastix-2.2.0---Remote-Code-Execution</b></a><br><sub>Modified version of the original one for HackTheBox Beep</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/naxeem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naxeem/maldives-atoll-islands"><b>naxeem/maldives-atoll-islands</b></a><br><sub>A list of Islands in Maldives grouped by atoll code. Json and Js object format.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/CustomIcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CustomIcon/Pyrogram-Boiler-Plate"><b>CustomIcon/Pyrogram-Boiler-Plate</b></a><br><sub>A simple Example Userbot/Bot Boilerplate written for 🔥 Pyrogram Projects</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/baraveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baraveli/rss-scraper"><b>baraveli/rss-scraper</b></a><br><sub>Rss Scraper to scrap rss feed from news websites.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/fallenbagel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fallenbagel/webhook-consolidator"><b>fallenbagel/webhook-consolidator</b></a><br><sub>This is a webhook consolidator for jellyfin-webhook-plugin that merges and sorts the episodes to its own title and send…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ajaaibu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajaaibu/ThaanaText"><b>ajaaibu/ThaanaText</b></a><br><sub>Sketch Plugin to generate thaana strings, paragraphs, articles</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -735,8 +735,8 @@
 | Python | 30 | ████████ | 865 | #7 <a href="https://github.com/athphane/userbot">athphane/userbot</a> |
 | PHP | 20 | █████▍ | 1.0k | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
 | TypeScript | 11 | ██▉ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
-| JavaScript | 7 | █▉ | 329 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
-| No language detected | 7 | █▉ | 129 | #24 <a href="https://github.com/siyamex/Free-domain">siyamex/Free-domain</a> |
+| No language detected | 8 | ██▏ | 139 | #22 <a href="https://github.com/siyamex/Free-domain">siyamex/Free-domain</a> |
+| JavaScript | 6 | █▋ | 322 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
 | C++ | 4 | █▏ | 1.1k | #2 <a href="https://github.com/Raais/ImStudio">Raais/ImStudio</a> |
 | Shell | 4 | █▏ | 172 | #9 <a href="https://github.com/ameer1234567890/OnlineNandroid">ameer1234567890/OnlineNandroid</a> |
 | HTML | 3 | ▊ | 57 | #31 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |
@@ -749,8 +749,8 @@
 | Jupyter Notebook | 1 | ▎ | 19 | #41 <a href="https://github.com/DhivehiAI/TTS-Demos">DhivehiAI/TTS-Demos</a> |
 | C# | 1 | ▎ | 17 | #47 <a href="https://github.com/ameer1234567890/mb_MediaControl">ameer1234567890/mb&#95;MediaControl</a> |
 | Go | 1 | ▎ | 9 | #78 <a href="https://github.com/72sevenzy2/Grouter">72sevenzy2/Grouter</a> |
-| Nix | 1 | ▎ | 8 | #90 <a href="https://github.com/menixator/lancache.nix">menixator/lancache.nix</a> |
-| SCSS | 1 | ▎ | 8 | #83 <a href="https://github.com/DhivehiAI/DhivehiAI.github.io">DhivehiAI/DhivehiAI.github.io</a> |
+| Nix | 1 | ▎ | 8 | #91 <a href="https://github.com/menixator/lancache.nix">menixator/lancache.nix</a> |
+| SCSS | 1 | ▎ | 8 | #84 <a href="https://github.com/DhivehiAI/DhivehiAI.github.io">DhivehiAI/DhivehiAI.github.io</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 96 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

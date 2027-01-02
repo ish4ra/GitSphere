@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh</sub></td>
-<td align="right"><b>944</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">26</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/heinodendal"><img src="https://avatars.githubusercontent.com/u/98295046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinodendal"><b>Hein Odendal</b></a><br><sub>&#64;heinodendal</sub></td>
-<td align="right"><b>934</b></td>
+<td align="right"><b>935</b></td>
 <td align="right">21</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -1353,7 +1353,7 @@
 | 703 | [Peter Hanzo](https://github.com/peter-hanzo) <sub>&#64;peter-hanzo</sub> | **15** | 227 | <sub>Tbilisi</sub> |
 | 704 | [Roman Blinkov](https://github.com/Roman-Blinkov) <sub>&#64;Roman-Blinkov</sub> | **15** | 173 | <sub>Batumi, Georgia</sub> |
 | 705 | [Levan Revazashvili](https://github.com/Revazashvili) <sub>&#64;Revazashvili</sub> | **15** | 66 | <sub>Tbilisi</sub> |
-| 706 | [Juba](https://github.com/JubaKitiashvili) <sub>&#64;JubaKitiashvili</sub> | **15** | 58 | <sub>Tbilisi, Georgia</sub> |
+| 706 | [Juba](https://github.com/JubaKitiashvili) <sub>&#64;JubaKitiashvili</sub> | **15** | 59 | <sub>Tbilisi, Georgia</sub> |
 | 707 | [Ada Void](https://github.com/oxiggy) <sub>&#64;oxiggy</sub> | **15** | 52 | <sub>Batumi, Georgia</sub> |
 | 708 | [liza.khm](https://github.com/lizaakhm) <sub>&#64;lizaakhm</sub> | **15** | 51 | <sub>Tbilisi, Georgia</sub> |
 | 709 | [Vadim Tsvetkov](https://github.com/florius0) <sub>&#64;florius0</sub> | **15** | 48 | <sub>Tbilisi, Georgia</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,197 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 152 of 166 in round 2.
+- Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 155 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

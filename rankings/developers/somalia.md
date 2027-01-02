@@ -921,7 +921,7 @@
 | 279 | [Abdisamad Omar](https://github.com/sammyc0d3r) <sub>&#64;sammyc0d3r</sub> | **8** | 24 | <sub>Mogadishu, Somalia</sub> |
 | 280 | [Eng Abdirahman Abdisalan](https://github.com/Abdisalan03) <sub>&#64;Abdisalan03</sub> | **8** | 23 | <sub>Mogadishu Somalia</sub> |
 | 281 | [Ahmedabdinasir](https://github.com/engAhmedabdinasir) <sub>&#64;engAhmedabdinasir</sub> | **8** | 23 | <sub>Somalia</sub> |
-| 282 | [Eng Haliimo Nur ibrahim](https://github.com/Halima-mandeq) <sub>&#64;Halima-mandeq</sub> | **8** | 22 | <sub>Mogadishu, Somalia</sub> |
+| 282 | [Eng Haliimo Nur ibrahim](https://github.com/Halima-mandeq) <sub>&#64;Halima-mandeq</sub> | **8** | 23 | <sub>Mogadishu, Somalia</sub> |
 | 283 | [Mohamedsalad1010](https://github.com/Mohamedsalad1010) <sub>&#64;Mohamedsalad1010</sub> | **8** | 20 | <sub>somalia</sub> |
 | 284 | [Mohamed Abukar Ali](https://github.com/Mohamed-Abuukar80) <sub>&#64;Mohamed-Abuukar80</sub> | **8** | 19 | <sub>Somalia</sub> |
 | 285 | [MR-ROOT](https://github.com/Mustafeee) <sub>&#64;Mustafeee</sub> | **8** | 19 | <sub>Somalia</sub> |

@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-18T23:28:28.714Z",
 "terms": {"count":15,"fingerprint":"15:bd0d14f1"},
-"termIndex": 0,
+"termIndex": 1,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Granada","kind":"users","queue":[{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-02T04:24:16.935Z","stats":{"splits":1,"leaves":1,"pages":1}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T22:06:14.247Z","completedAt":"2026-12-18T23:28:28.714Z","terms":15,"unresolved":0}
 ],
-"stats": {"requests":162,"pages":133,"accounts":4144},
-"updatedAt": "2026-12-18T20:41:16.386Z"
+"stats": {"requests":168,"pages":138,"accounts":4261},
+"updatedAt": "2027-01-02T04:24:16.935Z"
 }

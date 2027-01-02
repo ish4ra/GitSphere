@@ -33,22 +33,22 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/huseinzol05"><img src="https://avatars.githubusercontent.com/u/19810909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseinzol05"><b>HUSEIN ZOLKEPLI</b></a><br><sub>&#64;huseinzol05</sub></td>
 <td align="right"><b>1,906</b></td>
-<td align="right">25</td>
+<td align="right">28</td>
 <td><sub>Kedah, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah</sub></td>
+<td align="right"><b>1,793</b></td>
+<td align="right">744</td>
+<td><sub>Shah Alam, Selangor, Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crynobone"><b>Mior Muhammad Zaki</b></a><br><sub>&#64;crynobone</sub></td>
 <td align="right"><b>1,793</b></td>
 <td align="right">182</td>
 <td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah</sub></td>
-<td align="right"><b>1,788</b></td>
-<td align="right">744</td>
-<td><sub>Shah Alam, Selangor, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/katiehuangx"><img src="https://avatars.githubusercontent.com/u/81607668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katiehuangx"><b>Katie Huang</b></a><br><sub>&#64;katiehuangx</sub></td>
-<td align="right"><b>1,574</b></td>
+<td align="right"><b>1,575</b></td>
 <td align="right">30</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Shamim-Al-Mamun"><img src="https://avatars.githubusercontent.com/u/86506636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shamim-Al-Mamun"><b>Mamun</b></a><br><sub>&#64;Shamim-Al-Mamun</sub></td>
-<td align="right"><b>1,559</b></td>
+<td align="right"><b>1,558</b></td>
 <td align="right">48</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bittensorrider"><img src="https://avatars.githubusercontent.com/u/280573057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bittensorrider"><b>William Wei Ming</b></a><br><sub>&#64;bittensorrider</sub></td>
-<td align="right"><b>965</b></td>
-<td align="right">100</td>
+<td align="right"><b>968</b></td>
+<td align="right">101</td>
 <td><sub>Selangor, Malaysia</sub></td>
 </tr>
 <tr>
@@ -1672,7 +1672,7 @@
 | Cyberjaya | 22 | ▋ | #11 <a href="https://github.com/mahmudahsan">&#64;mahmudahsan</a> |
 | Johor Bahru | 17 | ▌ | #8 <a href="https://github.com/drshahizan">&#64;drshahizan</a> |
 | Johor | 10 | ▎ | #116 <a href="https://github.com/mrhery">&#64;mrhery</a> |
-| Shah Alam | 9 | ▎ | #4 <a href="https://github.com/rc-chuah">&#64;rc-chuah</a> |
+| Shah Alam | 9 | ▎ | #3 <a href="https://github.com/rc-chuah">&#64;rc-chuah</a> |
 | Petaling Jaya | 7 | ▎ | #55 <a href="https://github.com/Darkguyaiman">&#64;Darkguyaiman</a> |
 | Kota Kinabalu | 7 | ▎ | #62 <a href="https://github.com/hamzahjamad">&#64;hamzahjamad</a> |
 | Putrajaya | 6 | ▏ | #14 <a href="https://github.com/MoH-Malaysia">&#64;MoH-Malaysia</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

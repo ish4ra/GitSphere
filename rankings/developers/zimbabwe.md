@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva</sub></td>
-<td align="right"><b>1,294</b></td>
+<td align="right"><b>1,295</b></td>
 <td align="right">40</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -409,37 +409,37 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/ndoubismarck"><img src="https://avatars.githubusercontent.com/u/33604641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndoubismarck"><b>Bismarck Ndou</b></a><br><sub>&#64;ndoubismarck</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">21</td>
+<td><sub>Harare, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/nia-cloud-official"><img src="https://avatars.githubusercontent.com/u/146335315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nia-cloud-official"><b>Milton Vafana</b></a><br><sub>&#64;nia-cloud-official</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">63</td>
 <td><sub>Bulawayo , Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Bshata"><img src="https://avatars.githubusercontent.com/u/98946100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bshata"><b>Brian Shata</b></a><br><sub>&#64;Bshata</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">9</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Westruva"><img src="https://avatars.githubusercontent.com/u/77727707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Westruva"><b>Sifiso Wayne Moyo</b></a><br><sub>&#64;Westruva</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">51</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/mchigangawa"><img src="https://avatars.githubusercontent.com/u/56768581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchigangawa"><b>Munyaradzi Chigangawa</b></a><br><sub>&#64;mchigangawa</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">43</td>
-<td><sub>Harare, Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/ndoubismarck"><img src="https://avatars.githubusercontent.com/u/33604641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndoubismarck"><b>Bismarck Ndou</b></a><br><sub>&#64;ndoubismarck</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">21</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>

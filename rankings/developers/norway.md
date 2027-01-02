@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ali123321123"><img src="https://avatars.githubusercontent.com/u/42241471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali123321123"><b>MHD Ali Zedan</b></a><br><sub>&#64;ali123321123</sub></td>
-<td align="right"><b>1,779</b></td>
+<td align="right"><b>1,778</b></td>
 <td align="right">56</td>
 <td><sub>Oslo</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/raphw"><img src="https://avatars.githubusercontent.com/u/4489328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphw"><b>Rafael Winterhalter</b></a><br><sub>&#64;raphw</sub></td>
-<td align="right"><b>1,564</b></td>
+<td align="right"><b>1,565</b></td>
 <td align="right">86</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/JeffSackmann"><img src="https://avatars.githubusercontent.com/u/516399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffSackmann"><b>Jeff Sackmann</b></a><br><sub>&#64;JeffSackmann</sub></td>
-<td align="right"><b>1,412</b></td>
+<td align="right"><b>1,413</b></td>
 <td align="right">1</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/SimenB"><img src="https://avatars.githubusercontent.com/u/1404810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimenB"><b>Simen Bekkhus</b></a><br><sub>&#64;SimenB</sub></td>
-<td align="right"><b>1,285</b></td>
+<td align="right"><b>1,286</b></td>
 <td align="right">264</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/Themaister"><img src="https://avatars.githubusercontent.com/u/163683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Themaister"><b>Hans-Kristian Arntzen</b></a><br><sub>&#64;Themaister</sub></td>
-<td align="right"><b>922</b></td>
+<td align="right"><b>924</b></td>
 <td align="right">73</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>

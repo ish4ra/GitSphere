@@ -458,31 +458,31 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/unacorbatanegra"><img src="https://avatars.githubusercontent.com/u/44511181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unacorbatanegra"><b>Nicolas Lopez</b></a><br><sub>&#64;unacorbatanegra</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">48</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/guilleheizen"><img src="https://avatars.githubusercontent.com/u/10975501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guilleheizen"><b>Guille Heizen</b></a><br><sub>&#64;guilleheizen</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">25</td>
 <td><sub>Asunción - Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/kiquetal"><img src="https://avatars.githubusercontent.com/u/5652772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiquetal"><b>Enrique\m/Talavera</b></a><br><sub>&#64;kiquetal</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">565</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/everdaniel"><img src="https://avatars.githubusercontent.com/u/218794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/everdaniel"><b>Ever Daniel Barreto</b></a><br><sub>&#64;everdaniel</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">170</td>
 <td><sub>Asunción, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/unacorbatanegra"><img src="https://avatars.githubusercontent.com/u/44511181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unacorbatanegra"><b>Nicolas Lopez</b></a><br><sub>&#64;unacorbatanegra</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">48</td>
-<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -521,16 +521,16 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/Centurion95"><img src="https://avatars.githubusercontent.com/u/22380683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Centurion95"><b>Rodrigo Centurión</b></a><br><sub>&#64;Centurion95</sub></td>
+<td><a href="https://github.com/jufrancopy"><img src="https://avatars.githubusercontent.com/u/20654197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jufrancopy"><b>Julio Franco</b></a><br><sub>&#64;jufrancopy</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">45</td>
+<td align="right">50</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/jufrancopy"><img src="https://avatars.githubusercontent.com/u/20654197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jufrancopy"><b>Julio Franco</b></a><br><sub>&#64;jufrancopy</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">50</td>
+<td><a href="https://github.com/Centurion95"><img src="https://avatars.githubusercontent.com/u/22380683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Centurion95"><b>Rodrigo Centurión</b></a><br><sub>&#64;Centurion95</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">45</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>

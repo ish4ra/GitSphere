@@ -906,8 +906,8 @@
 | 264 | [Amaymon](https://github.com/Maksat-luci) <sub>&#64;Maksat-luci</sub> | **17** | 30 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 265 | [Urmat Sagynbaev](https://github.com/jsma3005) <sub>&#64;jsma3005</sub> | **17** | 26 | <sub>Kyrgyzstan</sub> |
 | 266 | [Taras](https://github.com/tee0zed) <sub>&#64;tee0zed</sub> | **17** | 26 | <sub>Bishkek</sub> |
-| 267 | [Aziz Minov](https://github.com/mminovv) <sub>&#64;mminovv</sub> | **17** | 25 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 268 | [Zhanysh](https://github.com/zhanyysh) <sub>&#64;zhanyysh</sub> | **17** | 25 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 267 | [Zhanysh](https://github.com/zhanyysh) <sub>&#64;zhanyysh</sub> | **17** | 26 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 268 | [Aziz Minov](https://github.com/mminovv) <sub>&#64;mminovv</sub> | **17** | 25 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 269 | [MurphedBright](https://github.com/Emana202) <sub>&#64;Emana202</sub> | **17** | 23 | <sub>Kyrgyzstan</sub> |
 | 270 | [Baigeldy](https://github.com/hjdskhooba) <sub>&#64;hjdskhooba</sub> | **17** | 21 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 271 | [Toigonbai Turgunbaev](https://github.com/tturgunbaev) <sub>&#64;tturgunbaev</sub> | **17** | 17 | <sub>Kyrgyzstan</sub> |

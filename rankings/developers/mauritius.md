@@ -968,7 +968,7 @@
 | 326 | [SBM&#95;MANIVANNAN](https://github.com/manivannan19121997) <sub>&#64;manivannan19121997</sub> | **5** | 0 | <sub>MAURITIUS</sub> |
 | 327 | [thiery louison](https://github.com/thieryl) <sub>&#64;thieryl</sub> | **4** | 155 | <sub>Mauritius</sub> |
 | 328 | [peacengell](https://github.com/peacengell) <sub>&#64;peacengell</sub> | **4** | 137 | <sub>Mauritius</sub> |
-| 329 | [Johan Dahlborg](https://github.com/jdahlborg) <sub>&#64;jdahlborg</sub> | **4** | 63 | <sub>Grand Baie, Mauritius</sub> |
+| 329 | [Joseph Jonathan COLLET](https://github.com/Dykel) <sub>&#64;Dykel</sub> | **4** | 102 | <sub>R1308, Cascade Jean Louis, Maur…</sub> |
 | 330 | [Yusuf Emritte](https://github.com/ysfemritte) <sub>&#64;ysfemritte</sub> | **4** | 45 | <sub>Mauritius</sub> |
 | 331 | [Rishi](https://github.com/RishiRajGujadhur) <sub>&#64;RishiRajGujadhur</sub> | **4** | 43 | <sub>Mauritius</sub> |
 | 332 | [Lakubu Mayanda David](https://github.com/lakubuDavid) <sub>&#64;lakubuDavid</sub> | **4** | 40 | <sub>Mauritius</sub> |
@@ -1015,8 +1015,8 @@
 | 373 | [Kissenlall Rambojun](https://github.com/kissenlalltnt) <sub>&#64;kissenlalltnt</sub> | **4** | 0 | <sub>MAURITIUS</sub> |
 | 374 | [Wafi](https://github.com/Wafix) <sub>&#64;Wafix</sub> | **4** | 0 | <sub>Mauritius</sub> |
 | 375 | [Girish Gopaul](https://github.com/giriss) <sub>&#64;giriss</sub> | **3** | 111 | <sub>Mauritius</sub> |
-| 376 | [Joseph Jonathan COLLET](https://github.com/Dykel) <sub>&#64;Dykel</sub> | **3** | 102 | <sub>R1308, Cascade Jean Louis, Maur…</sub> |
-| 377 | [Jules Mevaa](https://github.com/jules2m1998) <sub>&#64;jules2m1998</sub> | **3** | 99 | <sub>Quatre borne, Mauritius</sub> |
+| 376 | [Jules Mevaa](https://github.com/jules2m1998) <sub>&#64;jules2m1998</sub> | **3** | 99 | <sub>Quatre borne, Mauritius</sub> |
+| 377 | [Johan Dahlborg](https://github.com/jdahlborg) <sub>&#64;jdahlborg</sub> | **3** | 63 | <sub>Grand Baie, Mauritius</sub> |
 | 378 | [Daniel Githiomi](https://github.com/danielgithiomi) <sub>&#64;danielgithiomi</sub> | **3** | 55 | <sub>Grand Baie, Mauritius</sub> |
 | 379 | [FANHATCHA](https://github.com/FANHATCHA) <sub>&#64;FANHATCHA</sub> | **3** | 51 | <sub>Albion, Mauritius</sub> |
 | 380 | [Amin Al-Ali Al-Darwish](https://github.com/aminalali8) <sub>&#64;aminalali8</sub> | **3** | 48 | <sub>Mauritius</sub> |

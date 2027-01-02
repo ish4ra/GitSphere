@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;255k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;255k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LU.json">JSON</a>
 
 </div>
 
@@ -1021,9 +1021,9 @@
 | 185 | [Erik Pillon](https://github.com/bre-epillon) <sub>&#64;bre-epillon</sub> | **255** | 203 | 30 | 0 | 1 |
 | 186 | [Sergei Zhitenev](https://github.com/falendary) <sub>&#64;falendary</sub> | **255** | 170 | 41 | 0 | 32 |
 | 187 | [Johannes Herforth](https://github.com/DerAndereJohannes) <sub>&#64;DerAndereJohannes</sub> | **252** | 207 | 23 | 4 | 7 |
-| 188 | [Jan Reimen](https://github.com/janreimen) <sub>&#64;janreimen</sub> | **251** | 193 | 4 | 0 | 30 |
-| 189 | [Olivier Nizet](https://github.com/onizet) <sub>&#64;onizet</sub> | **249** | 214 | 21 | 10 | 2 |
-| 190 | [Jean LX1WJ](https://github.com/jewelux) <sub>&#64;jewelux</sub> | **245** | 204 | 24 | 0 | 12 |
+| 188 | [Olivier Nizet](https://github.com/onizet) <sub>&#64;onizet</sub> | **249** | 214 | 21 | 10 | 2 |
+| 189 | [Jean LX1WJ](https://github.com/jewelux) <sub>&#64;jewelux</sub> | **245** | 204 | 24 | 0 | 12 |
+| 190 | [Jan Reimen](https://github.com/janreimen) <sub>&#64;janreimen</sub> | **245** | 188 | 4 | 0 | 30 |
 | 191 | [Jordi Cabot](https://github.com/jcabot) <sub>&#64;jcabot</sub> | **245** | 136 | 20 | 0 | 82 |
 | 192 | [Siril Dukkipati](https://github.com/siril-teja) <sub>&#64;siril-teja</sub> | **245** | 94 | 143 | 0 | 0 |
 | 193 | [Benoît Durand](https://github.com/duranbe) <sub>&#64;duranbe</sub> | **243** | 190 | 47 | 2 | 1 |
@@ -1039,7 +1039,7 @@
 | 203 | [Noé Jager](https://github.com/elnukakujo) <sub>&#64;elnukakujo</sub> | **232** | 226 | 5 | 0 | 0 |
 | 204 | [Mathis HAMMEL](https://github.com/MathisHammel) <sub>&#64;MathisHammel</sub> | **229** | 220 | 1 | 1 | 7 |
 | 205 | [Behrouz Delfanian](https://github.com/BDelfanian) <sub>&#64;BDelfanian</sub> | **229** | 216 | 6 | 0 | 1 |
-| 206 | [Ange Chierchia](https://github.com/nighcrawl) <sub>&#64;nighcrawl</sub> | **228** | 180 | 26 | 2 | 17 |
+| 206 | [Ange Chierchia](https://github.com/nighcrawl) <sub>&#64;nighcrawl</sub> | **226** | 180 | 24 | 2 | 17 |
 | 207 | [samtin0x](https://github.com/samtin0x) <sub>&#64;samtin0x</sub> | **223** | 89 | 81 | 5 | 34 |
 | 208 | [Shaman Narayanasamy](https://github.com/shaman-narayanasamy) <sub>&#64;shaman-narayanasamy</sub> | **222** | 151 | 11 | 0 | 56 |
 | 209 | [Radoslaw Przybyl](https://github.com/RadioErewan) <sub>&#64;RadioErewan</sub> | **220** | 214 | 1 | 0 | 0 |

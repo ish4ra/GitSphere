@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Quoriss"><img src="https://avatars.githubusercontent.com/u/209478815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Quoriss"><b>Quoriss</b></a><br><sub>&#64;Quoriss</sub></td>
-<td align="right"><b>1,159</b></td>
+<td align="right"><b>1,158</b></td>
 <td align="right">45</td>
 <td><sub>Bogota</sub></td>
 </tr>

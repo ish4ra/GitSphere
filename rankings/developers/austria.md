@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>27,059</b></td>
+<td align="right"><b>27,060</b></td>
 <td align="right">358</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/timolins"><img src="https://avatars.githubusercontent.com/u/1440854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timolins"><b>Timo Lins</b></a><br><sub>&#64;timolins</sub></td>
-<td align="right"><b>1,184</b></td>
+<td align="right"><b>1,183</b></td>
 <td align="right">31</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/mfussenegger"><img src="https://avatars.githubusercontent.com/u/38700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfussenegger"><b>Mathias Fußenegger</b></a><br><sub>&#64;mfussenegger</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,090</b></td>
 <td align="right">89</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/ammaralkhatib"><img src="https://avatars.githubusercontent.com/u/17498503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ammaralkhatib"><b>Ammar</b></a><br><sub>&#64;ammaralkhatib</sub></td>
-<td align="right"><b>1,023</b></td>
+<td align="right"><b>1,022</b></td>
 <td align="right">34</td>
 <td><sub>Innsbruck, Austria</sub></td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/DavidXanatos"><img src="https://avatars.githubusercontent.com/u/3890945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidXanatos"><b>DavidXanatos</b></a><br><sub>&#64;DavidXanatos</sub></td>
 <td align="right"><b>988</b></td>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><sub>Vienna</sub></td>
 </tr>
 <tr>
@@ -908,9 +908,9 @@
 | 266 | [Mihai Bujanca](https://github.com/mihaibujanca) <sub>&#64;mihaibujanca</sub> | **175** | 114 | <sub>Salzburg, Austria</sub> |
 | 267 | [Simon](https://github.com/Quillraven) <sub>&#64;Quillraven</sub> | **175** | 30 | <sub>Austria</sub> |
 | 268 | [&#64;AI-Engineering-at](https://github.com/LEEI1337) <sub>&#64;LEEI1337</sub> | **175** | 15 | <sub>Eisenstadt, Austria 🇦🇹</sub> |
-| 269 | [Gavin Mendel-Gleason](https://github.com/GavinMendelGleason) <sub>&#64;GavinMendelGleason</sub> | **174** | 63 | <sub>Vienna</sub> |
-| 270 | [Peter Niederwieser](https://github.com/pniederw) <sub>&#64;pniederw</sub> | **174** | 44 | <sub>Austria</sub> |
-| 271 | [stan](https://github.com/stanuwu) <sub>&#64;stanuwu</sub> | **173** | 66 | <sub>Austria</sub> |
+| 269 | [Peter Niederwieser](https://github.com/pniederw) <sub>&#64;pniederw</sub> | **174** | 44 | <sub>Austria</sub> |
+| 270 | [stan](https://github.com/stanuwu) <sub>&#64;stanuwu</sub> | **173** | 66 | <sub>Austria</sub> |
+| 271 | [Gavin Mendel-Gleason](https://github.com/GavinMendelGleason) <sub>&#64;GavinMendelGleason</sub> | **173** | 63 | <sub>Vienna</sub> |
 | 272 | [winston](https://github.com/nekowinston) <sub>&#64;nekowinston</sub> | **173** | 34 | <sub>Graz, Austria</sub> |
 | 273 | [Alexander Köhle](https://github.com/akoehle) <sub>&#64;akoehle</sub> | **173** | 2 | <sub>Austria</sub> |
 | 274 | [Franz](https://github.com/fjp) <sub>&#64;fjp</sub> | **171** | 121 | <sub>Austria</sub> |

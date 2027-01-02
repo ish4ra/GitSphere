@@ -1351,9 +1351,9 @@
 | 701 | [Sopanha](https://github.com/SuonSopanha) <sub>&#64;SuonSopanha</sub> | **8** | 32 | <sub>Phnom Penh, Cambodia</sub> |
 | 702 | [Ngounse](https://github.com/Ngounse) <sub>&#64;Ngounse</sub> | **8** | 30 | <sub>Cambodia,</sub> |
 | 703 | [KimsunLy](https://github.com/Kimsunly) <sub>&#64;Kimsunly</sub> | **8** | 29 | <sub>Cambodia</sub> |
-| 704 | [Sokleng Phen](https://github.com/soklengphen) <sub>&#64;soklengphen</sub> | **8** | 27 | <sub>Phnom Penh</sub> |
-| 705 | [thea&#95;ponleu](https://github.com/TheaponleuChannel) <sub>&#64;TheaponleuChannel</sub> | **8** | 27 | <sub>Phnom Penh Cambodia</sub> |
-| 706 | [Sovanpanha Chheang](https://github.com/Nhaaa4) <sub>&#64;Nhaaa4</sub> | **8** | 26 | <sub>Phnom Penh</sub> |
+| 704 | [Sovanpanha Chheang](https://github.com/Nhaaa4) <sub>&#64;Nhaaa4</sub> | **8** | 27 | <sub>Phnom Penh</sub> |
+| 705 | [Sokleng Phen](https://github.com/soklengphen) <sub>&#64;soklengphen</sub> | **8** | 27 | <sub>Phnom Penh</sub> |
+| 706 | [thea&#95;ponleu](https://github.com/TheaponleuChannel) <sub>&#64;TheaponleuChannel</sub> | **8** | 27 | <sub>Phnom Penh Cambodia</sub> |
 | 707 | [RO VINEI](https://github.com/rovinei) <sub>&#64;rovinei</sub> | **8** | 24 | <sub>Cambodia, Phnom Penh</sub> |
 | 708 | [Sothearith Kim](https://github.com/sothearith-kim) <sub>&#64;sothearith-kim</sub> | **8** | 24 | <sub>Phnom Penh</sub> |
 | 709 | [SRENG Khorn](https://github.com/srengkhorn) <sub>&#64;srengkhorn</sub> | **8** | 24 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1556,13 +1556,13 @@
 | 898 | [Panha](https://github.com/YStorm5) <sub>&#64;YStorm5</sub> | **6** | 28 | <sub>Phnom Penh, Cambodia</sub> |
 | 899 | [Sor Visal](https://github.com/iamvisal) <sub>&#64;iamvisal</sub> | **6** | 27 | <sub>Cambodia</sub> |
 | 900 | [Siv Kimleng](https://github.com/SivKimleng) <sub>&#64;SivKimleng</sub> | **6** | 27 | <sub>Phnom Penh, Cambodia</sub> |
-| 901 | [Gechty Oeng](https://github.com/Gechtyoeng) <sub>&#64;Gechtyoeng</sub> | **6** | 26 | <sub>Phnom Penh, sensok</sub> |
-| 902 | [Rithy Lim](https://github.com/rithylim) <sub>&#64;rithylim</sub> | **6** | 26 | <sub>Phnom Penh, Cambodia</sub> |
-| 903 | [Vibolvatanak POCH](https://github.com/VibolvatanakPOCH) <sub>&#64;VibolvatanakPOCH</sub> | **6** | 26 | <sub>Phnom Penh, Cambodia</sub> |
-| 904 | [PHON SEAKLANG](https://github.com/Seaklang) <sub>&#64;Seaklang</sub> | **6** | 25 | <sub>Cambodia</sub> |
-| 905 | [Veasna Khy](https://github.com/CrisAdam-VeasnaKhy) <sub>&#64;CrisAdam-VeasnaKhy</sub> | **6** | 23 | <sub>Cambodia</sub> |
-| 906 | [NHEB PANHA](https://github.com/panhanheb) <sub>&#64;panhanheb</sub> | **6** | 23 | <sub>Phnom Penh</sub> |
-| 907 | [Chhum Chetra](https://github.com/chetraemm-del) <sub>&#64;chetraemm-del</sub> | **6** | 22 | <sub>Phnom Penh</sub> |
+| 901 | [Rithy Lim](https://github.com/rithylim) <sub>&#64;rithylim</sub> | **6** | 26 | <sub>Phnom Penh, Cambodia</sub> |
+| 902 | [Vibolvatanak POCH](https://github.com/VibolvatanakPOCH) <sub>&#64;VibolvatanakPOCH</sub> | **6** | 26 | <sub>Phnom Penh, Cambodia</sub> |
+| 903 | [PHON SEAKLANG](https://github.com/Seaklang) <sub>&#64;Seaklang</sub> | **6** | 25 | <sub>Cambodia</sub> |
+| 904 | [Veasna Khy](https://github.com/CrisAdam-VeasnaKhy) <sub>&#64;CrisAdam-VeasnaKhy</sub> | **6** | 23 | <sub>Cambodia</sub> |
+| 905 | [NHEB PANHA](https://github.com/panhanheb) <sub>&#64;panhanheb</sub> | **6** | 23 | <sub>Phnom Penh</sub> |
+| 906 | [Chhum Chetra](https://github.com/chetraemm-del) <sub>&#64;chetraemm-del</sub> | **6** | 22 | <sub>Phnom Penh</sub> |
+| 907 | [Gechty Oeng](https://github.com/Gechtyoeng) <sub>&#64;Gechtyoeng</sub> | **6** | 22 | <sub>Phnom Penh, sensok</sub> |
 | 908 | [Layhout](https://github.com/Layhout) <sub>&#64;Layhout</sub> | **6** | 22 | <sub>Phnom Penh, Cambodia</sub> |
 | 909 | [Danil Top](https://github.com/dtopio) <sub>&#64;dtopio</sub> | **6** | 21 | <sub>Phnom Penh, Cambodia</sub> |
 | 910 | [Ny Sopheaktra](https://github.com/ny-Sopheaktra) <sub>&#64;ny-Sopheaktra</sub> | **6** | 21 | <sub>Cambodia</sub> |
@@ -1681,7 +1681,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,394 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 122 of 174 in round 2.
+- **Location discovery:** term 125 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
