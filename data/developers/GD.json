@@ -80,7 +80,7 @@
   {"rank":71,"id":"MDQ6VXNlcjE2NzIwMjg=","login":"klyone","name":"Miguel Jimenez Lopez","url":"https://github.com/klyone","avatarUrl":"https://avatars.githubusercontent.com/u/1672028?s=80&v=4","followers":26,"publicRepos":28,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2027-01-01"},
   {"rank":72,"id":"MDQ6VXNlcjMzMDMxMTMz","login":"jlgallego99","name":"Jose Luis Gallego Peña","url":"https://github.com/jlgallego99","avatarUrl":"https://avatars.githubusercontent.com/u/33031133?s=80&v=4","followers":26,"publicRepos":26,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":73,"id":"U_kgDOBZb-4g","login":"Miguevrgo","name":"Miguel Angel De la Vega Rodríguez","url":"https://github.com/Miguevrgo","avatarUrl":"https://avatars.githubusercontent.com/u/93781730?s=80&v=4","followers":26,"publicRepos":21,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2027-01-01"},
-  {"rank":74,"id":"MDQ6VXNlcjE4NjQwNjA=","login":"toupper","name":"César Vargas Casaseca","url":"https://github.com/toupper","avatarUrl":"https://avatars.githubusercontent.com/u/1864060?s=80&v=4","followers":26,"publicRepos":12,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2027-01-01"},
+  {"rank":74,"id":"MDQ6VXNlcjE4NjQwNjA=","login":"toupper","name":"César Vargas Casaseca","url":"https://github.com/toupper","avatarUrl":"https://avatars.githubusercontent.com/u/1864060?s=80&v=4","followers":26,"publicRepos":12,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2027-01-02"},
   {"rank":75,"id":"MDQ6VXNlcjExNzIxNzc=","login":"marcelinocabrera","name":"Marcelino Cabrera","url":"https://github.com/marcelinocabrera","avatarUrl":"https://avatars.githubusercontent.com/u/1172177?s=80&v=4","followers":26,"publicRepos":4,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":76,"id":"MDQ6VXNlcjg3MTAzMTc=","login":"pakitochus","name":"Francisco J. Martínez-Murcia","url":"https://github.com/pakitochus","avatarUrl":"https://avatars.githubusercontent.com/u/8710317?s=80&v=4","followers":25,"publicRepos":59,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-29"},
   {"rank":77,"id":"MDQ6VXNlcjE0ODE4ODM0","login":"JuanIsernGhosn","name":"Juan Isern Ghosn","url":"https://github.com/JuanIsernGhosn","avatarUrl":"https://avatars.githubusercontent.com/u/14818834?s=80&v=4","followers":25,"publicRepos":51,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjgyMDI4NjY0","login":"FarahAmador","name":"FarahAmador","url":"https://github.com/FarahAmador","avatarUrl":"https://avatars.githubusercontent.com/u/82028664?s=80&v=4","followers":1,"publicRepos":3,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":1000,"id":"U_kgDODLVYBA","login":"HuanHeH","name":"jjnavmun","url":"https://github.com/HuanHeH","avatarUrl":"https://avatars.githubusercontent.com/u/213211140?s=80&v=4","followers":1,"publicRepos":3,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "247236d53da9cfe8",
-"updatedAt": "2027-01-02T12:07:58.678Z",
+"contentHash": "d5279d067f17edb6",
+"updatedAt": "2027-01-02T12:49:25.641Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T12:07:58.678Z"
+"generatedAt": "2027-01-02T12:49:25.641Z"
 }

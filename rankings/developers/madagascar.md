@@ -1333,10 +1333,10 @@
 | 683 | [Mendrika](https://github.com/Mendrika-20) <sub>&#64;Mendrika-20</sub> | **7** | 24 | <sub>Antananarivo / Madagascar</sub> |
 | 684 | [Zo Rajaonarivony](https://github.com/zorajtemp) <sub>&#64;zorajtemp</sub> | **7** | 24 | <sub>Antananarivo</sub> |
 | 685 | [Nicole Raharifetra](https://github.com/Nic2000) <sub>&#64;Nic2000</sub> | **7** | 23 | <sub>Antananarivo</sub> |
-| 686 | [Zand](https://github.com/zoharyAnd) <sub>&#64;zoharyAnd</sub> | **7** | 23 | <sub>Madagascar</sub> |
-| 687 | [Ny Nivoarijaona](https://github.com/fanasinany) <sub>&#64;fanasinany</sub> | **7** | 22 | <sub>Madagascar</sub> |
-| 688 | [Kaky Jean Philippe Lachapelle](https://github.com/kaky-lachapelle) <sub>&#64;kaky-lachapelle</sub> | **7** | 22 | <sub>Antananarivo, Madagascar</sub> |
-| 689 | [Njakasoa RASOLOHERY](https://github.com/Njakasoa) <sub>&#64;Njakasoa</sub> | **7** | 22 | <sub>Antananarivo, Madagascar</sub> |
+| 686 | [Njakasoa RASOLOHERY](https://github.com/Njakasoa) <sub>&#64;Njakasoa</sub> | **7** | 23 | <sub>Antananarivo, Madagascar</sub> |
+| 687 | [Zand](https://github.com/zoharyAnd) <sub>&#64;zoharyAnd</sub> | **7** | 23 | <sub>Madagascar</sub> |
+| 688 | [Ny Nivoarijaona](https://github.com/fanasinany) <sub>&#64;fanasinany</sub> | **7** | 22 | <sub>Madagascar</sub> |
+| 689 | [Kaky Jean Philippe Lachapelle](https://github.com/kaky-lachapelle) <sub>&#64;kaky-lachapelle</sub> | **7** | 22 | <sub>Antananarivo, Madagascar</sub> |
 | 690 | [Fiaro Iarilanja Ramahaliarivo](https://github.com/Fiaro-Iarilanja) <sub>&#64;Fiaro-Iarilanja</sub> | **7** | 20 | <sub>Antananarivo , Madagascar</sub> |
 | 691 | [Jérémie ANDRIA](https://github.com/Natjay0230) <sub>&#64;Natjay0230</sub> | **7** | 20 | <sub>Antananarivo</sub> |
 | 692 | [RAMAROJAONA Ravaka Ny Aina Sarobidy](https://github.com/ravaka5) <sub>&#64;ravaka5</sub> | **7** | 20 | <sub>Madagascar</sub> |

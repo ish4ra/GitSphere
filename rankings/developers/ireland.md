@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/purcell"><img src="https://avatars.githubusercontent.com/u/5636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/purcell"><b>Steve Purcell</b></a><br><sub>&#64;purcell</sub></td>
-<td align="right"><b>3,277</b></td>
+<td align="right"><b>3,276</b></td>
 <td align="right">1,048</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Göksel Köksal](https://github.com/gokselkoksal) <sub>&#64;gokselkoksal</sub> | **298** | 21 | <sub>Dublin, Ireland</sub> |
-| 102 | [Ricardo Bánffy](https://github.com/rbanffy) <sub>&#64;rbanffy</sub> | **296** | 115 | <sub>Dublin, Ireland</sub> |
+| 101 | [Göksel Köksal](https://github.com/gokselkoksal) <sub>&#64;gokselkoksal</sub> | **299** | 21 | <sub>Dublin, Ireland</sub> |
+| 102 | [Ricardo Bánffy](https://github.com/rbanffy) <sub>&#64;rbanffy</sub> | **297** | 115 | <sub>Dublin, Ireland</sub> |
 | 103 | [Anton Gerdelan](https://github.com/capnramses) <sub>&#64;capnramses</sub> | **296** | 21 | <sub>Dublin, Ireland</sub> |
 | 104 | [Simone ☞ /^syx.&#42;$/](https://github.com/syxanash) <sub>&#64;syxanash</sub> | **286** | 33 | <sub>Dublin, Ireland</sub> |
 | 105 | [Utkarsh Gupta](https://github.com/gupta-utkarsh) <sub>&#64;gupta-utkarsh</sub> | **283** | 21 | <sub>Dublin, Ireland</sub> |

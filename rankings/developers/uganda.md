@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">650</td>
 <td><sub>Kampala</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/has2k1"><b>Hassan Kibirige</b></a><br><sub>&#64;has2k1</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">104</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 43 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

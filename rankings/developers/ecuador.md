@@ -1360,7 +1360,7 @@
 | 710 | [B. Tyler Mora](https://github.com/briantylerec) <sub>&#64;briantylerec</sub> | **11** | 75 | <sub>Ecuador</sub> |
 | 711 | [Carlos Juca](https://github.com/chjuca) <sub>&#64;chjuca</sub> | **11** | 70 | <sub>Ecuador, Loja, Loja</sub> |
 | 712 | [Jhon David Pita Macias](https://github.com/PitMac) <sub>&#64;PitMac</sub> | **11** | 68 | <sub>Ecuador</sub> |
-| 713 | [Jay Jaramillo](https://github.com/Jaywrkr) <sub>&#64;Jaywrkr</sub> | **11** | 53 | <sub>Cuenca, Ecuador</sub> |
+| 713 | [Jay Jaramillo](https://github.com/Jaywrkr) <sub>&#64;Jaywrkr</sub> | **11** | 54 | <sub>Cuenca, Ecuador</sub> |
 | 714 | [Daniel Calle](https://github.com/nieled) <sub>&#64;nieled</sub> | **11** | 50 | <sub>Cuenca, Ecuador</sub> |
 | 715 | [Cristian Ramiro Narváez.](https://github.com/codernarvaez) <sub>&#64;codernarvaez</sub> | **11** | 48 | <sub>Loja-Ecuador</sub> |
 | 716 | [Alex John Chamba](https://github.com/alexjcm) <sub>&#64;alexjcm</sub> | **11** | 47 | <sub>Ecuador</sub> |

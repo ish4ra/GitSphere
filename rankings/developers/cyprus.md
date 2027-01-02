@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/gosom"><img src="https://avatars.githubusercontent.com/u/454718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gosom"><b>Georgios Komninos</b></a><br><sub>&#64;gosom</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">147</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/shahules786"><img src="https://avatars.githubusercontent.com/u/25312635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahules786"><b>ikka</b></a><br><sub>&#64;shahules786</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">96</td>
 <td><sub>Terra</sub></td>
 </tr>

@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Muhammad-Naveed704"><img src="https://avatars.githubusercontent.com/u/107260698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Naveed704"><b>Muhammad Naveed</b></a><br><sub>&#64;Muhammad-Naveed704</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">65</td>
-<td><sub>UAE</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/emmanuel-martin"><img src="https://avatars.githubusercontent.com/u/28932225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuel-martin"><b>Emmanuel Martin</b></a><br><sub>&#64;emmanuel-martin</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">7</td>
 <td><sub>Dubai, United Arab Emirates</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/Muhammad-Naveed704"><img src="https://avatars.githubusercontent.com/u/107260698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Naveed704"><b>Muhammad Naveed</b></a><br><sub>&#64;Muhammad-Naveed704</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">65</td>
+<td><sub>UAE</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/JinyangWang27"><img src="https://avatars.githubusercontent.com/u/42408214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinyangWang27"><b>Jinyang</b></a><br><sub>&#64;JinyangWang27</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">46</td>
 <td><sub>UAE</sub></td>
 </tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><a href="https://github.com/ananjaser1211"><img src="https://avatars.githubusercontent.com/u/25624482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ananjaser1211"><b>AnanJaser</b></a><br><sub>&#64;ananjaser1211</sub></td>
 <td align="right"><b>283</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Dubai</sub></td>
 </tr>
 <tr>
@@ -904,8 +904,8 @@
 | 262 | [Muhammad Ali Zia](https://github.com/the-javapocalypse) <sub>&#64;the-javapocalypse</sub> | **134** | 49 | <sub>Dubai, UAE</sub> |
 | 263 | [Zohaib Mughal](https://github.com/Mzohaibm) <sub>&#64;Mzohaibm</sub> | **134** | 36 | <sub>UAE</sub> |
 | 264 | [Mohamed A.](https://github.com/benyounesahmed) <sub>&#64;benyounesahmed</sub> | **134** | 15 | <sub>Dubai, United Arab Emirates</sub> |
-| 265 | [Ahmad Farag](https://github.com/ahmedfaragmostafa) <sub>&#64;ahmedfaragmostafa</sub> | **134** | 8 | <sub>Dubai, UAE</sub> |
-| 266 | [Alaa Qutaish](https://github.com/alaa) <sub>&#64;alaa</sub> | **133** | 63 | <sub>Dubai, UAE</sub> |
+| 265 | [Alaa Qutaish](https://github.com/alaa) <sub>&#64;alaa</sub> | **133** | 63 | <sub>Dubai, UAE</sub> |
+| 266 | [Ahmad Farag](https://github.com/ahmedfaragmostafa) <sub>&#64;ahmedfaragmostafa</sub> | **133** | 8 | <sub>Dubai, UAE</sub> |
 | 267 | [Vishnu Atrai](https://github.com/vishnuatrai) <sub>&#64;vishnuatrai</sub> | **132** | 101 | <sub>Dubai</sub> |
 | 268 | [Aditya Sanghi](https://github.com/asanghi) <sub>&#64;asanghi</sub> | **132** | 80 | <sub>Dubai, UAE</sub> |
 | 269 | [Florent Ramière](https://github.com/framiere) <sub>&#64;framiere</sub> | **131** | 135 | <sub>Dubai</sub> |

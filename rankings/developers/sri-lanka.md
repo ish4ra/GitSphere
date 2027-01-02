@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">2</td>
-<td><sub>SRI LANKA</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/DidulaGamage-lk"><img src="https://avatars.githubusercontent.com/u/174726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidulaGamage-lk"><b>Didula Gamage</b></a><br><sub>&#64;DidulaGamage-lk</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">28</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/prabathLK"><img src="https://avatars.githubusercontent.com/u/106251140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabathLK"><b>PRABATH KUMARA</b></a><br><sub>&#64;prabathLK</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">21</td>
 <td><sub>Srilanka</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
+<td align="right"><b>316</b></td>
+<td align="right">2</td>
+<td><sub>SRI LANKA</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/felipec"><img src="https://avatars.githubusercontent.com/u/8358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipec"><b>Felipe Contreras</b></a><br><sub>&#64;felipec</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">90</td>
 <td><sub>Monterrey, Mexico</sub></td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/puigalex"><img src="https://avatars.githubusercontent.com/u/29933985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puigalex"><b>Alejandro Puig</b></a><br><sub>&#64;puigalex</sub></td>
+<td><a href="https://github.com/abimaelmartell"><img src="https://avatars.githubusercontent.com/u/1450169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abimaelmartell"><b>Abimael Martell</b></a><br><sub>&#64;abimaelmartell</sub></td>
 <td align="right"><b>298</b></td>
-<td align="right">34</td>
-<td><sub>Mexico City</sub></td>
+<td align="right">104</td>
+<td><sub>Tijuana, Mexico</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,14 +732,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [humbertojaimes](https://github.com/humbertojaimes) <sub>&#64;humbertojaimes</sub> | **297** | 118 | <sub>Mexico City</sub> |
-| 102 | [Abimael Martell](https://github.com/abimaelmartell) <sub>&#64;abimaelmartell</sub> | **296** | 104 | <sub>Tijuana, Mexico</sub> |
+| 101 | [Alejandro Puig](https://github.com/puigalex) <sub>&#64;puigalex</sub> | **298** | 34 | <sub>Mexico City</sub> |
+| 102 | [humbertojaimes](https://github.com/humbertojaimes) <sub>&#64;humbertojaimes</sub> | **297** | 118 | <sub>Mexico City</sub> |
 | 103 | [Amin Espinoza](https://github.com/aminespinoza) <sub>&#64;aminespinoza</sub> | **293** | 50 | <sub>México City</sub> |
 | 104 | [Elizabeth Villalejos](https://github.com/misselliev) <sub>&#64;misselliev</sub> | **292** | 161 | <sub>Mexico</sub> |
 | 105 | [Jocelyn Velarde](https://github.com/JocelynVelarde) <sub>&#64;JocelynVelarde</sub> | **290** | 125 | <sub>Mexico</sub> |
 | 106 | [Adán Miguel Sánchez Albert](https://github.com/asanchezalbert) <sub>&#64;asanchezalbert</sub> | **290** | 7 | <sub>Ciudad de México</sub> |
-| 107 | [Santiago Chio Benavides](https://github.com/schiob) <sub>&#64;schiob</sub> | **288** | 49 | <sub>México</sub> |
-| 108 | [Gareth Paul Jones (GPJ)](https://github.com/garethpaul) <sub>&#64;garethpaul</sub> | **286** | 248 | <sub>Marin, California</sub> |
+| 107 | [Gareth Paul Jones (GPJ)](https://github.com/garethpaul) <sub>&#64;garethpaul</sub> | **288** | 248 | <sub>Marin, California</sub> |
+| 108 | [Santiago Chio Benavides](https://github.com/schiob) <sub>&#64;schiob</sub> | **288** | 49 | <sub>México</sub> |
 | 109 | [Erik Guerrero Bravo](https://github.com/erikGuerreroBravo) <sub>&#64;erikGuerreroBravo</sub> | **286** | 67 | <sub>Tula de Allende Hidalgo.</sub> |
 | 110 | [Héctor Iván Patricio Moreno](https://github.com/hectorip) <sub>&#64;hectorip</sub> | **283** | 391 | <sub>Mexico City</sub> |
 | 111 | [Joel Humberto Gómez Paredes](https://github.com/dezkareid) <sub>&#64;dezkareid</sub> | **282** | 174 | <sub>México</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"TD","name":"Chad","slug":"chad"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":347,"measuredAccounts":347,"measurementBacklog":0,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":74,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":347,"measuredAccounts":347,"measurementBacklog":0,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":74,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOB3qsFg","login":"adoumouangnamouemmanuel","name":"Emmanuel Adoum","url":"https://github.com/adoumouangnamouemmanuel","avatarUrl":"https://avatars.githubusercontent.com/u/125479958?s=80&v=4","followers":28,"publicRepos":60,"location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01","contributions":{"public":2154,"commits":2079,"pullRequests":16,"reviews":1,"issues":42,"repositories":16,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}},
   {"rank":2,"id":"MDQ6VXNlcjE3NTYxOTg=","login":"black-roland","name":"Black Roland","url":"https://github.com/black-roland","avatarUrl":"https://avatars.githubusercontent.com/u/1756198?s=80&v=4","followers":61,"publicRepos":64,"location":"Bir Tawil","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01","contributions":{"public":443,"commits":385,"pullRequests":11,"reviews":1,"issues":38,"repositories":6,"windowFrom":"2025-12-30T16:00:00Z","windowTo":"2026-12-30T16:00:00Z","measuredOn":"2026-12-30"}},
@@ -169,8 +169,8 @@
   {"rank":160,"id":"U_kgDOElA4HQ","login":"sogeccom-chad","name":"Sogeccom","url":"https://github.com/sogeccom-chad","avatarUrl":"https://avatars.githubusercontent.com/u/307247133?s=80&v=4","followers":0,"publicRepos":0,"location":"Chad - Ndjamena","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-24T23:00:00Z","windowTo":"2026-12-24T23:00:00Z","measuredOn":"2026-12-24"}},
   {"rank":161,"id":"U_kgDOE5tkww","login":"wol-framio","name":"wolframe","url":"https://github.com/wol-framio","avatarUrl":"https://avatars.githubusercontent.com/u/328950979?s=80&v=4","followers":0,"publicRepos":0,"location":"chad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-30T19:00:00Z","windowTo":"2026-12-30T19:00:00Z","measuredOn":"2026-12-30"}}
 ],
-"contentHash": "6e10d0e1464128d5",
-"updatedAt": "2027-01-02T06:12:13.258Z",
+"contentHash": "0ab9b99eeefacf7a",
+"updatedAt": "2027-01-02T12:49:25.641Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2027-01-02T06:12:13.258Z"
+"generatedAt": "2027-01-02T12:49:25.641Z"
 }

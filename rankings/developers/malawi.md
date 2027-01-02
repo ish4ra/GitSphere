@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Cardkess"><img src="https://avatars.githubusercontent.com/u/45852972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cardkess"><b>Blessings Chidambe</b></a><br><sub>&#64;Cardkess</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">6</td>
 <td><sub>Blantyre, MALAWI</sub></td>
 </tr>

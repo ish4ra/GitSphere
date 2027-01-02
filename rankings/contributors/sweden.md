@@ -1206,13 +1206,13 @@
 | 362 | [Adam Hellberg](https://github.com/Sharparam) <sub>&#64;Sharparam</sub> | **755** | 729 | 4 | 7 | 7 |
 | 363 | [Noor Latif](https://github.com/noor-latif) <sub>&#64;noor-latif</sub> | **755** | 620 | 39 | 1 | 56 |
 | 364 | [Renato Athaydes](https://github.com/renatoathaydes) <sub>&#64;renatoathaydes</sub> | **754** | 594 | 94 | 43 | 17 |
-| 365 | [Mikael Roos](https://github.com/mosbth) <sub>&#64;mosbth</sub> | **750** | 692 | 6 | 0 | 35 |
-| 366 | [Kimberly McGuire](https://github.com/knmcguire) <sub>&#64;knmcguire</sub> | **742** | 468 | 111 | 77 | 56 |
-| 367 | [Sruti Bhattacharjee](https://github.com/SrutiBh) <sub>&#64;SrutiBh</sub> | **739** | 720 | 0 | 0 | 0 |
-| 368 | [Gegy](https://github.com/Gegy) <sub>&#64;Gegy</sub> | **734** | 697 | 7 | 11 | 19 |
-| 369 | [MOHAMMAD ALBARHAM](https://github.com/mohammad-albarham) <sub>&#64;mohammad-albarham</sub> | **734** | 684 | 26 | 1 | 6 |
-| 370 | [Steven V. Miller](https://github.com/svmiller) <sub>&#64;svmiller</sub> | **730** | 723 | 0 | 0 | 2 |
-| 371 | [Stefan Lang](https://github.com/stela2502) <sub>&#64;stela2502</sub> | **730** | 693 | 5 | 0 | 2 |
+| 365 | [Stefan Lang](https://github.com/stela2502) <sub>&#64;stela2502</sub> | **751** | 712 | 5 | 0 | 2 |
+| 366 | [Mikael Roos](https://github.com/mosbth) <sub>&#64;mosbth</sub> | **750** | 692 | 6 | 0 | 35 |
+| 367 | [Kimberly McGuire](https://github.com/knmcguire) <sub>&#64;knmcguire</sub> | **742** | 468 | 111 | 77 | 56 |
+| 368 | [Sruti Bhattacharjee](https://github.com/SrutiBh) <sub>&#64;SrutiBh</sub> | **739** | 720 | 0 | 0 | 0 |
+| 369 | [Gegy](https://github.com/Gegy) <sub>&#64;Gegy</sub> | **734** | 697 | 7 | 11 | 19 |
+| 370 | [MOHAMMAD ALBARHAM](https://github.com/mohammad-albarham) <sub>&#64;mohammad-albarham</sub> | **734** | 684 | 26 | 1 | 6 |
+| 371 | [Steven V. Miller](https://github.com/svmiller) <sub>&#64;svmiller</sub> | **730** | 723 | 0 | 0 | 2 |
 | 372 | [Carl Thomé](https://github.com/carlthome) <sub>&#64;carlthome</sub> | **727** | 685 | 27 | 6 | 3 |
 | 373 | [Oskar Groth](https://github.com/OskarGroth) <sub>&#64;OskarGroth</sub> | **727** | 536 | 174 | 0 | 4 |
 | 374 | [Johan Söderlind Åström](https://github.com/KenthJohan) <sub>&#64;KenthJohan</sub> | **725** | 709 | 6 | 0 | 2 |
@@ -1354,13 +1354,13 @@
 | 502 | [Magnus Hagander](https://github.com/mhagander) <sub>&#64;mhagander</sub> | **428** | 404 | 5 | 4 | 9 |
 | 503 | [Ulf Andreasson](https://github.com/UlfAndreasson) <sub>&#64;UlfAndreasson</sub> | **428** | 386 | 32 | 0 | 0 |
 | 504 | [Doublefire Chen](https://github.com/Doublefire-Chen) <sub>&#64;Doublefire-Chen</sub> | **424** | 355 | 3 | 0 | 50 |
-| 505 | [Conclube](https://github.com/conclube) <sub>&#64;conclube</sub> | **423** | 414 | 1 | 0 | 4 |
-| 506 | [Drake Axelrod](https://github.com/drakeaxelrod) <sub>&#64;drakeaxelrod</sub> | **422** | 406 | 4 | 0 | 0 |
-| 507 | [wille](https://github.com/wille) <sub>&#64;wille</sub> | **420** | 345 | 45 | 3 | 4 |
-| 508 | [Mrinal](https://github.com/iAmMrinal0) <sub>&#64;iAmMrinal0</sub> | **419** | 400 | 4 | 12 | 1 |
-| 509 | [Niklas Mähler](https://github.com/maehler) <sub>&#64;maehler</sub> | **419** | 194 | 111 | 34 | 73 |
-| 510 | [Mariell Hoversholm](https://github.com/Proximyst) <sub>&#64;Proximyst</sub> | **419** | 126 | 113 | 156 | 12 |
-| 511 | [Adrian Martén](https://github.com/duhman) <sub>&#64;duhman</sub> | **418** | 266 | 120 | 0 | 9 |
+| 505 | [Adrian Martén](https://github.com/duhman) <sub>&#64;duhman</sub> | **424** | 259 | 135 | 0 | 9 |
+| 506 | [Conclube](https://github.com/conclube) <sub>&#64;conclube</sub> | **423** | 414 | 1 | 0 | 4 |
+| 507 | [Drake Axelrod](https://github.com/drakeaxelrod) <sub>&#64;drakeaxelrod</sub> | **422** | 406 | 4 | 0 | 0 |
+| 508 | [wille](https://github.com/wille) <sub>&#64;wille</sub> | **420** | 345 | 45 | 3 | 4 |
+| 509 | [Mrinal](https://github.com/iAmMrinal0) <sub>&#64;iAmMrinal0</sub> | **419** | 400 | 4 | 12 | 1 |
+| 510 | [Niklas Mähler](https://github.com/maehler) <sub>&#64;maehler</sub> | **419** | 194 | 111 | 34 | 73 |
+| 511 | [Mariell Hoversholm](https://github.com/Proximyst) <sub>&#64;Proximyst</sub> | **419** | 126 | 113 | 156 | 12 |
 | 512 | [Ankit Raj](https://github.com/restlessankyyy) <sub>&#64;restlessankyyy</sub> | **416** | 319 | 91 | 0 | 0 |
 | 513 | [Johan Svensson](https://github.com/jsvensson) <sub>&#64;jsvensson</sub> | **416** | 254 | 121 | 1 | 31 |
 | 514 | [Henrik Hautakoski](https://github.com/pnx) <sub>&#64;pnx</sub> | **415** | 393 | 5 | 0 | 4 |
@@ -1424,7 +1424,7 @@
 | 572 | [Assim Elhammouti](https://github.com/assimelha) <sub>&#64;assimelha</sub> | **327** | 293 | 10 | 0 | 7 |
 | 573 | [Charan Sri Teja](https://github.com/itscharanteja) <sub>&#64;itscharanteja</sub> | **324** | 300 | 7 | 3 | 0 |
 | 574 | [Johan Nylander](https://github.com/nylander) <sub>&#64;nylander</sub> | **313** | 258 | 32 | 0 | 14 |
-| 575 | [Johan Hanses](https://github.com/johanhanses) <sub>&#64;johanhanses</sub> | **313** | 257 | 52 | 0 | 1 |
+| 575 | [Johan Hanses](https://github.com/johanhanses) <sub>&#64;johanhanses</sub> | **312** | 256 | 52 | 0 | 1 |
 | 576 | [Mikael Karon](https://github.com/mikaelkaron) <sub>&#64;mikaelkaron</sub> | **311** | 239 | 46 | 0 | 11 |
 | 577 | [Robert Huselius](https://github.com/Eboreg) <sub>&#64;Eboreg</sub> | **310** | 307 | 0 | 0 | 0 |
 | 578 | [Andreas Söderlund](https://github.com/ciscoheat) <sub>&#64;ciscoheat</sub> | **307** | 294 | 3 | 0 | 5 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,387 of 2,494 discovered developers (1,107 awaiting measurement).
+- **Measured:** 1,387 of 2,500 discovered developers (1,113 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

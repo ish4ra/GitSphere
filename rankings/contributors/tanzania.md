@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwijay12"><b>Mwijay Davie</b></a><br><sub>&#64;mwijay12 · 285 followers</sub></td>
+<td><a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwijay12"><b>Mwijay Davie</b></a><br><sub>&#64;mwijay12 · 284 followers</sub></td>
 <td align="right"><b>2,222</b></td>
 <td align="right">1,788</td>
 <td align="right">372</td>
@@ -1172,9 +1172,9 @@
 | 328 | [Joe D](https://github.com/Allen739) <sub>&#64;Allen739</sub> | **152** | 125 | 9 | 0 | 0 |
 | 329 | [Switcherfaiz](https://github.com/Switcherfaiz) <sub>&#64;Switcherfaiz</sub> | **151** | 138 | 0 | 0 | 0 |
 | 330 | [lemasani](https://github.com/lemasani) <sub>&#64;lemasani</sub> | **149** | 130 | 8 | 0 | 0 |
-| 331 | [Joshua Jayrous](https://github.com/JayrousJr) <sub>&#64;JayrousJr</sub> | **148** | 130 | 7 | 0 | 0 |
-| 332 | [SAM OCHU](https://github.com/SamSpeedX) <sub>&#64;SamSpeedX</sub> | **148** | 118 | 6 | 0 | 1 |
-| 333 | [Dickson Fredy](https://github.com/Ferlsafer) <sub>&#64;Ferlsafer</sub> | **147** | 136 | 2 | 0 | 0 |
+| 331 | [Dickson John Fredy](https://github.com/Ferlsafer) <sub>&#64;Ferlsafer</sub> | **148** | 137 | 2 | 0 | 0 |
+| 332 | [Joshua Jayrous](https://github.com/JayrousJr) <sub>&#64;JayrousJr</sub> | **148** | 130 | 7 | 0 | 0 |
+| 333 | [SAM OCHU](https://github.com/SamSpeedX) <sub>&#64;SamSpeedX</sub> | **148** | 118 | 6 | 0 | 1 |
 | 334 | [Jerry Lusato](https://github.com/jerrylusato) <sub>&#64;jerrylusato</sub> | **146** | 107 | 31 | 2 | 0 |
 | 335 | [ELICTHXE](https://github.com/miacanva) <sub>&#64;miacanva</sub> | **145** | 117 | 0 | 0 | 0 |
 | 336 | [Sahil&#95;007](https://github.com/SahilHalday007) <sub>&#64;SahilHalday007</sub> | **144** | 131 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,435 of 2,342 discovered developers (907 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 125 of 145 in round 1.
+- **Location discovery:** term 128 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

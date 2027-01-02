@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/davidjose47sudo"><img src="https://avatars.githubusercontent.com/u/78758821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidjose47sudo"><b>David Silva</b></a><br><sub>&#64;davidjose47sudo</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">16</td>
 <td><sub>Barranquilla</sub></td>
 </tr>
@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/marcos-rg"><img src="https://avatars.githubusercontent.com/u/138086115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos-rg"><b>Marcos Reyes</b></a><br><sub>&#64;marcos-rg</sub></td>
+<td align="right"><b>303</b></td>
+<td align="right">8</td>
+<td><sub>Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/CarlosMendez1997Col"><img src="https://avatars.githubusercontent.com/u/132113522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosMendez1997Col"><b>Carlos Mendez</b></a><br><sub>&#64;CarlosMendez1997Col</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">24</td>
 <td><sub>Bogotá, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/marcos-rg"><img src="https://avatars.githubusercontent.com/u/138086115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos-rg"><b>Marcos Reyes</b></a><br><sub>&#64;marcos-rg</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">8</td>
-<td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtamara"><b>Vladimir Támara Patiño</b></a><br><sub>&#64;vtamara</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">311</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>

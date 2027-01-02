@@ -1109,8 +1109,8 @@
 | 467 | [Kalil de Lima](https://github.com/kaozdl) <sub>&#64;kaozdl</sub> | **22** | 43 | <sub>Montevideo - Uruguay</sub> |
 | 468 | [Vicemi](https://github.com/Vicemi) <sub>&#64;Vicemi</sub> | **22** | 43 | <sub>Uruguay</sub> |
 | 469 | [Johny Kidd](https://github.com/kidnixt) <sub>&#64;kidnixt</sub> | **22** | 42 | <sub>Uruguay</sub> |
-| 470 | [Santiago Toscanini](https://github.com/santiagotoscanini) <sub>&#64;santiagotoscanini</sub> | **22** | 37 | <sub>Montevideo, Uruguay</sub> |
-| 471 | [Yohan González Almaguer](https://github.com/ZahiriNatZuke) <sub>&#64;ZahiriNatZuke</sub> | **22** | 37 | <sub>Montevideo, Uruguay</sub> |
+| 470 | [Yohan González Almaguer](https://github.com/ZahiriNatZuke) <sub>&#64;ZahiriNatZuke</sub> | **22** | 38 | <sub>Montevideo, Uruguay</sub> |
+| 471 | [Santiago Toscanini](https://github.com/santiagotoscanini) <sub>&#64;santiagotoscanini</sub> | **22** | 37 | <sub>Montevideo, Uruguay</sub> |
 | 472 | [MaVi Serra](https://github.com/MaViSunshine) <sub>&#64;MaViSunshine</sub> | **22** | 36 | <sub>Montevideo, Uruguay</sub> |
 | 473 | [Diego Medina](https://github.com/diegomedina248) <sub>&#64;diegomedina248</sub> | **22** | 28 | <sub>Uruguay</sub> |
 | 474 | [Blas Hernández](https://github.com/blashernandez98) <sub>&#64;blashernandez98</sub> | **22** | 25 | <sub>Montevideo, Uruguay</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 29 of 80 in round 1.
+- **Location discovery:** term 32 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/jasoncheng7115"><img src="https://avatars.githubusercontent.com/u/30381035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasoncheng7115"><b>Jason Cheng</b></a><br><sub>&#64;jasoncheng7115 · 270 followers</sub></td>
+<td><a href="https://github.com/jasoncheng7115"><img src="https://avatars.githubusercontent.com/u/30381035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasoncheng7115"><b>Jason Cheng</b></a><br><sub>&#64;jasoncheng7115 · 275 followers</sub></td>
 <td align="right"><b>5,352</b></td>
 <td align="right">5,319</td>
 <td align="right">5</td>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,596 followers</sub></td>
+<td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,595 followers</sub></td>
 <td align="right"><b>3,658</b></td>
 <td align="right">2,652</td>
 <td align="right">826</td>
@@ -994,7 +994,7 @@
 | 158 | [pomodorozhong](https://github.com/pomodorozhong) <sub>&#64;pomodorozhong</sub> | **2,063** | 890 | 620 | 2 | 514 |
 | 159 | [Lucas Yang](https://github.com/ycs77) <sub>&#64;ycs77</sub> | **2,053** | 1,910 | 51 | 0 | 61 |
 | 160 | [weiting](https://github.com/weiting-tw) <sub>&#64;weiting-tw</sub> | **2,048** | 1,545 | 456 | 7 | 15 |
-| 161 | [Kranti](https://github.com/darkphotonKN) <sub>&#64;darkphotonKN</sub> | **2,030** | 1,859 | 109 | 2 | 51 |
+| 161 | [Kranti](https://github.com/darkphotonKN) <sub>&#64;darkphotonKN</sub> | **2,034** | 1,856 | 116 | 2 | 51 |
 | 162 | [Jay / Fienna Liang](https://github.com/roackb2) <sub>&#64;roackb2</sub> | **2,025** | 1,494 | 484 | 1 | 41 |
 | 163 | [BA](https://github.com/No3371) <sub>&#64;No3371</sub> | **1,995** | 1,952 | 17 | 0 | 0 |
 | 164 | [LZong, Lim, Un-tiong](https://github.com/LZong-tw) <sub>&#64;LZong-tw</sub> | **1,992** | 1,809 | 49 | 1 | 73 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,396 of 2,483 discovered developers (1,087 awaiting measurement).
+- **Measured:** 1,396 of 2,487 discovered developers (1,091 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 57 in round 1.

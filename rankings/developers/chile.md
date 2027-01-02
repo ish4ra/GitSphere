@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/hectrhcc"><img src="https://avatars.githubusercontent.com/u/95552068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hectrhcc"><b>Hector</b></a><br><sub>&#64;hectrhcc</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">52</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -955,18 +955,18 @@
 | 313 | [Hector Oliveros](https://github.com/Eitol) <sub>&#64;Eitol</sub> | **66** | 93 | <sub>Chile</sub> |
 | 314 | [Amaru Fernández Durán](https://github.com/amarufd) <sub>&#64;amarufd</sub> | **66** | 37 | <sub>Chile</sub> |
 | 315 | [Nelson Ramírez](https://github.com/nelsonramirezs) <sub>&#64;nelsonramirezs</sub> | **66** | 35 | <sub>Santiago - Chile</sub> |
-| 316 | [Diego Alvarez S.](https://github.com/dialvarezs) <sub>&#64;dialvarezs</sub> | **65** | 52 | <sub>Punta Arenas, Chile</sub> |
-| 317 | [Raimundo Herrera](https://github.com/rjherrera) <sub>&#64;rjherrera</sub> | **65** | 50 | <sub>Santiago, Chile</sub> |
-| 318 | [Oleh Burkhay](https://github.com/atma) <sub>&#64;atma</sub> | **65** | 49 | <sub>Santiago, Chile</sub> |
-| 319 | [Sebastián Kravetz](https://github.com/rrooddooxx) <sub>&#64;rrooddooxx</sub> | **65** | 45 | <sub>Chile</sub> |
-| 320 | [Diego Andai](https://github.com/DiegoAndai) <sub>&#64;DiegoAndai</sub> | **65** | 33 | <sub>Santiago, Chile</sub> |
-| 321 | [Bastian Altamirano](https://github.com/Arcan17) <sub>&#64;Arcan17</sub> | **65** | 31 | <sub>Viña del Mar, Chile</sub> |
-| 322 | [Ignacio Solar](https://github.com/solarc3) <sub>&#64;solarc3</sub> | **65** | 21 | <sub>Santiago, Chile</sub> |
-| 323 | [Mauricio Salinas](https://github.com/MauriDev94) <sub>&#64;MauriDev94</sub> | **65** | 12 | <sub>Santiago, Chile</sub> |
-| 324 | [Matías Espinoza](https://github.com/KrozT) <sub>&#64;KrozT</sub> | **65** | 3 | <sub>Santiago, Chile</sub> |
-| 325 | [Rafael Méndez Pacheco](https://github.com/bm0x) <sub>&#64;bm0x</sub> | **64** | 288 | <sub>Los Ángeles, Bio-Bio, Chile</sub> |
-| 326 | [Juan Latorre](https://github.com/juanlatorre) <sub>&#64;juanlatorre</sub> | **64** | 99 | <sub>Valdivia, Chile</sub> |
-| 327 | [Fabian Ramirez](https://github.com/dokshor) <sub>&#64;dokshor</sub> | **64** | 73 | <sub>Temuco, Chile</sub> |
+| 316 | [Raimundo Herrera](https://github.com/rjherrera) <sub>&#64;rjherrera</sub> | **65** | 50 | <sub>Santiago, Chile</sub> |
+| 317 | [Oleh Burkhay](https://github.com/atma) <sub>&#64;atma</sub> | **65** | 49 | <sub>Santiago, Chile</sub> |
+| 318 | [Sebastián Kravetz](https://github.com/rrooddooxx) <sub>&#64;rrooddooxx</sub> | **65** | 45 | <sub>Chile</sub> |
+| 319 | [Diego Andai](https://github.com/DiegoAndai) <sub>&#64;DiegoAndai</sub> | **65** | 33 | <sub>Santiago, Chile</sub> |
+| 320 | [Bastian Altamirano](https://github.com/Arcan17) <sub>&#64;Arcan17</sub> | **65** | 31 | <sub>Viña del Mar, Chile</sub> |
+| 321 | [Ignacio Solar](https://github.com/solarc3) <sub>&#64;solarc3</sub> | **65** | 21 | <sub>Santiago, Chile</sub> |
+| 322 | [Mauricio Salinas](https://github.com/MauriDev94) <sub>&#64;MauriDev94</sub> | **65** | 12 | <sub>Santiago, Chile</sub> |
+| 323 | [Matías Espinoza](https://github.com/KrozT) <sub>&#64;KrozT</sub> | **65** | 3 | <sub>Santiago, Chile</sub> |
+| 324 | [Rafael Méndez Pacheco](https://github.com/bm0x) <sub>&#64;bm0x</sub> | **64** | 288 | <sub>Los Ángeles, Bio-Bio, Chile</sub> |
+| 325 | [Juan Latorre](https://github.com/juanlatorre) <sub>&#64;juanlatorre</sub> | **64** | 99 | <sub>Valdivia, Chile</sub> |
+| 326 | [Fabian Ramirez](https://github.com/dokshor) <sub>&#64;dokshor</sub> | **64** | 73 | <sub>Temuco, Chile</sub> |
+| 327 | [Diego Alvarez S.](https://github.com/dialvarezs) <sub>&#64;dialvarezs</sub> | **64** | 52 | <sub>Punta Arenas, Chile</sub> |
 | 328 | [Marcelo Fuentes](https://github.com/mfuentesg) <sub>&#64;mfuentesg</sub> | **64** | 46 | <sub>Chile</sub> |
 | 329 | [Drak](https://github.com/cyber-drak) <sub>&#64;cyber-drak</sub> | **64** | 45 | <sub>Chile</sub> |
 | 330 | [Miguel Mendoza Molina](https://github.com/MiguelMendozaMolina) <sub>&#64;MiguelMendozaMolina</sub> | **64** | 21 | <sub>Santiago Chile</sub> |

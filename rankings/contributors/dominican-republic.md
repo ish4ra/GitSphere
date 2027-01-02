@@ -1007,17 +1007,17 @@
 | 171 | [John carley François](https://github.com/CarleyInteractiveStudio) <sub>&#64;CarleyInteractiveStudio</sub> | **322** | 48 | 256 | 0 | 0 |
 | 172 | [Christopher E. Marrero L.](https://github.com/ChristopherMarreroL) <sub>&#64;ChristopherMarreroL</sub> | **320** | 245 | 68 | 0 | 0 |
 | 173 | [Neury Montero](https://github.com/NeuryJMM) <sub>&#64;NeuryJMM</sub> | **317** | 312 | 0 | 0 | 0 |
-| 174 | [Enmanuel Reynoso](https://github.com/EnmanuelReynoso23) <sub>&#64;EnmanuelReynoso23</sub> | **316** | 207 | 28 | 0 | 65 |
-| 175 | [Edwin Balbuena](https://github.com/xPshycho) <sub>&#64;xPshycho</sub> | **314** | 156 | 50 | 44 | 61 |
-| 176 | [Enmanuel Dominguez](https://github.com/bluefang05) <sub>&#64;bluefang05</sub> | **310** | 213 | 44 | 0 | 0 |
-| 177 | [Renso I. Peralta U.](https://github.com/RensoPeralta25) <sub>&#64;RensoPeralta25</sub> | **309** | 226 | 71 | 0 | 0 |
-| 178 | [Jeremy Polanco Lara](https://github.com/Jeremy-Polanco) <sub>&#64;Jeremy-Polanco</sub> | **300** | 286 | 11 | 0 | 0 |
-| 179 | [Jorysniel Mata Núñez](https://github.com/mataHash) <sub>&#64;mataHash</sub> | **300** | 243 | 12 | 1 | 33 |
-| 180 | [Carlos D. Hernandez C.](https://github.com/Code-Hdez) <sub>&#64;Code-Hdez</sub> | **300** | 195 | 53 | 42 | 1 |
-| 181 | [Allan Romero](https://github.com/AllanRS19) <sub>&#64;AllanRS19</sub> | **297** | 224 | 63 | 0 | 0 |
-| 182 | [Jonas Suárez](https://github.com/Najo24-code) <sub>&#64;Najo24-code</sub> | **296** | 277 | 4 | 0 | 0 |
-| 183 | [michumichifu](https://github.com/michumichifu) <sub>&#64;michumichifu</sub> | **296** | 224 | 57 | 0 | 4 |
-| 184 | [Albert Joan](https://github.com/Albert2707) <sub>&#64;Albert2707</sub> | **295** | 225 | 59 | 1 | 4 |
+| 174 | [Edwin Balbuena](https://github.com/xPshycho) <sub>&#64;xPshycho</sub> | **314** | 156 | 50 | 44 | 61 |
+| 175 | [Enmanuel Dominguez](https://github.com/bluefang05) <sub>&#64;bluefang05</sub> | **310** | 213 | 44 | 0 | 0 |
+| 176 | [Renso I. Peralta U.](https://github.com/RensoPeralta25) <sub>&#64;RensoPeralta25</sub> | **309** | 226 | 71 | 0 | 0 |
+| 177 | [Jeremy Polanco Lara](https://github.com/Jeremy-Polanco) <sub>&#64;Jeremy-Polanco</sub> | **300** | 286 | 11 | 0 | 0 |
+| 178 | [Jorysniel Mata Núñez](https://github.com/mataHash) <sub>&#64;mataHash</sub> | **300** | 243 | 12 | 1 | 33 |
+| 179 | [Carlos D. Hernandez C.](https://github.com/Code-Hdez) <sub>&#64;Code-Hdez</sub> | **300** | 195 | 53 | 42 | 1 |
+| 180 | [Allan Romero](https://github.com/AllanRS19) <sub>&#64;AllanRS19</sub> | **297** | 224 | 63 | 0 | 0 |
+| 181 | [Jonas Suárez](https://github.com/Najo24-code) <sub>&#64;Najo24-code</sub> | **296** | 277 | 4 | 0 | 0 |
+| 182 | [michumichifu](https://github.com/michumichifu) <sub>&#64;michumichifu</sub> | **296** | 224 | 57 | 0 | 4 |
+| 183 | [Albert Joan](https://github.com/Albert2707) <sub>&#64;Albert2707</sub> | **295** | 225 | 59 | 1 | 4 |
+| 184 | [Enmanuel Reynoso](https://github.com/EnmanuelReynoso23) <sub>&#64;EnmanuelReynoso23</sub> | **294** | 193 | 23 | 0 | 64 |
 | 185 | [Veneury Devers Nolasco](https://github.com/Veneury) <sub>&#64;Veneury</sub> | **291** | 218 | 69 | 0 | 0 |
 | 186 | [Alexander Rodríguez](https://github.com/mrxandev) <sub>&#64;mrxandev</sub> | **291** | 194 | 90 | 0 | 0 |
 | 187 | [Aneudy Minier](https://github.com/aminier06) <sub>&#64;aminier06</sub> | **290** | 275 | 0 | 0 | 0 |

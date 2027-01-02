@@ -283,31 +283,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/s3rius"><img src="https://avatars.githubusercontent.com/u/18153319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s3rius"><b>Pavel Kirilin</b></a><br><sub>&#64;s3rius</sub></td>
-<td align="right"><b>311</b></td>
-<td align="right">94</td>
-<td><sub>Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/dusanrsc"><img src="https://avatars.githubusercontent.com/u/149257819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusanrsc"><b>Dušan Rosić</b></a><br><sub>&#64;dusanrsc</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">31</td>
 <td><sub>Serbia</sub></td>
 </tr>
 <tr>
+<td align="right">39</td>
+<td><a href="https://github.com/s3rius"><img src="https://avatars.githubusercontent.com/u/18153319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s3rius"><b>Pavel Kirilin</b></a><br><sub>&#64;s3rius</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">94</td>
+<td><sub>Serbia</sub></td>
+</tr>
+<tr>
 <td align="right">40</td>
+<td><a href="https://github.com/luka0x12"><img src="https://avatars.githubusercontent.com/u/218414541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luka0x12"><b>Luka</b></a><br><sub>&#64;luka0x12</sub></td>
+<td align="right"><b>299</b></td>
+<td align="right">9</td>
+<td><sub>Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/morhetz"><img src="https://avatars.githubusercontent.com/u/554231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morhetz"><b>Pavel Pertsev</b></a><br><sub>&#64;morhetz</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">23</td>
 <td><sub>Serbia, Belgrade</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/luka0x12"><img src="https://avatars.githubusercontent.com/u/218414541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luka0x12"><b>Luka</b></a><br><sub>&#64;luka0x12</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">9</td>
-<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>

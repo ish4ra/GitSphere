@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy</sub></td>
-<td align="right"><b>2,768</b></td>
+<td align="right"><b>2,769</b></td>
 <td align="right">296</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/valpackett"><img src="https://avatars.githubusercontent.com/u/208340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valpackett"><b>Val Packett</b></a><br><sub>&#64;valpackett</sub></td>
+<td align="right"><b>587</b></td>
+<td align="right">405</td>
+<td><sub>Argentina ⭐⭐⭐</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/fitoprincipe"><img src="https://avatars.githubusercontent.com/u/10751505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitoprincipe"><b>Rodrigo E. Principe</b></a><br><sub>&#64;fitoprincipe</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">61</td>
 <td><sub>Argentina</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/valpackett"><img src="https://avatars.githubusercontent.com/u/208340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valpackett"><b>Val Packett</b></a><br><sub>&#64;valpackett</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">405</td>
-<td><sub>Argentina ⭐⭐⭐</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -746,7 +746,7 @@
 | 112 | [Leandro Gallo](https://github.com/leandrogallo-dev) <sub>&#64;leandrogallo-dev</sub> | **326** | 18 | <sub>Argentina</sub> |
 | 113 | [Damián Silvani](https://github.com/munshkr) <sub>&#64;munshkr</sub> | **325** | 184 | <sub>Buenos Aires, Argentina</sub> |
 | 114 | [.ᐟ.ᐟ 𝓀𝒾𝓁𝓁𝒷𝓇𝒾𝒸𝓀𝓈/ 𝒿𝒶𝓈𝓅𝑒𝓇](https://github.com/killbrickedd) <sub>&#64;killbrickedd</sub> | **324** | 1 | <sub>Argentina // pt: near bakery or…</sub> |
-| 115 | [Adriano Tisera](https://github.com/Axenide) <sub>&#64;Axenide</sub> | **322** | 47 | <sub>Mendoza, Argentina.</sub> |
+| 115 | [Adriano Tisera](https://github.com/Axenide) <sub>&#64;Axenide</sub> | **321** | 47 | <sub>Mendoza, Argentina.</sub> |
 | 116 | [Agustina Rojas](https://github.com/agusrnfr) <sub>&#64;agusrnfr</sub> | **317** | 29 | <sub>La Plata, Buenos Aires, Argenti…</sub> |
 | 117 | [Julia Medina](https://github.com/curita) <sub>&#64;curita</sub> | **315** | 10 | <sub>Córdoba, Argentina</sub> |
 | 118 | [Martín Gaitán](https://github.com/mgaitan) <sub>&#64;mgaitan</sub> | **314** | 373 | <sub>Córdoba, Argentina</sub> |
@@ -754,8 +754,8 @@
 | 120 | [Belu Camandone](https://github.com/bcamandone) <sub>&#64;bcamandone</sub> | **311** | 13 | <sub>Santa fe, Argentina</sub> |
 | 121 | [Juan Manuel Landa](https://github.com/jlandaa) <sub>&#64;jlandaa</sub> | **308** | 16 | <sub>Buenos Aires, Argentina</sub> |
 | 122 | [Omnibus-Type](https://github.com/Omnibus-Type) <sub>&#64;Omnibus-Type</sub> | **303** | 29 | <sub>Buenos Aires</sub> |
-| 123 | [Mathias Gatti](https://github.com/mathigatti) <sub>&#64;mathigatti</sub> | **296** | 103 | <sub>Buenos Aires, Argentina</sub> |
-| 124 | [Enzo Davico](https://github.com/envico801) <sub>&#64;envico801</sub> | **293** | 44 | <sub>Buenos Aires, Argentina.</sub> |
+| 123 | [Mathias Gatti](https://github.com/mathigatti) <sub>&#64;mathigatti</sub> | **297** | 103 | <sub>Buenos Aires, Argentina</sub> |
+| 124 | [Enzo Davico](https://github.com/envico801) <sub>&#64;envico801</sub> | **292** | 44 | <sub>Buenos Aires, Argentina.</sub> |
 | 125 | [Cancu Rodriguez](https://github.com/jcrodriguez1989) <sub>&#64;jcrodriguez1989</sub> | **289** | 83 | <sub>Cordoba, Argentina</sub> |
 | 126 | [Mariano Reingart](https://github.com/reingart) <sub>&#64;reingart</sub> | **289** | 67 | <sub>Buenos Aires, Argentina</sub> |
 | 127 | [Cesar Gimenez Lascano](https://github.com/cgldev) <sub>&#64;cgldev</sub> | **287** | 35 | <sub>Mar del Plata, Argentina</sub> |

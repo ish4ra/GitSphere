@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/SafetImamovic"><img src="https://avatars.githubusercontent.com/u/115734903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SafetImamovic"><b>Safet</b></a><br><sub>&#64;SafetImamovic · 15 followers</sub></td>
-<td align="right"><b>1,387</b></td>
-<td align="right">1,188</td>
+<td align="right"><b>1,397</b></td>
+<td align="right">1,198</td>
 <td align="right">181</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -828,8 +828,8 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/DeniTutic"><img src="https://avatars.githubusercontent.com/u/89739411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeniTutic"><b>Deni Tutic</b></a><br><sub>&#64;DeniTutic · 0 followers</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">336</td>
+<td align="right"><b>347</b></td>
+<td align="right">335</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -948,7 +948,7 @@
 | 112 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **292** | 132 | 26 | 70 | 45 |
 | 113 | [Faruk](https://github.com/fukephp) <sub>&#64;fukephp</sub> | **291** | 182 | 104 | 0 | 0 |
 | 114 | [Zerina Ibrulj](https://github.com/zerinaibrulj) <sub>&#64;zerinaibrulj</sub> | **287** | 283 | 0 | 0 | 0 |
-| 115 | [Kerim Šikalo](https://github.com/KerimSikalo) <sub>&#64;KerimSikalo</sub> | **286** | 254 | 23 | 6 | 0 |
+| 115 | [Kerim Šikalo](https://github.com/KerimSikalo) <sub>&#64;KerimSikalo</sub> | **285** | 254 | 23 | 6 | 0 |
 | 116 | [Ermin Hadžić](https://github.com/erminhadzic4) <sub>&#64;erminhadzic4</sub> | **282** | 246 | 29 | 5 | 0 |
 | 117 | [Nejra Muminović](https://github.com/mnejra03) <sub>&#64;mnejra03</sub> | **278** | 273 | 0 | 0 | 0 |
 | 118 | [Branko Simić](https://github.com/brankosimic) <sub>&#64;brankosimic</sub> | **277** | 256 | 12 | 0 | 1 |
@@ -1257,11 +1257,11 @@
 | 413 | [Eldar Alić](https://github.com/exuaaq) <sub>&#64;exuaaq</sub> | **54** | 49 | 0 | 0 | 0 |
 | 414 | [Haris Spahić](https://github.com/spahicharis) <sub>&#64;spahicharis</sub> | **54** | 48 | 1 | 0 | 0 |
 | 415 | [Aleksandar Tulic](https://github.com/AleksandarTulic) <sub>&#64;AleksandarTulic</sub> | **53** | 50 | 1 | 0 | 0 |
-| 416 | [Jakov](https://github.com/jakovmil) <sub>&#64;jakovmil</sub> | **53** | 46 | 0 | 0 | 0 |
-| 417 | [Sead Šabanović](https://github.com/SeadSabanovic) <sub>&#64;SeadSabanovic</sub> | **52** | 50 | 0 | 0 | 0 |
-| 418 | [Master Foo](https://github.com/foobar-git) <sub>&#64;foobar-git</sub> | **52** | 39 | 0 | 0 | 1 |
-| 419 | [Tamara Kosovac](https://github.com/TamaraKosovac) <sub>&#64;TamaraKosovac</sub> | **51** | 47 | 0 | 0 | 0 |
-| 420 | [CodexBA](https://github.com/codexBA) <sub>&#64;codexBA</sub> | **51** | 44 | 0 | 0 | 0 |
+| 416 | [CodexBA](https://github.com/codexBA) <sub>&#64;codexBA</sub> | **53** | 46 | 0 | 0 | 0 |
+| 417 | [Jakov](https://github.com/jakovmil) <sub>&#64;jakovmil</sub> | **53** | 46 | 0 | 0 | 0 |
+| 418 | [Sead Šabanović](https://github.com/SeadSabanovic) <sub>&#64;SeadSabanovic</sub> | **52** | 50 | 0 | 0 | 0 |
+| 419 | [Master Foo](https://github.com/foobar-git) <sub>&#64;foobar-git</sub> | **52** | 39 | 0 | 0 | 1 |
+| 420 | [Tamara Kosovac](https://github.com/TamaraKosovac) <sub>&#64;TamaraKosovac</sub> | **51** | 47 | 0 | 0 | 0 |
 | 421 | [Eldin](https://github.com/eldingraho) <sub>&#64;eldingraho</sub> | **51** | 41 | 1 | 1 | 0 |
 | 422 | [Milos Ozegovic](https://github.com/milosozegovic) <sub>&#64;milosozegovic</sub> | **50** | 46 | 0 | 0 | 0 |
 | 423 | [Almir Mustafic](https://github.com/AlmirMBH) <sub>&#64;AlmirMBH</sub> | **50** | 43 | 0 | 0 | 0 |

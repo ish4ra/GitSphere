@@ -193,14 +193,14 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/versatilefloof"><img src="https://avatars.githubusercontent.com/u/176768758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versatilefloof"><b>Holly /versatilefloof</b></a><br><sub>&#64;versatilefloof</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">3</td>
 <td><sub>Thunderclan camp / Wublin Island (SOMEWHERE nea…</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Citrusjime"><img src="https://avatars.githubusercontent.com/u/273702874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Citrusjime"><b>Med &#124; Haji</b></a><br><sub>&#64;Citrusjime</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">1</td>
 <td><sub>Mainly Danganronpa Area &amp; Party Island</sub></td>
 </tr>
@@ -875,7 +875,7 @@
 | 241 | [SHsuperCM](https://github.com/SHsuperCM) <sub>&#64;SHsuperCM</sub> | **40** | 19 | <sub>Corkus Island</sub> |
 | 242 | [Iserila](https://github.com/Iserila) <sub>&#64;Iserila</sub> | **40** | 9 | <sub>Mistake Island</sub> |
 | 243 | [꒰,,wuba♡꒱](https://github.com/wubabweebil) <sub>&#64;wubabweebil</sub> | **40** | 1 | <sub>Dw area ♡ Bakery ♡ Island</sub> |
-| 244 | [Ιερεμίας](https://github.com/Jayprecode) <sub>&#64;Jayprecode</sub> | **39** | 289 | <sub>Null Island</sub> |
+| 244 | [Ιερεμίας](https://github.com/Jayprecode) <sub>&#64;Jayprecode</sub> | **39** | 293 | <sub>Null Island</sub> |
 | 245 | [Kristjan Broder Lund](https://github.com/MiniGod) <sub>&#64;MiniGod</sub> | **39** | 94 | <sub>Iceland</sub> |
 | 246 | [Baldur Kristinsson](https://github.com/bk) <sub>&#64;bk</sub> | **39** | 66 | <sub>Iceland</sub> |
 | 247 | [Tryggvi Larusson](https://github.com/tryggvil) <sub>&#64;tryggvil</sub> | **39** | 62 | <sub>Reykjavik, Iceland</sub> |

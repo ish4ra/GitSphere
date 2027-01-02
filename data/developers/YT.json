@@ -5,7 +5,7 @@
 "country": {"code":"YT","name":"Mayotte","slug":"mayotte"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":67,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":32,"terms":56,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":67,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":35,"terms":56,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0NDcxMzg=","login":"beeraw","name":"Jean-Luc Petit","url":"https://github.com/beeraw","avatarUrl":"https://avatars.githubusercontent.com/u/3447138?s=80&v=4","followers":32,"publicRepos":13,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjEzODY1Nzk=","login":"ssrb","name":"Sebastian","url":"https://github.com/ssrb","avatarUrl":"https://avatars.githubusercontent.com/u/1386579?s=80&v=4","followers":16,"publicRepos":16,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -75,8 +75,8 @@
   {"rank":66,"id":"U_kgDOBX--UA","login":"rbnlepeti72","name":"Rbnlepeti72","url":"https://github.com/rbnlepeti72","avatarUrl":"https://avatars.githubusercontent.com/u/92257872?s=80&v=4","followers":0,"publicRepos":0,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":67,"id":"MDQ6VXNlcjg4ODMwMzEy","login":"Syl20-Ghysens","name":"SYLVAIN GHYSENS","url":"https://github.com/Syl20-Ghysens","avatarUrl":"https://avatars.githubusercontent.com/u/88830312?s=80&v=4","followers":0,"publicRepos":0,"location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "dee27e87db22dc6e",
-"updatedAt": "2027-01-02T05:34:03.264Z",
+"contentHash": "6c6520e20ae2092b",
+"updatedAt": "2027-01-02T12:49:25.641Z",
 "verifiedOn": "2026-12-31",
-"generatedAt": "2027-01-02T05:34:03.264Z"
+"generatedAt": "2027-01-02T12:49:25.641Z"
 }

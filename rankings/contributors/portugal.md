@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/FACorreiaa"><img src="https://avatars.githubusercontent.com/u/10081850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FACorreiaa"><b>Fernando Correia</b></a><br><sub>&#64;FACorreiaa · 272 followers</sub></td>
+<td><a href="https://github.com/FACorreiaa"><img src="https://avatars.githubusercontent.com/u/10081850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FACorreiaa"><b>Fernando Correia</b></a><br><sub>&#64;FACorreiaa · 273 followers</sub></td>
 <td align="right"><b>14,637</b></td>
 <td align="right">11,597</td>
 <td align="right">2,945</td>
@@ -1225,8 +1225,8 @@
 | 381 | [AMBarbosa](https://github.com/AMBarbosa) <sub>&#64;AMBarbosa</sub> | **336** | 242 | 38 | 0 | 42 |
 | 382 | [Paulo Cristo](https://github.com/uareurapid) <sub>&#64;uareurapid</sub> | **332** | 295 | 0 | 0 | 0 |
 | 383 | [Emerson Maciel](https://github.com/Emersoft76) <sub>&#64;Emersoft76</sub> | **331** | 325 | 0 | 0 | 0 |
-| 384 | [INFINITY](https://github.com/infinity-nft) <sub>&#64;infinity-nft</sub> | **329** | 325 | 1 | 0 | 0 |
-| 385 | [Francisco Maria Calisto](https://github.com/FMCalisto) <sub>&#64;FMCalisto</sub> | **329** | 286 | 15 | 0 | 8 |
+| 384 | [Francisco Maria Calisto](https://github.com/FMCalisto) <sub>&#64;FMCalisto</sub> | **330** | 287 | 15 | 0 | 8 |
+| 385 | [INFINITY](https://github.com/infinity-nft) <sub>&#64;infinity-nft</sub> | **329** | 325 | 1 | 0 | 0 |
 | 386 | [Jackson Barreto](https://github.com/jacksonbarreto) <sub>&#64;jacksonbarreto</sub> | **329** | 233 | 93 | 0 | 0 |
 | 387 | [Ruben Nogueira](https://github.com/rubnogueira) <sub>&#64;rubnogueira</sub> | **329** | 145 | 94 | 4 | 38 |
 | 388 | [Ivan](https://github.com/abreulima) <sub>&#64;abreulima</sub> | **328** | 274 | 1 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,369 of 2,491 discovered developers (1,122 awaiting measurement).
+- **Measured:** 1,369 of 2,500 discovered developers (1,131 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 1.

@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer · 285 followers</sub></td>
+<td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer · 284 followers</sub></td>
 <td align="right"><b>656</b></td>
 <td align="right">561</td>
 <td align="right">11</td>
@@ -968,26 +968,26 @@
 | 132 | [Mykhailo Osadchuk](https://github.com/Mykhailo-cpp) <sub>&#64;Mykhailo-cpp</sub> | **421** | 240 | 61 | 58 | 37 |
 | 133 | [Vitalijus Lazarev](https://github.com/p3lm3shka1) <sub>&#64;p3lm3shka1</sub> | **418** | 368 | 1 | 2 | 0 |
 | 134 | [Nathan S. Martins](https://github.com/nathanmartins) <sub>&#64;nathanmartins</sub> | **417** | 333 | 3 | 76 | 5 |
-| 135 | [Nikita Fediuchin](https://github.com/cfnptr) <sub>&#64;cfnptr</sub> | **415** | 391 | 5 | 0 | 15 |
-| 136 | [Lukas Neverauskis](https://github.com/lukasnee) <sub>&#64;lukasnee</sub> | **414** | 411 | 0 | 0 | 0 |
-| 137 | [Daniel Sosna](https://github.com/daniel-sosna) <sub>&#64;daniel-sosna</sub> | **412** | 302 | 30 | 41 | 31 |
-| 138 | [Giedrius Jaloveckas](https://github.com/podo) <sub>&#64;podo</sub> | **407** | 285 | 65 | 1 | 41 |
-| 139 | [Linas A.](https://github.com/Linux123123) <sub>&#64;Linux123123</sub> | **406** | 279 | 16 | 103 | 2 |
-| 140 | [Erikas](https://github.com/erkexzcx) <sub>&#64;erkexzcx</sub> | **401** | 308 | 23 | 0 | 62 |
-| 141 | [PovilasKorop](https://github.com/PovilasKorop) <sub>&#64;PovilasKorop</sub> | **400** | 383 | 9 | 0 | 1 |
-| 142 | [Afshin Arani](https://github.com/aarani) <sub>&#64;aarani</sub> | **395** | 331 | 52 | 2 | 2 |
-| 143 | [Vytenis Bivainis](https://github.com/monrealis) <sub>&#64;monrealis</sub> | **394** | 394 | 0 | 0 | 0 |
-| 144 | [Remis Jarmalavicius](https://github.com/ReekenX) <sub>&#64;ReekenX</sub> | **394** | 392 | 0 | 0 | 0 |
-| 145 | [Linas Jonas](https://github.com/zilijonas) <sub>&#64;zilijonas</sub> | **391** | 371 | 15 | 0 | 2 |
-| 146 | [Viktor Nareiko](https://github.com/viktornar) <sub>&#64;viktornar</sub> | **389** | 357 | 5 | 3 | 1 |
-| 147 | [Andrej Kotov](https://github.com/AKV85) <sub>&#64;AKV85</sub> | **388** | 277 | 84 | 0 | 24 |
-| 148 | [Mert Çayır](https://github.com/Mekopa) <sub>&#64;Mekopa</sub> | **386** | 313 | 26 | 0 | 10 |
-| 149 | [Dalius Dobravolskas](https://github.com/daliusd) <sub>&#64;daliusd</sub> | **384** | 346 | 17 | 7 | 3 |
-| 150 | [Friebay](https://github.com/Friebay) <sub>&#64;Friebay</sub> | **381** | 346 | 9 | 0 | 16 |
-| 151 | [Karolis Koncevičius](https://github.com/karoliskoncevicius) <sub>&#64;karoliskoncevicius</sub> | **379** | 373 | 0 | 0 | 2 |
-| 152 | [Kasparas Anusauskas](https://github.com/Gonusi) <sub>&#64;Gonusi</sub> | **376** | 370 | 0 | 0 | 0 |
-| 153 | [owenn](https://github.com/Companion) <sub>&#64;Companion</sub> | **375** | 220 | 90 | 0 | 1 |
-| 154 | [MetaVision](https://github.com/adminmetavision-rgb) <sub>&#64;adminmetavision-rgb</sub> | **371** | 32 | 31 | 0 | 263 |
+| 135 | [Lukas Neverauskis](https://github.com/lukasnee) <sub>&#64;lukasnee</sub> | **414** | 411 | 0 | 0 | 0 |
+| 136 | [Daniel Sosna](https://github.com/daniel-sosna) <sub>&#64;daniel-sosna</sub> | **412** | 302 | 30 | 41 | 31 |
+| 137 | [Giedrius Jaloveckas](https://github.com/podo) <sub>&#64;podo</sub> | **407** | 285 | 65 | 1 | 41 |
+| 138 | [Linas A.](https://github.com/Linux123123) <sub>&#64;Linux123123</sub> | **406** | 279 | 16 | 103 | 2 |
+| 139 | [Erikas](https://github.com/erkexzcx) <sub>&#64;erkexzcx</sub> | **401** | 308 | 23 | 0 | 62 |
+| 140 | [PovilasKorop](https://github.com/PovilasKorop) <sub>&#64;PovilasKorop</sub> | **400** | 383 | 9 | 0 | 1 |
+| 141 | [Afshin Arani](https://github.com/aarani) <sub>&#64;aarani</sub> | **395** | 331 | 52 | 2 | 2 |
+| 142 | [Vytenis Bivainis](https://github.com/monrealis) <sub>&#64;monrealis</sub> | **394** | 394 | 0 | 0 | 0 |
+| 143 | [Remis Jarmalavicius](https://github.com/ReekenX) <sub>&#64;ReekenX</sub> | **394** | 392 | 0 | 0 | 0 |
+| 144 | [Linas Jonas](https://github.com/zilijonas) <sub>&#64;zilijonas</sub> | **391** | 371 | 15 | 0 | 2 |
+| 145 | [Viktor Nareiko](https://github.com/viktornar) <sub>&#64;viktornar</sub> | **389** | 357 | 5 | 3 | 1 |
+| 146 | [Andrej Kotov](https://github.com/AKV85) <sub>&#64;AKV85</sub> | **388** | 277 | 84 | 0 | 24 |
+| 147 | [Mert Çayır](https://github.com/Mekopa) <sub>&#64;Mekopa</sub> | **386** | 313 | 26 | 0 | 10 |
+| 148 | [Dalius Dobravolskas](https://github.com/daliusd) <sub>&#64;daliusd</sub> | **384** | 346 | 17 | 7 | 3 |
+| 149 | [Friebay](https://github.com/Friebay) <sub>&#64;Friebay</sub> | **381** | 346 | 9 | 0 | 16 |
+| 150 | [Karolis Koncevičius](https://github.com/karoliskoncevicius) <sub>&#64;karoliskoncevicius</sub> | **379** | 373 | 0 | 0 | 2 |
+| 151 | [Kasparas Anusauskas](https://github.com/Gonusi) <sub>&#64;Gonusi</sub> | **376** | 370 | 0 | 0 | 0 |
+| 152 | [owenn](https://github.com/Companion) <sub>&#64;Companion</sub> | **375** | 220 | 90 | 0 | 1 |
+| 153 | [MetaVision](https://github.com/adminmetavision-rgb) <sub>&#64;adminmetavision-rgb</sub> | **371** | 32 | 31 | 0 | 263 |
+| 154 | [Nikita Fediuchin](https://github.com/cfnptr) <sub>&#64;cfnptr</sub> | **369** | 343 | 5 | 0 | 16 |
 | 155 | [Eimantas](https://github.com/eimkasp) <sub>&#64;eimkasp</sub> | **369** | 284 | 78 | 0 | 0 |
 | 156 | [Tomas Dabašinskas](https://github.com/tdabasinskas) <sub>&#64;tdabasinskas</sub> | **367** | 123 | 168 | 16 | 30 |
 | 157 | [Mindaugas Pelionis](https://github.com/kewlar) <sub>&#64;kewlar</sub> | **361** | 339 | 5 | 0 | 13 |
@@ -1911,7 +1911,7 @@
 | 5 | [Tomas Achmedovas](https://github.com/minvs1) <sub>&#64;minvs1</sub> | **378** | #13 |
 | 6 | [Xianpeng Shen](https://github.com/shenxianpeng) <sub>&#64;shenxianpeng</sub> | **332** | #5 |
 | 7 | [Arturas Razinkovas-Baziukas](https://github.com/razinkele) <sub>&#64;razinkele</sub> | **266** | #3 |
-| 8 | [MetaVision](https://github.com/adminmetavision-rgb) <sub>&#64;adminmetavision-rgb</sub> | **263** | #154 |
+| 8 | [MetaVision](https://github.com/adminmetavision-rgb) <sub>&#64;adminmetavision-rgb</sub> | **263** | #153 |
 | 9 | [Alvydas Vitkauskas](https://github.com/avitkauskas) <sub>&#64;avitkauskas</sub> | **240** | #91 |
 | 10 | [Sergei Gorgun](https://github.com/sgorgun) <sub>&#64;sgorgun</sub> | **231** | #37 |
 

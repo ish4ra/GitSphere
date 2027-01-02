@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">23</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>

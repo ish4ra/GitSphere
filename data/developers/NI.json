@@ -40,7 +40,7 @@
   {"rank":31,"id":"MDQ6VXNlcjEwOTU2MQ==","login":"eveevans","name":"Erick Vanegas","url":"https://github.com/eveevans","avatarUrl":"https://avatars.githubusercontent.com/u/109561?s=80&v=4","followers":51,"publicRepos":30,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
   {"rank":32,"id":"MDQ6VXNlcjc3Mjc0OTg=","login":"Crdzbird","name":"Luis Cardoza Bird","url":"https://github.com/Crdzbird","avatarUrl":"https://avatars.githubusercontent.com/u/7727498?s=80&v=4","followers":50,"publicRepos":195,"location":"Managua,Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":33,"id":"MDQ6VXNlcjYxMDk0OQ==","login":"chrux","name":"Christian Torres","url":"https://github.com/chrux","avatarUrl":"https://avatars.githubusercontent.com/u/610949?s=80&v=4","followers":50,"publicRepos":57,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":34,"id":"MDQ6VXNlcjQ0MDA2NjY1","login":"eliabjselvacruz","name":"Eliab Javier Selva Cruz","url":"https://github.com/eliabjselvacruz","avatarUrl":"https://avatars.githubusercontent.com/u/44006665?s=80&v=4","followers":50,"publicRepos":45,"location":"Juigalpa, Chontales.","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-31"},
+  {"rank":34,"id":"MDQ6VXNlcjQ0MDA2NjY1","login":"eliabjselvacruz","name":"Eliab Javier Selva Cruz","url":"https://github.com/eliabjselvacruz","avatarUrl":"https://avatars.githubusercontent.com/u/44006665?s=80&v=4","followers":50,"publicRepos":45,"location":"Juigalpa, Chontales.","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2027-01-02"},
   {"rank":35,"id":"U_kgDOCD-waQ","login":"DavidGDA","name":"David Gabriel Álvarez Delgadillo","url":"https://github.com/DavidGDA","avatarUrl":"https://avatars.githubusercontent.com/u/138391657?s=80&v=4","followers":48,"publicRepos":1,"location":"Managua, Managua, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":36,"id":"U_kgDOB4GPPA","login":"l3onte","name":"Leonte","url":"https://github.com/l3onte","avatarUrl":"https://avatars.githubusercontent.com/u/125931324?s=80&v=4","followers":46,"publicRepos":6,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":37,"id":"MDQ6VXNlcjM4NTkzMzUy","login":"frivasoto","name":"Fermin Rivas Sotomayor","url":"https://github.com/frivasoto","avatarUrl":"https://avatars.githubusercontent.com/u/38593352?s=80&v=4","followers":46,"publicRepos":1,"location":"Managua, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE3OTMzNjg4","login":"jessi6692","name":"Jessica Ruiz","url":"https://github.com/jessi6692","avatarUrl":"https://avatars.githubusercontent.com/u/17933688?s=80&v=4","followers":2,"publicRepos":4,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":1000,"id":"MDQ6VXNlcjM1Njc5OTQw","login":"Ricvr98","name":"Richard Valverde","url":"https://github.com/Ricvr98","avatarUrl":"https://avatars.githubusercontent.com/u/35679940?s=80&v=4","followers":2,"publicRepos":4,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "500a3857edfdcaae",
-"updatedAt": "2027-01-02T12:07:58.678Z",
+"contentHash": "c169fe2c697afb24",
+"updatedAt": "2027-01-02T12:49:25.641Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T12:07:58.678Z"
+"generatedAt": "2027-01-02T12:49:25.641Z"
 }

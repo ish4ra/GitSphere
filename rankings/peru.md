@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
-<td align="right"><b>6,953</b></td>
-<td align="right">1,229</td>
+<td align="right"><b>6,952</b></td>
+<td align="right">1,228</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,734</b></td>
-<td align="right">766</td>
+<td align="right"><b>4,747</b></td>
+<td align="right">768</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/SearchPhone"><b>HackUnderway/SearchPhone</b></a><br><sub>Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infosteal…</sub></td>
-<td align="right"><b>2,247</b></td>
-<td align="right">303</td>
+<td align="right"><b>2,253</b></td>
+<td align="right">302</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/joelibaceta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelibaceta/video-to-ascii"><b>joelibaceta/video-to-ascii</b></a><br><sub>It is a simple python package to play videos in the terminal using characters as pixels</sub></td>
-<td align="right"><b>1,880</b></td>
-<td align="right">152</td>
+<td align="right"><b>1,883</b></td>
+<td align="right">153</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/PieroCastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PieroCastillo/Aura.UI"><b>PieroCastillo/Aura.UI</b></a><br><sub>A Library with a lot of Controls for AvaloniaUI</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>723</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/emedinaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emedinaa/kotlin-mvvm"><b>emedinaa/kotlin-mvvm</b></a><br><sub>MVVM(Model View ViewModel) sample in Kotlin using the components ViewModel, LiveData and Retrofit library</sub></td>
-<td align="right"><b>549</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">115</td>
 <td>Kotlin</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
@@ -612,24 +612,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/carlosal1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosal1015/Books"><b>carlosal1015/Books</b></a><br><sub>Math &amp; Physics Books</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">54</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/hawksoftstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hawksoftstudio/affinity-publisher-ipad-2-6"><b>hawksoftstudio/affinity-publisher-ipad-2-6</b></a><br><sub>Lays out print and digital publications with linked text frames and master pages in Affinity Publisher iPad 2 6.</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Mahmoud-rivera1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmoud-rivera1993/winzip-system-utilities-suite"><b>Mahmoud-rivera1993/winzip-system-utilities-suite</b></a><br><sub>For home users maintaining aging PCs, Winzip System Utilities Suite is the Windows toolkit that cleans junk files and r…</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">0</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/carlosal1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosal1015/Books"><b>carlosal1015/Books</b></a><br><sub>Math &amp; Physics Books</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">54</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 115 multi-repository owners are queued for expansion.
+- 107 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/motigemeda97-rgb"><img src="https://avatars.githubusercontent.com/u/249481479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motigemeda97-rgb"><b>Moti Gemeda</b></a><br><sub>&#64;motigemeda97-rgb</sub></td>
 <td align="right"><b>321</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/codekarmainme"><img src="https://avatars.githubusercontent.com/u/119623992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codekarmainme"><b>Miki Shibabaw</b></a><br><sub>&#64;codekarmainme</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">81</td>
+<td align="right"><b>292</b></td>
+<td align="right">82</td>
 <td><sub>Addis Ababa,Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/gelftheshot"><img src="https://avatars.githubusercontent.com/u/113858444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gelftheshot"><b>Lihon Gebre</b></a><br><sub>&#64;gelftheshot</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">47</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>

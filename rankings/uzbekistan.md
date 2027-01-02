@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/abdiraimov-otabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill"><b>abdiraimov-otabek/dashboard-design-skill</b></a><br><sub>A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and…</sub></td>
-<td align="right"><b>1,749</b></td>
-<td align="right">142</td>
+<td align="right"><b>1,766</b></td>
+<td align="right">147</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>233</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>
@@ -742,7 +742,7 @@
 | CSS | 4 | █▏ | 444 | #63 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
 | Nix | 3 | ▉ | 797 | #28 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #41 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
-| Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
+| Shell | 2 | ▋ | 2.0k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 1.0k | #23 <a href="https://github.com/Karimov-Akbar/sa-coop">Karimov-Akbar/sa-coop</a> |
 | Go | 2 | ▋ | 585 | #25 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 317 | #38 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 78 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/aidarnouman"><img src="https://avatars.githubusercontent.com/u/20473743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aidarnouman"><b>Aidar Nouman</b></a><br><sub>&#64;aidarnouman</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">55</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">173</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>

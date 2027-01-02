@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;781k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;785k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/SUDARSHANCHAUDHARI"><img src="https://avatars.githubusercontent.com/u/25879455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SUDARSHANCHAUDHARI"><b>SUDARSHAN KISHOR CHAUDHARI</b></a><br><sub>&#64;SUDARSHANCHAUDHARI · 7 followers</sub></td>
+<td align="right"><b>14,565</b></td>
+<td align="right">6,462</td>
+<td align="right">3,916</td>
+<td align="right">2,262</td>
+<td align="right">1,862</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/densmirnov"><img src="https://avatars.githubusercontent.com/u/811885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densmirnov"><b>Denis Smirnov</b></a><br><sub>&#64;densmirnov · 185 followers</sub></td>
 <td align="right"><b>14,350</b></td>
 <td align="right">12,390</td>
 <td align="right">1,813</td>
 <td align="right">3</td>
 <td align="right">97</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/SUDARSHANCHAUDHARI"><img src="https://avatars.githubusercontent.com/u/25879455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SUDARSHANCHAUDHARI"><b>SUDARSHAN KISHOR CHAUDHARI</b></a><br><sub>&#64;SUDARSHANCHAUDHARI · 5 followers</sub></td>
-<td align="right"><b>10,627</b></td>
-<td align="right">5,110</td>
-<td align="right">2,869</td>
-<td align="right">1,258</td>
-<td align="right">1,330</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1302,14 +1302,14 @@
 | 458 | [ARIMA](https://github.com/tammarut) <sub>&#64;tammarut</sub> | **232** | 136 | 22 | 0 | 74 |
 | 459 | [TOPDev](https://github.com/AphisakDev) <sub>&#64;AphisakDev</sub> | **232** | 132 | 30 | 3 | 0 |
 | 460 | [Phongsakorn PP](https://github.com/pp300950) <sub>&#64;pp300950</sub> | **231** | 224 | 0 | 0 | 0 |
-| 461 | [lnwza007⚡️](https://github.com/rushmi0) <sub>&#64;rushmi0</sub> | **229** | 207 | 1 | 0 | 2 |
-| 462 | [Wasawat Somno](https://github.com/dodadoa) <sub>&#64;dodadoa</sub> | **223** | 213 | 0 | 0 | 0 |
-| 463 | [Chenchoyyy](https://github.com/khachenchai) <sub>&#64;khachenchai</sub> | **223** | 158 | 18 | 0 | 0 |
-| 464 | [Sarun Rakwijitsil](https://github.com/oat9002) <sub>&#64;oat9002</sub> | **222** | 169 | 42 | 4 | 3 |
-| 465 | [Yuthana Tantirungrotechai](https://github.com/yt203y) <sub>&#64;yt203y</sub> | **222** | 158 | 1 | 0 | 1 |
-| 466 | [Satakun Utama](https://github.com/lines-of-codes) <sub>&#64;lines-of-codes</sub> | **221** | 196 | 7 | 0 | 8 |
-| 467 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **219** | 171 | 35 | 0 | 1 |
-| 468 | [tavon seesenpila](https://github.com/thekaroe-thailand) <sub>&#64;thekaroe-thailand</sub> | **218** | 197 | 9 | 0 | 0 |
+| 461 | [Sirilerk LAB](https://github.com/sirilerklab) <sub>&#64;sirilerklab</sub> | **231** | 171 | 51 | 0 | 0 |
+| 462 | [lnwza007⚡️](https://github.com/rushmi0) <sub>&#64;rushmi0</sub> | **229** | 207 | 1 | 0 | 2 |
+| 463 | [Wasawat Somno](https://github.com/dodadoa) <sub>&#64;dodadoa</sub> | **223** | 213 | 0 | 0 | 0 |
+| 464 | [Chenchoyyy](https://github.com/khachenchai) <sub>&#64;khachenchai</sub> | **223** | 158 | 18 | 0 | 0 |
+| 465 | [Sarun Rakwijitsil](https://github.com/oat9002) <sub>&#64;oat9002</sub> | **222** | 169 | 42 | 4 | 3 |
+| 466 | [Yuthana Tantirungrotechai](https://github.com/yt203y) <sub>&#64;yt203y</sub> | **222** | 158 | 1 | 0 | 1 |
+| 467 | [Satakun Utama](https://github.com/lines-of-codes) <sub>&#64;lines-of-codes</sub> | **221** | 196 | 7 | 0 | 8 |
+| 468 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **219** | 171 | 35 | 0 | 1 |
 | 469 | [Khant Nyar Ko Ko](https://github.com/Khant-Nyar-Ko-Ko) <sub>&#64;Khant-Nyar-Ko-Ko</sub> | **218** | 143 | 57 | 4 | 9 |
 | 470 | [La Min Ko](https://github.com/laminko) <sub>&#64;laminko</sub> | **217** | 175 | 30 | 0 | 0 |
 | 471 | [Watchara Pongsri](https://github.com/X-c0d3) <sub>&#64;X-c0d3</sub> | **215** | 201 | 4 | 0 | 0 |
@@ -1318,30 +1318,30 @@
 | 474 | [Piyawat Wongyat](https://github.com/boytur) <sub>&#64;boytur</sub> | **214** | 149 | 45 | 0 | 5 |
 | 475 | [Supakrit Chuchatwannakul](https://github.com/SupTarr) <sub>&#64;SupTarr</sub> | **213** | 210 | 0 | 0 | 0 |
 | 476 | [Kobkrit Viriyayudhakorn](https://github.com/kobkrit) <sub>&#64;kobkrit</sub> | **210** | 198 | 1 | 0 | 3 |
-| 477 | [Nattapol Boonyapornpong](https://github.com/bleachjade) <sub>&#64;bleachjade</sub> | **210** | 188 | 1 | 0 | 0 |
-| 478 | [Atirut Wattanamongkol](https://github.com/atirutw) <sub>&#64;atirutw</sub> | **210** | 169 | 17 | 0 | 8 |
-| 479 | [Natthaphong Jaroenpronprasit](https://github.com/natthphong) <sub>&#64;natthphong</sub> | **209** | 176 | 12 | 0 | 0 |
-| 480 | [Vatunyoo Suwannapisit](https://github.com/kerlos) <sub>&#64;kerlos</sub> | **208** | 184 | 10 | 0 | 0 |
-| 481 | [Wai Yan Min Lwin](https://github.com/wyMinLwin) <sub>&#64;wyMinLwin</sub> | **208** | 129 | 50 | 0 | 10 |
-| 482 | [Kantapon Sritiyot](https://github.com/kanatamon) <sub>&#64;kanatamon</sub> | **208** | 91 | 6 | 0 | 105 |
-| 483 | [Job Natdhanai](https://github.com/spped2000) <sub>&#64;spped2000</sub> | **208** | 74 | 57 | 1 | 38 |
-| 484 | [raykoshima](https://github.com/raykoshima) <sub>&#64;raykoshima</sub> | **207** | 190 | 3 | 0 | 0 |
-| 485 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **207** | 180 | 0 | 0 | 0 |
-| 486 | [fukata](https://github.com/fukata) <sub>&#64;fukata</sub> | **207** | 174 | 25 | 1 | 0 |
-| 487 | [Zaw Lin Naing](https://github.com/zawlinnnaing) <sub>&#64;zawlinnnaing</sub> | **206** | 177 | 25 | 0 | 0 |
-| 488 | [Kirill Nikitenko](https://github.com/Kirill-dev01) <sub>&#64;Kirill-dev01</sub> | **206** | 160 | 0 | 0 | 0 |
-| 489 | [Min Han Kyaw](https://github.com/MinHan-Kyaw) <sub>&#64;MinHan-Kyaw</sub> | **206** | 143 | 59 | 3 | 0 |
-| 490 | [loki](https://github.com/LUXHIB) <sub>&#64;LUXHIB</sub> | **206** | 76 | 24 | 0 | 7 |
-| 491 | [Pratchaya Saenphoi](https://github.com/Pratchaya0) <sub>&#64;Pratchaya0</sub> | **203** | 164 | 5 | 0 | 0 |
-| 492 | [Peaches](https://github.com/vasin-peach) <sub>&#64;vasin-peach</sub> | **202** | 191 | 8 | 0 | 0 |
-| 493 | [hengkp](https://github.com/hengkp) <sub>&#64;hengkp</sub> | **202** | 162 | 34 | 0 | 0 |
-| 494 | [MersockHD](https://github.com/Mersock) <sub>&#64;Mersock</sub> | **201** | 193 | 1 | 0 | 0 |
-| 495 | [Amornpan Phornchaicharoen](https://github.com/amornpan) <sub>&#64;amornpan</sub> | **201** | 187 | 2 | 0 | 0 |
-| 496 | [kananek mongkolsawat](https://github.com/toptoppy) <sub>&#64;toptoppy</sub> | **201** | 175 | 3 | 0 | 0 |
-| 497 | [Nawapat Buakoet](https://github.com/BeamNawapat) <sub>&#64;BeamNawapat</sub> | **201** | 89 | 64 | 1 | 12 |
-| 498 | [Panupong Chaichun](https://github.com/panuza1) <sub>&#64;panuza1</sub> | **199** | 126 | 12 | 1 | 0 |
-| 499 | [Kittiwut Khongkaeo](https://github.com/hereismeaw) <sub>&#64;hereismeaw</sub> | **199** | 124 | 5 | 0 | 0 |
-| 500 | [Vivatsathorn Thitasirivit](https://github.com/vtneil) <sub>&#64;vtneil</sub> | **197** | 191 | 1 | 0 | 0 |
+| 477 | [tavon seesenpila](https://github.com/thekaroe-thailand) <sub>&#64;thekaroe-thailand</sub> | **210** | 192 | 9 | 0 | 0 |
+| 478 | [Nattapol Boonyapornpong](https://github.com/bleachjade) <sub>&#64;bleachjade</sub> | **210** | 188 | 1 | 0 | 0 |
+| 479 | [Atirut Wattanamongkol](https://github.com/atirutw) <sub>&#64;atirutw</sub> | **210** | 169 | 17 | 0 | 8 |
+| 480 | [Natthaphong Jaroenpronprasit](https://github.com/natthphong) <sub>&#64;natthphong</sub> | **209** | 176 | 12 | 0 | 0 |
+| 481 | [Vatunyoo Suwannapisit](https://github.com/kerlos) <sub>&#64;kerlos</sub> | **208** | 184 | 10 | 0 | 0 |
+| 482 | [Wai Yan Min Lwin](https://github.com/wyMinLwin) <sub>&#64;wyMinLwin</sub> | **208** | 129 | 50 | 0 | 10 |
+| 483 | [Kantapon Sritiyot](https://github.com/kanatamon) <sub>&#64;kanatamon</sub> | **208** | 91 | 6 | 0 | 105 |
+| 484 | [Job Natdhanai](https://github.com/spped2000) <sub>&#64;spped2000</sub> | **208** | 74 | 57 | 1 | 38 |
+| 485 | [raykoshima](https://github.com/raykoshima) <sub>&#64;raykoshima</sub> | **207** | 190 | 3 | 0 | 0 |
+| 486 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **207** | 180 | 0 | 0 | 0 |
+| 487 | [fukata](https://github.com/fukata) <sub>&#64;fukata</sub> | **207** | 174 | 25 | 1 | 0 |
+| 488 | [Zaw Lin Naing](https://github.com/zawlinnnaing) <sub>&#64;zawlinnnaing</sub> | **206** | 177 | 25 | 0 | 0 |
+| 489 | [Kirill Nikitenko](https://github.com/Kirill-dev01) <sub>&#64;Kirill-dev01</sub> | **206** | 160 | 0 | 0 | 0 |
+| 490 | [Min Han Kyaw](https://github.com/MinHan-Kyaw) <sub>&#64;MinHan-Kyaw</sub> | **206** | 143 | 59 | 3 | 0 |
+| 491 | [loki](https://github.com/LUXHIB) <sub>&#64;LUXHIB</sub> | **206** | 76 | 24 | 0 | 7 |
+| 492 | [Pratchaya Saenphoi](https://github.com/Pratchaya0) <sub>&#64;Pratchaya0</sub> | **203** | 164 | 5 | 0 | 0 |
+| 493 | [Peaches](https://github.com/vasin-peach) <sub>&#64;vasin-peach</sub> | **202** | 191 | 8 | 0 | 0 |
+| 494 | [hengkp](https://github.com/hengkp) <sub>&#64;hengkp</sub> | **202** | 162 | 34 | 0 | 0 |
+| 495 | [MersockHD](https://github.com/Mersock) <sub>&#64;Mersock</sub> | **201** | 193 | 1 | 0 | 0 |
+| 496 | [Amornpan Phornchaicharoen](https://github.com/amornpan) <sub>&#64;amornpan</sub> | **201** | 187 | 2 | 0 | 0 |
+| 497 | [kananek mongkolsawat](https://github.com/toptoppy) <sub>&#64;toptoppy</sub> | **201** | 175 | 3 | 0 | 0 |
+| 498 | [Nawapat Buakoet](https://github.com/BeamNawapat) <sub>&#64;BeamNawapat</sub> | **201** | 89 | 64 | 1 | 12 |
+| 499 | [Panupong Chaichun](https://github.com/panuza1) <sub>&#64;panuza1</sub> | **199** | 126 | 12 | 1 | 0 |
+| 500 | [Kittiwut Khongkaeo](https://github.com/hereismeaw) <sub>&#64;hereismeaw</sub> | **199** | 124 | 5 | 0 | 0 |
 
 </details>
 
@@ -1350,76 +1350,76 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Shampad Sharkar](https://github.com/shampadsharkar) <sub>&#64;shampadsharkar</sub> | **197** | 187 | 0 | 0 | 2 |
-| 502 | [Swan Htet](https://github.com/Swann-Htet) <sub>&#64;Swann-Htet</sub> | **197** | 164 | 0 | 0 | 0 |
-| 503 | [Kyaw Zin Thant](https://github.com/kyawzinthant-coding) <sub>&#64;kyawzinthant-coding</sub> | **196** | 114 | 39 | 1 | 35 |
-| 504 | [Teerapat Nobthai](https://github.com/tsuch11) <sub>&#64;tsuch11</sub> | **196** | 103 | 31 | 8 | 0 |
-| 505 | [Aung Kaung Myat](https://github.com/akm-coding) <sub>&#64;akm-coding</sub> | **194** | 180 | 6 | 0 | 3 |
-| 506 | [Supakarn Laorattanakul](https://github.com/iamprompt) <sub>&#64;iamprompt</sub> | **194** | 178 | 0 | 0 | 0 |
-| 507 | [Tatchagon Koonkoei](https://github.com/tachagon) <sub>&#64;tachagon</sub> | **193** | 185 | 8 | 0 | 0 |
-| 508 | [aeiwz](https://github.com/aeiwz) <sub>&#64;aeiwz</sub> | **193** | 128 | 42 | 5 | 1 |
-| 509 | [Thet Naing Tun](https://github.com/thetnaingtn) <sub>&#64;thetnaingtn</sub> | **193** | 116 | 25 | 0 | 7 |
-| 510 | [Ruangyot Nanchiang](https://github.com/Rayato159) <sub>&#64;Rayato159</sub> | **192** | 166 | 9 | 0 | 1 |
-| 511 | [AyeNyeinSan](https://github.com/aye-nyeinSan) <sub>&#64;aye-nyeinSan</sub> | **192** | 150 | 25 | 1 | 2 |
-| 512 | [Chakrit Likitkhajorn](https://github.com/chrisza4) <sub>&#64;chrisza4</sub> | **191** | 189 | 0 | 0 | 0 |
-| 513 | [Rıdvan Altun](https://github.com/ridvanaltun) <sub>&#64;ridvanaltun</sub> | **191** | 186 | 1 | 0 | 0 |
-| 514 | [Nont Banditwong](https://github.com/nontster) <sub>&#64;nontster</sub> | **191** | 151 | 6 | 0 | 0 |
-| 515 | [Athiwat](https://github.com/athivvat) <sub>&#64;athivvat</sub> | **190** | 141 | 21 | 0 | 18 |
-| 516 | [Miguel](https://github.com/miguelangelo78) <sub>&#64;miguelangelo78</sub> | **190** | 134 | 23 | 0 | 12 |
-| 517 | [Zag](https://github.com/Zag5A6167) <sub>&#64;Zag5A6167</sub> | **189** | 167 | 0 | 0 | 0 |
-| 518 | [Vladimir](https://github.com/cleverfox) <sub>&#64;cleverfox</sub> | **189** | 146 | 6 | 13 | 0 |
-| 519 | [p1ay2invokio](https://github.com/p1ay2invokio) <sub>&#64;p1ay2invokio</sub> | **188** | 163 | 8 | 0 | 0 |
-| 520 | [tontonton](https://github.com/ton-tonton) <sub>&#64;ton-tonton</sub> | **187** | 155 | 4 | 1 | 20 |
-| 521 | [Chanaka Karunarathne](https://github.com/kmchmk) <sub>&#64;kmchmk</sub> | **187** | 129 | 36 | 0 | 12 |
-| 522 | [Riwara](https://github.com/RiwRiwara) <sub>&#64;RiwRiwara</sub> | **186** | 170 | 3 | 0 | 0 |
-| 523 | [Krit Bannachaisirisuk (Jamp)](https://github.com/zestzero) <sub>&#64;zestzero</sub> | **183** | 121 | 41 | 2 | 9 |
-| 524 | [Voranat W.](https://github.com/Vora-W) <sub>&#64;Vora-W</sub> | **182** | 106 | 41 | 0 | 0 |
-| 525 | [Songpon Imyen (tum)](https://github.com/tsongpon) <sub>&#64;tsongpon</sub> | **181** | 158 | 11 | 1 | 0 |
-| 526 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **181** | 68 | 31 | 1 | 61 |
-| 527 | [Kittinan](https://github.com/kittinan) <sub>&#64;kittinan</sub> | **180** | 150 | 11 | 3 | 1 |
-| 528 | [Thitipong Tapianthong](https://github.com/akikungz) <sub>&#64;akikungz</sub> | **180** | 135 | 26 | 7 | 0 |
-| 529 | [Dominique Degottex](https://github.com/DomiDex) <sub>&#64;DomiDex</sub> | **179** | 135 | 39 | 0 | 1 |
-| 530 | [Kitti U. &#64; Ecosoft](https://github.com/kittiu) <sub>&#64;kittiu</sub> | **179** | 117 | 25 | 3 | 25 |
-| 531 | [Nonthapat Kaewamporn](https://github.com/nkaewam) <sub>&#64;nkaewam</sub> | **178** | 152 | 11 | 0 | 1 |
-| 532 | [Wiwatta Mongkhonchit](https://github.com/zentetsukenz) <sub>&#64;zentetsukenz</sub> | **176** | 169 | 1 | 0 | 5 |
-| 533 | [Patiphon Loetsuthakun](https://github.com/Phon1209) <sub>&#64;Phon1209</sub> | **175** | 147 | 11 | 0 | 0 |
-| 534 | [worapon.dev](https://github.com/worapon888) <sub>&#64;worapon888</sub> | **172** | 157 | 0 | 0 | 0 |
-| 535 | [Pisit Wajanasara](https://github.com/nekoteoj) <sub>&#64;nekoteoj</sub> | **172** | 154 | 12 | 0 | 1 |
-| 536 | [Chan Myae Aung](https://github.com/ChannMyaeAung) <sub>&#64;ChannMyaeAung</sub> | **171** | 164 | 0 | 0 | 0 |
-| 537 | [Prempree Deelert](https://github.com/lx7zq) <sub>&#64;lx7zq</sub> | **171** | 145 | 19 | 0 | 0 |
-| 538 | [siwapanD](https://github.com/siwapanD) <sub>&#64;siwapanD</sub> | **171** | 78 | 28 | 0 | 0 |
-| 539 | [Sadiq Goni](https://github.com/sadiqgoni) <sub>&#64;sadiqgoni</sub> | **169** | 156 | 1 | 0 | 0 |
-| 540 | [Ian](https://github.com/cxrtisxl) <sub>&#64;cxrtisxl</sub> | **169** | 130 | 14 | 0 | 1 |
-| 541 | [Evgenii R](https://github.com/evgrezanov) <sub>&#64;evgrezanov</sub> | **169** | 121 | 28 | 1 | 1 |
-| 542 | [Kittizzp](https://github.com/kittizz) <sub>&#64;kittizz</sub> | **169** | 116 | 24 | 0 | 6 |
-| 543 | [Khant Lin](https://github.com/Khant20Lin06) <sub>&#64;Khant20Lin06</sub> | **169** | 100 | 12 | 0 | 0 |
-| 544 | [Weerayut Teja](https://github.com/wteja) <sub>&#64;wteja</sub> | **168** | 155 | 3 | 0 | 0 |
-| 545 | [Mo Krisada Vivek](https://github.com/3lVv0w) <sub>&#64;3lVv0w</sub> | **168** | 124 | 27 | 0 | 0 |
-| 546 | [Moekyaw-Aung-myanmar](https://github.com/Moekyawaung-cyber) <sub>&#64;Moekyawaung-cyber</sub> | **168** | 61 | 5 | 0 | 0 |
-| 547 | [TinLethax](https://github.com/TiNredmc) <sub>&#64;TiNredmc</sub> | **167** | 164 | 0 | 2 | 0 |
-| 548 | [Bunthakan Sirikamonthip](https://github.com/Nxwbtk) <sub>&#64;Nxwbtk</sub> | **167** | 160 | 1 | 0 | 0 |
-| 549 | [Saran Tanpituckpong ✔️](https://github.com/gluons) <sub>&#64;gluons</sub> | **167** | 156 | 4 | 0 | 6 |
-| 550 | [Nagasuki](https://github.com/nagasuki) <sub>&#64;nagasuki</sub> | **167** | 144 | 2 | 0 | 0 |
-| 551 | [ChaninL](https://github.com/chaninlaw) <sub>&#64;chaninlaw</sub> | **167** | 129 | 10 | 0 | 19 |
-| 552 | [JTP.Coding](https://github.com/bigbossa) <sub>&#64;bigbossa</sub> | **166** | 133 | 1 | 0 | 1 |
-| 553 | [Mix Abcprintf](https://github.com/abcprintf) <sub>&#64;abcprintf</sub> | **166** | 124 | 17 | 0 | 0 |
-| 554 | [Kongfa Waroros](https://github.com/gongpha) <sub>&#64;gongpha</sub> | **164** | 143 | 3 | 5 | 4 |
-| 555 | [Taweechai Maklay](https://github.com/netfirms) <sub>&#64;netfirms</sub> | **164** | 139 | 15 | 0 | 0 |
-| 556 | [JameNori](https://github.com/JameNori) <sub>&#64;JameNori</sub> | **164** | 102 | 52 | 0 | 7 |
-| 557 | [weerachit](https://github.com/HakimIno) <sub>&#64;HakimIno</sub> | **163** | 144 | 0 | 0 | 7 |
-| 558 | [Pongsathon Somjai](https://github.com/pong-pk007) <sub>&#64;pong-pk007</sub> | **163** | 142 | 18 | 0 | 0 |
-| 559 | [Kitisak Chaengsiri](https://github.com/kchaengsiri) <sub>&#64;kchaengsiri</sub> | **163** | 134 | 3 | 0 | 0 |
-| 560 | [GmBeHappy](https://github.com/GmBeHappy) <sub>&#64;GmBeHappy</sub> | **163** | 125 | 33 | 0 | 0 |
-| 561 | [Samapan Thongmee](https://github.com/SamapanThongmee) <sub>&#64;SamapanThongmee</sub> | **162** | 155 | 0 | 0 | 0 |
-| 562 | [Weerapat Thawatchoketawee](https://github.com/Weerapat1993) <sub>&#64;Weerapat1993</sub> | **162** | 144 | 6 | 5 | 0 |
-| 563 | [Dmitry Katson](https://github.com/DmitryKatson) <sub>&#64;DmitryKatson</sub> | **162** | 142 | 10 | 0 | 4 |
-| 564 | [Chalermporn Posoppitakwong](https://github.com/chalermporn) <sub>&#64;chalermporn</sub> | **161** | 134 | 3 | 0 | 1 |
-| 565 | [Vish Siriwatana](https://github.com/vishsiri) <sub>&#64;vishsiri</sub> | **161** | 69 | 14 | 0 | 0 |
-| 566 | [Shane Liesegang](https://github.com/sjml) <sub>&#64;sjml</sub> | **160** | 137 | 4 | 1 | 7 |
-| 567 | [Phuwit Puthipairoj](https://github.com/phuwit) <sub>&#64;phuwit</sub> | **160** | 136 | 19 | 1 | 0 |
-| 568 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **159** | 146 | 3 | 0 | 3 |
-| 569 | [Bhuridech Sudsee](https://github.com/aorjoa) <sub>&#64;aorjoa</sub> | **159** | 145 | 0 | 0 | 0 |
-| 570 | [Sirilerk LAB](https://github.com/sirilerklab) <sub>&#64;sirilerklab</sub> | **159** | 122 | 29 | 0 | 0 |
+| 501 | [Vivatsathorn Thitasirivit](https://github.com/vtneil) <sub>&#64;vtneil</sub> | **197** | 191 | 1 | 0 | 0 |
+| 502 | [Shampad Sharkar](https://github.com/shampadsharkar) <sub>&#64;shampadsharkar</sub> | **197** | 187 | 0 | 0 | 2 |
+| 503 | [Swan Htet](https://github.com/Swann-Htet) <sub>&#64;Swann-Htet</sub> | **197** | 164 | 0 | 0 | 0 |
+| 504 | [Kyaw Zin Thant](https://github.com/kyawzinthant-coding) <sub>&#64;kyawzinthant-coding</sub> | **196** | 114 | 39 | 1 | 35 |
+| 505 | [Teerapat Nobthai](https://github.com/tsuch11) <sub>&#64;tsuch11</sub> | **196** | 103 | 31 | 8 | 0 |
+| 506 | [Aung Kaung Myat](https://github.com/akm-coding) <sub>&#64;akm-coding</sub> | **194** | 180 | 6 | 0 | 3 |
+| 507 | [Supakarn Laorattanakul](https://github.com/iamprompt) <sub>&#64;iamprompt</sub> | **194** | 178 | 0 | 0 | 0 |
+| 508 | [Tatchagon Koonkoei](https://github.com/tachagon) <sub>&#64;tachagon</sub> | **193** | 185 | 8 | 0 | 0 |
+| 509 | [aeiwz](https://github.com/aeiwz) <sub>&#64;aeiwz</sub> | **193** | 128 | 42 | 5 | 1 |
+| 510 | [Thet Naing Tun](https://github.com/thetnaingtn) <sub>&#64;thetnaingtn</sub> | **193** | 116 | 25 | 0 | 7 |
+| 511 | [Ruangyot Nanchiang](https://github.com/Rayato159) <sub>&#64;Rayato159</sub> | **192** | 166 | 9 | 0 | 1 |
+| 512 | [AyeNyeinSan](https://github.com/aye-nyeinSan) <sub>&#64;aye-nyeinSan</sub> | **192** | 150 | 25 | 1 | 2 |
+| 513 | [Chakrit Likitkhajorn](https://github.com/chrisza4) <sub>&#64;chrisza4</sub> | **191** | 189 | 0 | 0 | 0 |
+| 514 | [Rıdvan Altun](https://github.com/ridvanaltun) <sub>&#64;ridvanaltun</sub> | **191** | 186 | 1 | 0 | 0 |
+| 515 | [Nont Banditwong](https://github.com/nontster) <sub>&#64;nontster</sub> | **191** | 151 | 6 | 0 | 0 |
+| 516 | [Athiwat](https://github.com/athivvat) <sub>&#64;athivvat</sub> | **190** | 141 | 21 | 0 | 18 |
+| 517 | [Miguel](https://github.com/miguelangelo78) <sub>&#64;miguelangelo78</sub> | **190** | 134 | 23 | 0 | 12 |
+| 518 | [Zag](https://github.com/Zag5A6167) <sub>&#64;Zag5A6167</sub> | **189** | 167 | 0 | 0 | 0 |
+| 519 | [Vladimir](https://github.com/cleverfox) <sub>&#64;cleverfox</sub> | **189** | 146 | 6 | 13 | 0 |
+| 520 | [p1ay2invokio](https://github.com/p1ay2invokio) <sub>&#64;p1ay2invokio</sub> | **188** | 163 | 8 | 0 | 0 |
+| 521 | [tontonton](https://github.com/ton-tonton) <sub>&#64;ton-tonton</sub> | **187** | 155 | 4 | 1 | 20 |
+| 522 | [Chanaka Karunarathne](https://github.com/kmchmk) <sub>&#64;kmchmk</sub> | **187** | 129 | 36 | 0 | 12 |
+| 523 | [Riwara](https://github.com/RiwRiwara) <sub>&#64;RiwRiwara</sub> | **186** | 170 | 3 | 0 | 0 |
+| 524 | [Krit Bannachaisirisuk (Jamp)](https://github.com/zestzero) <sub>&#64;zestzero</sub> | **183** | 121 | 41 | 2 | 9 |
+| 525 | [Voranat W.](https://github.com/Vora-W) <sub>&#64;Vora-W</sub> | **182** | 106 | 41 | 0 | 0 |
+| 526 | [Songpon Imyen (tum)](https://github.com/tsongpon) <sub>&#64;tsongpon</sub> | **181** | 158 | 11 | 1 | 0 |
+| 527 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **181** | 68 | 31 | 1 | 61 |
+| 528 | [Kittinan](https://github.com/kittinan) <sub>&#64;kittinan</sub> | **180** | 150 | 11 | 3 | 1 |
+| 529 | [Thitipong Tapianthong](https://github.com/akikungz) <sub>&#64;akikungz</sub> | **180** | 135 | 26 | 7 | 0 |
+| 530 | [Dominique Degottex](https://github.com/DomiDex) <sub>&#64;DomiDex</sub> | **179** | 135 | 39 | 0 | 1 |
+| 531 | [Kitti U. &#64; Ecosoft](https://github.com/kittiu) <sub>&#64;kittiu</sub> | **179** | 117 | 25 | 3 | 25 |
+| 532 | [Nonthapat Kaewamporn](https://github.com/nkaewam) <sub>&#64;nkaewam</sub> | **178** | 152 | 11 | 0 | 1 |
+| 533 | [Wiwatta Mongkhonchit](https://github.com/zentetsukenz) <sub>&#64;zentetsukenz</sub> | **176** | 169 | 1 | 0 | 5 |
+| 534 | [Patiphon Loetsuthakun](https://github.com/Phon1209) <sub>&#64;Phon1209</sub> | **175** | 147 | 11 | 0 | 0 |
+| 535 | [worapon.dev](https://github.com/worapon888) <sub>&#64;worapon888</sub> | **172** | 157 | 0 | 0 | 0 |
+| 536 | [Pisit Wajanasara](https://github.com/nekoteoj) <sub>&#64;nekoteoj</sub> | **172** | 154 | 12 | 0 | 1 |
+| 537 | [Chan Myae Aung](https://github.com/ChannMyaeAung) <sub>&#64;ChannMyaeAung</sub> | **171** | 164 | 0 | 0 | 0 |
+| 538 | [Prempree Deelert](https://github.com/lx7zq) <sub>&#64;lx7zq</sub> | **171** | 145 | 19 | 0 | 0 |
+| 539 | [siwapanD](https://github.com/siwapanD) <sub>&#64;siwapanD</sub> | **171** | 78 | 28 | 0 | 0 |
+| 540 | [Sadiq Goni](https://github.com/sadiqgoni) <sub>&#64;sadiqgoni</sub> | **169** | 156 | 1 | 0 | 0 |
+| 541 | [Ian](https://github.com/cxrtisxl) <sub>&#64;cxrtisxl</sub> | **169** | 130 | 14 | 0 | 1 |
+| 542 | [Evgenii R](https://github.com/evgrezanov) <sub>&#64;evgrezanov</sub> | **169** | 121 | 28 | 1 | 1 |
+| 543 | [Kittizzp](https://github.com/kittizz) <sub>&#64;kittizz</sub> | **169** | 116 | 24 | 0 | 6 |
+| 544 | [Khant Lin](https://github.com/Khant20Lin06) <sub>&#64;Khant20Lin06</sub> | **169** | 100 | 12 | 0 | 0 |
+| 545 | [Weerayut Teja](https://github.com/wteja) <sub>&#64;wteja</sub> | **168** | 155 | 3 | 0 | 0 |
+| 546 | [Mo Krisada Vivek](https://github.com/3lVv0w) <sub>&#64;3lVv0w</sub> | **168** | 124 | 27 | 0 | 0 |
+| 547 | [Moekyaw-Aung-myanmar](https://github.com/Moekyawaung-cyber) <sub>&#64;Moekyawaung-cyber</sub> | **168** | 61 | 5 | 0 | 0 |
+| 548 | [TinLethax](https://github.com/TiNredmc) <sub>&#64;TiNredmc</sub> | **167** | 164 | 0 | 2 | 0 |
+| 549 | [Bunthakan Sirikamonthip](https://github.com/Nxwbtk) <sub>&#64;Nxwbtk</sub> | **167** | 160 | 1 | 0 | 0 |
+| 550 | [Saran Tanpituckpong ✔️](https://github.com/gluons) <sub>&#64;gluons</sub> | **167** | 156 | 4 | 0 | 6 |
+| 551 | [Nagasuki](https://github.com/nagasuki) <sub>&#64;nagasuki</sub> | **167** | 144 | 2 | 0 | 0 |
+| 552 | [ChaninL](https://github.com/chaninlaw) <sub>&#64;chaninlaw</sub> | **167** | 129 | 10 | 0 | 19 |
+| 553 | [JTP.Coding](https://github.com/bigbossa) <sub>&#64;bigbossa</sub> | **166** | 133 | 1 | 0 | 1 |
+| 554 | [Mix Abcprintf](https://github.com/abcprintf) <sub>&#64;abcprintf</sub> | **166** | 124 | 17 | 0 | 0 |
+| 555 | [Kongfa Waroros](https://github.com/gongpha) <sub>&#64;gongpha</sub> | **164** | 143 | 3 | 5 | 4 |
+| 556 | [Taweechai Maklay](https://github.com/netfirms) <sub>&#64;netfirms</sub> | **164** | 139 | 15 | 0 | 0 |
+| 557 | [JameNori](https://github.com/JameNori) <sub>&#64;JameNori</sub> | **164** | 102 | 52 | 0 | 7 |
+| 558 | [weerachit](https://github.com/HakimIno) <sub>&#64;HakimIno</sub> | **163** | 144 | 0 | 0 | 7 |
+| 559 | [Pongsathon Somjai](https://github.com/pong-pk007) <sub>&#64;pong-pk007</sub> | **163** | 142 | 18 | 0 | 0 |
+| 560 | [Kitisak Chaengsiri](https://github.com/kchaengsiri) <sub>&#64;kchaengsiri</sub> | **163** | 134 | 3 | 0 | 0 |
+| 561 | [GmBeHappy](https://github.com/GmBeHappy) <sub>&#64;GmBeHappy</sub> | **163** | 125 | 33 | 0 | 0 |
+| 562 | [Samapan Thongmee](https://github.com/SamapanThongmee) <sub>&#64;SamapanThongmee</sub> | **162** | 155 | 0 | 0 | 0 |
+| 563 | [Weerapat Thawatchoketawee](https://github.com/Weerapat1993) <sub>&#64;Weerapat1993</sub> | **162** | 144 | 6 | 5 | 0 |
+| 564 | [Dmitry Katson](https://github.com/DmitryKatson) <sub>&#64;DmitryKatson</sub> | **162** | 142 | 10 | 0 | 4 |
+| 565 | [Chalermporn Posoppitakwong](https://github.com/chalermporn) <sub>&#64;chalermporn</sub> | **161** | 134 | 3 | 0 | 1 |
+| 566 | [Vish Siriwatana](https://github.com/vishsiri) <sub>&#64;vishsiri</sub> | **161** | 69 | 14 | 0 | 0 |
+| 567 | [Shane Liesegang](https://github.com/sjml) <sub>&#64;sjml</sub> | **160** | 137 | 4 | 1 | 7 |
+| 568 | [Phuwit Puthipairoj](https://github.com/phuwit) <sub>&#64;phuwit</sub> | **160** | 136 | 19 | 1 | 0 |
+| 569 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **159** | 146 | 3 | 0 | 3 |
+| 570 | [Bhuridech Sudsee](https://github.com/aorjoa) <sub>&#64;aorjoa</sub> | **159** | 145 | 0 | 0 | 0 |
 | 571 | [tanangular](https://github.com/tanangular) <sub>&#64;tanangular</sub> | **159** | 100 | 11 | 0 | 0 |
 | 572 | [Andras Suller](https://github.com/sullerandras) <sub>&#64;sullerandras</sub> | **158** | 143 | 10 | 0 | 0 |
 | 573 | [K.S. GILL ( Aby )](https://github.com/abyshergill) <sub>&#64;abyshergill</sub> | **157** | 115 | 6 | 0 | 1 |
@@ -1871,11 +1871,11 @@
 | 🥇 | [Dmitrii Vasilev](https://github.com/gHashTag) <sub>&#64;gHashTag</sub> | **8,760** | #1 |
 | 🥈 | [Jiao Huifeng](https://github.com/jhfnetboy) <sub>&#64;jhfnetboy</sub> | **6,212** | #2 |
 | 🥉 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **5,666** | #3 |
-| 4 | [cvsz](https://github.com/cvsz) <sub>&#64;cvsz</sub> | **3,797** | #7 |
-| 5 | [SUDARSHAN KISHOR CHAUDHARI](https://github.com/SUDARSHANCHAUDHARI) <sub>&#64;SUDARSHANCHAUDHARI</sub> | **2,869** | #9 |
+| 4 | [SUDARSHAN KISHOR CHAUDHARI](https://github.com/SUDARSHANCHAUDHARI) <sub>&#64;SUDARSHANCHAUDHARI</sub> | **3,916** | #8 |
+| 5 | [cvsz](https://github.com/cvsz) <sub>&#64;cvsz</sub> | **3,797** | #7 |
 | 6 | [Jeremi Joslin](https://github.com/jeremi) <sub>&#64;jeremi</sub> | **2,225** | #6 |
 | 7 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **2,121** | #16 |
-| 8 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **1,813** | #8 |
+| 8 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **1,813** | #9 |
 | 9 | [Steven T. Cramer](https://github.com/StevenTCramer) <sub>&#64;StevenTCramer</sub> | **1,707** | #5 |
 | 10 | [Ross Golder](https://github.com/rossigee) <sub>&#64;rossigee</sub> | **1,556** | #14 |
 
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [SUDARSHAN KISHOR CHAUDHARI](https://github.com/SUDARSHANCHAUDHARI) <sub>&#64;SUDARSHANCHAUDHARI</sub> | **1,258** | #9 |
+| 🥇 | [SUDARSHAN KISHOR CHAUDHARI](https://github.com/SUDARSHANCHAUDHARI) <sub>&#64;SUDARSHANCHAUDHARI</sub> | **2,262** | #8 |
 | 🥈 | [AJ](https://github.com/necessarylion) <sub>&#64;necessarylion</sub> | **1,107** | #47 |
 | 🥉 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **670** | #38 |
 | 4 | [Phoomparin Mano](https://github.com/heypoom) <sub>&#64;heypoom</sub> | **620** | #20 |
@@ -1907,9 +1907,9 @@
 | 🥇 | [Dmitrii Vasilev](https://github.com/gHashTag) <sub>&#64;gHashTag</sub> | **9,088** | #1 |
 | 🥈 | [Nat](https://github.com/nazt) <sub>&#64;nazt</sub> | **2,688** | #3 |
 | 🥉 | [Jeremi Joslin](https://github.com/jeremi) <sub>&#64;jeremi</sub> | **2,431** | #6 |
-| 4 | [Patrick Kollitsch](https://github.com/davidsneighbour) <sub>&#64;davidsneighbour</sub> | **1,633** | #12 |
-| 5 | [Athiwat Chunlakhan](https://github.com/athiwatc) <sub>&#64;athiwatc</sub> | **1,551** | #17 |
-| 6 | [SUDARSHAN KISHOR CHAUDHARI](https://github.com/SUDARSHANCHAUDHARI) <sub>&#64;SUDARSHANCHAUDHARI</sub> | **1,330** | #9 |
+| 4 | [SUDARSHAN KISHOR CHAUDHARI](https://github.com/SUDARSHANCHAUDHARI) <sub>&#64;SUDARSHANCHAUDHARI</sub> | **1,862** | #8 |
+| 5 | [Patrick Kollitsch](https://github.com/davidsneighbour) <sub>&#64;davidsneighbour</sub> | **1,633** | #12 |
+| 6 | [Athiwat Chunlakhan](https://github.com/athiwatc) <sub>&#64;athiwatc</sub> | **1,551** | #17 |
 | 7 | [Kirill Sysoev](https://github.com/ksysoev) <sub>&#64;ksysoev</sub> | **983** | #27 |
 | 8 | [Per-Erik Bergman](https://github.com/pererikbergman) <sub>&#64;pererikbergman</sub> | **564** | #67 |
 | 9 | [Itarun Pitimon](https://github.com/pitimon) <sub>&#64;pitimon</sub> | **496** | #117 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,404 of 2,492 discovered developers (1,088 awaiting measurement).
+- **Measured:** 1,404 of 2,500 discovered developers (1,096 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

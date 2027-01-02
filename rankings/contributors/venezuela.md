@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/EduardoOsteicoechea"><img src="https://avatars.githubusercontent.com/u/138492435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EduardoOsteicoechea"><b>Eduardo</b></a><br><sub>&#64;EduardoOsteicoechea · 1 followers</sub></td>
+<td align="right"><b>2,654</b></td>
+<td align="right">2,528</td>
+<td align="right">91</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/rockcesar"><img src="https://avatars.githubusercontent.com/u/5984401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rockcesar"><b>César Cordero Rodríguez</b></a><br><sub>&#64;rockcesar · 143 followers</sub></td>
 <td align="right"><b>2,529</b></td>
 <td align="right">2,524</td>
@@ -151,7 +160,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/aaramirez"><img src="https://avatars.githubusercontent.com/u/1623626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaramirez"><b>Alexander A. Ramírez M.</b></a><br><sub>&#64;aaramirez · 15 followers</sub></td>
 <td align="right"><b>2,521</b></td>
 <td align="right">2,469</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/diangogav"><img src="https://avatars.githubusercontent.com/u/19440044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diangogav"><b>Diango Gavidia</b></a><br><sub>&#64;diangogav · 40 followers</sub></td>
 <td align="right"><b>2,506</b></td>
 <td align="right">1,690</td>
@@ -169,22 +178,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Danielk10"><img src="https://avatars.githubusercontent.com/u/12697201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danielk10"><b>Daniel Elias Diamon Vazquez</b></a><br><sub>&#64;Danielk10 · 20 followers</sub></td>
 <td align="right"><b>2,423</b></td>
 <td align="right">2,239</td>
 <td align="right">81</td>
 <td align="right">1</td>
 <td align="right">87</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/EduardoOsteicoechea"><img src="https://avatars.githubusercontent.com/u/138492435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EduardoOsteicoechea"><b>Eduardo</b></a><br><sub>&#64;EduardoOsteicoechea · 1 followers</sub></td>
-<td align="right"><b>2,299</b></td>
-<td align="right">2,259</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1263,7 +1263,7 @@
 | 419 | [Mathias Paez](https://github.com/iTzDarkoPvP) <sub>&#64;iTzDarkoPvP</sub> | **117** | 88 | 0 | 0 | 0 |
 | 420 | [Alexis Salcedo](https://github.com/alexisss1928) <sub>&#64;alexisss1928</sub> | **116** | 115 | 0 | 0 | 0 |
 | 421 | [Wilfredo Morales](https://github.com/wiljmorales) <sub>&#64;wiljmorales</sub> | **116** | 111 | 1 | 0 | 1 |
-| 422 | [Juan Ramos](https://github.com/jars4u) <sub>&#64;jars4u</sub> | **116** | 111 | 0 | 0 | 0 |
+| 422 | [Juan Ramos](https://github.com/jars4u) <sub>&#64;jars4u</sub> | **115** | 110 | 0 | 0 | 0 |
 | 423 | [Juan Montilla](https://github.com/juancodev) <sub>&#64;juancodev</sub> | **115** | 106 | 0 | 0 | 0 |
 | 424 | [Hidelberg Martinez](https://github.com/hidel21) <sub>&#64;hidel21</sub> | **115** | 101 | 8 | 0 | 0 |
 | 425 | [Jahiker Rojas](https://github.com/Jahiker) <sub>&#64;Jahiker</sub> | **115** | 87 | 14 | 0 | 4 |
@@ -1875,7 +1875,7 @@
 | 5 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **865** | #6 |
 | 6 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **828** | #2 |
 | 7 | [Ernesto Crespo](https://github.com/ecrespo) <sub>&#64;ecrespo</sub> | **777** | #7 |
-| 8 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **772** | #16 |
+| 8 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **772** | #17 |
 | 9 | [Jeremi J. Alcalá M.](https://github.com/jeremialcala) <sub>&#64;jeremialcala</sub> | **758** | #13 |
 | 10 | [David Zuccarini](https://github.com/devzucca) <sub>&#64;devzucca</sub> | **503** | #20 |
 

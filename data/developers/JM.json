@@ -14,8 +14,8 @@
   {"rank":5,"id":"MDQ6VXNlcjMyMjI5NDkw","login":"ntfargo","name":"Nathan Fargo","url":"https://github.com/ntfargo","avatarUrl":"https://avatars.githubusercontent.com/u/32229490?s=80&v=4","followers":472,"publicRepos":9,"location":"Silent Hill","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-02"},
   {"rank":6,"id":"MDQ6VXNlcjE3NzUyMTUz","login":"profConradi","name":"Simone Conradi","url":"https://github.com/profConradi","avatarUrl":"https://avatars.githubusercontent.com/u/17752153?s=80&v=4","followers":427,"publicRepos":23,"location":"Alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-02"},
   {"rank":7,"id":"MDQ6VXNlcjQ3MTA3","login":"stefanocudini","name":"Stefano Cudini","url":"https://github.com/stefanocudini","avatarUrl":"https://avatars.githubusercontent.com/u/47107?s=80&v=4","followers":336,"publicRepos":167,"location":"Alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-02"},
-  {"rank":8,"id":"U_kgDOBjcAzQ","login":"tiannaparris","name":"Tianna Parris","url":"https://github.com/tiannaparris","avatarUrl":"https://avatars.githubusercontent.com/u/104267981?s=80&v=4","followers":303,"publicRepos":4,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
-  {"rank":9,"id":"MDQ6VXNlcjIwMjg4MA==","login":"erskingardner","name":"JeffG","url":"https://github.com/erskingardner","avatarUrl":"https://avatars.githubusercontent.com/u/202880?s=80&v=4","followers":291,"publicRepos":63,"location":"The alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
+  {"rank":8,"id":"U_kgDOBjcAzQ","login":"tiannaparris","name":"Tianna Parris","url":"https://github.com/tiannaparris","avatarUrl":"https://avatars.githubusercontent.com/u/104267981?s=80&v=4","followers":303,"publicRepos":4,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
+  {"rank":9,"id":"MDQ6VXNlcjIwMjg4MA==","login":"erskingardner","name":"JeffG","url":"https://github.com/erskingardner","avatarUrl":"https://avatars.githubusercontent.com/u/202880?s=80&v=4","followers":292,"publicRepos":63,"location":"The alps","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-02"},
   {"rank":10,"id":"MDQ6VXNlcjU1NjkyMjI3","login":"m-oniqu3","name":"monique","url":"https://github.com/m-oniqu3","avatarUrl":"https://avatars.githubusercontent.com/u/55692227?s=80&v=4","followers":224,"publicRepos":116,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":11,"id":"MDQ6VXNlcjE2MzMwMDI=","login":"fuzzysteve","name":"Steve Anderson / Steve Ronuken","url":"https://github.com/fuzzysteve","avatarUrl":"https://avatars.githubusercontent.com/u/1633002?s=80&v=4","followers":217,"publicRepos":81,"location":"Glasgow / New Eden","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2027-01-01"},
   {"rank":12,"id":"MDQ6VXNlcjM0NzM0MTIy","login":"SIsilicon","name":"Roujel Williams","url":"https://github.com/SIsilicon","avatarUrl":"https://avatars.githubusercontent.com/u/34734122?s=80&v=4","followers":213,"publicRepos":51,"location":"St. Ann, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMwMzYzMTU4","login":"shahidsamuels","name":"Shahid Samuels","url":"https://github.com/shahidsamuels","avatarUrl":"https://avatars.githubusercontent.com/u/30363158?s=80&v=4","followers":0,"publicRepos":5,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjk4MzM2OTQ=","login":"socialcastja","name":"SocialCastja","url":"https://github.com/socialcastja","avatarUrl":"https://avatars.githubusercontent.com/u/9833694?s=80&v=4","followers":0,"publicRepos":5,"location":"Kingston. Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "63f2960debe61e10",
-"updatedAt": "2027-01-02T12:07:58.678Z",
+"contentHash": "5cc3e15414b6535f",
+"updatedAt": "2027-01-02T12:49:25.641Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T12:07:58.678Z"
+"generatedAt": "2027-01-02T12:49:25.641Z"
 }

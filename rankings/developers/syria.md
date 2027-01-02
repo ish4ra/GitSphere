@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/WaelTarabishi"><img src="https://avatars.githubusercontent.com/u/110033974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelTarabishi"><b>Wael Tarabishi</b></a><br><sub>&#64;WaelTarabishi</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">62</td>
 <td><sub>Syria</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Loay-zeid"><img src="https://avatars.githubusercontent.com/u/157035301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loay-zeid"><b>Loay zeid</b></a><br><sub>&#64;Loay-zeid</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">16</td>
 <td><sub>Aleppo</sub></td>
 </tr>
@@ -1422,9 +1422,9 @@
 | 764 | [Kahtan Aldaioub](https://github.com/kahtanaldaioub) <sub>&#64;kahtanaldaioub</sub> | **3** | 25 | <sub>syria</sub> |
 | 765 | [Ahmed Rajab](https://github.com/yAeoUK) <sub>&#64;yAeoUK</sub> | **3** | 25 | <sub>Aleppo Syria</sub> |
 | 766 | [Yamen Allaf](https://github.com/yamenallaf222) <sub>&#64;yamenallaf222</sub> | **3** | 23 | <sub>Syria</sub> |
-| 767 | [Omar Mardini](https://github.com/OmarMar19) <sub>&#64;OmarMar19</sub> | **3** | 22 | <sub>Damascus, Syria</sub> |
-| 768 | [Ali Ahmad](https://github.com/AliAhmad-1) <sub>&#64;AliAhmad-1</sub> | **3** | 21 | <sub>Syria-homs</sub> |
-| 769 | [Amin Haydar](https://github.com/Amuntu) <sub>&#64;Amuntu</sub> | **3** | 21 | <sub>GRF5+G8F, Latakia, Syria</sub> |
+| 767 | [Amin Haydar](https://github.com/Amuntu) <sub>&#64;Amuntu</sub> | **3** | 22 | <sub>GRF5+G8F, Latakia, Syria</sub> |
+| 768 | [Omar Mardini](https://github.com/OmarMar19) <sub>&#64;OmarMar19</sub> | **3** | 22 | <sub>Damascus, Syria</sub> |
+| 769 | [Ali Ahmad](https://github.com/AliAhmad-1) <sub>&#64;AliAhmad-1</sub> | **3** | 21 | <sub>Syria-homs</sub> |
 | 770 | [Abdulraman Al-Hmeede](https://github.com/abdulrahmanal-Hmeede) <sub>&#64;abdulrahmanal-Hmeede</sub> | **3** | 20 | <sub>Syria</sub> |
 | 771 | [mO3t&#64;z.J](https://github.com/mo3tazJ) <sub>&#64;mo3tazJ</sub> | **3** | 20 | <sub>Syria</sub> |
 | 772 | [Mohammad Bakkar](https://github.com/mohammad89080) <sub>&#64;mohammad89080</sub> | **3** | 20 | <sub>aleppo</sub> |

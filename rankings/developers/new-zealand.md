@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/joshuavial"><img src="https://avatars.githubusercontent.com/u/72309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuavial"><b>Joshua Vial</b></a><br><sub>&#64;joshuavial</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">111</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
@@ -710,16 +710,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/AlmostEfficient"><img src="https://avatars.githubusercontent.com/u/42661870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlmostEfficient"><b>Raza</b></a><br><sub>&#64;AlmostEfficient</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">101</td>
+<td><a href="https://github.com/cyplx"><img src="https://avatars.githubusercontent.com/u/86808954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyplx"><b>cyplx</b></a><br><sub>&#64;cyplx</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">9</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/cyplx"><img src="https://avatars.githubusercontent.com/u/86808954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyplx"><b>cyplx</b></a><br><sub>&#64;cyplx</sub></td>
+<td><a href="https://github.com/AlmostEfficient"><img src="https://avatars.githubusercontent.com/u/42661870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlmostEfficient"><b>Raza</b></a><br><sub>&#64;AlmostEfficient</sub></td>
 <td align="right"><b>281</b></td>
-<td align="right">9</td>
+<td align="right">101</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
 </tbody>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Xiliang Chen](https://github.com/xlc) <sub>&#64;xlc</sub> | **279** | 116 | <sub>Auckland</sub> |
 | 102 | [Daniel Scott-Raynsford](https://github.com/PlagueHO) <sub>&#64;PlagueHO</sub> | **277** | 131 | <sub>Auckland, New Zealand</sub> |
-| 103 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **276** | 88 | <sub>New Zealand</sub> |
+| 103 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **277** | 88 | <sub>New Zealand</sub> |
 | 104 | [Josh King](https://github.com/Windos) <sub>&#64;Windos</sub> | **276** | 63 | <sub>New Zealand</sub> |
 | 105 | [Schell Carl Scivally](https://github.com/schell) <sub>&#64;schell</sub> | **269** | 266 | <sub>Nelson, New Zealand</sub> |
 | 106 | [Chelsea Farley](https://github.com/chelseafarley) <sub>&#64;chelseafarley</sub> | **260** | 158 | <sub>Auckland</sub> |

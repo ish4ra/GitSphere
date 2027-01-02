@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/MorDavid"><img src="https://avatars.githubusercontent.com/u/24622066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MorDavid"><b>Mor David</b></a><br><sub>&#64;MorDavid</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">22</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/ealush"><img src="https://avatars.githubusercontent.com/u/11255103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ealush"><b>Evyatar Alush</b></a><br><sub>&#64;ealush</sub></td>
 <td align="right"><b>320</b></td>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
@@ -516,14 +516,14 @@
 <td align="right">71</td>
 <td><a href="https://github.com/LIJI32"><img src="https://avatars.githubusercontent.com/u/2345928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIJI32"><b>Lior Halphon</b></a><br><sub>&#64;LIJI32</sub></td>
 <td align="right"><b>310</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexei-led"><b>Alexei Ledenev</b></a><br><sub>&#64;alexei-led</sub></td>
-<td align="right"><b>303</b></td>
-<td align="right">50</td>
+<td align="right"><b>304</b></td>
+<td align="right">51</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -1148,19 +1148,19 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Ariel Malka](https://github.com/arielm) <sub>&#64;arielm</sub> | **55** | 0 | <sub>Tel Aviv</sub> |
-| 502 | [Ore Landau](https://github.com/Ore4444) <sub>&#64;Ore4444</sub> | **54** | 68 | <sub>Israel</sub> |
-| 503 | [Nir](https://github.com/nirizr) <sub>&#64;nirizr</sub> | **54** | 39 | <sub>Tel-Aviv, Israel</sub> |
-| 504 | [Oren Elbaum](https://github.com/orenelbaum) <sub>&#64;orenelbaum</sub> | **54** | 39 | <sub>Israel</sub> |
-| 505 | [OG](https://github.com/LandRover) <sub>&#64;LandRover</sub> | **54** | 34 | <sub>Tel-Aviv, Israel</sub> |
-| 506 | [Efi Jeremiah](https://github.com/efij) <sub>&#64;efij</sub> | **54** | 32 | <sub>Tel Aviv, Israel</sub> |
-| 507 | [Aluma Gelbard](https://github.com/alumag) <sub>&#64;alumag</sub> | **54** | 26 | <sub>Israel, Ashdod</sub> |
-| 508 | [orig](https://github.com/origranot) <sub>&#64;origranot</sub> | **54** | 25 | <sub>Israel</sub> |
-| 509 | [Yoni Krichevsky](https://github.com/yoni2k) <sub>&#64;yoni2k</sub> | **54** | 24 | <sub>Tel Aviv, Israel</sub> |
-| 510 | [Omer Aplatony](https://github.com/omerap12) <sub>&#64;omerap12</sub> | **54** | 23 | <sub>Tel Aviv, Israel</sub> |
-| 511 | [Yaron Keren](https://github.com/yrnkrn) <sub>&#64;yrnkrn</sub> | **54** | 15 | <sub>Israel</sub> |
-| 512 | [Itai Lang](https://github.com/itailang) <sub>&#64;itailang</sub> | **54** | 10 | <sub>Tel Aviv, Israel</sub> |
-| 513 | [QWERTxD](https://github.com/QWERTxD) <sub>&#64;QWERTxD</sub> | **54** | 8 | <sub>Israel</sub> |
+| 501 | [Ore Landau](https://github.com/Ore4444) <sub>&#64;Ore4444</sub> | **54** | 68 | <sub>Israel</sub> |
+| 502 | [Nir](https://github.com/nirizr) <sub>&#64;nirizr</sub> | **54** | 39 | <sub>Tel-Aviv, Israel</sub> |
+| 503 | [Oren Elbaum](https://github.com/orenelbaum) <sub>&#64;orenelbaum</sub> | **54** | 39 | <sub>Israel</sub> |
+| 504 | [OG](https://github.com/LandRover) <sub>&#64;LandRover</sub> | **54** | 34 | <sub>Tel-Aviv, Israel</sub> |
+| 505 | [Efi Jeremiah](https://github.com/efij) <sub>&#64;efij</sub> | **54** | 32 | <sub>Tel Aviv, Israel</sub> |
+| 506 | [Aluma Gelbard](https://github.com/alumag) <sub>&#64;alumag</sub> | **54** | 26 | <sub>Israel, Ashdod</sub> |
+| 507 | [orig](https://github.com/origranot) <sub>&#64;origranot</sub> | **54** | 25 | <sub>Israel</sub> |
+| 508 | [Yoni Krichevsky](https://github.com/yoni2k) <sub>&#64;yoni2k</sub> | **54** | 24 | <sub>Tel Aviv, Israel</sub> |
+| 509 | [Omer Aplatony](https://github.com/omerap12) <sub>&#64;omerap12</sub> | **54** | 23 | <sub>Tel Aviv, Israel</sub> |
+| 510 | [Yaron Keren](https://github.com/yrnkrn) <sub>&#64;yrnkrn</sub> | **54** | 15 | <sub>Israel</sub> |
+| 511 | [Itai Lang](https://github.com/itailang) <sub>&#64;itailang</sub> | **54** | 10 | <sub>Tel Aviv, Israel</sub> |
+| 512 | [QWERTxD](https://github.com/QWERTxD) <sub>&#64;QWERTxD</sub> | **54** | 8 | <sub>Israel</sub> |
+| 513 | [Ariel Malka](https://github.com/arielm) <sub>&#64;arielm</sub> | **54** | 0 | <sub>Tel Aviv</sub> |
 | 514 | [Sergey](https://github.com/sshnaidm) <sub>&#64;sshnaidm</sub> | **53** | 138 | <sub>Israel</sub> |
 | 515 | [Eldad Bercovici](https://github.com/dutzi) <sub>&#64;dutzi</sub> | **53** | 115 | <sub>Tel Aviv</sub> |
 | 516 | [Efrat Levitan](https://github.com/Efrat19) <sub>&#64;Efrat19</sub> | **53** | 98 | <sub>Israel</sub> |

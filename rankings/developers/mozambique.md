@@ -804,15 +804,15 @@
 | 170 | [BaltonCome](https://github.com/baltonCome) <sub>&#64;baltonCome</sub> | **20** | 38 | <sub>Matola</sub> |
 | 171 | [Anibal Valter Muchanga](https://github.com/allen-21) <sub>&#64;allen-21</sub> | **20** | 26 | <sub>Mozambique</sub> |
 | 172 | [Gerafim Joaquim](https://github.com/gerafimjoaquim) <sub>&#64;gerafimjoaquim</sub> | **20** | 18 | <sub>Moçambique</sub> |
-| 173 | [António Macave](https://github.com/antonio-macave) <sub>&#64;antonio-macave</sub> | **20** | 11 | <sub>Maputo, Mozambique</sub> |
-| 174 | [Khalidy Ibraimo Safar](https://github.com/6kenji) <sub>&#64;6kenji</sub> | **20** | 9 | <sub>Maputo, Mozambique</sub> |
-| 175 | [Hélder Vuca Junior](https://github.com/HTAJnr) <sub>&#64;HTAJnr</sub> | **20** | 6 | <sub>Maputo</sub> |
-| 176 | [Samuel Maculuve](https://github.com/SamuelMaculuve) <sub>&#64;SamuelMaculuve</sub> | **19** | 55 | <sub>Maputo</sub> |
-| 177 | [Frederico Zile](https://github.com/zilefc) <sub>&#64;zilefc</sub> | **19** | 51 | <sub>Maputo</sub> |
-| 178 | [Ubelloch](https://github.com/KainNhantumbo) <sub>&#64;KainNhantumbo</sub> | **19** | 48 | <sub>Mozambique, Maputo</sub> |
-| 179 | [Edson Tomas](https://github.com/edsontomas54) <sub>&#64;edsontomas54</sub> | **19** | 27 | <sub>Mozambique, Maputo</sub> |
-| 180 | [Dercio Pale](https://github.com/derciopale) <sub>&#64;derciopale</sub> | **19** | 17 | <sub>Maputo</sub> |
-| 181 | [Filipe Mangue](https://github.com/FilipeMangue) <sub>&#64;FilipeMangue</sub> | **19** | 14 | <sub>Maputo, Mozambique</sub> |
+| 173 | [Khalidy Ibraimo Safar](https://github.com/6kenji) <sub>&#64;6kenji</sub> | **20** | 9 | <sub>Maputo, Mozambique</sub> |
+| 174 | [Hélder Vuca Junior](https://github.com/HTAJnr) <sub>&#64;HTAJnr</sub> | **20** | 6 | <sub>Maputo</sub> |
+| 175 | [Samuel Maculuve](https://github.com/SamuelMaculuve) <sub>&#64;SamuelMaculuve</sub> | **19** | 55 | <sub>Maputo</sub> |
+| 176 | [Frederico Zile](https://github.com/zilefc) <sub>&#64;zilefc</sub> | **19** | 51 | <sub>Maputo</sub> |
+| 177 | [Ubelloch](https://github.com/KainNhantumbo) <sub>&#64;KainNhantumbo</sub> | **19** | 48 | <sub>Mozambique, Maputo</sub> |
+| 178 | [Edson Tomas](https://github.com/edsontomas54) <sub>&#64;edsontomas54</sub> | **19** | 27 | <sub>Mozambique, Maputo</sub> |
+| 179 | [Dercio Pale](https://github.com/derciopale) <sub>&#64;derciopale</sub> | **19** | 17 | <sub>Maputo</sub> |
+| 180 | [Filipe Mangue](https://github.com/FilipeMangue) <sub>&#64;FilipeMangue</sub> | **19** | 14 | <sub>Maputo, Mozambique</sub> |
+| 181 | [António Macave](https://github.com/antonio-macave) <sub>&#64;antonio-macave</sub> | **19** | 11 | <sub>Maputo, Mozambique</sub> |
 | 182 | [Michelle Tembe](https://github.com/Michelle-Tembe) <sub>&#64;Michelle-Tembe</sub> | **19** | 2 | <sub>Mozambique</sub> |
 | 183 | [Elton Vilanculo](https://github.com/eltonvilanculo) <sub>&#64;eltonvilanculo</sub> | **18** | 81 | <sub>Mozambique</sub> |
 | 184 | [David Junior](https://github.com/David-Jr) <sub>&#64;David-Jr</sub> | **18** | 50 | <sub>Maputo, Mozambique</sub> |

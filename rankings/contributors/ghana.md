@@ -539,6 +539,15 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/hollali"><img src="https://avatars.githubusercontent.com/u/87954725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollali"><b>Hollali</b></a><br><sub>&#64;hollali · 18 followers</sub></td>
+<td align="right"><b>1,269</b></td>
+<td align="right">1,206</td>
+<td align="right">43</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/felixyeboah"><img src="https://avatars.githubusercontent.com/u/87368189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixyeboah"><b>Felix Nana Yaw Yeboah</b></a><br><sub>&#64;felixyeboah · 36 followers</sub></td>
 <td align="right"><b>1,250</b></td>
 <td align="right">1,013</td>
@@ -547,7 +556,7 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/quabynahdavis"><img src="https://avatars.githubusercontent.com/u/117215314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quabynahdavis"><b>Davisville</b></a><br><sub>&#64;quabynahdavis · 18 followers</sub></td>
 <td align="right"><b>1,248</b></td>
 <td align="right">1,144</td>
@@ -556,7 +565,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adjanour"><b>YOUNG KIRK</b></a><br><sub>&#64;Adjanour · 149 followers</sub></td>
 <td align="right"><b>1,241</b></td>
 <td align="right">1,086</td>
@@ -565,7 +574,7 @@
 <td align="right">102</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/eugeneanokye99"><img src="https://avatars.githubusercontent.com/u/134564162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugeneanokye99"><b>Eugene Anokye</b></a><br><sub>&#64;eugeneanokye99 · 8 followers</sub></td>
 <td align="right"><b>1,239</b></td>
 <td align="right">1,030</td>
@@ -574,21 +583,12 @@
 <td align="right">58</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/mychidarko"><img src="https://avatars.githubusercontent.com/u/26604242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mychidarko"><b>Michael Darko</b></a><br><sub>&#64;mychidarko · 163 followers</sub></td>
 <td align="right"><b>1,227</b></td>
 <td align="right">1,092</td>
 <td align="right">111</td>
 <td align="right">22</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/hollali"><img src="https://avatars.githubusercontent.com/u/87954725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollali"><b>Hollali</b></a><br><sub>&#64;hollali · 18 followers</sub></td>
-<td align="right"><b>1,191</b></td>
-<td align="right">1,139</td>
-<td align="right">32</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1195,7 +1195,7 @@
 | 351 | [Kofi-Astro](https://github.com/Kofi-Astro) <sub>&#64;Kofi-Astro</sub> | **232** | 214 | 5 | 0 | 0 |
 | 352 | [Larry Ntori](https://github.com/ntorilarry) <sub>&#64;ntorilarry</sub> | **227** | 180 | 44 | 0 | 0 |
 | 353 | [Isaac Forson](https://github.com/IsaacForson) <sub>&#64;IsaacForson</sub> | **226** | 202 | 8 | 0 | 0 |
-| 354 | [Defi Messiah](https://github.com/eddiemessiah) <sub>&#64;eddiemessiah</sub> | **223** | 150 | 10 | 0 | 4 |
+| 354 | [Defi Messiah](https://github.com/eddiemessiah) <sub>&#64;eddiemessiah</sub> | **222** | 151 | 10 | 0 | 4 |
 | 355 | [Kofi Kusi Appau](https://github.com/kofi-kusi) <sub>&#64;kofi-kusi</sub> | **220** | 197 | 8 | 0 | 1 |
 | 356 | [Shadrack Inusah](https://github.com/KojoShaddy) <sub>&#64;KojoShaddy</sub> | **220** | 180 | 19 | 0 | 4 |
 | 357 | [BAKERI EMMANUEL JIMAH](https://github.com/Emmanuel-code) <sub>&#64;Emmanuel-code</sub> | **219** | 206 | 0 | 0 | 0 |

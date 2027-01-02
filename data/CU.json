@@ -5,7 +5,7 @@
 "country": {"code":"CU","name":"Cuba","slug":"cuba"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":14,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":149,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":90,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":14,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":90,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDIyNzE5MDI=","name":"MystiQ","nameWithOwner":"swl-x/MystiQ","url":"https://github.com/swl-x/MystiQ","description":"Qt5/C++ FFmpeg Media Converter","stars":596,"forks":82,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-08-14T04:02:26Z","pushedAt":"2024-06-12T02:50:36Z","archived":false,"owner":{"login":"swl-x","name":"SWL-X Project","type":"Organization","url":"https://github.com/swl-x","location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOHLgXKQ","name":"GamerHack.github.io","nameWithOwner":"GamerHack/GamerHack.github.io","url":"https://github.com/GamerHack/GamerHack.github.io","description":"PS4 Jailbreak for all exploitable firmwares","stars":357,"forks":305,"primaryLanguage":"HTML","license":null,"createdAt":"2022-04-15T03:36:41Z","pushedAt":"2026-12-25T03:40:35Z","archived":false,"owner":{"login":"GamerHack","name":null,"type":"User","url":"https://github.com/GamerHack","location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-31"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQKy5ng","name":"pixel-avatar-api","nameWithOwner":"melisapo/pixel-avatar-api","url":"https://github.com/melisapo/pixel-avatar-api","description":"Generador de avatares estilo pixel-art <𝟑 .ᐟ","stars":15,"forks":1,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-10-28T14:33:38Z","pushedAt":"2026-06-17T15:39:00Z","archived":false,"owner":{"login":"melisapo","name":"melisapo ᯓ★","type":"User","url":"https://github.com/melisapo","location":"Matanzas, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2027-01-01"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyMzM2OTIyMzU=","name":"cool-compiler-2020","nameWithOwner":"matcom/cool-compiler-2020","url":"https://github.com/matcom/cool-compiler-2020","description":"Proyecto base para el compilador de 4to año en Ciencia de la Computación.","stars":14,"forks":30,"primaryLanguage":"Cool","license":{"spdxId":"MIT"},"createdAt":"2020-01-13T20:58:31Z","pushedAt":"2021-02-13T20:10:26Z","archived":true,"owner":{"login":"matcom","name":"School of Math and Computer Science, UH","type":"Organization","url":"https://github.com/matcom","location":"La Habana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "3197f5f99466140f",
-"updatedAt": "2027-01-02T12:07:58.678Z",
+"contentHash": "b8bce408be9eeb73",
+"updatedAt": "2027-01-02T12:49:25.641Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2027-01-02T12:07:58.678Z"
+"generatedAt": "2027-01-02T12:49:25.641Z"
 }

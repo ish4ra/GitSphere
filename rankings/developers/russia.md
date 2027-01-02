@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/coffinxp"><img src="https://avatars.githubusercontent.com/u/177080559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coffinxp"><b>coffin</b></a><br><sub>&#64;coffinxp</sub></td>
-<td align="right"><b>3,501</b></td>
+<td align="right"><b>3,503</b></td>
 <td align="right">17</td>
 <td><sub>Moscow</sub></td>
 </tr>
@@ -773,13 +773,13 @@
 | 139 | [Denis Simonov](https://github.com/n0a) <sub>&#64;n0a</sub> | **322** | 40 | <sub>Saint-Petersburg</sub> |
 | 140 | [acessor](https://github.com/ac3ss0r) <sub>&#64;ac3ss0r</sub> | **321** | 22 | <sub>Russia, Moscow</sub> |
 | 141 | [AlexKrut](https://github.com/AlexKrutoy) <sub>&#64;AlexKrutoy</sub> | **319** | 15 | <sub>St. Petersburg</sub> |
-| 142 | [pyscodes](https://github.com/Pyscodes-pro) <sub>&#64;Pyscodes-pro</sub> | **318** | 8 | <sub>moskow,Russia</sub> |
+| 142 | [pyscodes](https://github.com/Pyscodes-pro) <sub>&#64;Pyscodes-pro</sub> | **319** | 8 | <sub>moskow,Russia</sub> |
 | 143 | [Pavel Selivanov](https://github.com/pauljamm) <sub>&#64;pauljamm</sub> | **315** | 20 | <sub>Russia, Moscow</sub> |
 | 144 | [Sergey Zhuk](https://github.com/seregazhuk) <sub>&#64;seregazhuk</sub> | **313** | 55 | <sub>Bryansk, Russia</sub> |
-| 145 | [Олег Козырев](https://github.com/olezhek28) <sub>&#64;olezhek28</sub> | **313** | 12 | <sub>Санкт-Петербург</sub> |
-| 146 | [olegos](https://github.com/olegos2) <sub>&#64;olegos2</sub> | **313** | 7 | <sub>Dolgoprudny</sub> |
-| 147 | [xreqy-qrays](https://github.com/h4ck3r-loverdark) <sub>&#64;h4ck3r-loverdark</sub> | **313** | 2 | <sub>🇷🇺ı love my githup profil - I…</sub> |
-| 148 | [Kirova Ann](https://github.com/AnnaCVrecruitment) <sub>&#64;AnnaCVrecruitment</sub> | **312** | 15 | <sub>Moscow</sub> |
+| 145 | [Kirova Ann](https://github.com/AnnaCVrecruitment) <sub>&#64;AnnaCVrecruitment</sub> | **313** | 15 | <sub>Moscow</sub> |
+| 146 | [Олег Козырев](https://github.com/olezhek28) <sub>&#64;olezhek28</sub> | **313** | 12 | <sub>Санкт-Петербург</sub> |
+| 147 | [olegos](https://github.com/olegos2) <sub>&#64;olegos2</sub> | **313** | 7 | <sub>Dolgoprudny</sub> |
+| 148 | [xreqy-qrays](https://github.com/h4ck3r-loverdark) <sub>&#64;h4ck3r-loverdark</sub> | **313** | 2 | <sub>🇷🇺ı love my githup profil - I…</sub> |
 | 149 | [Denis Demidov](https://github.com/ddemidov) <sub>&#64;ddemidov</sub> | **311** | 52 | <sub>Kazan, Russia</sub> |
 | 150 | [CODeRUS](https://github.com/CODeRUS) <sub>&#64;CODeRUS</sub> | **310** | 171 | <sub>Russia</sub> |
 | 151 | [Marley](https://github.com/webmakaka) <sub>&#64;webmakaka</sub> | **309** | 207 | <sub>Russia, Moscow</sub> |
@@ -787,20 +787,20 @@
 | 153 | [Sokolov Yura](https://github.com/funny-falcon) <sub>&#64;funny-falcon</sub> | **303** | 134 | <sub>Moscow, Russia</sub> |
 | 154 | [Andrey Smorodov](https://github.com/Smorodov) <sub>&#64;Smorodov</sub> | **302** | 318 | <sub>Russian Federation</sub> |
 | 155 | [Alexander Chepurnoy](https://github.com/kushti) <sub>&#64;kushti</sub> | **301** | 38 | <sub>Russia</sub> |
-| 156 | [Webzar](https://github.com/Webzarium) <sub>&#64;Webzarium</sub> | **300** | 12 | <sub>Moscow</sub> |
-| 157 | [Andrei Ovsiankin](https://github.com/EvilBeaver) <sub>&#64;EvilBeaver</sub> | **299** | 72 | <sub>Russia</sub> |
-| 158 | [Sam](https://github.com/JustS-js) <sub>&#64;JustS-js</sub> | **298** | 56 | <sub>Russia</sub> |
+| 156 | [Sam](https://github.com/JustS-js) <sub>&#64;JustS-js</sub> | **300** | 56 | <sub>Russia</sub> |
+| 157 | [Webzar](https://github.com/Webzarium) <sub>&#64;Webzarium</sub> | **300** | 12 | <sub>Moscow</sub> |
+| 158 | [Andrei Ovsiankin](https://github.com/EvilBeaver) <sub>&#64;EvilBeaver</sub> | **299** | 72 | <sub>Russia</sub> |
 | 159 | [Konstantin Pavlov](https://github.com/pConst) <sub>&#64;pConst</sub> | **294** | 20 | <sub>Saint-Petersburg, Russia</sub> |
 | 160 | [Viktor Solovev](https://github.com/dreddsa5dies) <sub>&#64;dreddsa5dies</sub> | **291** | 40 | <sub>Moscow</sub> |
 | 161 | [Jeferson de Lemos](https://github.com/jfferson) <sub>&#64;jfferson</sub> | **291** | 3 | <sub>Petropolis</sub> |
-| 162 | [Lex](https://github.com/xelvhk) <sub>&#64;xelvhk</sub> | **289** | 31 | <sub>Saint-Petersburg</sub> |
+| 162 | [Lex](https://github.com/xelvhk) <sub>&#64;xelvhk</sub> | **288** | 31 | <sub>Saint-Petersburg</sub> |
 | 163 | [Lesovsky Alexey](https://github.com/lesovsky) <sub>&#64;lesovsky</sub> | **284** | 25 | <sub>Yekaterinburg, Russian Federati…</sub> |
 | 164 | [Mikhail Trofimov](https://github.com/geffy) <sub>&#64;geffy</sub> | **280** | 13 | <sub>Moscow</sub> |
 | 165 | [Arthur Stolyar](https://github.com/NekR) <sub>&#64;NekR</sub> | **279** | 95 | <sub>Russia, St. Petersburg</sub> |
-| 166 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **279** | 10 | <sub>Russia, Moscow</sub> |
+| 166 | [Dmitriy Afanasyev](https://github.com/Skeltex) <sub>&#64;Skeltex</sub> | **279** | 8 | <sub>Saratov, Russia</sub> |
 | 167 | [Sergey](https://github.com/ufocoder) <sub>&#64;ufocoder</sub> | **278** | 113 | <sub>Russia</sub> |
 | 168 | [Vitalij Ryndin](https://github.com/crashmax-dev) <sub>&#64;crashmax-dev</sub> | **278** | 104 | <sub>Russia</sub> |
-| 169 | [Dmitriy Afanasyev](https://github.com/Skeltex) <sub>&#64;Skeltex</sub> | **278** | 8 | <sub>Saratov, Russia</sub> |
+| 169 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **278** | 10 | <sub>Russia, Moscow</sub> |
 | 170 | [Iliya Bolotov](https://github.com/I-Atlas) <sub>&#64;I-Atlas</sub> | **277** | 18 | <sub>Russia</sub> |
 | 171 | [Egor Koleda](https://github.com/radioegor146) <sub>&#64;radioegor146</sub> | **276** | 94 | <sub>Saint Petersburg, Russia</sub> |
 | 172 | [Peter Sovietov](https://github.com/true-grue) <sub>&#64;true-grue</sub> | **273** | 44 | <sub>Moscow, Russia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

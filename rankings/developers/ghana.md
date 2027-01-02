@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/sedegah"><img src="https://avatars.githubusercontent.com/u/171694895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sedegah"><b>Kimathi Sedegah</b></a><br><sub>&#64;sedegah</sub></td>
 <td align="right"><b>310</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>

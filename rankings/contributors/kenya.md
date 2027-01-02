@@ -719,7 +719,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/nianod"><img src="https://avatars.githubusercontent.com/u/177389493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nianod"><b>Arnold k</b></a><br><sub>&#64;nianod · 301 followers</sub></td>
+<td><a href="https://github.com/nianod"><img src="https://avatars.githubusercontent.com/u/177389493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nianod"><b>Arnold k</b></a><br><sub>&#64;nianod · 302 followers</sub></td>
 <td align="right"><b>1,034</b></td>
 <td align="right">691</td>
 <td align="right">290</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/brelmah"><img src="https://avatars.githubusercontent.com/u/169888724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brelmah"><b>Brelmah Moraro</b></a><br><sub>&#64;brelmah · 298 followers</sub></td>
+<td><a href="https://github.com/brelmah"><img src="https://avatars.githubusercontent.com/u/169888724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brelmah"><b>Brelmah Moraro</b></a><br><sub>&#64;brelmah · 299 followers</sub></td>
 <td align="right"><b>913</b></td>
 <td align="right">878</td>
 <td align="right">8</td>
@@ -935,10 +935,10 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Michael Kamau](https://github.com/mik284) <sub>&#64;mik284</sub> | **857** | 565 | 96 | 145 | 34 |
-| 102 | [Mwero Abdalla](https://github.com/mwero-abdalla) <sub>&#64;mwero-abdalla</sub> | **842** | 724 | 83 | 0 | 0 |
-| 103 | [Omondi Jeff](https://github.com/kojeffi) <sub>&#64;kojeffi</sub> | **841** | 834 | 0 | 0 | 0 |
-| 104 | [Francis Kienji](https://github.com/FranNMK) <sub>&#64;FranNMK</sub> | **813** | 712 | 34 | 1 | 0 |
-| 105 | [Adams Yeswa](https://github.com/yeswadams) <sub>&#64;yeswadams</sub> | **805** | 596 | 120 | 1 | 0 |
+| 102 | [Adams Yeswa](https://github.com/yeswadams) <sub>&#64;yeswadams</sub> | **843** | 629 | 125 | 1 | 0 |
+| 103 | [Mwero Abdalla](https://github.com/mwero-abdalla) <sub>&#64;mwero-abdalla</sub> | **842** | 724 | 83 | 0 | 0 |
+| 104 | [Omondi Jeff](https://github.com/kojeffi) <sub>&#64;kojeffi</sub> | **841** | 834 | 0 | 0 | 0 |
+| 105 | [Francis Kienji](https://github.com/FranNMK) <sub>&#64;FranNMK</sub> | **813** | 712 | 34 | 1 | 0 |
 | 106 | [Brayo](https://github.com/0xbrayo) <sub>&#64;0xbrayo</sub> | **800** | 491 | 238 | 3 | 47 |
 | 107 | [Hezron Nyamboga](https://github.com/nyambogahezron) <sub>&#64;nyambogahezron</sub> | **791** | 370 | 14 | 1 | 391 |
 | 108 | [Gibeon Gibeon](https://github.com/gibeongideon) <sub>&#64;gibeongideon</sub> | **790** | 768 | 0 | 0 | 0 |

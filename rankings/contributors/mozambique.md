@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/antonio-macave"><img src="https://avatars.githubusercontent.com/u/18216969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonio-macave"><b>António Macave</b></a><br><sub>&#64;antonio-macave · 20 followers</sub></td>
+<td><a href="https://github.com/antonio-macave"><img src="https://avatars.githubusercontent.com/u/18216969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonio-macave"><b>António Macave</b></a><br><sub>&#64;antonio-macave · 19 followers</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">520</td>
 <td align="right">9</td>

@@ -1338,10 +1338,10 @@
 | 494 | [Yoonho Go](https://github.com/yoonhoGo) <sub>&#64;yoonhoGo</sub> | **388** | 367 | 12 | 0 | 0 |
 | 495 | [yanay](https://github.com/godpeny) <sub>&#64;godpeny</sub> | **387** | 385 | 0 | 0 | 0 |
 | 496 | [kyounghwan Noh](https://github.com/Kyounghwan01) <sub>&#64;Kyounghwan01</sub> | **386** | 379 | 1 | 0 | 0 |
-| 497 | [Yakhyokhuja Valikhujaev](https://github.com/yakhyo) <sub>&#64;yakhyo</sub> | **384** | 230 | 112 | 1 | 14 |
-| 498 | [요술토끼](https://github.com/wzrabbit) <sub>&#64;wzrabbit</sub> | **383** | 183 | 103 | 30 | 64 |
-| 499 | [SeongTae Jeong](https://github.com/stjeong) <sub>&#64;stjeong</sub> | **382** | 363 | 1 | 1 | 0 |
-| 500 | [Donghee Na](https://github.com/corona10) <sub>&#64;corona10</sub> | **381** | 99 | 89 | 167 | 16 |
+| 497 | [김승우](https://github.com/stevenkim18) <sub>&#64;stevenkim18</sub> | **386** | 294 | 18 | 28 | 28 |
+| 498 | [Yakhyokhuja Valikhujaev](https://github.com/yakhyo) <sub>&#64;yakhyo</sub> | **384** | 230 | 112 | 1 | 14 |
+| 499 | [요술토끼](https://github.com/wzrabbit) <sub>&#64;wzrabbit</sub> | **383** | 183 | 103 | 30 | 64 |
+| 500 | [SeongTae Jeong](https://github.com/stjeong) <sub>&#64;stjeong</sub> | **382** | 363 | 1 | 1 | 0 |
 
 </details>
 
@@ -1350,16 +1350,16 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [happyprg](https://github.com/happyprg) <sub>&#64;happyprg</sub> | **379** | 372 | 0 | 0 | 0 |
-| 502 | [pluulove](https://github.com/Pluu) <sub>&#64;Pluu</sub> | **376** | 374 | 0 | 0 | 0 |
-| 503 | [MooYeol Prescott Lee](https://github.com/mooyoul) <sub>&#64;mooyoul</sub> | **374** | 366 | 2 | 0 | 4 |
-| 504 | [fabyday](https://github.com/fabyday) <sub>&#64;fabyday</sub> | **373** | 359 | 0 | 2 | 0 |
-| 505 | [Soongyu Kwon](https://github.com/s8ngyu) <sub>&#64;s8ngyu</sub> | **373** | 238 | 101 | 31 | 0 |
-| 506 | [Bekhzod](https://github.com/bekhzod-olimov) <sub>&#64;bekhzod-olimov</sub> | **372** | 371 | 0 | 0 | 0 |
-| 507 | [Ahn Geunsu](https://github.com/maybeags) <sub>&#64;maybeags</sub> | **372** | 350 | 3 | 0 | 0 |
-| 508 | [sbin](https://github.com/sbin0819) <sub>&#64;sbin0819</sub> | **369** | 367 | 0 | 0 | 0 |
-| 509 | [엄준일](https://github.com/powerumc) <sub>&#64;powerumc</sub> | **366** | 334 | 4 | 0 | 19 |
-| 510 | [김승우](https://github.com/stevenkim18) <sub>&#64;stevenkim18</sub> | **366** | 296 | 15 | 28 | 8 |
+| 501 | [Donghee Na](https://github.com/corona10) <sub>&#64;corona10</sub> | **381** | 99 | 89 | 167 | 16 |
+| 502 | [happyprg](https://github.com/happyprg) <sub>&#64;happyprg</sub> | **379** | 372 | 0 | 0 | 0 |
+| 503 | [pluulove](https://github.com/Pluu) <sub>&#64;Pluu</sub> | **376** | 374 | 0 | 0 | 0 |
+| 504 | [MooYeol Prescott Lee](https://github.com/mooyoul) <sub>&#64;mooyoul</sub> | **374** | 366 | 2 | 0 | 4 |
+| 505 | [fabyday](https://github.com/fabyday) <sub>&#64;fabyday</sub> | **373** | 359 | 0 | 2 | 0 |
+| 506 | [Soongyu Kwon](https://github.com/s8ngyu) <sub>&#64;s8ngyu</sub> | **373** | 238 | 101 | 31 | 0 |
+| 507 | [Bekhzod](https://github.com/bekhzod-olimov) <sub>&#64;bekhzod-olimov</sub> | **372** | 371 | 0 | 0 | 0 |
+| 508 | [Ahn Geunsu](https://github.com/maybeags) <sub>&#64;maybeags</sub> | **372** | 350 | 3 | 0 | 0 |
+| 509 | [sbin](https://github.com/sbin0819) <sub>&#64;sbin0819</sub> | **369** | 367 | 0 | 0 | 0 |
+| 510 | [엄준일](https://github.com/powerumc) <sub>&#64;powerumc</sub> | **366** | 334 | 4 | 0 | 19 |
 | 511 | [Pakxe](https://github.com/pakxe) <sub>&#64;pakxe</sub> | **365** | 257 | 48 | 0 | 56 |
 | 512 | [DJDrama](https://github.com/DJDrama) <sub>&#64;DJDrama</sub> | **365** | 253 | 110 | 0 | 0 |
 | 513 | [Changhyun Kwon](https://github.com/chkwon) <sub>&#64;chkwon</sub> | **359** | 271 | 67 | 2 | 6 |
@@ -1383,20 +1383,20 @@
 | 531 | [Jinwoo Park](https://github.com/pmnxis) <sub>&#64;pmnxis</sub> | **328** | 299 | 7 | 3 | 5 |
 | 532 | [Yunhee Lee](https://github.com/Yuni-Q) <sub>&#64;Yuni-Q</sub> | **326** | 324 | 0 | 0 | 0 |
 | 533 | [Kwon-Han Bae](https://github.com/darjeeling) <sub>&#64;darjeeling</sub> | **325** | 294 | 6 | 1 | 7 |
-| 534 | [Dongwook](https://github.com/dongwook-chan) <sub>&#64;dongwook-chan</sub> | **324** | 214 | 55 | 32 | 21 |
-| 535 | [20chan](https://github.com/20chan) <sub>&#64;20chan</sub> | **323** | 310 | 1 | 0 | 4 |
-| 536 | [Junwon Lee](https://github.com/cpprhtn) <sub>&#64;cpprhtn</sub> | **323** | 285 | 8 | 0 | 6 |
-| 537 | [BU Fanchen 卜凡辰](https://github.com/bokveizen) <sub>&#64;bokveizen</sub> | **319** | 248 | 60 | 0 | 4 |
-| 538 | [codingchild](https://github.com/codingchild2424) <sub>&#64;codingchild2424</sub> | **316** | 300 | 0 | 0 | 0 |
-| 539 | [Joonseo Lee](https://github.com/joonseolee) <sub>&#64;joonseolee</sub> | **311** | 251 | 42 | 0 | 12 |
-| 540 | [junbo](https://github.com/Ridealist) <sub>&#64;Ridealist</sub> | **310** | 225 | 69 | 0 | 12 |
-| 541 | [Hyunoh Ryu](https://github.com/horyu1234) <sub>&#64;horyu1234</sub> | **309** | 281 | 24 | 0 | 0 |
-| 542 | [Seungwoo Ryu](https://github.com/tryumanshow) <sub>&#64;tryumanshow</sub> | **308** | 221 | 77 | 0 | 1 |
-| 543 | [YuGilJong](https://github.com/XionWCFM) <sub>&#64;XionWCFM</sub> | **308** | 143 | 131 | 4 | 4 |
-| 544 | [Seohyun Lee](https://github.com/seohyun-lee) <sub>&#64;seohyun-lee</sub> | **306** | 270 | 13 | 15 | 0 |
-| 545 | [jeff](https://github.com/ej31) <sub>&#64;ej31</sub> | **304** | 156 | 64 | 55 | 18 |
-| 546 | [Minkyu Lee](https://github.com/niklauslee) <sub>&#64;niklauslee</sub> | **303** | 256 | 34 | 0 | 10 |
-| 547 | [kiwiyou](https://github.com/kiwiyou) <sub>&#64;kiwiyou</sub> | **303** | 251 | 37 | 10 | 0 |
+| 534 | [kiwiyou](https://github.com/kiwiyou) <sub>&#64;kiwiyou</sub> | **324** | 263 | 44 | 11 | 0 |
+| 535 | [Dongwook](https://github.com/dongwook-chan) <sub>&#64;dongwook-chan</sub> | **324** | 214 | 55 | 32 | 21 |
+| 536 | [20chan](https://github.com/20chan) <sub>&#64;20chan</sub> | **323** | 310 | 1 | 0 | 4 |
+| 537 | [Junwon Lee](https://github.com/cpprhtn) <sub>&#64;cpprhtn</sub> | **323** | 285 | 8 | 0 | 6 |
+| 538 | [BU Fanchen 卜凡辰](https://github.com/bokveizen) <sub>&#64;bokveizen</sub> | **319** | 248 | 60 | 0 | 4 |
+| 539 | [codingchild](https://github.com/codingchild2424) <sub>&#64;codingchild2424</sub> | **316** | 300 | 0 | 0 | 0 |
+| 540 | [Joonseo Lee](https://github.com/joonseolee) <sub>&#64;joonseolee</sub> | **311** | 251 | 42 | 0 | 12 |
+| 541 | [junbo](https://github.com/Ridealist) <sub>&#64;Ridealist</sub> | **310** | 225 | 69 | 0 | 12 |
+| 542 | [Hyunoh Ryu](https://github.com/horyu1234) <sub>&#64;horyu1234</sub> | **309** | 281 | 24 | 0 | 0 |
+| 543 | [Seungwoo Ryu](https://github.com/tryumanshow) <sub>&#64;tryumanshow</sub> | **308** | 221 | 77 | 0 | 1 |
+| 544 | [YuGilJong](https://github.com/XionWCFM) <sub>&#64;XionWCFM</sub> | **308** | 143 | 131 | 4 | 4 |
+| 545 | [Seohyun Lee](https://github.com/seohyun-lee) <sub>&#64;seohyun-lee</sub> | **306** | 270 | 13 | 15 | 0 |
+| 546 | [jeff](https://github.com/ej31) <sub>&#64;ej31</sub> | **304** | 156 | 64 | 55 | 18 |
+| 547 | [Minkyu Lee](https://github.com/niklauslee) <sub>&#64;niklauslee</sub> | **303** | 256 | 34 | 0 | 10 |
 | 548 | [Hoseong Ahn](https://github.com/BetaTester772) <sub>&#64;BetaTester772</sub> | **303** | 209 | 82 | 1 | 0 |
 | 549 | [L2J](https://github.com/lemondkel) <sub>&#64;lemondkel</sub> | **303** | 159 | 134 | 0 | 0 |
 | 550 | [Hyunwoo Park](https://github.com/lqez) <sub>&#64;lqez</sub> | **301** | 63 | 40 | 0 | 188 |

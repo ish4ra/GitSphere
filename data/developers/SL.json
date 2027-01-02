@@ -5,7 +5,7 @@
 "country": {"code":"SL","name":"Sierra Leone","slug":"sierra-leone"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":852,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":852,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":69,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOChYhzw","login":"lshariprasad","name":"HARI PRASAD L S","url":"https://github.com/lshariprasad","avatarUrl":"https://avatars.githubusercontent.com/u/169222607?s=80&v=4","followers":1811,"publicRepos":67,"location":"First Floor, 6C, CTA Garden, 1st Ave, Mangadu, Tamil Nadu 600122","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-02"},
   {"rank":2,"id":"MDQ6VXNlcjM5NTIzMzEy","login":"mmsesay","name":"Muhammad Sesay","url":"https://github.com/mmsesay","avatarUrl":"https://avatars.githubusercontent.com/u/39523312?s=80&v=4","followers":222,"publicRepos":163,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -860,8 +860,8 @@
   {"rank":851,"id":"U_kgDOBusJNg","login":"Yussifsam131870","name":"Yussif Sam","url":"https://github.com/Yussifsam131870","avatarUrl":"https://avatars.githubusercontent.com/u/116066614?s=80&v=4","followers":0,"publicRepos":0,"location":"Kenema city, eastern Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-02"},
   {"rank":852,"id":"U_kgDOEQw3Iw","login":"Zlynq","name":"ZLYNQ (SL) LIMITED","url":"https://github.com/Zlynq","avatarUrl":"https://avatars.githubusercontent.com/u/286013219?s=80&v=4","followers":0,"publicRepos":0,"location":"30 Cockle Bay Road, Off Aberdeen Road Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-02"}
 ],
-"contentHash": "0bdac2ee8e1667db",
-"updatedAt": "2027-01-02T06:12:13.258Z",
+"contentHash": "6bf96b3ccd077171",
+"updatedAt": "2027-01-02T12:49:25.641Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-02T06:12:13.258Z"
+"generatedAt": "2027-01-02T12:49:25.641Z"
 }

@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/OnyebekehCode"><img src="https://avatars.githubusercontent.com/u/172449354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OnyebekehCode"><b>Samuel Onyebekeh</b></a><br><sub>&#64;OnyebekehCode</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">12</td>
 <td><sub>Enugu Nigeria</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [Dara](https://github.com/kalejaiyeoluwadara) <sub>&#64;kalejaiyeoluwadara</sub> | **285** | 154 | <sub>Nigeria</sub> |
 | 107 | [mazibayo](https://github.com/OpesanyaAdebayo) <sub>&#64;OpesanyaAdebayo</sub> | **283** | 86 | <sub>Lagos, Nigeria</sub> |
 | 108 | [Topman Paul-Dike](https://github.com/tpauldike) <sub>&#64;tpauldike</sub> | **281** | 58 | <sub>Port Harcourt, Nigeria</sub> |
-| 109 | [Ifejika Chichetam](https://github.com/KidiIT) <sub>&#64;KidiIT</sub> | **280** | 26 | <sub>Nigeria</sub> |
+| 109 | [Ifejika Chichetam](https://github.com/KidiIT) <sub>&#64;KidiIT</sub> | **279** | 26 | <sub>Nigeria</sub> |
 | 110 | [bigray0x](https://github.com/bigray0x) <sub>&#64;bigray0x</sub> | **279** | 17 | <sub>Nigeria</sub> |
 | 111 | [Tosin Olaitan](https://github.com/tosinchukwu) <sub>&#64;tosinchukwu</sub> | **276** | 47 | <sub>Lagos State</sub> |
 | 112 | [Clinton Nwachukwu](https://github.com/CodeWithClinton) <sub>&#64;CodeWithClinton</sub> | **275** | 153 | <sub>Nigeria</sub> |
