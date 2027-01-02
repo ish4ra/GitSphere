@@ -926,7 +926,7 @@
 | 284 | [Lasha Kakashvili](https://github.com/Lashvardi) <sub>&#64;Lashvardi</sub> | **33** | 113 | <sub>Tbilisi</sub> |
 | 285 | [Vasili Mironenka](https://github.com/ColinkaMir) <sub>&#64;ColinkaMir</sub> | **33** | 68 | <sub>Remote / Tbilisi</sub> |
 | 286 | [Slava Markevich](https://github.com/markevich) <sub>&#64;markevich</sub> | **33** | 64 | <sub>Georgia, Tbilisi</sub> |
-| 287 | [Salome Gachechiladze](https://github.com/iuventa) <sub>&#64;iuventa</sub> | **33** | 59 | <sub>Borjomi</sub> |
+| 287 | [Salome Gachechiladze](https://github.com/iuventa) <sub>&#64;iuventa</sub> | **33** | 61 | <sub>Borjomi</sub> |
 | 288 | [Gleb Svechnikov](https://github.com/gleb-svechnikov) <sub>&#64;gleb-svechnikov</sub> | **33** | 50 | <sub>Tbilisi</sub> |
 | 289 | [George Shanidze](https://github.com/GeorgeShani) <sub>&#64;GeorgeShani</sub> | **33** | 43 | <sub>Tbilisi, Georgia</sub> |
 | 290 | [Agon Noga](https://github.com/noga-dev) <sub>&#64;noga-dev</sub> | **33** | 37 | <sub>Tbilisi</sub> |
@@ -948,7 +948,7 @@
 | 306 | [Maxwell Simmer](https://github.com/msimmer) <sub>&#64;msimmer</sub> | **31** | 76 | <sub>Tbilisi, GE</sub> |
 | 307 | [rusllonrails](https://github.com/rusllonrails) <sub>&#64;rusllonrails</sub> | **31** | 72 | <sub>Tbilisi, Georgia</sub> |
 | 308 | [Egor](https://github.com/Birdi7) <sub>&#64;Birdi7</sub> | **31** | 60 | <sub>Tbilisi</sub> |
-| 309 | [UchMan](https://github.com/uchm4n) <sub>&#64;uchm4n</sub> | **31** | 55 | <sub>Georgia, Tbilisi</sub> |
+| 309 | [UchMan](https://github.com/uchm4n) <sub>&#64;uchm4n</sub> | **31** | 56 | <sub>Georgia, Tbilisi</sub> |
 | 310 | [Denis Sazonov](https://github.com/sadensmol) <sub>&#64;sadensmol</sub> | **31** | 49 | <sub>Tbilisi, Georgia</sub> |
 | 311 | [Elene Botchoradze](https://github.com/elencho) <sub>&#64;elencho</sub> | **31** | 42 | <sub>Tbilisi, Georgia</sub> |
 | 312 | [Maksim Yersh](https://github.com/edelwud) <sub>&#64;edelwud</sub> | **31** | 39 | <sub>Tbilisi, Georgia</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,190 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 155 of 166 in round 2.
+- Organizations are excluded. 2,191 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 158 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

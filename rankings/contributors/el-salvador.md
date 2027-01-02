@@ -783,9 +783,9 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/EmiValdeCobo"><img src="https://avatars.githubusercontent.com/u/186348121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmiValdeCobo"><b>Josué Emiliano Valdés Jacobo</b></a><br><sub>&#64;EmiValdeCobo · 1 followers</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">475</td>
-<td align="right">52</td>
+<td align="right"><b>538</b></td>
+<td align="right">467</td>
+<td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

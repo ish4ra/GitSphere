@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">40</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
@@ -1027,7 +1027,7 @@
 | 385 | [Ulziiburen Dojrpurev](https://github.com/ulziiburend) <sub>&#64;ulziiburend</sub> | **4** | 25 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 386 | [Javhaa Tse](https://github.com/tsejavhaa) <sub>&#64;tsejavhaa</sub> | **4** | 21 | <sub>Ulaanbaatar</sub> |
 | 387 | [Agaaar.](https://github.com/Agaaar) <sub>&#64;Agaaar</sub> | **4** | 20 | <sub>Mongolia</sub> |
-| 388 | [batdorj](https://github.com/batdorj-s) <sub>&#64;batdorj-s</sub> | **4** | 19 | <sub>mongolia</sub> |
+| 388 | [batdorj](https://github.com/batdorj-s) <sub>&#64;batdorj-s</sub> | **4** | 20 | <sub>mongolia</sub> |
 | 389 | [Javkhlan](https://github.com/Jak2423) <sub>&#64;Jak2423</sub> | **4** | 19 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 390 | [Khamchunovog](https://github.com/xesun) <sub>&#64;xesun</sub> | **4** | 19 | <sub>Mongolia Ulaanbaatar</sub> |
 | 391 | [Tuguldur](https://github.com/tuudug) <sub>&#64;tuudug</sub> | **4** | 18 | <sub>Ulaanbaatar</sub> |

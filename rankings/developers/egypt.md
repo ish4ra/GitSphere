@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/kerolloz"><img src="https://avatars.githubusercontent.com/u/36763164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerolloz"><b>Kerollos Magdy</b></a><br><sub>&#64;kerolloz</sub></td>
-<td align="right"><b>1,100</b></td>
+<td align="right"><b>1,101</b></td>
 <td align="right">80</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/7Gamil"><img src="https://avatars.githubusercontent.com/u/56898701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7Gamil"><b>Peter Gamil</b></a><br><sub>&#64;7Gamil</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">8</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/cryptopeanutbutter"><img src="https://avatars.githubusercontent.com/u/237328284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cryptopeanutbutter"><b>pharaoh</b></a><br><sub>&#64;cryptopeanutbutter</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">13</td>
-<td><sub>Cairo, Egypt</sub></td>
+<td><a href="https://github.com/arabnewscms"><img src="https://avatars.githubusercontent.com/u/17859436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arabnewscms"><b>php anonymous</b></a><br><sub>&#64;arabnewscms</sub></td>
+<td align="right"><b>374</b></td>
+<td align="right">41</td>
+<td><sub>Egypt</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,16 +732,16 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [php anonymous](https://github.com/arabnewscms) <sub>&#64;arabnewscms</sub> | **374** | 41 | <sub>Egypt</sub> |
+| 101 | [pharaoh](https://github.com/cryptopeanutbutter) <sub>&#64;cryptopeanutbutter</sub> | **374** | 13 | <sub>Cairo, Egypt</sub> |
 | 102 | [Mohamed Kassem](https://github.com/mkassm) <sub>&#64;mkassm</sub> | **371** | 76 | <sub>Egypt, Cairo</sub> |
 | 103 | [Hazem Adel](https://github.com/hazemadelkhalel) <sub>&#64;hazemadelkhalel</sub> | **370** | 6 | <sub>Cairo, Egypt</sub> |
-| 104 | [Muhammad](https://github.com/mohamedhesham221) <sub>&#64;mohamedhesham221</sub> | **366** | 77 | <sub>Egypt</sub> |
+| 104 | [Muhammad](https://github.com/mohamedhesham221) <sub>&#64;mohamedhesham221</sub> | **368** | 77 | <sub>Egypt</sub> |
 | 105 | [kimz code](https://github.com/KimzCodes) <sub>&#64;KimzCodes</sub> | **365** | 22 | <sub>egypt</sub> |
 | 106 | [Mohamed Ibrahim](https://github.com/M0hamedIbrahim1) <sub>&#64;M0hamedIbrahim1</sub> | **365** | 20 | <sub>Cairo</sub> |
 | 107 | [Abdullah Ghanem](https://github.com/AbdullahGhanem) <sub>&#64;AbdullahGhanem</sub> | **364** | 81 | <sub>Cairo, Egypt</sub> |
 | 108 | [Abdallah Ahmed](https://github.com/xUser5000) <sub>&#64;xUser5000</sub> | **363** | 44 | <sub>Egypt</sub> |
 | 109 | [Mohamed Nagy](https://github.com/Ged0oo) <sub>&#64;Ged0oo</sub> | **359** | 124 | <sub>Alexandria, Egypt</sub> |
-| 110 | [Wedad ElKammash](https://github.com/wedadosama) <sub>&#64;wedadosama</sub> | **355** | 44 | <sub>Egypt</sub> |
+| 110 | [Wedad ElKammash](https://github.com/wedadosama) <sub>&#64;wedadosama</sub> | **354** | 44 | <sub>Egypt</sub> |
 | 111 | [Abdulrhman mohamed salama](https://github.com/abdulrhmansalama) <sub>&#64;abdulrhmansalama</sub> | **353** | 26 | <sub>egypt</sub> |
 | 112 | [Omar Mekkawy](https://github.com/omarKmekkawy) <sub>&#64;omarKmekkawy</sub> | **352** | 128 | <sub>Egypt</sub> |
 | 113 | [أحمد الطبراني](https://github.com/AhmedElTabarani) <sub>&#64;AhmedElTabarani</sub> | **349** | 14 | <sub>Al Arish, North Sinai, Egypt</sub> |
@@ -749,9 +749,9 @@
 | 115 | [Ahmed Abd Elsalam](https://github.com/ahmedabdelsalam22) <sub>&#64;ahmedabdelsalam22</sub> | **345** | 70 | <sub>Egypt</sub> |
 | 116 | [Mohamed ShamsEldeen](https://github.com/30omda) <sub>&#64;30omda</sub> | **343** | 39 | <sub>Egypt</sub> |
 | 117 | [Mohamed Khalifa](https://github.com/Khalifa5000) <sub>&#64;Khalifa5000</sub> | **339** | 80 | <sub>Cairo, Egypt</sub> |
-| 118 | [Sama Ahmed](https://github.com/samaahmed1) <sub>&#64;samaahmed1</sub> | **339** | 46 | <sub>Egypt</sub> |
-| 119 | [Karim Mohammed Aboelazm](https://github.com/karim-aboelazm) <sub>&#64;karim-aboelazm</sub> | **334** | 215 | <sub>Maadi</sub> |
-| 120 | [Megz](https://github.com/OmarElmelegy) <sub>&#64;OmarElmelegy</sub> | **334** | 38 | <sub>Egypt</sub> |
+| 118 | [Sama Ahmed](https://github.com/samaahmed1) <sub>&#64;samaahmed1</sub> | **338** | 46 | <sub>Egypt</sub> |
+| 119 | [Megz](https://github.com/OmarElmelegy) <sub>&#64;OmarElmelegy</sub> | **336** | 38 | <sub>Egypt</sub> |
+| 120 | [Karim Mohammed Aboelazm](https://github.com/karim-aboelazm) <sub>&#64;karim-aboelazm</sub> | **335** | 215 | <sub>Maadi</sub> |
 | 121 | [Mostafa Wael](https://github.com/Mostafa-wael) <sub>&#64;Mostafa-wael</sub> | **327** | 124 | <sub>Egypt</sub> |
 | 122 | [Abdelazeem Kuratem](https://github.com/Abdelazeem777) <sub>&#64;Abdelazeem777</sub> | **324** | 59 | <sub>Egypt</sub> |
 | 123 | [Mohab Mohie](https://github.com/MohabMohie) <sub>&#64;MohabMohie</sub> | **322** | 56 | <sub>Giza, Egypt</sub> |
@@ -1673,7 +1673,7 @@
 | Ismailia | 11 | ▎ | #275 <a href="https://github.com/3bsalam-1">&#64;3bsalam-1</a> |
 | Cairo-Egypt | 8 | ▎ | #157 <a href="https://github.com/mokhtarmramadan">&#64;mokhtarmramadan</a> |
 | Cairo - Egypt | 5 | ▏ | #525 <a href="https://github.com/SeifEldinMohamed">&#64;SeifEldinMohamed</a> |
-| Maadi | 4 | ▏ | #119 <a href="https://github.com/karim-aboelazm">&#64;karim-aboelazm</a> |
+| Maadi | 4 | ▏ | #120 <a href="https://github.com/karim-aboelazm">&#64;karim-aboelazm</a> |
 | Cairo Egypt | 4 | ▏ | #178 <a href="https://github.com/ahmedjsdev">&#64;ahmedjsdev</a> |
 | Egypt - Cairo | 4 | ▏ | #228 <a href="https://github.com/TutTrue">&#64;TutTrue</a> |
 | New Cairo | 4 | ▏ | #245 <a href="https://github.com/Mu-selim">&#64;Mu-selim</a> |

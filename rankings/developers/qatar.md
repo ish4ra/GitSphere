@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/Samimust"><img src="https://avatars.githubusercontent.com/u/7847576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samimust"><b>Sami Mustafa</b></a><br><sub>&#64;Samimust</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
@@ -1031,10 +1031,10 @@
 | 389 | [Muhammad Talha Khalid](https://github.com/muhammad-talha-khalid-1024) <sub>&#64;muhammad-talha-khalid-1024</sub> | **4** | 29 | <sub>Doha Tower, Doha, Qatar</sub> |
 | 390 | [ALIU SANUSI](https://github.com/sanusi-droid) <sub>&#64;sanusi-droid</sub> | **4** | 28 | <sub>Qatar</sub> |
 | 391 | [Adel](https://github.com/ADEL-tec) <sub>&#64;ADEL-tec</sub> | **4** | 27 | <sub>Doha, Qatar</sub> |
-| 392 | [Nadim](https://github.com/nadinator) <sub>&#64;nadinator</sub> | **4** | 27 | <sub>Doha, Qatar</sub> |
-| 393 | [sabriboulahia2011](https://github.com/sabriboulahia2011) <sub>&#64;sabriboulahia2011</sub> | **4** | 27 | <sub>Qatar</sub> |
-| 394 | [Haniyah Umair](https://github.com/haniyahumair) <sub>&#64;haniyahumair</sub> | **4** | 25 | <sub>Qatar</sub> |
-| 395 | [Ammar Abdul Aziz](https://github.com/ammarabdulaziz) <sub>&#64;ammarabdulaziz</sub> | **4** | 23 | <sub>Doha, Qatar</sub> |
+| 392 | [Ammar Abdul Aziz](https://github.com/ammarabdulaziz) <sub>&#64;ammarabdulaziz</sub> | **4** | 27 | <sub>Doha, Qatar</sub> |
+| 393 | [Nadim](https://github.com/nadinator) <sub>&#64;nadinator</sub> | **4** | 27 | <sub>Doha, Qatar</sub> |
+| 394 | [sabriboulahia2011](https://github.com/sabriboulahia2011) <sub>&#64;sabriboulahia2011</sub> | **4** | 27 | <sub>Qatar</sub> |
+| 395 | [Haniyah Umair](https://github.com/haniyahumair) <sub>&#64;haniyahumair</sub> | **4** | 25 | <sub>Qatar</sub> |
 | 396 | [Benyamin Mokhtarpour](https://github.com/benjimkh) <sub>&#64;benjimkh</sub> | **4** | 22 | <sub>Tehran-Qatar</sub> |
 | 397 | [Ibrahim I. N.](https://github.com/ibrncfe) <sub>&#64;ibrncfe</sub> | **4** | 22 | <sub>Qatar - Doha</sub> |
 | 398 | [Mark Albert D. Makondo](https://github.com/mark-makondo) <sub>&#64;mark-makondo</sub> | **4** | 22 | <sub>Doha, Qatar</sub> |

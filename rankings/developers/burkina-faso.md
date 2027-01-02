@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/Kenneth-KY"><img src="https://avatars.githubusercontent.com/u/135190755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenneth-KY"><b>Kenneth&#95;Jacob&#95;Sissima&#95;KY</b></a><br><sub>&#64;Kenneth-KY</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">18</td>
+<td><sub>Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/LankMHD"><img src="https://avatars.githubusercontent.com/u/121047252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LankMHD"><b>LANKOANDE Y. Mahomed</b></a><br><sub>&#64;LankMHD</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
 <td><sub>BURKINA FASO / OUAGADOUGOU</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/Kenneth-KY"><img src="https://avatars.githubusercontent.com/u/135190755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenneth-KY"><b>Kenneth&#95;Jacob&#95;Sissima&#95;KY</b></a><br><sub>&#64;Kenneth-KY</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">18</td>
-<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1202,9 +1202,9 @@
 | 552 | [BELEM Zakaria](https://github.com/zbelem001) <sub>&#64;zbelem001</sub> | **0** | 27 | <sub>Ouagadougou</sub> |
 | 553 | [Ousmane TRAORE](https://github.com/Manous98) <sub>&#64;Manous98</sub> | **0** | 26 | <sub>Ouagadougou</sub> |
 | 554 | [BAKOUAN Yipenè Jean de Dieu Eben-Ezer](https://github.com/Ebenezer-09) <sub>&#64;Ebenezer-09</sub> | **0** | 25 | <sub>Ouagadougou,Burkina Faso</sub> |
-| 555 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **0** | 21 | <sub>Ouagadougou</sub> |
-| 556 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **0** | 21 | <sub>Ouagadougou, BURKINA FASO</sub> |
-| 557 | [ARON VOKOUMA](https://github.com/aron733) <sub>&#64;aron733</sub> | **0** | 20 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 555 | [ARON VOKOUMA](https://github.com/aron733) <sub>&#64;aron733</sub> | **0** | 22 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 556 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **0** | 21 | <sub>Ouagadougou</sub> |
+| 557 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **0** | 21 | <sub>Ouagadougou, BURKINA FASO</sub> |
 | 558 | [SEBGO ELVIS](https://github.com/DEVELVIS54) <sub>&#64;DEVELVIS54</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
 | 559 | [Wend-passamde Ghislain DIPAMA](https://github.com/dipamaghislain) <sub>&#64;dipamaghislain</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
 | 560 | [Pourou Tikayere Dominique](https://github.com/tikayere) <sub>&#64;tikayere</sub> | **0** | 18 | <sub>Ouagadougou</sub> |

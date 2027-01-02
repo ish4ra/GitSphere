@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/mjoshua97241"><img src="https://avatars.githubusercontent.com/u/35626744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjoshua97241"><b>Michael Joshua Vargas</b></a><br><sub>&#64;mjoshua97241</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">38</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/joshuanice"><img src="https://avatars.githubusercontent.com/u/127286890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuanice"><b>Joshua Peñamante</b></a><br><sub>&#64;joshuanice</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">1</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/anchetaWern"><img src="https://avatars.githubusercontent.com/u/743603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anchetaWern"><b>Wern Ancheta</b></a><br><sub>&#64;anchetaWern</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">243</td>
 <td><sub>San Fernando City, La Union Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/nedpals"><img src="https://avatars.githubusercontent.com/u/7358345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nedpals"><b>Ned</b></a><br><sub>&#64;nedpals</sub></td>
-<td align="right"><b>343</b></td>
+<td align="right"><b>344</b></td>
 <td align="right">98</td>
 <td><sub>Davao City, Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/joshuanice"><img src="https://avatars.githubusercontent.com/u/127286890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuanice"><b>Joshua Peñamante</b></a><br><sub>&#64;joshuanice</sub></td>
+<td align="right"><b>344</b></td>
+<td align="right">1</td>
+<td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -1263,16 +1263,16 @@
 | 613 | [Mary Jedidiah M. Morcozo](https://github.com/maryjedidiahmorcozo) <sub>&#64;maryjedidiahmorcozo</sub> | **59** | 4 | <sub>Albay, Philippines</sub> |
 | 614 | [Ronnie Henry](https://github.com/ronniehenry) <sub>&#64;ronniehenry</sub> | **59** | 3 | <sub>Manila, Philippines</sub> |
 | 615 | [Jeruh John Wayne L. Obial](https://github.com/wynnee0110) <sub>&#64;wynnee0110</sub> | **58** | 79 | <sub>Philippines</sub> |
-| 616 | [Zomer Gregorio](https://github.com/zomeru) <sub>&#64;zomeru</sub> | **58** | 72 | <sub>Santa Maria, Bulacan, Philippin…</sub> |
-| 617 | [Moren](https://github.com/jmdinela) <sub>&#64;jmdinela</sub> | **58** | 60 | <sub>Philippines</sub> |
-| 618 | [Darwin](https://github.com/baudm) <sub>&#64;baudm</sub> | **58** | 56 | <sub>Philippines</sub> |
-| 619 | [Kent Rato](https://github.com/Kintoyyy) <sub>&#64;Kintoyyy</sub> | **58** | 47 | <sub>Cebu, Philippines</sub> |
-| 620 | [Anakin Skywalker Pactores](https://github.com/ASPactores) <sub>&#64;ASPactores</sub> | **58** | 27 | <sub>Davao City, Philippines</sub> |
-| 621 | [Gilchrist Calunia](https://github.com/Gilchrist32) <sub>&#64;Gilchrist32</sub> | **58** | 21 | <sub>Philippines</sub> |
-| 622 | [Maricris Nonato](https://github.com/maricris-sn) <sub>&#64;maricris-sn</sub> | **58** | 19 | <sub>Manila, Philippines</sub> |
-| 623 | [Renee Ramos](https://github.com/CptRainy) <sub>&#64;CptRainy</sub> | **58** | 7 | <sub>Manila, Philippines</sub> |
-| 624 | [JC Castaneda](https://github.com/cauldyclark15) <sub>&#64;cauldyclark15</sub> | **57** | 184 | <sub>Philippines</sub> |
-| 625 | [EXPN](https://github.com/alecxander567) <sub>&#64;alecxander567</sub> | **57** | 78 | <sub>Davao City, Philippines</sub> |
+| 616 | [EXPN](https://github.com/alecxander567) <sub>&#64;alecxander567</sub> | **58** | 78 | <sub>Davao City, Philippines</sub> |
+| 617 | [Zomer Gregorio](https://github.com/zomeru) <sub>&#64;zomeru</sub> | **58** | 72 | <sub>Santa Maria, Bulacan, Philippin…</sub> |
+| 618 | [Moren](https://github.com/jmdinela) <sub>&#64;jmdinela</sub> | **58** | 60 | <sub>Philippines</sub> |
+| 619 | [Darwin](https://github.com/baudm) <sub>&#64;baudm</sub> | **58** | 56 | <sub>Philippines</sub> |
+| 620 | [Kent Rato](https://github.com/Kintoyyy) <sub>&#64;Kintoyyy</sub> | **58** | 47 | <sub>Cebu, Philippines</sub> |
+| 621 | [Anakin Skywalker Pactores](https://github.com/ASPactores) <sub>&#64;ASPactores</sub> | **58** | 27 | <sub>Davao City, Philippines</sub> |
+| 622 | [Gilchrist Calunia](https://github.com/Gilchrist32) <sub>&#64;Gilchrist32</sub> | **58** | 21 | <sub>Philippines</sub> |
+| 623 | [Maricris Nonato](https://github.com/maricris-sn) <sub>&#64;maricris-sn</sub> | **58** | 19 | <sub>Manila, Philippines</sub> |
+| 624 | [Renee Ramos](https://github.com/CptRainy) <sub>&#64;CptRainy</sub> | **58** | 7 | <sub>Manila, Philippines</sub> |
+| 625 | [JC Castaneda](https://github.com/cauldyclark15) <sub>&#64;cauldyclark15</sub> | **57** | 184 | <sub>Philippines</sub> |
 | 626 | [MasuRii Math Lee マス・リー](https://github.com/MasuRii) <sub>&#64;MasuRii</sub> | **57** | 72 | <sub>Cebu, Philippines</sub> |
 | 627 | [Exequiel A.](https://github.com/quielScript) <sub>&#64;quielScript</sub> | **57** | 51 | <sub>Philippines</sub> |
 | 628 | [Jan Salvador Sebastian](https://github.com/Jansalvador1445) <sub>&#64;Jansalvador1445</sub> | **57** | 49 | <sub>Manila, Philippines</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Manila | 106 | ████████ | #1 <a href="https://github.com/zshaian">&#64;zshaian</a> |
 | Cebu | 37 | ██▊ | #58 <a href="https://github.com/ivanceras">&#64;ivanceras</a> |
-| Davao City | 23 | █▊ | #68 <a href="https://github.com/nedpals">&#64;nedpals</a> |
+| Davao City | 23 | █▊ | #67 <a href="https://github.com/nedpals">&#64;nedpals</a> |
 | Cebu City | 19 | █▍ | #12 <a href="https://github.com/joebertcerezo">&#64;joebertcerezo</a> |
 | Metro Manila | 19 | █▍ | #15 <a href="https://github.com/macalinao">&#64;macalinao</a> |
 | Quezon City | 11 | ▉ | #54 <a href="https://github.com/vmejia7374">&#64;vmejia7374</a> |

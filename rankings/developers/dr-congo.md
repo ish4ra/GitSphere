@@ -936,8 +936,8 @@
 | 294 | [Jacques Uwonda](https://github.com/JacquesUwonda) <sub>&#64;JacquesUwonda</sub> | **9** | 46 | <sub>Bunia, Ituri &#124; DRC</sub> |
 | 295 | [RobertKule](https://github.com/RobertKule) <sub>&#64;RobertKule</sub> | **9** | 46 | <sub>DRC/Goma</sub> |
 | 296 | [Victoire Bake](https://github.com/vickbk) <sub>&#64;vickbk</sub> | **9** | 46 | <sub>Goma, DR Congo</sub> |
-| 297 | [Elie Rubuz](https://github.com/eliemwez11220) <sub>&#64;eliemwez11220</sub> | **9** | 42 | <sub>Lubumbashi, Haut-Katanga, RDCon…</sub> |
-| 298 | [Lane](https://github.com/jeremylanes) <sub>&#64;jeremylanes</sub> | **9** | 41 | <sub>Kinshasa</sub> |
+| 297 | [Lane](https://github.com/jeremylanes) <sub>&#64;jeremylanes</sub> | **9** | 43 | <sub>Kinshasa</sub> |
+| 298 | [Elie Rubuz](https://github.com/eliemwez11220) <sub>&#64;eliemwez11220</sub> | **9** | 42 | <sub>Lubumbashi, Haut-Katanga, RDCon…</sub> |
 | 299 | [Herman Geku](https://github.com/hermangeku) <sub>&#64;hermangeku</sub> | **9** | 31 | <sub>Kinshasa</sub> |
 | 300 | [Winner KAMBALE KARAHIRE](https://github.com/winner00kambale) <sub>&#64;winner00kambale</sub> | **9** | 22 | <sub>DRC GOMA</sub> |
 | 301 | [Christian Mayamba](https://github.com/chris-mayamba) <sub>&#64;chris-mayamba</sub> | **9** | 21 | <sub>DRC, Lubumbashi</sub> |

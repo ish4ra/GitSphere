@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI · 392 followers</sub></td>
+<td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI · 393 followers</sub></td>
 <td align="right"><b>1,070</b></td>
 <td align="right">763</td>
 <td align="right">173</td>

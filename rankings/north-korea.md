@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/PookiePepelsss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PookiePepelsss/Vanta-Manager"><b>PookiePepelsss/Vanta-Manager</b></a><br><sub>The best open-source program that allows you to easily manage you&#39;re roblox accounts</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">5</td>
+<td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>

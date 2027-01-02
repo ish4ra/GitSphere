@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <b>🌎 North America</b> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./north-america.md#-top-repositories-in-north-america">⭐<br><sub>Repositories</sub><br><sub>3,881 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-developers-in-north-america">👥<br><sub>Developers</sub><br><sub>19,099 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-contributors-in-north-america">🔥<br><sub>Contributors</sub><br><sub>14,474 ranked · 41 countries</sub></a> |
+| <a href="./north-america.md#-top-repositories-in-north-america">⭐<br><sub>Repositories</sub><br><sub>3,881 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-developers-in-north-america">👥<br><sub>Developers</sub><br><sub>19,099 ranked · 41 countries</sub></a> | <a href="./north-america.md#-top-contributors-in-north-america">🔥<br><sub>Contributors</sub><br><sub>14,468 ranked · 41 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>337,235</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,856</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,853</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,892</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/110953?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/addyosmani"><b>Addy Osmani</b></a> <sub>&#64;addyosmani</sub> | <b>57,339</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/58493?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/steipete"><b>Peter Steinberger</b></a> <sub>&#64;steipete</sub> | <b>54,030</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/58493?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/steipete"><b>Peter Steinberger</b></a> <sub>&#64;steipete</sub> | <b>54,040</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/72895?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/geohot"><b>George Hotz</b></a> <sub>&#64;geohot</sub> | <b>48,360</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/150330?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/getify"><b>Kyle Simpson</b></a> <sub>&#64;getify</sub> | <b>45,535</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/788678?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/dmalan"><b>David J. Malan</b></a> <sub>&#64;dmalan</sub> | <b>37,775</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/176013?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/wesbos"><b>Wes Bos</b></a> <sub>&#64;wesbos</sub> | <b>36,819</b> | 🇨🇦 <a href="../developers/canada.md">Canada</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/176013?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/wesbos"><b>Wes Bos</b></a> <sub>&#64;wesbos</sub> | <b>36,823</b> | 🇨🇦 <a href="../developers/canada.md">Canada</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/463230?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/taylorotwell"><b>Taylor Otwell</b></a> <sub>&#64;taylorotwell</sub> | <b>36,785</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 
 ### 🔥 Top contributors in North America
@@ -72,7 +72,7 @@ Every country of North America side by side. Select a count to open that ranking
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇺🇸 <a href="../united-states.md">United States</a> | 🟢 <a href="../united-states.md">100</a> | 12M | 🟢 <a href="../developers/united-states.md">1,000</a> | 🟡 <a href="../contributors/united-states.md">837</a> |
+| 🇺🇸 <a href="../united-states.md">United States</a> | 🟢 <a href="../united-states.md">100</a> | 12M | 🟢 <a href="../developers/united-states.md">1,000</a> | 🟡 <a href="../contributors/united-states.md">831</a> |
 | 🇨🇦 <a href="../canada.md">Canada</a> | 🟢 <a href="../canada.md">100</a> | 2.1M | 🟢 <a href="../developers/canada.md">1,000</a> | 🟡 <a href="../contributors/canada.md">1,000</a> |
 | 🇧🇲 <a href="../bermuda.md">Bermuda</a> | 🟡 <a href="../bermuda.md">100</a> | 8.5k | 🟢 <a href="../developers/bermuda.md">281</a> | 🟢 <a href="../contributors/bermuda.md">89</a> |
 | 🇬🇱 <a href="../greenland.md">Greenland</a> | 🟡 <a href="../greenland.md">100</a> | 3.9k | 🟢 <a href="../developers/greenland.md">178</a> | 🟢 <a href="../contributors/greenland.md">57</a> |

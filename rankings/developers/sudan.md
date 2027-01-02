@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/demonbell3"><img src="https://avatars.githubusercontent.com/u/243238607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonbell3"><b>❤️ . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ &gt;ᴗ&lt;</b></a><br><sub>&#64;demonbell3</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">3</td>
 <td><sub>Hellaverse, Forsaken/DW, CRK or Fnaf ! &#124; 🌈</sub></td>
 </tr>
@@ -971,9 +971,9 @@
 | 329 | [Abdallah Sabeel](https://github.com/abdalla22) <sub>&#64;abdalla22</sub> | **4** | 7 | <sub>sudan</sub> |
 | 330 | [Mohammed Adil Hassan Taha](https://github.com/Moe-Suhail) <sub>&#64;Moe-Suhail</sub> | **4** | 7 | <sub>Khartoum, Sudan</sub> |
 | 331 | [Omama](https://github.com/omama44) <sub>&#64;omama44</sub> | **4** | 7 | <sub>KHARTOUM-SUDAN</sub> |
-| 332 | [MohamedSaifAldawla](https://github.com/MohamedSaifAldawla) <sub>&#64;MohamedSaifAldawla</sub> | **4** | 6 | <sub>Sudan</sub> |
-| 333 | [P r e c i o u s](https://github.com/Precious-3) <sub>&#64;Precious-3</sub> | **4** | 6 | <sub>Sudan, Khartoum</sub> |
-| 334 | [Suliman](https://github.com/Sulimalogy) <sub>&#64;Sulimalogy</sub> | **4** | 6 | <sub>Sudan</sub> |
+| 332 | [Suliman](https://github.com/Sulimalogy) <sub>&#64;Sulimalogy</sub> | **4** | 7 | <sub>Sudan</sub> |
+| 333 | [MohamedSaifAldawla](https://github.com/MohamedSaifAldawla) <sub>&#64;MohamedSaifAldawla</sub> | **4** | 6 | <sub>Sudan</sub> |
+| 334 | [P r e c i o u s](https://github.com/Precious-3) <sub>&#64;Precious-3</sub> | **4** | 6 | <sub>Sudan, Khartoum</sub> |
 | 335 | [Abdalla Ahmed](https://github.com/Abdalla-wd) <sub>&#64;Abdalla-wd</sub> | **4** | 5 | <sub>Khartoum, Sudan</sub> |
 | 336 | [Mansour Baioumi](https://github.com/ClxuDDy1) <sub>&#64;ClxuDDy1</sub> | **4** | 5 | <sub>Sudan, Khartoum</sub> |
 | 337 | [MustafaAlgamar](https://github.com/MustafaAlgamar) <sub>&#64;MustafaAlgamar</sub> | **4** | 5 | <sub>Sudan</sub> |

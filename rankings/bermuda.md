@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/reddy-eimann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reddy-eimann/pocketoption-python-auto-trading-bot"><b>reddy-eimann/pocketoption-python-auto-trading-bot</b></a><br><sub>pocketoption python automated trading bot</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/uhasan1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uhasan1/Quantum-Machine-Learning"><b>uhasan1/Quantum-Machine-Learning</b></a><br><sub>Here you can get all the Quantum Machine learning Basics, Algorithms ,Study Materials ,Projects and the descriptions of…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/reddy-eimann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reddy-eimann/pocketoption-python-auto-trading-bot"><b>reddy-eimann/pocketoption-python-auto-trading-bot</b></a><br><sub>pocketoption python automated trading bot</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">7</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | C# | 13 | ████████ | 339 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
 | Ruby | 12 | ███████▍ | 695 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
-| No language detected | 11 | ██████▊ | 842 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
+| No language detected | 11 | ██████▊ | 843 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
 | Shell | 8 | ████▉ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #4 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |

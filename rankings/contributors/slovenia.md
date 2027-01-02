@@ -468,8 +468,8 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/AP0L0N"><img src="https://avatars.githubusercontent.com/u/6221196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AP0L0N"><b>Tilen Poje</b></a><br><sub>&#64;AP0L0N · 0 followers</sub></td>
-<td align="right"><b>1,516</b></td>
-<td align="right">1,507</td>
+<td align="right"><b>1,528</b></td>
+<td align="right">1,519</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/radov02"><img src="https://avatars.githubusercontent.com/u/79723555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radov02"><b>Erik Radovicevic</b></a><br><sub>&#64;radov02 · 7 followers</sub></td>
+<td><a href="https://github.com/radov02"><img src="https://avatars.githubusercontent.com/u/79723555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radov02"><b>Erik Radovicevic</b></a><br><sub>&#64;radov02 · 6 followers</sub></td>
 <td align="right"><b>765</b></td>
 <td align="right">660</td>
 <td align="right">85</td>

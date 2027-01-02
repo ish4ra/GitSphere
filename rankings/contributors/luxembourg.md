@@ -809,7 +809,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/255kb"><b>Guillaume</b></a><br><sub>&#64;255kb · 396 followers</sub></td>
+<td><a href="https://github.com/255kb"><img src="https://avatars.githubusercontent.com/u/7489814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/255kb"><b>Guillaume</b></a><br><sub>&#64;255kb · 395 followers</sub></td>
 <td align="right"><b>754</b></td>
 <td align="right">509</td>
 <td align="right">99</td>
@@ -964,13 +964,13 @@
 | 128 | [Luis del Amo](https://github.com/delamux) <sub>&#64;delamux</sub> | **467** | 420 | 27 | 0 | 9 |
 | 129 | [Alberto Zancanaro](https://github.com/jesus-333) <sub>&#64;jesus-333</sub> | **456** | 401 | 48 | 0 | 1 |
 | 130 | [Fakher H.](https://github.com/Devary) <sub>&#64;Devary</sub> | **452** | 405 | 34 | 0 | 3 |
-| 131 | [Pierre Talbot](https://github.com/ptal) <sub>&#64;ptal</sub> | **439** | 385 | 40 | 6 | 0 |
-| 132 | [Ali Tourani](https://github.com/alitourani) <sub>&#64;alitourani</sub> | **437** | 415 | 5 | 7 | 1 |
-| 133 | [Lyahn HUANG](https://github.com/Lyahn-Huang) <sub>&#64;Lyahn-Huang</sub> | **434** | 431 | 0 | 0 | 0 |
-| 134 | [Remi J. Minnebo](https://github.com/remiminnebo) <sub>&#64;remiminnebo</sub> | **434** | 366 | 64 | 0 | 0 |
-| 135 | [Luis Filipe](https://github.com/LuisFilipePires) <sub>&#64;LuisFilipePires</sub> | **426** | 412 | 2 | 2 | 0 |
-| 136 | [Sergii Gulenok](https://github.com/ashenwolf) <sub>&#64;ashenwolf</sub> | **421** | 401 | 11 | 1 | 0 |
-| 137 | [aryobarzan](https://github.com/aryobarzan) <sub>&#64;aryobarzan</sub> | **419** | 411 | 0 | 0 | 0 |
+| 131 | [aryobarzan](https://github.com/aryobarzan) <sub>&#64;aryobarzan</sub> | **446** | 438 | 0 | 0 | 0 |
+| 132 | [Pierre Talbot](https://github.com/ptal) <sub>&#64;ptal</sub> | **439** | 385 | 40 | 6 | 0 |
+| 133 | [Ali Tourani](https://github.com/alitourani) <sub>&#64;alitourani</sub> | **437** | 415 | 5 | 7 | 1 |
+| 134 | [Lyahn HUANG](https://github.com/Lyahn-Huang) <sub>&#64;Lyahn-Huang</sub> | **434** | 431 | 0 | 0 | 0 |
+| 135 | [Remi J. Minnebo](https://github.com/remiminnebo) <sub>&#64;remiminnebo</sub> | **434** | 366 | 64 | 0 | 0 |
+| 136 | [Luis Filipe](https://github.com/LuisFilipePires) <sub>&#64;LuisFilipePires</sub> | **426** | 412 | 2 | 2 | 0 |
+| 137 | [Sergii Gulenok](https://github.com/ashenwolf) <sub>&#64;ashenwolf</sub> | **421** | 401 | 11 | 1 | 0 |
 | 138 | [Mészáros Mátyás](https://github.com/mmatyi) <sub>&#64;mmatyi</sub> | **411** | 402 | 7 | 0 | 0 |
 | 139 | [Anthony](https://github.com/Fen0l) <sub>&#64;Fen0l</sub> | **406** | 162 | 212 | 0 | 17 |
 | 140 | [Renaud Michaëlis](https://github.com/rmichaelis) <sub>&#64;rmichaelis</sub> | **401** | 219 | 178 | 4 | 0 |

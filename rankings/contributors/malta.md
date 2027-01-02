@@ -801,9 +801,9 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/johanssonvincent"><img src="https://avatars.githubusercontent.com/u/16799965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johanssonvincent"><b>Vincent Johansson</b></a><br><sub>&#64;johanssonvincent · 2 followers</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">157</td>
-<td align="right">96</td>
+<td align="right">108</td>
 <td align="right">69</td>
 <td align="right">5</td>
 </tr>
@@ -938,13 +938,13 @@
 | 102 | [Ethan Zammit](https://github.com/ijtan) <sub>&#64;ijtan</sub> | **262** | 252 | 2 | 0 | 0 |
 | 103 | [Arjun Raj](https://github.com/ArjunRAj77) <sub>&#64;ArjunRAj77</sub> | **260** | 242 | 0 | 0 | 0 |
 | 104 | [Joshua Paul](https://github.com/cybernerdie) <sub>&#64;cybernerdie</sub> | **259** | 230 | 4 | 0 | 0 |
-| 105 | [Dr Alban THIKA](https://github.com/albanthika) <sub>&#64;albanthika</sub> | **257** | 189 | 68 | 0 | 0 |
-| 106 | [Jonathan Camilleri Dimech](https://github.com/xmiq) <sub>&#64;xmiq</sub> | **253** | 251 | 0 | 0 | 0 |
-| 107 | [Stephanie Sammut](https://github.com/stephaniesamm) <sub>&#64;stephaniesamm</sub> | **253** | 208 | 19 | 8 | 17 |
-| 108 | [Mehmetasker](https://github.com/mehmetAsk3r) <sub>&#64;mehmetAsk3r</sub> | **250** | 228 | 10 | 1 | 0 |
-| 109 | [James Zammit](https://github.com/zammitjames) <sub>&#64;zammitjames</sub> | **247** | 166 | 74 | 5 | 1 |
-| 110 | [Michael Vella](https://github.com/michael-vella) <sub>&#64;michael-vella</sub> | **246** | 202 | 37 | 1 | 0 |
-| 111 | [Oskar Larsson Högfeldt](https://github.com/oskarlh) <sub>&#64;oskarlh</sub> | **246** | 175 | 47 | 0 | 19 |
+| 105 | [Oskar Larsson Högfeldt](https://github.com/oskarlh) <sub>&#64;oskarlh</sub> | **259** | 174 | 55 | 0 | 25 |
+| 106 | [Dr Alban THIKA](https://github.com/albanthika) <sub>&#64;albanthika</sub> | **257** | 189 | 68 | 0 | 0 |
+| 107 | [Jonathan Camilleri Dimech](https://github.com/xmiq) <sub>&#64;xmiq</sub> | **253** | 251 | 0 | 0 | 0 |
+| 108 | [Stephanie Sammut](https://github.com/stephaniesamm) <sub>&#64;stephaniesamm</sub> | **253** | 208 | 19 | 8 | 17 |
+| 109 | [Mehmetasker](https://github.com/mehmetAsk3r) <sub>&#64;mehmetAsk3r</sub> | **250** | 228 | 10 | 1 | 0 |
+| 110 | [James Zammit](https://github.com/zammitjames) <sub>&#64;zammitjames</sub> | **247** | 166 | 74 | 5 | 1 |
+| 111 | [Michael Vella](https://github.com/michael-vella) <sub>&#64;michael-vella</sub> | **246** | 202 | 37 | 1 | 0 |
 | 112 | [Sergio Muriana](https://github.com/smuriana) <sub>&#64;smuriana</sub> | **243** | 78 | 35 | 0 | 126 |
 | 113 | [Sai Kumar Peddireddy](https://github.com/sai-kumar-peddireddy) <sub>&#64;sai-kumar-peddireddy</sub> | **233** | 90 | 79 | 61 | 2 |
 | 114 | [IntelliSense](https://github.com/IntelliSenseIoT) <sub>&#64;IntelliSenseIoT</sub> | **225** | 225 | 0 | 0 | 0 |

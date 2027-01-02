@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mouredev"><img src="https://avatars.githubusercontent.com/u/17043402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouredev"><b>Brais Moure</b></a><br><sub>&#64;mouredev</sub></td>
-<td align="right"><b>38,419</b></td>
+<td align="right"><b>38,420</b></td>
 <td align="right">53</td>
 <td><sub>Building software with ♥ from Galicia (Spain) t…</sub></td>
 </tr>
@@ -927,9 +927,9 @@
 | 285 | [Alberto Ortega](https://github.com/a0rtega) <sub>&#64;a0rtega</sub> | **362** | 13 | <sub>Madrid, Spain</sub> |
 | 286 | [Jesús Arroyo Torrens](https://github.com/Jesus89) <sub>&#64;Jesus89</sub> | **358** | 74 | <sub>Madrid, Spain</sub> |
 | 287 | [Andros Fenollosa](https://github.com/tanrax) <sub>&#64;tanrax</sub> | **358** | 44 | <sub>Spain</sub> |
-| 288 | [Serudda](https://github.com/serudda) <sub>&#64;serudda</sub> | **356** | 42 | <sub>Barcelona, Spain</sub> |
+| 288 | [Serudda](https://github.com/serudda) <sub>&#64;serudda</sub> | **357** | 42 | <sub>Barcelona, Spain</sub> |
 | 289 | [vivirenremoto](https://github.com/vivirenremoto) <sub>&#64;vivirenremoto</sub> | **353** | 118 | <sub>Torroella de Montgri, Spain</sub> |
-| 290 | [Sr. Galán](https://github.com/15Galan) <sub>&#64;15Galan</sub> | **353** | 50 | <sub>Málaga, España</sub> |
+| 290 | [Sr. Galán](https://github.com/15Galan) <sub>&#64;15Galan</sub> | **353** | 51 | <sub>Málaga, España</sub> |
 | 291 | [Joe Gibson](https://github.com/gibsjose) <sub>&#64;gibsjose</sub> | **350** | 112 | <sub>València, Spain</sub> |
 | 292 | [Cesare de Cal](https://github.com/csr) <sub>&#64;csr</sub> | **349** | 113 | <sub>Málaga, Spain</sub> |
 | 293 | [José Pereda](https://github.com/jperedadnr) <sub>&#64;jperedadnr</sub> | **348** | 119 | <sub>Valladolid, Spain</sub> |
@@ -939,7 +939,7 @@
 | 297 | [Leonardo Lemos](https://github.com/mrlemoos) <sub>&#64;mrlemoos</sub> | **344** | 63 | <sub>Madrid 🇪🇸</sub> |
 | 298 | [David Gelpi Fleta](https://github.com/dfleta) <sub>&#64;dfleta</sub> | **343** | 101 | <sub>Vigo, Galicia</sub> |
 | 299 | [Yadox](https://github.com/yadox666) <sub>&#64;yadox666</sub> | **343** | 15 | <sub>Madrid</sub> |
-| 300 | [Iker García-Ferrero](https://github.com/ikergarcia1996) <sub>&#64;ikergarcia1996</sub> | **341** | 53 | <sub>Donostia - San Sebastián</sub> |
+| 300 | [Iker García-Ferrero](https://github.com/ikergarcia1996) <sub>&#64;ikergarcia1996</sub> | **342** | 53 | <sub>Donostia - San Sebastián</sub> |
 | 301 | [Tom Watson](https://github.com/tom-james-watson) <sub>&#64;tom-james-watson</sub> | **339** | 69 | <sub>Madrid, Spain</sub> |
 | 302 | [Miguel R.](https://github.com/d4t4s3c) <sub>&#64;d4t4s3c</sub> | **339** | 7 | <sub>Barcelona, Spain</sub> |
 | 303 | [Javier Segovia Córdoba](https://github.com/JavierSegoviaCordoba) <sub>&#64;JavierSegoviaCordoba</sub> | **338** | 112 | <sub>España</sub> |

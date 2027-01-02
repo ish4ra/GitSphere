@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/maxbyz"><img src="https://avatars.githubusercontent.com/u/13717208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxbyz"><b>Gkoran Stoilkovits</b></a><br><sub>&#64;maxbyz</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">1,528</td>
 <td><sub>Porto Heli, GREECE</sub></td>
 </tr>
@@ -452,36 +452,36 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">12</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">78</td>
+<td><sub>Greece Ελλαδα</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/pavlospt"><img src="https://avatars.githubusercontent.com/u/1070871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavlospt"><b>Pavlos-Petros Tournaris</b></a><br><sub>&#64;pavlospt</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">59</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">28,976</td>
-<td><sub>Greece</sub></td>
-</tr>
-<tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">78</td>
-<td><sub>Greece Ελλαδα</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/3ct0s"><img src="https://avatars.githubusercontent.com/u/74763463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3ct0s"><b>Dimitris Kalopisis</b></a><br><sub>&#64;3ct0s</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">30</td>
+<td><sub>Greece</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
+<td align="right"><b>324</b></td>
+<td align="right">28,982</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/wheremyfoodat"><img src="https://avatars.githubusercontent.com/u/44909372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wheremyfoodat"><b>wheremyfoodat</b></a><br><sub>&#64;wheremyfoodat</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">62</td>
+<td><sub>Greece</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/dimitrisraptis96"><img src="https://avatars.githubusercontent.com/u/24657754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimitrisraptis96"><b>Jim Raptis</b></a><br><sub>&#64;dimitrisraptis96</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">91</td>
 <td><sub>Thessaloniki</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/wheremyfoodat"><img src="https://avatars.githubusercontent.com/u/44909372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wheremyfoodat"><b>wheremyfoodat</b></a><br><sub>&#64;wheremyfoodat</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">62</td>
-<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/costashatz"><img src="https://avatars.githubusercontent.com/u/1283922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/costashatz"><b>Konstantinos Chatzilygeroudis</b></a><br><sub>&#64;costashatz</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">65</td>
 <td><sub>Patras, Greece</sub></td>
 </tr>
@@ -881,7 +881,7 @@
 | 247 | [Harry Kinigopoulos](https://github.com/HarryKing87) <sub>&#64;HarryKing87</sub> | **100** | 33 | <sub>Thessaloniki, Greece</sub> |
 | 248 | [Nikolas Psaroudakis](https://github.com/okinp) <sub>&#64;okinp</sub> | **99** | 104 | <sub>Greece</sub> |
 | 249 | [George Tsiolis](https://github.com/gtsiolis) <sub>&#64;gtsiolis</sub> | **99** | 49 | <sub>Athens, Greece</sub> |
-| 250 | [Christos Dukakis](https://github.com/chrisdukakis) <sub>&#64;chrisdukakis</sub> | **99** | 25 | <sub>Greece</sub> |
+| 250 | [Michalis Zabaras](https://github.com/mikezaby) <sub>&#64;mikezaby</sub> | **99** | 21 | <sub>Athens, Greece</sub> |
 
 </details>
 
@@ -890,55 +890,55 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Michalis Zabaras](https://github.com/mikezaby) <sub>&#64;mikezaby</sub> | **99** | 21 | <sub>Athens, Greece</sub> |
-| 252 | [Konstantinos Nikoloutsos](https://github.com/Nikoloutsos) <sub>&#64;Nikoloutsos</sub> | **98** | 89 | <sub>Athens, Greece</sub> |
+| 251 | [Konstantinos Nikoloutsos](https://github.com/Nikoloutsos) <sub>&#64;Nikoloutsos</sub> | **98** | 89 | <sub>Athens, Greece</sub> |
+| 252 | [Christos Dukakis](https://github.com/chrisdukakis) <sub>&#64;chrisdukakis</sub> | **98** | 25 | <sub>Greece</sub> |
 | 253 | [lianastavrou](https://github.com/lianastavrou) <sub>&#64;lianastavrou</sub> | **98** | 11 | <sub>Ioannina,Greece</sub> |
 | 254 | [Ilias Koukovinis](https://github.com/Koukobin) <sub>&#64;Koukobin</sub> | **98** | 1 | <sub>Greece</sub> |
 | 255 | [Panagiotis Drakatos](https://github.com/PanagiotisDrakatos) <sub>&#64;PanagiotisDrakatos</sub> | **97** | 34 | <sub>Greece</sub> |
-| 256 | [Panagiotis Papaemmanouil](https://github.com/papaemman) <sub>&#64;papaemman</sub> | **97** | 18 | <sub>Thessaloniki, Greece</sub> |
-| 257 | [Tasos Bekos](https://github.com/bekos) <sub>&#64;bekos</sub> | **97** | 9 | <sub>Greece</sub> |
+| 256 | [Tasos Bekos](https://github.com/bekos) <sub>&#64;bekos</sub> | **97** | 9 | <sub>Greece</sub> |
+| 257 | [Panagiotis Papaemmanouil](https://github.com/papaemman) <sub>&#64;papaemman</sub> | **96** | 18 | <sub>Thessaloniki, Greece</sub> |
 | 258 | [Nikolas Spiridakis](https://github.com/1nikolas) <sub>&#64;1nikolas</sub> | **96** | 16 | <sub>Heraklion, Greece</sub> |
 | 259 | [Antonios Tsolis](https://github.com/Alamot) <sub>&#64;Alamot</sub> | **96** | 13 | <sub>Greece</sub> |
 | 260 | [Tassos Koutsovassilis](https://github.com/tkouts) <sub>&#64;tkouts</sub> | **96** | 9 | <sub>Athens, Greece</sub> |
 | 261 | [Michael Dobekidis](https://github.com/netgfx) <sub>&#64;netgfx</sub> | **95** | 148 | <sub>Greece</sub> |
 | 262 | [Jonian Guveli](https://github.com/jonian) <sub>&#64;jonian</sub> | **95** | 36 | <sub>Athens, Greece</sub> |
 | 263 | [Vision](https://github.com/VisionR1) <sub>&#64;VisionR1</sub> | **95** | 29 | <sub>Greece</sub> |
-| 264 | [Giorgos Tsiftsis](https://github.com/chief) <sub>&#64;chief</sub> | **95** | 16 | <sub>Athens, Greece</sub> |
-| 265 | [Pantelis Peslis](https://github.com/pespantelis) <sub>&#64;pespantelis</sub> | **95** | 13 | <sub>Athens, Greece</sub> |
-| 266 | [Tilemachos Zoitsas](https://github.com/tilemachoscfu) <sub>&#64;tilemachoscfu</sub> | **94** | 21 | <sub>Athens,Greece</sub> |
+| 264 | [Tilemachos Zoitsas](https://github.com/tilemachoscfu) <sub>&#64;tilemachoscfu</sub> | **95** | 21 | <sub>Athens,Greece</sub> |
+| 265 | [Giorgos Tsiftsis](https://github.com/chief) <sub>&#64;chief</sub> | **95** | 16 | <sub>Athens, Greece</sub> |
+| 266 | [Pantelis Peslis](https://github.com/pespantelis) <sub>&#64;pespantelis</sub> | **95** | 13 | <sub>Athens, Greece</sub> |
 | 267 | [Stefanos Stefanidis](https://github.com/calmsacibis995) <sub>&#64;calmsacibis995</sub> | **93** | 160 | <sub>Thessaloniki, Greece</sub> |
 | 268 | [Ioannis Anifantakis](https://github.com/ioannisa) <sub>&#64;ioannisa</sub> | **93** | 77 | <sub>Heraklion, Crete, Greece</sub> |
 | 269 | [Noel Koutlis](https://github.com/noelkoutlis) <sub>&#64;noelkoutlis</sub> | **93** | 15 | <sub>Athens, Greece</sub> |
-| 270 | [Petros Bountis](https://github.com/petrosbountis) <sub>&#64;petrosbountis</sub> | **93** | 0 | <sub>Athens, Greece</sub> |
-| 271 | [Alexandros Peteinaris](https://github.com/AlexPeti) <sub>&#64;AlexPeti</sub> | **92** | 18 | <sub>Athens, Greece</sub> |
+| 270 | [Alexandros Peteinaris](https://github.com/AlexPeti) <sub>&#64;AlexPeti</sub> | **92** | 18 | <sub>Athens, Greece</sub> |
+| 271 | [Alkis Georgopoulos](https://github.com/alkisg) <sub>&#64;alkisg</sub> | **92** | 15 | <sub>Greece</sub> |
 | 272 | [Mr. Φίλιππος](https://github.com/d3vilh) <sub>&#64;d3vilh</sub> | **92** | 0 | <sub>Grece</sub> |
-| 273 | [Ioannis Cherouvim](https://github.com/cherouvim) <sub>&#64;cherouvim</sub> | **91** | 129 | <sub>Athens, Greece</sub> |
-| 274 | [Charalampos Karypidis](https://github.com/xabikos) <sub>&#64;xabikos</sub> | **91** | 26 | <sub>Greece</sub> |
-| 275 | [Manos Tsardoulias](https://github.com/etsardou) <sub>&#64;etsardou</sub> | **91** | 22 | <sub>Thessaloniki, Greece</sub> |
-| 276 | [Alkis Georgopoulos](https://github.com/alkisg) <sub>&#64;alkisg</sub> | **91** | 15 | <sub>Greece</sub> |
-| 277 | [Giorgos Paraskevopoulos](https://github.com/georgepar) <sub>&#64;georgepar</sub> | **90** | 105 | <sub>Athens, Greece</sub> |
-| 278 | [Dimitrios Michail](https://github.com/d-michail) <sub>&#64;d-michail</sub> | **90** | 29 | <sub>Athens, Greece</sub> |
-| 279 | [Eleftherios Kosmas](https://github.com/elkos) <sub>&#64;elkos</sub> | **90** | 16 | <sub>Athens, Greece</sub> |
-| 280 | [Andreas Karabetian](https://github.com/adreaskar) <sub>&#64;adreaskar</sub> | **90** | 9 | <sub>Greece</sub> |
-| 281 | [Georgios Soloupis](https://github.com/farmaker47) <sub>&#64;farmaker47</sub> | **89** | 109 | <sub>Greece</sub> |
-| 282 | [DaRk&#95;dOg](https://github.com/boubounokefalos) <sub>&#64;boubounokefalos</sub> | **89** | 12 | <sub>Greece</sub> |
-| 283 | [Stelios Elaiotrivaris](https://github.com/Vivecstel) <sub>&#64;Vivecstel</sub> | **89** | 9 | <sub>Athens Greece</sub> |
-| 284 | [Aggis Panagiotis](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **89** | 7 | <sub>Kavala, Greece</sub> |
-| 285 | [George Prokopakis](https://github.com/gprok) <sub>&#64;gprok</sub> | **88** | 44 | <sub>Athens, Greece</sub> |
-| 286 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **88** | 37 | <sub>Athens, Greece</sub> |
-| 287 | [Tasos Latsas](https://github.com/tlatsas) <sub>&#64;tlatsas</sub> | **87** | 87 | <sub>Greece</sub> |
-| 288 | [DamMarin](https://github.com/DamMarin) <sub>&#64;DamMarin</sub> | **87** | 27 | <sub>Athens, Greece</sub> |
-| 289 | [Damian](https://github.com/dk-raw) <sub>&#64;dk-raw</sub> | **86** | 55 | <sub>Greece</sub> |
-| 290 | [Michael Constantine Dimopoulos](https://github.com/MichaelDim02) <sub>&#64;MichaelDim02</sub> | **86** | 55 | <sub>Thessaloniki, Greece</sub> |
-| 291 | [Burak Tamtürk](https://github.com/buraktamturk) <sub>&#64;buraktamturk</sub> | **86** | 38 | <sub>Thessaloniki, Greece</sub> |
-| 292 | [Christos Porios](https://github.com/christosporios) <sub>&#64;christosporios</sub> | **86** | 23 | <sub>Athens, Greece</sub> |
-| 293 | [John Zarogiannis](https://github.com/johnzaro) <sub>&#64;johnzaro</sub> | **86** | 7 | <sub>Athens, Greece</sub> |
-| 294 | [George Litos](https://github.com/glls) <sub>&#64;glls</sub> | **85** | 70 | <sub>Greece</sub> |
-| 295 | [Dimos Botsaris](https://github.com/eldimious) <sub>&#64;eldimious</sub> | **85** | 25 | <sub>Greece</sub> |
-| 296 | [frizchar](https://github.com/frizchar) <sub>&#64;frizchar</sub> | **85** | 22 | <sub>Athens, Greece</sub> |
+| 273 | [Petros Bountis](https://github.com/petrosbountis) <sub>&#64;petrosbountis</sub> | **92** | 0 | <sub>Athens, Greece</sub> |
+| 274 | [Ioannis Cherouvim](https://github.com/cherouvim) <sub>&#64;cherouvim</sub> | **91** | 129 | <sub>Athens, Greece</sub> |
+| 275 | [Charalampos Karypidis](https://github.com/xabikos) <sub>&#64;xabikos</sub> | **91** | 26 | <sub>Greece</sub> |
+| 276 | [Christos Porios](https://github.com/christosporios) <sub>&#64;christosporios</sub> | **91** | 23 | <sub>Athens, Greece</sub> |
+| 277 | [Manos Tsardoulias](https://github.com/etsardou) <sub>&#64;etsardou</sub> | **91** | 22 | <sub>Thessaloniki, Greece</sub> |
+| 278 | [Giorgos Paraskevopoulos](https://github.com/georgepar) <sub>&#64;georgepar</sub> | **90** | 105 | <sub>Athens, Greece</sub> |
+| 279 | [Dimitrios Michail](https://github.com/d-michail) <sub>&#64;d-michail</sub> | **90** | 29 | <sub>Athens, Greece</sub> |
+| 280 | [Eleftherios Kosmas](https://github.com/elkos) <sub>&#64;elkos</sub> | **90** | 16 | <sub>Athens, Greece</sub> |
+| 281 | [Andreas Karabetian](https://github.com/adreaskar) <sub>&#64;adreaskar</sub> | **90** | 9 | <sub>Greece</sub> |
+| 282 | [Aggis Panagiotis](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **90** | 7 | <sub>Kavala, Greece</sub> |
+| 283 | [Georgios Soloupis](https://github.com/farmaker47) <sub>&#64;farmaker47</sub> | **89** | 109 | <sub>Greece</sub> |
+| 284 | [DaRk&#95;dOg](https://github.com/boubounokefalos) <sub>&#64;boubounokefalos</sub> | **89** | 12 | <sub>Greece</sub> |
+| 285 | [Stelios Elaiotrivaris](https://github.com/Vivecstel) <sub>&#64;Vivecstel</sub> | **89** | 9 | <sub>Athens Greece</sub> |
+| 286 | [George Prokopakis](https://github.com/gprok) <sub>&#64;gprok</sub> | **88** | 44 | <sub>Athens, Greece</sub> |
+| 287 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **88** | 37 | <sub>Athens, Greece</sub> |
+| 288 | [Tasos Latsas](https://github.com/tlatsas) <sub>&#64;tlatsas</sub> | **87** | 87 | <sub>Greece</sub> |
+| 289 | [DamMarin](https://github.com/DamMarin) <sub>&#64;DamMarin</sub> | **87** | 27 | <sub>Athens, Greece</sub> |
+| 290 | [Damian](https://github.com/dk-raw) <sub>&#64;dk-raw</sub> | **86** | 55 | <sub>Greece</sub> |
+| 291 | [Michael Constantine Dimopoulos](https://github.com/MichaelDim02) <sub>&#64;MichaelDim02</sub> | **86** | 55 | <sub>Thessaloniki, Greece</sub> |
+| 292 | [Burak Tamtürk](https://github.com/buraktamturk) <sub>&#64;buraktamturk</sub> | **86** | 38 | <sub>Thessaloniki, Greece</sub> |
+| 293 | [frizchar](https://github.com/frizchar) <sub>&#64;frizchar</sub> | **86** | 22 | <sub>Athens, Greece</sub> |
+| 294 | [John Zarogiannis](https://github.com/johnzaro) <sub>&#64;johnzaro</sub> | **86** | 7 | <sub>Athens, Greece</sub> |
+| 295 | [George Litos](https://github.com/glls) <sub>&#64;glls</sub> | **85** | 70 | <sub>Greece</sub> |
+| 296 | [Dimos Botsaris](https://github.com/eldimious) <sub>&#64;eldimious</sub> | **85** | 25 | <sub>Greece</sub> |
 | 297 | [Thanos Giannopoulos](https://github.com/thanosgn) <sub>&#64;thanosgn</sub> | **85** | 14 | <sub>Athens, Greece</sub> |
 | 298 | [Chris Papadopoulos](https://github.com/Papadope-zz) <sub>&#64;Papadope-zz</sub> | **84** | 393 | <sub>Thessaloniki, Greece</sub> |
-| 299 | [Christos Vasilakis](https://github.com/cvasilak) <sub>&#64;cvasilak</sub> | **84** | 191 | <sub>Greece</sub> |
+| 299 | [Christos Vasilakis](https://github.com/cvasilak) <sub>&#64;cvasilak</sub> | **84** | 193 | <sub>Greece</sub> |
 | 300 | [Petros Demetrakopoulos](https://github.com/petrosDemetrakopoulos) <sub>&#64;petrosDemetrakopoulos</sub> | **84** | 63 | <sub>Athens, Greece</sub> |
 | 301 | [stavros vagionitis](https://github.com/svagionitis) <sub>&#64;svagionitis</sub> | **84** | 60 | <sub>Athens, Greece</sub> |
 | 302 | [Dimitrios Ntempos](https://github.com/ntemposd) <sub>&#64;ntemposd</sub> | **84** | 20 | <sub>Thessaloniki, Greece</sub> |
@@ -961,22 +961,22 @@
 | 319 | [nasser](https://github.com/nasservb) <sub>&#64;nasservb</sub> | **81** | 31 | <sub>Greece</sub> |
 | 320 | [Apostolis Taxidaridis](https://github.com/apostoiis) <sub>&#64;apostoiis</sub> | **81** | 30 | <sub>Athens, Greece</sub> |
 | 321 | [Xenofon Spafaridis](https://github.com/nohponex) <sub>&#64;nohponex</sub> | **81** | 25 | <sub>Greece</sub> |
-| 322 | [Eren KECHAGIA](https://github.com/Erenk1412) <sub>&#64;Erenk1412</sub> | **81** | 5 | <sub>Bursa/Turkey &amp; Xanthi/Greece</sub> |
-| 323 | [Anastasios Antoniadis](https://github.com/anantoni) <sub>&#64;anantoni</sub> | **80** | 61 | <sub>Athens, Greece</sub> |
-| 324 | [Georgios Gkagkloidis](https://github.com/gkagklo) <sub>&#64;gkagklo</sub> | **80** | 16 | <sub>Greece, Thessaloniki</sub> |
-| 325 | [Thanos Tagaris](https://github.com/djib2011) <sub>&#64;djib2011</sub> | **80** | 15 | <sub>Greece</sub> |
-| 326 | [Nik Tsekouras](https://github.com/ntsekouras) <sub>&#64;ntsekouras</sub> | **80** | 13 | <sub>Volos, Greece</sub> |
-| 327 | [Lefteris &#64;SomniusX](https://github.com/Somnius) <sub>&#64;Somnius</sub> | **79** | 64 | <sub>Greece</sub> |
-| 328 | [Vasilis Charalampakis](https://github.com/charbgr) <sub>&#64;charbgr</sub> | **79** | 43 | <sub>Athens, Greece</sub> |
-| 329 | [Έλλεν Εμίλια Άννα Τζαϊλου](https://github.com/fogti) <sub>&#64;fogti</sub> | **79** | 38 | <sub>Θεσσαλονίκη, Greece</sub> |
-| 330 | [Dimitris Papaevagelou](https://github.com/andefined) <sub>&#64;andefined</sub> | **79** | 33 | <sub>Greece</sub> |
-| 331 | [dimlev](https://github.com/dimlev) <sub>&#64;dimlev</sub> | **79** | 24 | <sub>Greece</sub> |
-| 332 | [Grigorios Ladas](https://github.com/Griglad) <sub>&#64;Griglad</sub> | **79** | 20 | <sub>Greece</sub> |
-| 333 | [NikosGialitsis](https://github.com/NikolasGialitsis) <sub>&#64;NikolasGialitsis</sub> | **79** | 2 | <sub>Athens,Greece</sub> |
-| 334 | [drazioti](https://github.com/drazioti) <sub>&#64;drazioti</sub> | **78** | 92 | <sub>Thessaloniki, Greece</sub> |
-| 335 | [Nikos Dimitrakopoulos](https://github.com/nikosd) <sub>&#64;nikosd</sub> | **78** | 32 | <sub>Athens, Greece</sub> |
-| 336 | [Thodoris Kouleris](https://github.com/tkouleris) <sub>&#64;tkouleris</sub> | **78** | 32 | <sub>Athens, Greece</sub> |
-| 337 | [Maria Kechagia](https://github.com/mkechagia) <sub>&#64;mkechagia</sub> | **78** | 20 | <sub>Athens, Greece</sub> |
+| 322 | [Anastasios Antoniadis](https://github.com/anantoni) <sub>&#64;anantoni</sub> | **80** | 61 | <sub>Athens, Greece</sub> |
+| 323 | [Thanos Tagaris](https://github.com/djib2011) <sub>&#64;djib2011</sub> | **80** | 15 | <sub>Greece</sub> |
+| 324 | [Nik Tsekouras](https://github.com/ntsekouras) <sub>&#64;ntsekouras</sub> | **80** | 13 | <sub>Volos, Greece</sub> |
+| 325 | [Eren KECHAGIA](https://github.com/Erenk1412) <sub>&#64;Erenk1412</sub> | **80** | 5 | <sub>Bursa/Turkey &amp; Xanthi/Greece</sub> |
+| 326 | [Lefteris &#64;SomniusX](https://github.com/Somnius) <sub>&#64;Somnius</sub> | **79** | 64 | <sub>Greece</sub> |
+| 327 | [Vasilis Charalampakis](https://github.com/charbgr) <sub>&#64;charbgr</sub> | **79** | 43 | <sub>Athens, Greece</sub> |
+| 328 | [Έλλεν Εμίλια Άννα Τζαϊλου](https://github.com/fogti) <sub>&#64;fogti</sub> | **79** | 38 | <sub>Θεσσαλονίκη, Greece</sub> |
+| 329 | [Dimitris Papaevagelou](https://github.com/andefined) <sub>&#64;andefined</sub> | **79** | 33 | <sub>Greece</sub> |
+| 330 | [dimlev](https://github.com/dimlev) <sub>&#64;dimlev</sub> | **79** | 24 | <sub>Greece</sub> |
+| 331 | [Grigorios Ladas](https://github.com/Griglad) <sub>&#64;Griglad</sub> | **79** | 20 | <sub>Greece</sub> |
+| 332 | [NikosGialitsis](https://github.com/NikolasGialitsis) <sub>&#64;NikolasGialitsis</sub> | **79** | 2 | <sub>Athens,Greece</sub> |
+| 333 | [drazioti](https://github.com/drazioti) <sub>&#64;drazioti</sub> | **78** | 92 | <sub>Thessaloniki, Greece</sub> |
+| 334 | [Nikos Dimitrakopoulos](https://github.com/nikosd) <sub>&#64;nikosd</sub> | **78** | 32 | <sub>Athens, Greece</sub> |
+| 335 | [Thodoris Kouleris](https://github.com/tkouleris) <sub>&#64;tkouleris</sub> | **78** | 32 | <sub>Athens, Greece</sub> |
+| 336 | [Maria Kechagia](https://github.com/mkechagia) <sub>&#64;mkechagia</sub> | **78** | 20 | <sub>Athens, Greece</sub> |
+| 337 | [Chris Kechagias](https://github.com/chris-kechagias) <sub>&#64;chris-kechagias</sub> | **78** | 6 | <sub>Thessaloniki, Greece</sub> |
 | 338 | [Marios Kanaris](https://github.com/marioskanaris) <sub>&#64;marioskanaris</sub> | **78** | 5 | <sub>Athens, Greece</sub> |
 | 339 | [Evangelos Barakos](https://github.com/ebarakos) <sub>&#64;ebarakos</sub> | **77** | 31 | <sub>Greece</sub> |
 | 340 | [Mpampis Kostas](https://github.com/charkost) <sub>&#64;charkost</sub> | **77** | 21 | <sub>Athens, Greece</sub> |
@@ -988,92 +988,92 @@
 | 346 | [Konstantinos Giantsios](https://github.com/CoGian) <sub>&#64;CoGian</sub> | **76** | 41 | <sub>Thessaloniki, Greece</sub> |
 | 347 | [Kosmas Tsiakas](https://github.com/kosmastsk) <sub>&#64;kosmastsk</sub> | **76** | 41 | <sub>Thessaloniki, Greece</sub> |
 | 348 | [Christos Pontikis](https://github.com/pontikis) <sub>&#64;pontikis</sub> | **76** | 30 | <sub>Athens, Greece</sub> |
-| 349 | [Chris Kechagias](https://github.com/chris-kechagias) <sub>&#64;chris-kechagias</sub> | **76** | 6 | <sub>Thessaloniki, Greece</sub> |
-| 350 | [Stefanos](https://github.com/StefanosStefanidis93) <sub>&#64;StefanosStefanidis93</sub> | **76** | 6 | <sub>Thessaloniki, Greece</sub> |
-| 351 | [Nick A. Haralampopoulos](https://github.com/macnick) <sub>&#64;macnick</sub> | **75** | 74 | <sub>Athens, Greece</sub> |
-| 352 | [Adonis Kakoulidis](https://github.com/varemenos) <sub>&#64;varemenos</sub> | **75** | 58 | <sub>Thessaloniki</sub> |
-| 353 | [Eva Giannatou](https://github.com/evagian) <sub>&#64;evagian</sub> | **75** | 54 | <sub>Greece</sub> |
-| 354 | [George Theofilis](https://github.com/theofilis) <sub>&#64;theofilis</sub> | **75** | 50 | <sub>Athens, Greece</sub> |
-| 355 | [Apostolos Tsakpinis](https://github.com/apostolos) <sub>&#64;apostolos</sub> | **75** | 20 | <sub>Athens, Greece</sub> |
-| 356 | [Ioannis Tsiakkas](https://github.com/keybraker) <sub>&#64;keybraker</sub> | **75** | 13 | <sub>Greece</sub> |
-| 357 | [Nikolaos Tsaousis](https://github.com/tsanikgr) <sub>&#64;tsanikgr</sub> | **75** | 13 | <sub>Greece</sub> |
-| 358 | [Argyro Sioziou](https://github.com/Argyro-Sioziou) <sub>&#64;Argyro-Sioziou</sub> | **75** | 11 | <sub>Athens, Greece</sub> |
-| 359 | [Dimitris Karakasilis](https://github.com/jimmykarily) <sub>&#64;jimmykarily</sub> | **74** | 121 | <sub>Greece</sub> |
-| 360 | [Kyriakos Chatzidimitriou](https://github.com/kyrcha) <sub>&#64;kyrcha</sub> | **74** | 110 | <sub>Thessaloniki, Greece</sub> |
-| 361 | [Marios Fakiolas](https://github.com/fakiolinho) <sub>&#64;fakiolinho</sub> | **74** | 77 | <sub>Greece</sub> |
-| 362 | [Chris Ziogas](https://github.com/ziogaschr) <sub>&#64;ziogaschr</sub> | **74** | 77 | <sub>Larissa, Greece</sub> |
-| 363 | [Spyros-Panagiotis](https://github.com/SpyrosLefkaditis) <sub>&#64;SpyrosLefkaditis</sub> | **74** | 4 | <sub>Greece</sub> |
-| 364 | [George Liontos](https://github.com/GeorgeLS) <sub>&#64;GeorgeLS</sub> | **73** | 70 | <sub>Greece</sub> |
-| 365 | [George Karanikolas](https://github.com/SeijinD) <sub>&#64;SeijinD</sub> | **73** | 61 | <sub>Thessaloniki, Greece</sub> |
-| 366 | [John Pavlopoulos](https://github.com/ipavlopoulos) <sub>&#64;ipavlopoulos</sub> | **73** | 58 | <sub>Athens, Greece</sub> |
-| 367 | [Themis Papameletiou](https://github.com/themicp) <sub>&#64;themicp</sub> | **73** | 55 | <sub>Athens, Greece</sub> |
-| 368 | [Kapendev](https://github.com/Kapendev) <sub>&#64;Kapendev</sub> | **73** | 49 | <sub>Greece</sub> |
-| 369 | [Armin Amiri Nasab](https://github.com/arminamirinasab) <sub>&#64;arminamirinasab</sub> | **73** | 25 | <sub>Patras, Greece</sub> |
-| 370 | [Nikos Sklavounos](https://github.com/NickSklA) <sub>&#64;NickSklA</sub> | **73** | 8 | <sub>Greece, Athens</sub> |
-| 371 | [George Papadakis](https://github.com/phaistonian) <sub>&#64;phaistonian</sub> | **72** | 107 | <sub>Crete, Greece</sub> |
-| 372 | [Tasos Kleisas](https://github.com/tkleisas) <sub>&#64;tkleisas</sub> | **72** | 75 | <sub>Kalamata, Greece</sub> |
-| 373 | [Fotis Alexandrou](https://github.com/falexandrou) <sub>&#64;falexandrou</sub> | **72** | 68 | <sub>Greece</sub> |
-| 374 | [Panos Papadopoulos](https://github.com/PanosJee) <sub>&#64;PanosJee</sub> | **72** | 32 | <sub>Athens, Greece</sub> |
-| 375 | [Panagiotis Englezos](https://github.com/penglezos) <sub>&#64;penglezos</sub> | **72** | 26 | <sub>Greece</sub> |
-| 376 | [Antigoni M. Founta](https://github.com/AndyFou) <sub>&#64;AndyFou</sub> | **72** | 16 | <sub>Thessaloniki, Greece</sub> |
-| 377 | [Dimitris Poulopoulos](https://github.com/dpoulopoulos) <sub>&#64;dpoulopoulos</sub> | **71** | 35 | <sub>Athens, Greece</sub> |
-| 378 | [Ioannis Zapantis](https://github.com/tech-gian) <sub>&#64;tech-gian</sub> | **71** | 35 | <sub>Athens, Greece</sub> |
-| 379 | [Dimitris Krestos](https://github.com/vdw) <sub>&#64;vdw</sub> | **71** | 26 | <sub>Athens, Greece</sub> |
-| 380 | [Nik](https://github.com/NikV2) <sub>&#64;NikV2</sub> | **71** | 21 | <sub>Greece</sub> |
-| 381 | [Vasilis](https://github.com/vasloui) <sub>&#64;vasloui</sub> | **71** | 10 | <sub>Greece</sub> |
-| 382 | [Stratos Karafotis](https://github.com/stratosk) <sub>&#64;stratosk</sub> | **71** | 9 | <sub>Thessaloniki, Greece</sub> |
-| 383 | [Dimitris Lamprinos](https://github.com/pkakelas) <sub>&#64;pkakelas</sub> | **70** | 80 | <sub>Athens, Greece</sub> |
-| 384 | [Faidon Liambotis](https://github.com/paravoid) <sub>&#64;paravoid</sub> | **70** | 58 | <sub>Athens, Greece</sub> |
-| 385 | [Yiannis Tsiouris](https://github.com/yiannist) <sub>&#64;yiannist</sub> | **70** | 21 | <sub>Athens, Greece</sub> |
-| 386 | [Alexis Spiliotopoulos](https://github.com/aspil) <sub>&#64;aspil</sub> | **70** | 13 | <sub>Athens, Greece</sub> |
-| 387 | [Alexander](https://github.com/ac-webdesign) <sub>&#64;ac-webdesign</sub> | **69** | 38 | <sub>Greece</sub> |
-| 388 | [Lefteris Loukas](https://github.com/lefterisloukas) <sub>&#64;lefterisloukas</sub> | **69** | 30 | <sub>Greece</sub> |
-| 389 | [Konstantinos Fokeas](https://github.com/KonstantinosF) <sub>&#64;KonstantinosF</sub> | **69** | 29 | <sub>Athens - Greece</sub> |
-| 390 | [Nick D.](https://github.com/broxiegar) <sub>&#64;broxiegar</sub> | **69** | 18 | <sub>Athens, Greece</sub> |
-| 391 | [Manos Stamatakis](https://github.com/Stamanos) <sub>&#64;Stamanos</sub> | **69** | 13 | <sub>Athens , Greece</sub> |
-| 392 | [Jason Manesis](https://github.com/jasonmanesis) <sub>&#64;jasonmanesis</sub> | **69** | 6 | <sub>Athens, Greece</sub> |
-| 393 | [Georgios Migdos](https://github.com/cyberpython) <sub>&#64;cyberpython</sub> | **68** | 69 | <sub>Athens, Greece</sub> |
-| 394 | [Anna Kavvada](https://github.com/AriannaK97) <sub>&#64;AriannaK97</sub> | **68** | 26 | <sub>Athens, Greece</sub> |
-| 395 | [Nikos Gk](https://github.com/ngkogkos) <sub>&#64;ngkogkos</sub> | **68** | 22 | <sub>Greece</sub> |
-| 396 | [Gerasimos Tsiamalos](https://github.com/tsiger) <sub>&#64;tsiger</sub> | **68** | 6 | <sub>Athens, Greece</sub> |
-| 397 | [Olibia Tsati](https://github.com/olibia) <sub>&#64;olibia</sub> | **68** | 5 | <sub>Athens, Greece</sub> |
-| 398 | [Rakeden](https://github.com/rakeden) <sub>&#64;rakeden</sub> | **68** | 3 | <sub>Greece</sub> |
-| 399 | [Jesse Jafa](https://github.com/awareness481) <sub>&#64;awareness481</sub> | **67** | 132 | <sub>Greece</sub> |
-| 400 | [Ioannis Kyranis](https://github.com/ikiranis) <sub>&#64;ikiranis</sub> | **67** | 93 | <sub>Ptolemaida, Greece</sub> |
-| 401 | [Omer CHATZI ALI](https://github.com/Omer1977) <sub>&#64;Omer1977</sub> | **67** | 48 | <sub>Komotini, Greece</sub> |
-| 402 | [Harry Kalogirou](https://github.com/harkal) <sub>&#64;harkal</sub> | **67** | 41 | <sub>Larissa, Greece</sub> |
-| 403 | [Vasilis Kiriakopoulos](https://github.com/MediaBilly) <sub>&#64;MediaBilly</sub> | **67** | 29 | <sub>Athens, Greece</sub> |
-| 404 | [Konstantinos Skianis](https://github.com/y3nk0) <sub>&#64;y3nk0</sub> | **67** | 29 | <sub>Athens, Greece</sub> |
-| 405 | [Megaklis Vasilakis](https://github.com/momegas) <sub>&#64;momegas</sub> | **67** | 21 | <sub>Athens, Greece</sub> |
+| 349 | [Nick A. Haralampopoulos](https://github.com/macnick) <sub>&#64;macnick</sub> | **75** | 74 | <sub>Athens, Greece</sub> |
+| 350 | [Adonis Kakoulidis](https://github.com/varemenos) <sub>&#64;varemenos</sub> | **75** | 58 | <sub>Thessaloniki</sub> |
+| 351 | [Eva Giannatou](https://github.com/evagian) <sub>&#64;evagian</sub> | **75** | 54 | <sub>Greece</sub> |
+| 352 | [George Theofilis](https://github.com/theofilis) <sub>&#64;theofilis</sub> | **75** | 50 | <sub>Athens, Greece</sub> |
+| 353 | [Georgios Gkagkloidis](https://github.com/gkagklo) <sub>&#64;gkagklo</sub> | **75** | 16 | <sub>Greece, Thessaloniki</sub> |
+| 354 | [Ioannis Tsiakkas](https://github.com/keybraker) <sub>&#64;keybraker</sub> | **75** | 13 | <sub>Greece</sub> |
+| 355 | [Nikolaos Tsaousis](https://github.com/tsanikgr) <sub>&#64;tsanikgr</sub> | **75** | 13 | <sub>Greece</sub> |
+| 356 | [Argyro Sioziou](https://github.com/Argyro-Sioziou) <sub>&#64;Argyro-Sioziou</sub> | **75** | 11 | <sub>Athens, Greece</sub> |
+| 357 | [Dimitris Karakasilis](https://github.com/jimmykarily) <sub>&#64;jimmykarily</sub> | **74** | 121 | <sub>Greece</sub> |
+| 358 | [Kyriakos Chatzidimitriou](https://github.com/kyrcha) <sub>&#64;kyrcha</sub> | **74** | 110 | <sub>Thessaloniki, Greece</sub> |
+| 359 | [Marios Fakiolas](https://github.com/fakiolinho) <sub>&#64;fakiolinho</sub> | **74** | 77 | <sub>Greece</sub> |
+| 360 | [Chris Ziogas](https://github.com/ziogaschr) <sub>&#64;ziogaschr</sub> | **74** | 77 | <sub>Larissa, Greece</sub> |
+| 361 | [Apostolos Tsakpinis](https://github.com/apostolos) <sub>&#64;apostolos</sub> | **74** | 20 | <sub>Athens, Greece</sub> |
+| 362 | [Spyros-Panagiotis](https://github.com/SpyrosLefkaditis) <sub>&#64;SpyrosLefkaditis</sub> | **74** | 4 | <sub>Greece</sub> |
+| 363 | [George Liontos](https://github.com/GeorgeLS) <sub>&#64;GeorgeLS</sub> | **73** | 70 | <sub>Greece</sub> |
+| 364 | [George Karanikolas](https://github.com/SeijinD) <sub>&#64;SeijinD</sub> | **73** | 61 | <sub>Thessaloniki, Greece</sub> |
+| 365 | [John Pavlopoulos](https://github.com/ipavlopoulos) <sub>&#64;ipavlopoulos</sub> | **73** | 58 | <sub>Athens, Greece</sub> |
+| 366 | [Themis Papameletiou](https://github.com/themicp) <sub>&#64;themicp</sub> | **73** | 55 | <sub>Athens, Greece</sub> |
+| 367 | [Kapendev](https://github.com/Kapendev) <sub>&#64;Kapendev</sub> | **73** | 49 | <sub>Greece</sub> |
+| 368 | [Armin Amiri Nasab](https://github.com/arminamirinasab) <sub>&#64;arminamirinasab</sub> | **73** | 25 | <sub>Patras, Greece</sub> |
+| 369 | [Nikos Sklavounos](https://github.com/NickSklA) <sub>&#64;NickSklA</sub> | **73** | 8 | <sub>Greece, Athens</sub> |
+| 370 | [George Papadakis](https://github.com/phaistonian) <sub>&#64;phaistonian</sub> | **72** | 107 | <sub>Crete, Greece</sub> |
+| 371 | [Tasos Kleisas](https://github.com/tkleisas) <sub>&#64;tkleisas</sub> | **72** | 75 | <sub>Kalamata, Greece</sub> |
+| 372 | [Fotis Alexandrou](https://github.com/falexandrou) <sub>&#64;falexandrou</sub> | **72** | 68 | <sub>Greece</sub> |
+| 373 | [Panos Papadopoulos](https://github.com/PanosJee) <sub>&#64;PanosJee</sub> | **72** | 32 | <sub>Athens, Greece</sub> |
+| 374 | [Panagiotis Englezos](https://github.com/penglezos) <sub>&#64;penglezos</sub> | **72** | 26 | <sub>Greece</sub> |
+| 375 | [Antigoni M. Founta](https://github.com/AndyFou) <sub>&#64;AndyFou</sub> | **72** | 16 | <sub>Thessaloniki, Greece</sub> |
+| 376 | [Dimitris Poulopoulos](https://github.com/dpoulopoulos) <sub>&#64;dpoulopoulos</sub> | **71** | 35 | <sub>Athens, Greece</sub> |
+| 377 | [Ioannis Zapantis](https://github.com/tech-gian) <sub>&#64;tech-gian</sub> | **71** | 35 | <sub>Athens, Greece</sub> |
+| 378 | [Dimitris Krestos](https://github.com/vdw) <sub>&#64;vdw</sub> | **71** | 26 | <sub>Athens, Greece</sub> |
+| 379 | [Nik](https://github.com/NikV2) <sub>&#64;NikV2</sub> | **71** | 21 | <sub>Greece</sub> |
+| 380 | [Vasilis](https://github.com/vasloui) <sub>&#64;vasloui</sub> | **71** | 10 | <sub>Greece</sub> |
+| 381 | [Stratos Karafotis](https://github.com/stratosk) <sub>&#64;stratosk</sub> | **71** | 9 | <sub>Thessaloniki, Greece</sub> |
+| 382 | [Dimitris Lamprinos](https://github.com/pkakelas) <sub>&#64;pkakelas</sub> | **70** | 80 | <sub>Athens, Greece</sub> |
+| 383 | [Faidon Liambotis](https://github.com/paravoid) <sub>&#64;paravoid</sub> | **70** | 58 | <sub>Athens, Greece</sub> |
+| 384 | [Yiannis Tsiouris](https://github.com/yiannist) <sub>&#64;yiannist</sub> | **70** | 21 | <sub>Athens, Greece</sub> |
+| 385 | [Alexis Spiliotopoulos](https://github.com/aspil) <sub>&#64;aspil</sub> | **70** | 13 | <sub>Athens, Greece</sub> |
+| 386 | [Alexander](https://github.com/ac-webdesign) <sub>&#64;ac-webdesign</sub> | **69** | 38 | <sub>Greece</sub> |
+| 387 | [Lefteris Loukas](https://github.com/lefterisloukas) <sub>&#64;lefterisloukas</sub> | **69** | 30 | <sub>Greece</sub> |
+| 388 | [Konstantinos Fokeas](https://github.com/KonstantinosF) <sub>&#64;KonstantinosF</sub> | **69** | 29 | <sub>Athens - Greece</sub> |
+| 389 | [Nick D.](https://github.com/broxiegar) <sub>&#64;broxiegar</sub> | **69** | 18 | <sub>Athens, Greece</sub> |
+| 390 | [Manos Stamatakis](https://github.com/Stamanos) <sub>&#64;Stamanos</sub> | **69** | 13 | <sub>Athens , Greece</sub> |
+| 391 | [Jason Manesis](https://github.com/jasonmanesis) <sub>&#64;jasonmanesis</sub> | **69** | 6 | <sub>Athens, Greece</sub> |
+| 392 | [Georgios Migdos](https://github.com/cyberpython) <sub>&#64;cyberpython</sub> | **68** | 69 | <sub>Athens, Greece</sub> |
+| 393 | [Anna Kavvada](https://github.com/AriannaK97) <sub>&#64;AriannaK97</sub> | **68** | 26 | <sub>Athens, Greece</sub> |
+| 394 | [Nikos Gk](https://github.com/ngkogkos) <sub>&#64;ngkogkos</sub> | **68** | 22 | <sub>Greece</sub> |
+| 395 | [Gerasimos Tsiamalos](https://github.com/tsiger) <sub>&#64;tsiger</sub> | **68** | 6 | <sub>Athens, Greece</sub> |
+| 396 | [Olibia Tsati](https://github.com/olibia) <sub>&#64;olibia</sub> | **68** | 5 | <sub>Athens, Greece</sub> |
+| 397 | [Rakeden](https://github.com/rakeden) <sub>&#64;rakeden</sub> | **68** | 3 | <sub>Greece</sub> |
+| 398 | [Jesse Jafa](https://github.com/awareness481) <sub>&#64;awareness481</sub> | **67** | 132 | <sub>Greece</sub> |
+| 399 | [Ioannis Kyranis](https://github.com/ikiranis) <sub>&#64;ikiranis</sub> | **67** | 93 | <sub>Ptolemaida, Greece</sub> |
+| 400 | [Omer CHATZI ALI](https://github.com/Omer1977) <sub>&#64;Omer1977</sub> | **67** | 48 | <sub>Komotini, Greece</sub> |
+| 401 | [Harry Kalogirou](https://github.com/harkal) <sub>&#64;harkal</sub> | **67** | 41 | <sub>Larissa, Greece</sub> |
+| 402 | [Vasilis Kiriakopoulos](https://github.com/MediaBilly) <sub>&#64;MediaBilly</sub> | **67** | 29 | <sub>Athens, Greece</sub> |
+| 403 | [Konstantinos Skianis](https://github.com/y3nk0) <sub>&#64;y3nk0</sub> | **67** | 29 | <sub>Athens, Greece</sub> |
+| 404 | [Megaklis Vasilakis](https://github.com/momegas) <sub>&#64;momegas</sub> | **67** | 21 | <sub>Athens, Greece</sub> |
+| 405 | [Stefanos](https://github.com/StefanosStefanidis93) <sub>&#64;StefanosStefanidis93</sub> | **67** | 6 | <sub>Thessaloniki, Greece</sub> |
 | 406 | [Christos Kasketis](https://github.com/kasketis) <sub>&#64;kasketis</sub> | **67** | 5 | <sub>Athens, Greece</sub> |
 | 407 | [Παναγιώτης Γεωργακόπουλος](https://github.com/pankgeorg) <sub>&#64;pankgeorg</sub> | **66** | 202 | <sub>Neo Psychiko, Athens, Greece</sub> |
 | 408 | [Nikos Katsos](https://github.com/katsos) <sub>&#64;katsos</sub> | **66** | 37 | <sub>Athens, Greece</sub> |
-| 409 | [Zoe Kotti](https://github.com/zkotti) <sub>&#64;zkotti</sub> | **66** | 8 | <sub>Athens, Greece</sub> |
-| 410 | [Charalampos Fanoulis](https://github.com/cfanoulis) <sub>&#64;cfanoulis</sub> | **65** | 54 | <sub>Greece</sub> |
-| 411 | [abed](https://github.com/abed42) <sub>&#64;abed42</sub> | **65** | 49 | <sub>Athens, Greece</sub> |
-| 412 | [Myrto Inglezou](https://github.com/Myrto-Inglezou) <sub>&#64;Myrto-Inglezou</sub> | **65** | 19 | <sub>Athens,Greece</sub> |
-| 413 | [Vassilios Karakoidas](https://github.com/bkarak) <sub>&#64;bkarak</sub> | **64** | 53 | <sub>Athens, Greece</sub> |
-| 414 | [Dimitris Loukas](https://github.com/dimlucas) <sub>&#64;dimlucas</sub> | **64** | 44 | <sub>Athens, Greece</sub> |
-| 415 | [Ardit Marku](https://github.com/m-Peter) <sub>&#64;m-Peter</sub> | **64** | 44 | <sub>Athens, Greece</sub> |
-| 416 | [Vassilis Zafeiris](https://github.com/bzafiris) <sub>&#64;bzafiris</sub> | **64** | 38 | <sub>Athens, Greece</sub> |
-| 417 | [Ilias Georgopoulos](https://github.com/Ilias1988) <sub>&#64;Ilias1988</sub> | **64** | 18 | <sub>Greece</sub> |
-| 418 | [George Tsatsis](https://github.com/gtsatsis) <sub>&#64;gtsatsis</sub> | **64** | 17 | <sub>Athens, Greece</sub> |
-| 419 | [Anastasios Athanasiadis](https://github.com/disarmed3) <sub>&#64;disarmed3</sub> | **64** | 15 | <sub>Thessaloniki, Greece</sub> |
-| 420 | [Akis Papapanagiotou](https://github.com/akispapapanagiotou) <sub>&#64;akispapapanagiotou</sub> | **64** | 9 | <sub>Patras, Greece</sub> |
-| 421 | [Kolokotronis Panagiotis](https://github.com/panagiks) <sub>&#64;panagiks</sub> | **63** | 65 | <sub>Thessaloniki, Greece</sub> |
-| 422 | [Ariskeyman](https://github.com/ariskeyman) <sub>&#64;ariskeyman</sub> | **63** | 31 | <sub>Greece</sub> |
-| 423 | [Giannis Gasteratos](https://github.com/igaster) <sub>&#64;igaster</sub> | **63** | 31 | <sub>Greece</sub> |
-| 424 | [Chris Karvouniaris](https://github.com/chrisK824) <sub>&#64;chrisK824</sub> | **63** | 26 | <sub>Athens, Greece</sub> |
-| 425 | [Vasilis Poulimenos](https://github.com/import-this) <sub>&#64;import-this</sub> | **63** | 25 | <sub>Greece</sub> |
-| 426 | [Stratos Theodorou](https://github.com/eeVoskos) <sub>&#64;eeVoskos</sub> | **63** | 24 | <sub>Athens, Greece</sub> |
-| 427 | [George Tomzaridis](https://github.com/georgetomzaridis) <sub>&#64;georgetomzaridis</sub> | **63** | 19 | <sub>Thessaloniki, Greece</sub> |
-| 428 | [Alexandros Panagiotakopoulos](https://github.com/AlexandrosPanag) <sub>&#64;AlexandrosPanag</sub> | **63** | 16 | <sub>Heraklion, Crete. Greece</sub> |
-| 429 | [Elias Kouskoumvekakis](https://github.com/eliaskousk) <sub>&#64;eliaskousk</sub> | **62** | 148 | <sub>Athens, Greece</sub> |
-| 430 | [Aleksei Aleinikov](https://github.com/LF3551) <sub>&#64;LF3551</sub> | **62** | 133 | <sub>Greece</sub> |
-| 431 | [Nikos Kastellanos](https://github.com/nkast) <sub>&#64;nkast</sub> | **62** | 105 | <sub>Greece</sub> |
-| 432 | [Elias Karakoulakis](https://github.com/ekarak) <sub>&#64;ekarak</sub> | **62** | 59 | <sub>Athens, Greece</sub> |
-| 433 | [Alexandros Koufatzis](https://github.com/akoufa) <sub>&#64;akoufa</sub> | **62** | 24 | <sub>Thessaloniki</sub> |
-| 434 | [Nikolaos Avouris](https://github.com/navouris) <sub>&#64;navouris</sub> | **62** | 24 | <sub>Greece</sub> |
+| 409 | [George Tsatsis](https://github.com/gtsatsis) <sub>&#64;gtsatsis</sub> | **66** | 17 | <sub>Athens, Greece</sub> |
+| 410 | [Zoe Kotti](https://github.com/zkotti) <sub>&#64;zkotti</sub> | **66** | 8 | <sub>Athens, Greece</sub> |
+| 411 | [Charalampos Fanoulis](https://github.com/cfanoulis) <sub>&#64;cfanoulis</sub> | **65** | 54 | <sub>Greece</sub> |
+| 412 | [abed](https://github.com/abed42) <sub>&#64;abed42</sub> | **65** | 49 | <sub>Athens, Greece</sub> |
+| 413 | [Myrto Inglezou](https://github.com/Myrto-Inglezou) <sub>&#64;Myrto-Inglezou</sub> | **65** | 19 | <sub>Athens,Greece</sub> |
+| 414 | [Vassilios Karakoidas](https://github.com/bkarak) <sub>&#64;bkarak</sub> | **64** | 53 | <sub>Athens, Greece</sub> |
+| 415 | [Dimitris Loukas](https://github.com/dimlucas) <sub>&#64;dimlucas</sub> | **64** | 44 | <sub>Athens, Greece</sub> |
+| 416 | [Ardit Marku](https://github.com/m-Peter) <sub>&#64;m-Peter</sub> | **64** | 44 | <sub>Athens, Greece</sub> |
+| 417 | [Vassilis Zafeiris](https://github.com/bzafiris) <sub>&#64;bzafiris</sub> | **64** | 38 | <sub>Athens, Greece</sub> |
+| 418 | [Ilias Georgopoulos](https://github.com/Ilias1988) <sub>&#64;Ilias1988</sub> | **64** | 18 | <sub>Greece</sub> |
+| 419 | [Akis Papapanagiotou](https://github.com/akispapapanagiotou) <sub>&#64;akispapapanagiotou</sub> | **64** | 9 | <sub>Patras, Greece</sub> |
+| 420 | [Kolokotronis Panagiotis](https://github.com/panagiks) <sub>&#64;panagiks</sub> | **63** | 65 | <sub>Thessaloniki, Greece</sub> |
+| 421 | [Ariskeyman](https://github.com/ariskeyman) <sub>&#64;ariskeyman</sub> | **63** | 31 | <sub>Greece</sub> |
+| 422 | [Giannis Gasteratos](https://github.com/igaster) <sub>&#64;igaster</sub> | **63** | 31 | <sub>Greece</sub> |
+| 423 | [Chris Karvouniaris](https://github.com/chrisK824) <sub>&#64;chrisK824</sub> | **63** | 26 | <sub>Athens, Greece</sub> |
+| 424 | [Vasilis Poulimenos](https://github.com/import-this) <sub>&#64;import-this</sub> | **63** | 25 | <sub>Greece</sub> |
+| 425 | [Stratos Theodorou](https://github.com/eeVoskos) <sub>&#64;eeVoskos</sub> | **63** | 24 | <sub>Athens, Greece</sub> |
+| 426 | [George Tomzaridis](https://github.com/georgetomzaridis) <sub>&#64;georgetomzaridis</sub> | **63** | 19 | <sub>Thessaloniki, Greece</sub> |
+| 427 | [Alexandros Panagiotakopoulos](https://github.com/AlexandrosPanag) <sub>&#64;AlexandrosPanag</sub> | **63** | 17 | <sub>Heraklion, Crete. Greece</sub> |
+| 428 | [Elias Kouskoumvekakis](https://github.com/eliaskousk) <sub>&#64;eliaskousk</sub> | **62** | 148 | <sub>Athens, Greece</sub> |
+| 429 | [Aleksei Aleinikov](https://github.com/LF3551) <sub>&#64;LF3551</sub> | **62** | 133 | <sub>Greece</sub> |
+| 430 | [Nikos Kastellanos](https://github.com/nkast) <sub>&#64;nkast</sub> | **62** | 105 | <sub>Greece</sub> |
+| 431 | [Elias Karakoulakis](https://github.com/ekarak) <sub>&#64;ekarak</sub> | **62** | 59 | <sub>Athens, Greece</sub> |
+| 432 | [Alexandros Koufatzis](https://github.com/akoufa) <sub>&#64;akoufa</sub> | **62** | 24 | <sub>Thessaloniki</sub> |
+| 433 | [Nikolaos Avouris](https://github.com/navouris) <sub>&#64;navouris</sub> | **62** | 24 | <sub>Greece</sub> |
+| 434 | [Anastasios Athanasiadis](https://github.com/disarmed3) <sub>&#64;disarmed3</sub> | **62** | 15 | <sub>Thessaloniki, Greece</sub> |
 | 435 | [Themos Stafylakis](https://github.com/tstafylakis) <sub>&#64;tstafylakis</sub> | **62** | 9 | <sub>Athens, Greece</sub> |
 | 436 | [Giannis Koutsaftakis](https://github.com/kouts) <sub>&#64;kouts</sub> | **61** | 112 | <sub>Greece</sub> |
 | 437 | [Panagiotis Kalatzantonakis](https://github.com/CodedK) <sub>&#64;CodedK</sub> | **61** | 92 | <sub>Greece, Thessaloniki</sub> |
@@ -1114,8 +1114,8 @@
 | 472 | [Dimitris Katsios](https://github.com/dkatsios) <sub>&#64;dkatsios</sub> | **58** | 21 | <sub>Greece</sub> |
 | 473 | [Γιάννης Παπαϊωάννου](https://github.com/giannis-papaioannou) <sub>&#64;giannis-papaioannou</sub> | **58** | 19 | <sub>Athens, Greece</sub> |
 | 474 | [George Kaimakas](https://github.com/gkaimakas) <sub>&#64;gkaimakas</sub> | **58** | 12 | <sub>Greece</sub> |
-| 475 | [Dion Rigatos](https://github.com/DionGR) <sub>&#64;DionGR</sub> | **58** | 10 | <sub>Athens, Greece</sub> |
-| 476 | [Anastasios Lamprianidis](https://github.com/Lamprian) <sub>&#64;Lamprian</sub> | **58** | 9 | <sub>Greece</sub> |
+| 475 | [Anastasios Lamprianidis](https://github.com/Lamprian) <sub>&#64;Lamprian</sub> | **58** | 11 | <sub>Greece</sub> |
+| 476 | [Dion Rigatos](https://github.com/DionGR) <sub>&#64;DionGR</sub> | **58** | 10 | <sub>Athens, Greece</sub> |
 | 477 | [Athanasios Eleftheriadis](https://github.com/aeleftheriadis) <sub>&#64;aeleftheriadis</sub> | **57** | 113 | <sub>Thessaloniki, Greece</sub> |
 | 478 | [rvpanoz](https://github.com/rvpanoz) <sub>&#64;rvpanoz</sub> | **57** | 104 | <sub>Athens, Greece</sub> |
 | 479 | [Achilles Kaloeridis](https://github.com/AchillesKal) <sub>&#64;AchillesKal</sub> | **57** | 89 | <sub>Thessaloniki Greece</sub> |
@@ -1678,7 +1678,7 @@
 | Chania | 5 | ▏ | #546 <a href="https://github.com/pleontis">&#64;pleontis</a> |
 | Piraeus | 4 | ▏ | #447 <a href="https://github.com/vagman">&#64;vagman</a> |
 | Corinth | 3 | ▏ | #29 <a href="https://github.com/aristath">&#64;aristath</a> |
-| Athens - Greece | 3 | ▏ | #389 <a href="https://github.com/KonstantinosF">&#64;KonstantinosF</a> |
+| Athens - Greece | 3 | ▏ | #388 <a href="https://github.com/KonstantinosF">&#64;KonstantinosF</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

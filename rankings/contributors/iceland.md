@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/smnasiruz016-blip"><img src="https://avatars.githubusercontent.com/u/278260820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smnasiruz016-blip"><b>Sheikh Muhammad Nasir Uz Zaman</b></a><br><sub>&#64;smnasiruz016-blip · 1 followers</sub></td>
+<td align="right"><b>5,947</b></td>
+<td align="right">4,302</td>
+<td align="right">1,613</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/karirafn"><img src="https://avatars.githubusercontent.com/u/6329330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karirafn"><b>Kári Rafn Karlsson</b></a><br><sub>&#64;karirafn · 0 followers</sub></td>
 <td align="right"><b>5,559</b></td>
 <td align="right">2,574</td>
 <td align="right">1,487</td>
 <td align="right">187</td>
 <td align="right">1,308</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/smnasiruz016-blip"><img src="https://avatars.githubusercontent.com/u/278260820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smnasiruz016-blip"><b>Sheikh Muhammad Nasir Uz Zaman</b></a><br><sub>&#64;smnasiruz016-blip · 1 followers</sub></td>
-<td align="right"><b>5,533</b></td>
-<td align="right">4,039</td>
-<td align="right">1,462</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1870,8 +1870,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Rohit Goswami](https://github.com/HaoZeke) <sub>&#64;HaoZeke</sub> | **7,405** | #1 |
 | 🥈 | [Juan Reyero](https://github.com/juanre) <sub>&#64;juanre</sub> | **1,860** | #3 |
-| 🥉 | [Kári Rafn Karlsson](https://github.com/karirafn) <sub>&#64;karirafn</sub> | **1,487** | #8 |
-| 4 | [Sheikh Muhammad Nasir Uz Zaman](https://github.com/smnasiruz016-blip) <sub>&#64;smnasiruz016-blip</sub> | **1,462** | #9 |
+| 🥉 | [Sheikh Muhammad Nasir Uz Zaman](https://github.com/smnasiruz016-blip) <sub>&#64;smnasiruz016-blip</sub> | **1,613** | #8 |
+| 4 | [Kári Rafn Karlsson](https://github.com/karirafn) <sub>&#64;karirafn</sub> | **1,487** | #9 |
 | 5 | [Garðar Þorsteinsson](https://github.com/gardarthorsteins) <sub>&#64;gardarthorsteins</sub> | **1,397** | #20 |
 | 6 | [Kristinn Roach](https://github.com/KristinnRoach) <sub>&#64;KristinnRoach</sub> | **895** | #12 |
 | 7 | [Hákon Freyr Gunnarsson](https://github.com/RationallyPrime) <sub>&#64;RationallyPrime</sub> | **811** | #32 |
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Gunnar Thor Gestsson](https://github.com/gunnargestsson) <sub>&#64;gunnargestsson</sub> | **1,489** | #7 |
-| 🥈 | [Kári Rafn Karlsson](https://github.com/karirafn) <sub>&#64;karirafn</sub> | **1,308** | #8 |
+| 🥈 | [Kári Rafn Karlsson](https://github.com/karirafn) <sub>&#64;karirafn</sub> | **1,308** | #9 |
 | 🥉 | [Mr. M](https://github.com/DrDrewCain) <sub>&#64;DrDrewCain</sub> | **871** | #4 |
 | 4 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **835** | #14 |
 | 5 | [Rebecca](https://github.com/berkeleynerd) <sub>&#64;berkeleynerd</sub> | **586** | #11 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,345 of 2,255 discovered developers (910 awaiting measurement).
+- **Measured:** 1,345 of 2,254 discovered developers (909 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 01 Jan 2027.

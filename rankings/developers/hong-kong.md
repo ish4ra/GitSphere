@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/youngjunning"><img src="https://avatars.githubusercontent.com/u/13204332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youngjunning"><b>俊宁</b></a><br><sub>&#64;youngjunning</sub></td>
 <td align="right"><b>395</b></td>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><sub>HongKong</sub></td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/yuh-yang"><img src="https://avatars.githubusercontent.com/u/43330997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuh-yang"><b>Yuhao</b></a><br><sub>&#64;yuh-yang</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">26</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/GreenCode668"><img src="https://avatars.githubusercontent.com/u/227190739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GreenCode668"><b>Eric Ho</b></a><br><sub>&#64;GreenCode668</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">42</td>
 <td><sub>HongKong</sub></td>
 </tr>

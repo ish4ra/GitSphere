@@ -297,129 +297,129 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/OpenROS"><b>PawanOsman/OpenROS</b></a><br><sub>Experimental open-source recreation of MikroTik RouterOS: a Linux router with a RouterOS-style console, web dashboard a…</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">24</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/mo7AmMeD64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mo7AmMeD64/cloudSTREAM3"><b>mo7AmMeD64/cloudSTREAM3</b></a><br><sub>Cloudstream with Material 3 Expressive interface</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/is-L7N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/is-L7N/SignerPy"><b>is-L7N/SignerPy</b></a><br><sub>easy library to generate x-argus x-ladon x-gorgen x-khronos and params for tiktok</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Mhamad6000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mhamad6000/retroui-svelte"><b>Mhamad6000/retroui-svelte</b></a><br><sub>A retro-styled UI component library for Svelte applications.</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">4</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Sakd99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sakd99/llm-price-performance-dataset"><b>Sakd99/llm-price-performance-dataset</b></a><br><sub>Open dataset: specs, API pricing &amp; intelligence scores for 30+ AI models (LLMs). Hand-verified, CC-BY-4.0. Powers convl…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/illegalvoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/illegalvoid/termux-build-apps"><b>illegalvoid/termux-build-apps</b></a><br><sub>build APKs with Termux without needing proot.</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/NoRecoil-CS2"><b>McDaived/NoRecoil-CS2</b></a><br><sub>A simple script AutoHotKey NoRecoil for CS2 &amp; CSGO</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">8</td>
 <td>AutoHotkey</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Emailbomb"><b>Ha3MrX/Emailbomb</b></a><br><sub>There are three ways to create an email bomb Mass mailing</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/ZeroIQs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroIQs/Zerohub"><b>ZeroIQs/Zerohub</b></a></td>
 <td align="right"><b>70</b></td>
 <td align="right">1</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/raf-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raf-4/kali-Linux-android"><b>raf-4/kali-Linux-android</b></a></td>
 <td align="right"><b>69</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/husseinphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/husseinphp/web-archive"><b>husseinphp/web-archive</b></a></td>
 <td align="right"><b>69</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/synonyms"><b>FinNLP/synonyms</b></a><br><sub>📦 JavaScript library to return the synonyms of the word ~ 27779 words</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/IRAQ-hacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRAQ-hacker/hack-instagram"><b>IRAQ-hacker/hack-instagram</b></a><br><sub>thia tool hack instagram from attack password and fund password no block</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/OmarAlesharie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmarAlesharie/Fighting-Survival"><b>OmarAlesharie/Fighting-Survival</b></a><br><sub>3D Fighting game simple prototype game in Unity</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">22</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Ledear-Hacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ledear-Hacker/LEDEAR_HACKING"><b>Ledear-Hacker/LEDEAR&#95;HACKING</b></a></td>
 <td align="right"><b>64</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/humannames"><b>FinNLP/humannames</b></a><br><sub>📦 A list, huge one (~200K) of human male/female first/last names.</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/OpenMOSE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenMOSE/RWKV-LM-RLHF"><b>OpenMOSE/RWKV-LM-RLHF</b></a><br><sub>Reinforcement Learning Toolkit for RWKV.(v6,v7,ARWKV) Distillation,SFT,RLHF(DPO,ORPO), infinite context training, Align…</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/routersploit"><b>Ha3MrX/routersploit</b></a><br><sub>A router Sploit is the core of anyone&#39;s internet experience, but sadly most people don&#39;t spend much time setting up thi…</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">19</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/OpenROS"><b>PawanOsman/OpenROS</b></a><br><sub>Experimental open-source recreation of MikroTik RouterOS: a Linux router with a RouterOS-style console, web dashboard a…</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">16</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/mo7AmMeD64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mo7AmMeD64/cs-ar"><b>mo7AmMeD64/cs-ar</b></a><br><sub>اضافات عربية لكلاود ستريم</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">2</td>
+<td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -738,19 +738,19 @@
 | C# | 6 | ██▎ | 964 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
 | Dart | 6 | ██▎ | 873 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
 | No language detected | 6 | ██▎ | 565 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
-| JavaScript | 6 | ██▎ | 312 | #49 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |
+| JavaScript | 6 | ██▎ | 312 | #50 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |
 | PHP | 5 | █▉ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | █▉ | 461 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 5 | █▉ | 397 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▌ | 267 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▏ | 301 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
-| Svelte | 2 | ▊ | 110 | #42 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
+| Svelte | 2 | ▊ | 110 | #43 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
 | HTML | 2 | ▊ | 79 | #78 <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io">tatsumoto-ren/tatsumoto-ren.github.io</a> |
 | Rust | 1 | ▍ | 1.3k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
 | Objective-C | 1 | ▍ | 735 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
-| AutoHotkey | 1 | ▍ | 72 | #45 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
-| PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
+| AutoHotkey | 1 | ▍ | 72 | #46 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
+| PowerShell | 1 | ▍ | 70 | #48 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Hack | 1 | ▍ | 49 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
 | Jupyter Notebook | 1 | ▍ | 49 | #68 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
 | Go | 1 | ▍ | 36 | #92 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 96 of 149 in round 2.
+- **Location discovery:** term 99 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

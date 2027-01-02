@@ -1057,28 +1057,28 @@
 | 221 | [Jehiel Martinez](https://github.com/jehielmartinez) <sub>&#64;jehielmartinez</sub> | **108** | 43 | 34 | 0 | 27 |
 | 222 | [Gabriel Chavez](https://github.com/agchavez) <sub>&#64;agchavez</sub> | **107** | 63 | 42 | 0 | 0 |
 | 223 | [Wilfredo Paiz](https://github.com/wpayze) <sub>&#64;wpayze</sub> | **105** | 101 | 0 | 0 | 0 |
-| 224 | [Ramiro Galindo Williams](https://github.com/RGalindo2004) <sub>&#64;RGalindo2004</sub> | **105** | 76 | 9 | 0 | 17 |
-| 225 | [Andrés Álvarez](https://github.com/aalvrz) <sub>&#64;aalvrz</sub> | **104** | 96 | 0 | 0 | 7 |
-| 226 | [Juan Morel](https://github.com/JuanMproyect) <sub>&#64;JuanMproyect</sub> | **103** | 97 | 3 | 0 | 0 |
-| 227 | [Ulises Largaespada](https://github.com/ulisesedu7) <sub>&#64;ulisesedu7</sub> | **103** | 96 | 5 | 0 | 0 |
-| 228 | [Fernando E. Gómez Fú](https://github.com/Fer421331) <sub>&#64;Fer421331</sub> | **103** | 80 | 0 | 0 | 0 |
-| 229 | [Carlos Maradiaga](https://github.com/c-maradiaga) <sub>&#64;c-maradiaga</sub> | **102** | 99 | 0 | 0 | 0 |
-| 230 | [L0RD](https://github.com/frankpaz) <sub>&#64;frankpaz</sub> | **101** | 100 | 0 | 0 | 0 |
-| 231 | [Daniel Alvarez](https://github.com/djag07907) <sub>&#64;djag07907</sub> | **101** | 99 | 0 | 0 | 0 |
-| 232 | [Cristian Martínez](https://github.com/Cristian-Mtzzz) <sub>&#64;Cristian-Mtzzz</sub> | **101** | 86 | 5 | 0 | 0 |
-| 233 | [Angel Bulnes](https://github.com/abulnes16) <sub>&#64;abulnes16</sub> | **101** | 75 | 15 | 0 | 7 |
-| 234 | [Kelvin Jafeth Melgar Quiroz](https://github.com/kj-mel) <sub>&#64;kj-mel</sub> | **100** | 77 | 7 | 0 | 3 |
-| 235 | [Lisandro Alfredo Suarez Salinas](https://github.com/Lisan274) <sub>&#64;Lisan274</sub> | **99** | 83 | 9 | 0 | 1 |
-| 236 | [Samuel Nehemías Morales Chávez](https://github.com/chavez-113) <sub>&#64;chavez-113</sub> | **98** | 96 | 0 | 0 | 0 |
-| 237 | [Jonathan Palencia](https://github.com/strikeone88) <sub>&#64;strikeone88</sub> | **97** | 97 | 0 | 0 | 0 |
-| 238 | [Emilio Jose Rodriguez](https://github.com/ejros2004) <sub>&#64;ejros2004</sub> | **97** | 92 | 0 | 0 | 0 |
-| 239 | [Luis](https://github.com/lbcrv) <sub>&#64;lbcrv</sub> | **97** | 89 | 0 | 0 | 0 |
-| 240 | [Daniel Mejia](https://github.com/jdmc-unah) <sub>&#64;jdmc-unah</sub> | **97** | 64 | 0 | 0 | 23 |
-| 241 | [Carlos Sorto](https://github.com/csorto2263) <sub>&#64;csorto2263</sub> | **97** | 63 | 27 | 1 | 0 |
-| 242 | [Jorge Francisco Paz](https://github.com/jorgefranciscopaz) <sub>&#64;jorgefranciscopaz</sub> | **97** | 57 | 38 | 0 | 0 |
-| 243 | [German Rivera](https://github.com/griverahn) <sub>&#64;griverahn</sub> | **96** | 94 | 0 | 0 | 0 |
-| 244 | [Carlos Rios](https://github.com/carlosrios1) <sub>&#64;carlosrios1</sub> | **96** | 93 | 0 | 0 | 0 |
-| 245 | [AlejoDev](https://github.com/AlejoUziel) <sub>&#64;AlejoUziel</sub> | **96** | 72 | 15 | 0 | 0 |
+| 224 | [AlejoDev](https://github.com/AlejoUziel) <sub>&#64;AlejoUziel</sub> | **105** | 79 | 17 | 0 | 0 |
+| 225 | [Ramiro Galindo Williams](https://github.com/RGalindo2004) <sub>&#64;RGalindo2004</sub> | **105** | 76 | 9 | 0 | 17 |
+| 226 | [Andrés Álvarez](https://github.com/aalvrz) <sub>&#64;aalvrz</sub> | **104** | 96 | 0 | 0 | 7 |
+| 227 | [Juan Morel](https://github.com/JuanMproyect) <sub>&#64;JuanMproyect</sub> | **103** | 97 | 3 | 0 | 0 |
+| 228 | [Ulises Largaespada](https://github.com/ulisesedu7) <sub>&#64;ulisesedu7</sub> | **103** | 96 | 5 | 0 | 0 |
+| 229 | [Fernando E. Gómez Fú](https://github.com/Fer421331) <sub>&#64;Fer421331</sub> | **103** | 80 | 0 | 0 | 0 |
+| 230 | [Carlos Maradiaga](https://github.com/c-maradiaga) <sub>&#64;c-maradiaga</sub> | **102** | 99 | 0 | 0 | 0 |
+| 231 | [L0RD](https://github.com/frankpaz) <sub>&#64;frankpaz</sub> | **101** | 100 | 0 | 0 | 0 |
+| 232 | [Daniel Alvarez](https://github.com/djag07907) <sub>&#64;djag07907</sub> | **101** | 99 | 0 | 0 | 0 |
+| 233 | [Cristian Martínez](https://github.com/Cristian-Mtzzz) <sub>&#64;Cristian-Mtzzz</sub> | **101** | 86 | 5 | 0 | 0 |
+| 234 | [Angel Bulnes](https://github.com/abulnes16) <sub>&#64;abulnes16</sub> | **101** | 75 | 15 | 0 | 7 |
+| 235 | [Kelvin Jafeth Melgar Quiroz](https://github.com/kj-mel) <sub>&#64;kj-mel</sub> | **100** | 77 | 7 | 0 | 3 |
+| 236 | [Lisandro Alfredo Suarez Salinas](https://github.com/Lisan274) <sub>&#64;Lisan274</sub> | **99** | 83 | 9 | 0 | 1 |
+| 237 | [Samuel Nehemías Morales Chávez](https://github.com/chavez-113) <sub>&#64;chavez-113</sub> | **98** | 96 | 0 | 0 | 0 |
+| 238 | [Jonathan Palencia](https://github.com/strikeone88) <sub>&#64;strikeone88</sub> | **97** | 97 | 0 | 0 | 0 |
+| 239 | [Emilio Jose Rodriguez](https://github.com/ejros2004) <sub>&#64;ejros2004</sub> | **97** | 92 | 0 | 0 | 0 |
+| 240 | [Luis](https://github.com/lbcrv) <sub>&#64;lbcrv</sub> | **97** | 89 | 0 | 0 | 0 |
+| 241 | [Daniel Mejia](https://github.com/jdmc-unah) <sub>&#64;jdmc-unah</sub> | **97** | 64 | 0 | 0 | 23 |
+| 242 | [Carlos Sorto](https://github.com/csorto2263) <sub>&#64;csorto2263</sub> | **97** | 63 | 27 | 1 | 0 |
+| 243 | [Jorge Francisco Paz](https://github.com/jorgefranciscopaz) <sub>&#64;jorgefranciscopaz</sub> | **97** | 57 | 38 | 0 | 0 |
+| 244 | [German Rivera](https://github.com/griverahn) <sub>&#64;griverahn</sub> | **96** | 94 | 0 | 0 | 0 |
+| 245 | [Carlos Rios](https://github.com/carlosrios1) <sub>&#64;carlosrios1</sub> | **96** | 93 | 0 | 0 | 0 |
 | 246 | [Olga Sarmiento](https://github.com/201800131-boop) <sub>&#64;201800131-boop</sub> | **95** | 89 | 0 | 0 | 0 |
 | 247 | [Jackyr Antonio Discua Calix](https://github.com/JackyrDC) <sub>&#64;JackyrDC</sub> | **95** | 80 | 1 | 0 | 0 |
 | 248 | [César Núñez](https://github.com/cesarsiuu2316) <sub>&#64;cesarsiuu2316</sub> | **94** | 87 | 0 | 0 | 0 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 598</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,52 +465,52 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Weight-Space-Programming"><b>Boom5426/Awesome-Weight-Space-Programming</b></a><br><sub>⚙️ Awesome Weight-Space Programming (WSP): 350+ curated papers, reports and tools on how LLMs and agents inspect, gener…</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">10</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/ApkInstaller"><b>1595901624/ApkInstaller</b></a><br><sub>一款可以在Windows上双击安装APK的软件</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/HansiChan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HansiChan/SoccerPredictor"><b>HansiChan/SoccerPredictor</b></a><br><sub>A goals prediction model based on Big-data and machine learning.</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/Hackintosh-Asus-Prime-Z390P_i9-9900K_RX6800XT"><b>igarashikenshin/Hackintosh-Asus-Prime-Z390P&#95;i9-9900K&#95;RX6800XT</b></a> <sub>archived</sub><br><sub>Hackintosh-Asus-Prime-Z390P&#95;i9-9900K&#95;RX6800XT</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/GangLiLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GangLiLab/genekitr"><b>GangLiLab/genekitr</b></a><br><sub>🧬 Gene analysis toolkit based on R</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">7</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/traffmonetizer-one-click-command-installation"><b>spiritLHLS/traffmonetizer-one-click-command-installation</b></a><br><sub>Run the traffmonetizer client as a container on the Linux platform (ways to earn extra)</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">28</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/ActiveLoopClosure"><b>IMRL/ActiveLoopClosure</b></a><br><sub>This is the code repository for the IROS&#39;24 paper &quot;Active Loop Closure for OSM-guided Robotic Mapping in Large-Scale Ur…</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Weight-Space-Programming"><b>Boom5426/Awesome-Weight-Space-Programming</b></a><br><sub>⚙️ Awesome Weight-Space Programming (WSP): 350+ curated papers, reports and tools on how LLMs and agents inspect, gener…</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">11</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -740,7 +740,7 @@
 | HTML | 4 | █▍ | 1.8k | #5 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 328 | #26 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | Jupyter Notebook | 3 | █ | 289 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
-| C# | 3 | █ | 164 | #64 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
+| C# | 3 | █ | 164 | #65 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | C | 2 | ▊ | 4.0k | #2 <a href="https://github.com/Lienol/openwrt">Lienol/openwrt</a> |
 | Rust | 2 | ▊ | 860 | #7 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | Makefile | 1 | ▍ | 86 | #48 <a href="https://github.com/Lienol/openwrt-packages">Lienol/openwrt-packages</a> |
@@ -748,7 +748,7 @@
 | Go | 1 | ▍ | 79 | #54 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
 | Java | 1 | ▍ | 75 | #57 <a href="https://github.com/chenjy16/gts">chenjy16/gts</a> |
 | Kotlin | 1 | ▍ | 71 | #59 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
-| R | 1 | ▍ | 63 | #67 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
+| R | 1 | ▍ | 63 | #68 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
 | PHP | 1 | ▍ | 55 | #79 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
 
 </details>
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
-- 99 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

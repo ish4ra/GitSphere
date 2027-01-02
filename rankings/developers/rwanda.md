@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goal651"><b>Wilson Goal BUGIRI</b></a><br><sub>&#64;Goal651</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">60</td>
 <td><sub>Rwanda-Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/regis-mucyo"><img src="https://avatars.githubusercontent.com/u/176018348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regis-mucyo"><b>Regis Mucyo</b></a><br><sub>&#64;regis-mucyo</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">32</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -1260,7 +1260,7 @@
 | 610 | [Irakarama Laurent](https://github.com/Laurent-I) <sub>&#64;Laurent-I</sub> | **20** | 78 | <sub>Rwanda, Kigali City</sub> |
 | 611 | [Prince Rurangwa](https://github.com/Ruran8wa) <sub>&#64;Ruran8wa</sub> | **20** | 73 | <sub>Kigali</sub> |
 | 612 | [Merci RUYANGA](https://github.com/RUYANGA) <sub>&#64;RUYANGA</sub> | **20** | 69 | <sub>Kigali -Rwanda</sub> |
-| 613 | [Copain COPAIN Fabrice](https://github.com/cop1fab) <sub>&#64;cop1fab</sub> | **20** | 66 | <sub>Rwanda</sub> |
+| 613 | [Copain COPAIN Fabrice](https://github.com/cop1fab) <sub>&#64;cop1fab</sub> | **20** | 67 | <sub>Rwanda</sub> |
 | 614 | [Fabrice Hafashimana](https://github.com/feyton) <sub>&#64;feyton</sub> | **20** | 66 | <sub>Kigali, Rwanda</sub> |
 | 615 | [Mboh Bless Pearl](https://github.com/MbohBless) <sub>&#64;MbohBless</sub> | **20** | 64 | <sub>Kigali, Rwanda</sub> |
 | 616 | [Manishimwe Aime Jayd](https://github.com/aimejayd) <sub>&#64;aimejayd</sub> | **20** | 63 | <sub>Rwanda</sub> |

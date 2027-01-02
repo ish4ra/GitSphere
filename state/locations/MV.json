@@ -6,11 +6,11 @@
 "terms": {"count":68,"fingerprint":"68:47cca7a0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Maldives","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-02T04:29:32.086Z","stats":{"pages":6}},
+"active": {"term":"Maldives","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-02T04:29:32.086Z","stats":{"pages":12}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T12:50:53.845Z","completedAt":"2026-12-18T22:01:19.372Z","terms":68,"unresolved":0}
 ],
-"stats": {"requests":163,"pages":163,"accounts":1476},
+"stats": {"requests":169,"pages":169,"accounts":1776},
 "updatedAt": "2026-12-18T22:01:19.372Z"
 }

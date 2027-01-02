@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/mekanbaymyradov"><img src="https://avatars.githubusercontent.com/u/179567000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mekanbaymyradov"><b>Mekan Baymyradov</b></a><br><sub>&#64;mekanbaymyradov</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">19</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/Babag3ldi"><img src="https://avatars.githubusercontent.com/u/123080938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Babag3ldi"><b>Babag3ldi</b></a><br><sub>&#64;Babag3ldi</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">32</td>
 <td><sub>Ashgabat</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/mekanbaymyradov"><img src="https://avatars.githubusercontent.com/u/179567000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mekanbaymyradov"><b>Mekan Baymyradov</b></a><br><sub>&#64;mekanbaymyradov</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">19</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>

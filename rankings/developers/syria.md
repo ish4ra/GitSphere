@@ -1635,11 +1635,11 @@
 | 977 | [majd Ibrahem](https://github.com/MajdIbrahem) <sub>&#64;MajdIbrahem</sub> | **2** | 22 | <sub>Syria</sub> |
 | 978 | [Maya Wael Takla](https://github.com/mayawaeltakla) <sub>&#64;mayawaeltakla</sub> | **2** | 22 | <sub>Homs , Syria</sub> |
 | 979 | [Melad-Adera](https://github.com/MeladAdera) <sub>&#64;MeladAdera</sub> | **2** | 22 | <sub>syria</sub> |
-| 980 | [Mohammed Barakat](https://github.com/MohammedAbdBarakat) <sub>&#64;MohammedAbdBarakat</sub> | **2** | 21 | <sub>Syria</sub> |
-| 981 | [mohammedhfhgcm5](https://github.com/mohammedhfhgcm5) <sub>&#64;mohammedhfhgcm5</sub> | **2** | 21 | <sub>syria aleppo</sub> |
-| 982 | [Ahmad Al-Habal](https://github.com/AhmadAl-Habal) <sub>&#64;AhmadAl-Habal</sub> | **2** | 20 | <sub>Damascus, Syria / Remote</sub> |
-| 983 | [Ahmed Polat](https://github.com/ahmedpolat2002) <sub>&#64;ahmedpolat2002</sub> | **2** | 20 | <sub>Aleppo, Syria</sub> |
-| 984 | [Khalil Mohammad Khalil](https://github.com/Khalil-M-Khalil) <sub>&#64;Khalil-M-Khalil</sub> | **2** | 20 | <sub>Syria</sub> |
+| 980 | [Khalil Mohammad Khalil](https://github.com/Khalil-M-Khalil) <sub>&#64;Khalil-M-Khalil</sub> | **2** | 21 | <sub>Syria</sub> |
+| 981 | [Mohammed Barakat](https://github.com/MohammedAbdBarakat) <sub>&#64;MohammedAbdBarakat</sub> | **2** | 21 | <sub>Syria</sub> |
+| 982 | [mohammedhfhgcm5](https://github.com/mohammedhfhgcm5) <sub>&#64;mohammedhfhgcm5</sub> | **2** | 21 | <sub>syria aleppo</sub> |
+| 983 | [Ahmad Al-Habal](https://github.com/AhmadAl-Habal) <sub>&#64;AhmadAl-Habal</sub> | **2** | 20 | <sub>Damascus, Syria / Remote</sub> |
+| 984 | [Ahmed Polat](https://github.com/ahmedpolat2002) <sub>&#64;ahmedpolat2002</sub> | **2** | 20 | <sub>Aleppo, Syria</sub> |
 | 985 | [Mohammad Edres](https://github.com/moe-stack24x) <sub>&#64;moe-stack24x</sub> | **2** | 20 | <sub>Syria</sub> |
 | 986 | [Mohammad alhunes](https://github.com/mohahones) <sub>&#64;mohahones</sub> | **2** | 20 | <sub>Damascus, Syria</sub> |
 | 987 | [Abdullah AL-Kabbani](https://github.com/Abdullah-AlKabbani) <sub>&#64;Abdullah-AlKabbani</sub> | **2** | 19 | <sub>Syria, Damascus</sub> |

@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Raph049.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raph049/Raph049"><b>Raph049/Raph049</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>

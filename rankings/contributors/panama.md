@@ -1239,8 +1239,8 @@
 | 395 | [Roberto Guerra](https://github.com/guerra41) <sub>&#64;guerra41</sub> | **28** | 21 | 7 | 0 | 0 |
 | 396 | [Gabriela Correa](https://github.com/gact182) <sub>&#64;gact182</sub> | **28** | 15 | 1 | 9 | 0 |
 | 397 | [K](https://github.com/lanbozhou) <sub>&#64;lanbozhou</sub> | **28** | 14 | 14 | 0 | 0 |
-| 398 | [Angel Martinez](https://github.com/amartinezdev1) <sub>&#64;amartinezdev1</sub> | **28** | 12 | 3 | 0 | 0 |
-| 399 | [Esteban Quezada](https://github.com/quezadaesteban) <sub>&#64;quezadaesteban</sub> | **28** | 11 | 8 | 0 | 7 |
+| 398 | [Esteban Quezada](https://github.com/quezadaesteban) <sub>&#64;quezadaesteban</sub> | **28** | 11 | 8 | 0 | 7 |
+| 399 | [Angel Martinez](https://github.com/amartinezdev1) <sub>&#64;amartinezdev1</sub> | **28** | 10 | 5 | 0 | 0 |
 | 400 | [Rui Santos](https://github.com/elrui) <sub>&#64;elrui</sub> | **27** | 27 | 0 | 0 | 0 |
 | 401 | [Hector Cisneros](https://github.com/hectorx2x) <sub>&#64;hectorx2x</sub> | **27** | 25 | 0 | 0 | 0 |
 | 402 | [Curtis](https://github.com/Curtis2012) <sub>&#64;Curtis2012</sub> | **27** | 24 | 0 | 0 | 0 |

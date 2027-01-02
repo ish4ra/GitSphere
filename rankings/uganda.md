@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/sparkplug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sparkplug/momoapi-node"><b>sparkplug/momoapi-node</b></a><br><sub>MTN MoMo API Client for Node</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">50</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><img src="https://github.com/Samuelhimika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samuelhimika/Aur-X"><b>Samuelhimika/Aur-X</b></a></td>
 <td align="right"><b>64</b></td>
 <td align="right">18</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/sparkplug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sparkplug/momoapi-node"><b>sparkplug/momoapi-node</b></a><br><sub>MTN MoMo API Client for Node</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">50</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -735,8 +735,8 @@
 | Python | 34 | ████████ | 8.2k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
 | JavaScript | 15 | ███▌ | 879 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
 | PHP | 9 | ██▏ | 889 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
-| TypeScript | 8 | █▉ | 329 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
-| No language detected | 8 | █▉ | 313 | #40 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
+| TypeScript | 8 | █▉ | 328 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
+| No language detected | 8 | █▉ | 313 | #39 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | C | 4 | █ | 307 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | Go | 3 | ▊ | 327 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C# | 3 | ▊ | 241 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |

@@ -1135,7 +1135,7 @@
 | 493 | [Phil Phauler](https://github.com/philphauler) <sub>&#64;philphauler</sub> | **19** | 48 | <sub>Slovakia</sub> |
 | 494 | [Michal Kovacik](https://github.com/MKovacik) <sub>&#64;MKovacik</sub> | **19** | 41 | <sub>Kosice, Slovakia</sub> |
 | 495 | [Patrik Mihalčin](https://github.com/pmihalcin) <sub>&#64;pmihalcin</sub> | **19** | 40 | <sub>remote in Slovakia</sub> |
-| 496 | [Tibor Stanko](https://github.com/bbrrck) <sub>&#64;bbrrck</sub> | **19** | 33 | <sub>Slovakia</sub> |
+| 496 | [Tibor Stanko](https://github.com/bbrrck) <sub>&#64;bbrrck</sub> | **19** | 34 | <sub>Slovakia</sub> |
 | 497 | [Roman Lacko](https://github.com/lck) <sub>&#64;lck</sub> | **19** | 30 | <sub>Bratislava, Slovakia</sub> |
 | 498 | [Danil Ignashov](https://github.com/nxbodyevzncvre) <sub>&#64;nxbodyevzncvre</sub> | **19** | 27 | <sub>Nitra, Slovakia</sub> |
 | 499 | [GreenyBeany](https://github.com/greenythebeany) <sub>&#64;greenythebeany</sub> | **19** | 26 | <sub>Slovakia</sub> |

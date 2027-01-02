@@ -1475,8 +1475,8 @@
 | 817 | [Guillaume Juste](https://github.com/GuiPro0408) <sub>&#64;GuiPro0408</sub> | **0** | 29 | <sub>Cap Malheureux, Mauritius</sub> |
 | 818 | [Hamza Shoukat](https://github.com/hamzashoukat94) <sub>&#64;hamzashoukat94</sub> | **0** | 29 | <sub>Port Louis, Mauritius</sub> |
 | 819 | [sarvam seetohul](https://github.com/sasatee) <sub>&#64;sasatee</sub> | **0** | 28 | <sub>Mauritius</sub> |
-| 820 | [altruisticode22amyaaz.au](https://github.com/amyaaz22) <sub>&#64;amyaaz22</sub> | **0** | 27 | <sub>Port-Louis, Mauritius</sub> |
-| 821 | [Chibuzor Moses Uzowuru](https://github.com/uzowurumauritius-rgb) <sub>&#64;uzowurumauritius-rgb</sub> | **0** | 27 | <sub>Pamplemousses, Mauritius</sub> |
+| 820 | [Chibuzor Moses Uzowuru](https://github.com/uzowurumauritius-rgb) <sub>&#64;uzowurumauritius-rgb</sub> | **0** | 28 | <sub>Pamplemousses, Mauritius</sub> |
+| 821 | [altruisticode22amyaaz.au](https://github.com/amyaaz22) <sub>&#64;amyaaz22</sub> | **0** | 27 | <sub>Port-Louis, Mauritius</sub> |
 | 822 | [Valery Ambroise](https://github.com/vambroise) <sub>&#64;vambroise</sub> | **0** | 27 | <sub>Mauritius</sub> |
 | 823 | [NGUIDJOI BELL Alain Roger](https://github.com/nguidjoi) <sub>&#64;nguidjoi</sub> | **0** | 26 | <sub>Mauritius</sub> |
 | 824 | [yso&#42;](https://github.com/yso81) <sub>&#64;yso81</sub> | **0** | 26 | <sub>Mauritius</sub> |

@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/Abobkeryousif"><img src="https://avatars.githubusercontent.com/u/102430706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abobkeryousif"><b>Abobker Yousif</b></a><br><sub>&#64;Abobkeryousif</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">33</td>
 <td><sub>Riyadh</sub></td>
 </tr>
@@ -1027,7 +1027,7 @@
 | 385 | [SamiDahlawi](https://github.com/Samidahlawi) <sub>&#64;Samidahlawi</sub> | **39** | 110 | <sub>Saudi Arabia</sub> |
 | 386 | [Omer Elkhalifa](https://github.com/omer358) <sub>&#64;omer358</sub> | **39** | 98 | <sub>Saudi Arabia</sub> |
 | 387 | [Abdulaziz](https://github.com/ajf-sa) <sub>&#64;ajf-sa</sub> | **39** | 50 | <sub>Riyadh Saudi Arabia</sub> |
-| 388 | [Fahd Allebdi](https://github.com/f22hd) <sub>&#64;f22hd</sub> | **39** | 48 | <sub>Saudi Arabia</sub> |
+| 388 | [Fahd Allebdi](https://github.com/f22hd) <sub>&#64;f22hd</sub> | **39** | 49 | <sub>Saudi Arabia</sub> |
 | 389 | [Waleed Ahmed](https://github.com/WaleedLab) <sub>&#64;WaleedLab</sub> | **39** | 44 | <sub>Saudi Arabia</sub> |
 | 390 | [Adel Amgad](https://github.com/polaamgad88) <sub>&#64;polaamgad88</sub> | **39** | 41 | <sub>Riyadh, Saudi Arabia</sub> |
 | 391 | [Abdulaziz Alobaili](https://github.com/alobaili) <sub>&#64;alobaili</sub> | **39** | 34 | <sub>Riyadh, Saudi Arabia</sub> |

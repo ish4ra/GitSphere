@@ -270,9 +270,9 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/batdorj-s"><img src="https://avatars.githubusercontent.com/u/215383951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batdorj-s"><b>batdorj</b></a><br><sub>&#64;batdorj-s · 4 followers</sub></td>
-<td align="right"><b>712</b></td>
-<td align="right">694</td>
-<td align="right">0</td>
+<td align="right"><b>718</b></td>
+<td align="right">698</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot · 397 followers</sub></td>
+<td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot · 400 followers</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">236</td>
 <td align="right">15</td>

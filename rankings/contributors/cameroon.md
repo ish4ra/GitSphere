@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/toscani-tenekeu"><img src="https://avatars.githubusercontent.com/u/174695675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toscani-tenekeu"><b>TENEKEU MODJOU TOSCANI</b></a><br><sub>&#64;toscani-tenekeu · 12 followers</sub></td>
+<td><a href="https://github.com/toscani-tenekeu"><img src="https://avatars.githubusercontent.com/u/174695675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toscani-tenekeu"><b>TENEKEU MODJOU TOSCANI</b></a><br><sub>&#64;toscani-tenekeu · 13 followers</sub></td>
 <td align="right"><b>2,089</b></td>
 <td align="right">1,219</td>
 <td align="right">492</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice · 352 followers</sub></td>
+<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice · 353 followers</sub></td>
 <td align="right"><b>685</b></td>
 <td align="right">660</td>
 <td align="right">2</td>

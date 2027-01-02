@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/jasonsaayman"><img src="https://avatars.githubusercontent.com/u/4814473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonsaayman"><b>Jay</b></a><br><sub>&#64;jasonsaayman</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">1</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -312,37 +312,37 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Khumo-Mathe"><img src="https://avatars.githubusercontent.com/u/92854875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khumo-Mathe"><b>Khumo Mathe</b></a><br><sub>&#64;Khumo-Mathe</sub></td>
-<td align="right"><b>373</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">12</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/Linf0rd"><img src="https://avatars.githubusercontent.com/u/122806756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linf0rd"><b>𝕷𝖎𝖓𝖋𝖔𝖗𝖉 💾</b></a><br><sub>&#64;Linf0rd</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">31</td>
+<td><sub>Johannesburg, South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/Uwami-Mgxekwa"><img src="https://avatars.githubusercontent.com/u/112516594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uwami-Mgxekwa"><b>Uwami Mgxekwa</b></a><br><sub>&#64;Uwami-Mgxekwa</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">93</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><a href="https://github.com/Linf0rd"><img src="https://avatars.githubusercontent.com/u/122806756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linf0rd"><b>𝕷𝖎𝖓𝖋𝖔𝖗𝖉 💾</b></a><br><sub>&#64;Linf0rd</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">31</td>
-<td><sub>Johannesburg, South Africa</sub></td>
-</tr>
-<tr>
 <td align="right">45</td>
-<td><a href="https://github.com/K3ysTr0K3R"><img src="https://avatars.githubusercontent.com/u/70909693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3ysTr0K3R"><b>Jared Brits</b></a><br><sub>&#64;K3ysTr0K3R</sub></td>
+<td><a href="https://github.com/geofmureithi"><img src="https://avatars.githubusercontent.com/u/95377562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geofmureithi"><b>Njuguna Mureithi</b></a><br><sub>&#64;geofmureithi</sub></td>
 <td align="right"><b>352</b></td>
-<td align="right">111</td>
-<td><sub>South Africa</sub></td>
+<td align="right">127</td>
+<td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/geofmureithi"><img src="https://avatars.githubusercontent.com/u/95377562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geofmureithi"><b>Njuguna Mureithi</b></a><br><sub>&#64;geofmureithi</sub></td>
+<td><a href="https://github.com/K3ysTr0K3R"><img src="https://avatars.githubusercontent.com/u/70909693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3ysTr0K3R"><b>Jared Brits</b></a><br><sub>&#64;K3ysTr0K3R</sub></td>
 <td align="right"><b>351</b></td>
-<td align="right">127</td>
-<td><sub>Johannesburg, South Africa</sub></td>
+<td align="right">111</td>
+<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -375,14 +375,14 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Nkosinathi-dev1"><img src="https://avatars.githubusercontent.com/u/69791210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkosinathi-dev1"><b>Nkosinathi Ngele</b></a><br><sub>&#64;Nkosinathi-dev1</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">52</td>
 <td><sub>South Africa, Gauteng, Johannesburg, Midrand</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/TCNOco"><img src="https://avatars.githubusercontent.com/u/10319195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TCNOco"><b>Wesley Pyburn</b></a><br><sub>&#64;TCNOco</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">57</td>
 <td><sub>South Africa</sub></td>
 </tr>

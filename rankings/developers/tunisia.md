@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/korbirayen"><img src="https://avatars.githubusercontent.com/u/182502525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korbirayen"><b>Rayen Korbi</b></a><br><sub>&#64;korbirayen</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">31</td>
 <td><sub>Tunis , Tunisia</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/ignorant05"><img src="https://avatars.githubusercontent.com/u/166765742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignorant05"><b>pebble</b></a><br><sub>&#64;ignorant05</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">31</td>
 <td><sub>Tunisia, Tunis</sub></td>
 </tr>

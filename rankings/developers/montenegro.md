@@ -982,8 +982,8 @@
 | 340 | [Miloš Milošević](https://github.com/milosmilosevic) <sub>&#64;milosmilosevic</sub> | **5** | 1 | <sub>Podgorica, Montenegro</sub> |
 | 341 | [Danilo Borovinić](https://github.com/DaniloBorovinic) <sub>&#64;DaniloBorovinic</sub> | **5** | 0 | <sub>Budva, Montenegro</sub> |
 | 342 | [Mićo Zečević](https://github.com/micobd) <sub>&#64;micobd</sub> | **4** | 175 | <sub>Budva</sub> |
-| 343 | [Michael Verber](https://github.com/Michael-Rublev) <sub>&#64;Michael-Rublev</sub> | **4** | 47 | <sub>Montenegro</sub> |
-| 344 | [Alexander Shekhovtsov](https://github.com/Xandir150) <sub>&#64;Xandir150</sub> | **4** | 47 | <sub>Montenegro</sub> |
+| 343 | [Alexander Shekhovtsov](https://github.com/Xandir150) <sub>&#64;Xandir150</sub> | **4** | 74 | <sub>Montenegro</sub> |
+| 344 | [Michael Verber](https://github.com/Michael-Rublev) <sub>&#64;Michael-Rublev</sub> | **4** | 47 | <sub>Montenegro</sub> |
 | 345 | [Predrag](https://github.com/Predrag777) <sub>&#64;Predrag777</sub> | **4** | 42 | <sub>Montenegro</sub> |
 | 346 | [Valentin K](https://github.com/ValDagon) <sub>&#64;ValDagon</sub> | **4** | 33 | <sub>Montenegro</sub> |
 | 347 | [Edgard Novak](https://github.com/Ednokia777) <sub>&#64;Ednokia777</sub> | **4** | 29 | <sub>Montenegro, Budva</sub> |

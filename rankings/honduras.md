@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/andriksantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andriksantos/keebox"><b>andriksantos/keebox</b></a><br><sub>Welcome to KEEBOX LIST™, a carefully curated collection of essential resources for developers. This site is designed to…</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">15</td>
+<td align="right"><b>64</b></td>
+<td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | C# | 21 | ████████ | 1.1k | #4 <a href="https://github.com/dansiegel/Mobile.BuildTools">dansiegel/Mobile.BuildTools</a> |
 | TypeScript | 13 | █████ | 1.6k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
-| Python | 11 | ████▎ | 345 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
+| Python | 11 | ████▎ | 344 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
 | No language detected | 9 | ███▍ | 191 | #18 <a href="https://github.com/antoniolocandro/aeronautical_charting">antoniolocandro/aeronautical&#95;charting</a> |
 | JavaScript | 9 | ███▍ | 159 | #17 <a href="https://github.com/Crew-Awesome/Weekbox">Crew-Awesome/Weekbox</a> |
 | HTML | 7 | ██▋ | 89 | #31 <a href="https://github.com/serpel/Opengradebook">serpel/Opengradebook</a> |

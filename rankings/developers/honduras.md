@@ -1228,7 +1228,7 @@
 | 578 | [Elvin Javier Rueda](https://github.com/jepon26) <sub>&#64;jepon26</sub> | **4** | 26 | <sub>Honduras</sub> |
 | 579 | [Marcio Barrientos](https://github.com/MarcioBarrientos) <sub>&#64;MarcioBarrientos</sub> | **4** | 26 | <sub>Honduras</sub> |
 | 580 | [Mauro Soto](https://github.com/maurosotok) <sub>&#64;maurosotok</sub> | **4** | 26 | <sub>Honduras</sub> |
-| 581 | [Adrián Méndez](https://github.com/AdrianJMendez) <sub>&#64;AdrianJMendez</sub> | **4** | 24 | <sub>Honduras</sub> |
+| 581 | [Adrián Méndez](https://github.com/AdrianJMendez) <sub>&#64;AdrianJMendez</sub> | **4** | 25 | <sub>Honduras</sub> |
 | 582 | [Serlis Maldonado](https://github.com/serlismaldonado) <sub>&#64;serlismaldonado</sub> | **4** | 24 | <sub>El Progreso Honduras</sub> |
 | 583 | [Samuel Casco](https://github.com/smkod) <sub>&#64;smkod</sub> | **4** | 24 | <sub>Honduras</sub> |
 | 584 | [Carlos Interiano](https://github.com/Carint) <sub>&#64;Carint</sub> | **4** | 23 | <sub>Santa Rosa de Copan, Honduras</sub> |
@@ -1430,8 +1430,8 @@
 | 772 | [Clent Ebanks](https://github.com/clentebanks) <sub>&#64;clentebanks</sub> | **2** | 49 | <sub>Honduras</sub> |
 | 773 | [Edward J. Pineda](https://github.com/xEdwardP) <sub>&#64;xEdwardP</sub> | **2** | 47 | <sub>Honduras</sub> |
 | 774 | [Ariel Matute](https://github.com/RamonMatute2003) <sub>&#64;RamonMatute2003</sub> | **2** | 45 | <sub>San Pedro Sula/Honduras</sub> |
-| 775 | [Menfi Garcia](https://github.com/Menfi2904) <sub>&#64;Menfi2904</sub> | **2** | 41 | <sub>Honduras</sub> |
-| 776 | [Megmin](https://github.com/AmehdFM) <sub>&#64;AmehdFM</sub> | **2** | 40 | <sub>San Pedro Sula</sub> |
+| 775 | [Megmin](https://github.com/AmehdFM) <sub>&#64;AmehdFM</sub> | **2** | 41 | <sub>San Pedro Sula</sub> |
+| 776 | [Menfi Garcia](https://github.com/Menfi2904) <sub>&#64;Menfi2904</sub> | **2** | 41 | <sub>Honduras</sub> |
 | 777 | [Dangelo Aguilar](https://github.com/djdangelo) <sub>&#64;djdangelo</sub> | **2** | 40 | <sub>Honduras</sub> |
 | 778 | [Oscar Benites](https://github.com/Osckar07) <sub>&#64;Osckar07</sub> | **2** | 39 | <sub>San PEdro Sula</sub> |
 | 779 | [John Jesús Orellana Salazar](https://github.com/johnCoor) <sub>&#64;johnCoor</sub> | **2** | 36 | <sub>Siguatepeque,Honduras</sub> |

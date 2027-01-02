@@ -1004,8 +1004,8 @@
 | 168 | [7anara](https://github.com/7anara) <sub>&#64;7anara</sub> | **153** | 92 | 1 | 0 | 0 |
 | 169 | [Sanjar](https://github.com/Sancar22-debug) <sub>&#64;Sancar22-debug</sub> | **151** | 136 | 0 | 0 | 0 |
 | 170 | [Frostiko01](https://github.com/Frostiko01) <sub>&#64;Frostiko01</sub> | **150** | 131 | 0 | 0 | 0 |
-| 171 | [Dan](https://github.com/Dasakami) <sub>&#64;Dasakami</sub> | **149** | 99 | 17 | 0 | 16 |
-| 172 | [Nurai](https://github.com/kalybekovanurai) <sub>&#64;kalybekovanurai</sub> | **148** | 115 | 30 | 0 | 0 |
+| 171 | [Nurai](https://github.com/kalybekovanurai) <sub>&#64;kalybekovanurai</sub> | **148** | 115 | 30 | 0 | 0 |
+| 172 | [Dan](https://github.com/Dasakami) <sub>&#64;Dasakami</sub> | **148** | 98 | 17 | 0 | 16 |
 | 173 | [Adil](https://github.com/wequit) <sub>&#64;wequit</sub> | **147** | 82 | 59 | 0 | 0 |
 | 174 | [ilnar](https://github.com/stilnar92) <sub>&#64;stilnar92</sub> | **146** | 138 | 2 | 0 | 0 |
 | 175 | [Nurtilek Maksatbek](https://github.com/Nurtimax) <sub>&#64;Nurtimax</sub> | **146** | 135 | 3 | 0 | 0 |

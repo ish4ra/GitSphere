@@ -362,13 +362,13 @@
 <td align="right">49</td>
 <td><a href="https://github.com/masterUNG"><img src="https://avatars.githubusercontent.com/u/4507287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masterUNG"><b>มาสเตอร์ อึ่ง</b></a><br><sub>&#64;masterUNG</sub></td>
 <td align="right"><b>384</b></td>
-<td align="right">1,667</td>
+<td align="right">1,666</td>
 <td><sub>บางนา</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/kittinan"><img src="https://avatars.githubusercontent.com/u/144775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kittinan"><b>Kittinan</b></a><br><sub>&#64;kittinan</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">111</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/NRTnarathip"><img src="https://avatars.githubusercontent.com/u/61742272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NRTnarathip"><b>NRTnarathip</b></a><br><sub>&#64;NRTnarathip</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">51</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><b>Khaled</b></a><br><sub>&#64;77daa97f222972fd10ec816c2e406fc7</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">204</td>
+<td><sub>Bangkok, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/5argon"><img src="https://avatars.githubusercontent.com/u/5653276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5argon"><b>Sirawat Pitaksarit</b></a><br><sub>&#64;5argon</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">104</td>
 <td><sub>Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><b>Khaled</b></a><br><sub>&#64;77daa97f222972fd10ec816c2e406fc7</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">204</td>
-<td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -741,7 +741,7 @@
 | 107 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **209** | 200 | <sub>Bangkok, Thailand</sub> |
 | 108 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **209** | 97 | <sub>Thailand, Kalasin</sub> |
 | 109 | [Myat Min Soe](https://github.com/dev-myatminsoe) <sub>&#64;dev-myatminsoe</sub> | **208** | 7 | <sub>Bangkok, Thailand</sub> |
-| 110 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **205** | 178 | <sub>Thailand Bangkok</sub> |
+| 110 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **207** | 178 | <sub>Thailand Bangkok</sub> |
 | 111 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **203** | 4,890 | <sub>Bangkok, Thailand.</sub> |
 | 112 | [Teerasej Jiraphatchandej](https://github.com/teerasej) <sub>&#64;teerasej</sub> | **203** | 521 | <sub>Thailand</sub> |
 | 113 | [windows98SE](https://github.com/windows98SE) <sub>&#64;windows98SE</sub> | **199** | 16 | <sub>Thailand</sub> |

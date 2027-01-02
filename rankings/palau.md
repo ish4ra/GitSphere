@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;36 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PW.json">JSON</a>
 
 </div>
 
@@ -622,7 +622,7 @@
 <td><img src="https://github.com/yukihikohatta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukihikohatta/Weather-Effects-on-Commercial-Routes"><b>yukihikohatta/Weather-Effects-on-Commercial-Routes</b></a><br><sub>Live weather impact and arrival forecasts for Salt Lake City freight corridors.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>C#</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -637,10 +637,10 @@
 | No language detected | 37 | ████████ | 19 | #1 <a href="https://github.com/tekinged/missing">tekinged/missing</a> |
 | Java | 29 | ██████▎ | 7 | #3 <a href="https://github.com/CMPUT301F25chicks/chicks-events">CMPUT301F25chicks/chicks-events</a> |
 | TypeScript | 4 | ▉ | 2 | #4 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v1.0">rite-of-moloch/RiteOfMoloch-v1.0</a> |
+| JavaScript | 4 | ▉ | 0 | #38 <a href="https://github.com/Dohrnii-Labs/Academy-Backoffice">Dohrnii-Labs/Academy-Backoffice</a> |
 | HTML | 3 | ▋ | 6 | #2 <a href="https://github.com/tekinged/tekinged.com">tekinged/tekinged.com</a> |
-| C# | 3 | ▋ | 1 | #7 <a href="https://github.com/jbalbalosa/JokesWebApp_">jbalbalosa/JokesWebApp&#95;</a> |
-| JavaScript | 3 | ▋ | 0 | #38 <a href="https://github.com/Dohrnii-Labs/Academy-Backoffice">Dohrnii-Labs/Academy-Backoffice</a> |
 | Python | 3 | ▋ | 0 | #82 <a href="https://github.com/yukihikohatta/Create-Lat-Long-Grid-Shapefiles">yukihikohatta/Create-Lat-Long-Grid-Shap…</a> |
+| C# | 2 | ▍ | 1 | #7 <a href="https://github.com/jbalbalosa/JokesWebApp_">jbalbalosa/JokesWebApp&#95;</a> |
 | CSS | 2 | ▍ | 0 | #31 <a href="https://github.com/bcys/bcys.github.io">bcys/bcys.github.io</a> |
 | Visual Basic .NET | 1 | ▎ | 1 | #12 <a href="https://github.com/jbalbalosa/Surangel_and_Sons_ERT4">jbalbalosa/Surangel&#95;and&#95;Sons&#95;ERT4</a> |
 | Solidity | 1 | ▎ | 0 | #78 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v0.1">rite-of-moloch/RiteOfMoloch-v0.1</a> |

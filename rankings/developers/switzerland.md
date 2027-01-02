@@ -826,7 +826,7 @@
 | 192 | [zhang chong](https://github.com/zita-ch) <sub>&#64;zita-ch</sub> | **397** | 23 | <sub>Zurich, Switzerland</sub> |
 | 193 | [Reyk Floeter](https://github.com/reyk) <sub>&#64;reyk</sub> | **391** | 45 | <sub>Zurich, Switzerland</sub> |
 | 194 | [Aleksandar Prokopec](https://github.com/axel22) <sub>&#64;axel22</sub> | **389** | 71 | <sub>Switzerland</sub> |
-| 195 | [Rochus Keller](https://github.com/rochus-keller) <sub>&#64;rochus-keller</sub> | **387** | 80 | <sub>Switzerland</sub> |
+| 195 | [Rochus Keller](https://github.com/rochus-keller) <sub>&#64;rochus-keller</sub> | **388** | 80 | <sub>Switzerland</sub> |
 | 196 | [Houjing Huang](https://github.com/huanghoujing) <sub>&#64;huanghoujing</sub> | **386** | 22 | <sub>Zurich, Switzerland</sub> |
 | 197 | [David Dal Busco](https://github.com/peterpeterparker) <sub>&#64;peterpeterparker</sub> | **383** | 78 | <sub>Zürich, Switzerland</sub> |
 | 198 | [Vassilis Choutas](https://github.com/vchoutas) <sub>&#64;vchoutas</sub> | **383** | 11 | <sub>Zurich, CH</sub> |
@@ -838,7 +838,7 @@
 | 204 | [Nico Constantin](https://github.com/NicoConstantin) <sub>&#64;NicoConstantin</sub> | **380** | 9 | <sub>Martigny - Switzerland</sub> |
 | 205 | [Marcel Stör](https://github.com/marcelstoer) <sub>&#64;marcelstoer</sub> | **379** | 56 | <sub>Switzerland</sub> |
 | 206 | [Hao Tang](https://github.com/Ha0Tang) <sub>&#64;Ha0Tang</sub> | **379** | 32 | <sub>Zurich, Switzerland</sub> |
-| 207 | [Matthias Kestenholz](https://github.com/matthiask) <sub>&#64;matthiask</sub> | **369** | 143 | <sub>Zurich, Switzerland</sub> |
+| 207 | [Matthias Kestenholz](https://github.com/matthiask) <sub>&#64;matthiask</sub> | **370** | 143 | <sub>Zurich, Switzerland</sub> |
 | 208 | [Bill Laboon](https://github.com/laboon) <sub>&#64;laboon</sub> | **368** | 176 | <sub>Zug, Switzerland</sub> |
 | 209 | [Jakob Progsch](https://github.com/progschj) <sub>&#64;progschj</sub> | **368** | 24 | <sub>Switzerland</sub> |
 | 210 | [Pavol Loffay](https://github.com/pavolloffay) <sub>&#64;pavolloffay</sub> | **367** | 258 | <sub>Switzerland</sub> |

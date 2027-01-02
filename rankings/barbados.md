@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/PrivacySafeDocs"><b>kaku2015/PrivacySafeDocs</b></a><br><sub>The documents of Sgallery.</sub></td>
 <td align="right"><b>61</b></td>
-<td align="right">238</td>
+<td align="right">239</td>
 <td>HTML</td>
 </tr>
 <tr>

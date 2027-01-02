@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/westjoao12"><img src="https://avatars.githubusercontent.com/u/136602112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/westjoao12"><b>West João</b></a><br><sub>&#64;westjoao12</sub></td>
-<td align="right"><b>339</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">41</td>
 <td><sub>Angola, Luanda</sub></td>
 </tr>
@@ -741,9 +741,9 @@
 | 107 | [ferrozo](https://github.com/Ferrozo) <sub>&#64;Ferrozo</sub> | **48** | 47 | <sub>Luanda-Angola</sub> |
 | 108 | [Adário Muatelembe](https://github.com/PR37O) <sub>&#64;PR37O</sub> | **48** | 3 | <sub>Angola</sub> |
 | 109 | [Tsiangana Zau](https://github.com/Tsiangana) <sub>&#64;Tsiangana</sub> | **47** | 66 | <sub>Angola</sub> |
-| 110 | [Aureliano Nunes](https://github.com/aurennunes) <sub>&#64;aurennunes</sub> | **47** | 54 | <sub>Angola</sub> |
-| 111 | [Hokage](https://github.com/JosiaAlmeida) <sub>&#64;JosiaAlmeida</sub> | **46** | 113 | <sub>Angola</sub> |
-| 112 | [Misael Lopes](https://github.com/misaellopes01) <sub>&#64;misaellopes01</sub> | **46** | 56 | <sub>Lobito, Benguela, Angola</sub> |
+| 110 | [Misael Lopes](https://github.com/misaellopes01) <sub>&#64;misaellopes01</sub> | **47** | 56 | <sub>Lobito, Benguela, Angola</sub> |
+| 111 | [Aureliano Nunes](https://github.com/aurennunes) <sub>&#64;aurennunes</sub> | **47** | 54 | <sub>Angola</sub> |
+| 112 | [Hokage](https://github.com/JosiaAlmeida) <sub>&#64;JosiaAlmeida</sub> | **46** | 113 | <sub>Angola</sub> |
 | 113 | [Vivaldo Roque](https://github.com/Vivaldo-Roque) <sub>&#64;Vivaldo-Roque</sub> | **46** | 23 | <sub>Angola, Icolo e Bengo, Sequele</sub> |
 | 114 | [leigh-creator-tech](https://github.com/lee-creator-tech) <sub>&#64;lee-creator-tech</sub> | **45** | 8 | <sub>Luanda</sub> |
 | 115 | [Cláudio Molares](https://github.com/ClaudioMolares) <sub>&#64;ClaudioMolares</sub> | **45** | 3 | <sub>Angola</sub> |
@@ -1675,7 +1675,7 @@
 | Talatona | 8 | ▏ | #60 <a href="https://github.com/Silvano-Paulino">&#64;Silvano-Paulino</a> |
 | Benguela | 7 | ▏ | #199 <a href="https://github.com/juliaokataleko">&#64;juliaokataleko</a> |
 | Huambo | 7 | ▏ | #220 <a href="https://github.com/ngomaf">&#64;ngomaf</a> |
-| Lobito | 6 | ▏ | #112 <a href="https://github.com/misaellopes01">&#64;misaellopes01</a> |
+| Lobito | 6 | ▏ | #110 <a href="https://github.com/misaellopes01">&#64;misaellopes01</a> |
 | Lubango | 4 | ▏ | #468 <a href="https://github.com/Lord2pm">&#64;Lord2pm</a> |
 | Angola-Huíla | 3 | ▏ | #23 <a href="https://github.com/eliezerantonio">&#64;eliezerantonio</a> |
 | África | 3 | ▏ | #313 <a href="https://github.com/delciocapolo">&#64;delciocapolo</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,239 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

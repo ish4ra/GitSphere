@@ -599,14 +599,14 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/Jdmbs"><img src="https://avatars.githubusercontent.com/u/133748940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jdmbs"><b>Jente De Meyer</b></a><br><sub>&#64;Jdmbs</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">2</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/duggytuxy"><img src="https://avatars.githubusercontent.com/u/61513268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duggytuxy"><b>Laurent Minne</b></a><br><sub>&#64;duggytuxy</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">6</td>
 <td><sub>Ath, Belgium</sub></td>
 </tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/elgemmy"><img src="https://avatars.githubusercontent.com/u/94416115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elgemmy"><b>Ahmed Gamal</b></a><br><sub>&#64;elgemmy</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">50</td>
 <td><sub>Namur, Belgium</sub></td>
 </tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><a href="https://github.com/rubensworks"><img src="https://avatars.githubusercontent.com/u/440384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubensworks"><b>Ruben Taelman</b></a><br><sub>&#64;rubensworks</sub></td>
 <td align="right"><b>344</b></td>
-<td align="right">275</td>
+<td align="right">276</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
 </tbody>
@@ -735,9 +735,9 @@
 | 101 | [Arno Di Nunzio](https://github.com/Aqro) <sub>&#64;Aqro</sub> | **341** | 5 | <sub>Belgium</sub> |
 | 102 | [Fawaz Sammani](https://github.com/fawazsammani) <sub>&#64;fawazsammani</sub> | **337** | 22 | <sub>Brussels, Belgium</sub> |
 | 103 | [goffinet](https://github.com/goffinet) <sub>&#64;goffinet</sub> | **336** | 591 | <sub>Brussels</sub> |
-| 104 | [Jutho](https://github.com/Jutho) <sub>&#64;Jutho</sub> | **332** | 34 | <sub>Ghent, Belgium</sub> |
-| 105 | [Benoît Legat](https://github.com/blegat) <sub>&#64;blegat</sub> | **331** | 349 | <sub>Louvain-la-Neuve, Belgium</sub> |
-| 106 | [Xavier Damman](https://github.com/xdamman) <sub>&#64;xdamman</sub> | **331** | 107 | <sub>Brussels</sub> |
+| 104 | [Xavier Damman](https://github.com/xdamman) <sub>&#64;xdamman</sub> | **332** | 107 | <sub>Brussels</sub> |
+| 105 | [Jutho](https://github.com/Jutho) <sub>&#64;Jutho</sub> | **332** | 34 | <sub>Ghent, Belgium</sub> |
+| 106 | [Benoît Legat](https://github.com/blegat) <sub>&#64;blegat</sub> | **331** | 349 | <sub>Louvain-la-Neuve, Belgium</sub> |
 | 107 | [Prince Krampah](https://github.com/Princekrampah) <sub>&#64;Princekrampah</sub> | **328** | 147 | <sub>Brussels, Belgium</sub> |
 | 108 | [willeM&#95; Van Onsem](https://github.com/KommuSoft) <sub>&#64;KommuSoft</sub> | **328** | 55 | <sub>Ypres, Belgium</sub> |
 | 109 | [honoki](https://github.com/honoki) <sub>&#64;honoki</sub> | **328** | 25 | <sub>Brussels</sub> |
@@ -805,10 +805,10 @@
 | 171 | [Ike Devolder](https://github.com/BlackIkeEagle) <sub>&#64;BlackIkeEagle</sub> | **229** | 15 | <sub>Belgium</sub> |
 | 172 | [Pema Gurung](https://github.com/pemagrg1) <sub>&#64;pemagrg1</sub> | **228** | 45 | <sub>Belgium</sub> |
 | 173 | [Daiderd Jordan](https://github.com/LnL7) <sub>&#64;LnL7</sub> | **227** | 95 | <sub>Belgium</sub> |
-| 174 | [Matthias Moulin](https://github.com/matt77hias) <sub>&#64;matt77hias</sub> | **226** | 92 | <sub>Belgium</sub> |
-| 175 | [Stefan Van Damme](https://github.com/stefanvd) <sub>&#64;stefanvd</sub> | **226** | 10 | <sub>Antwerpen, Belgium</sub> |
-| 176 | [Ruben Vermeersch](https://github.com/rubenv) <sub>&#64;rubenv</sub> | **225** | 199 | <sub>Belgium</sub> |
-| 177 | [Koen Van Impe](https://github.com/cudeso) <sub>&#64;cudeso</sub> | **225** | 194 | <sub>Brugge, Belgium</sub> |
+| 174 | [Koen Van Impe](https://github.com/cudeso) <sub>&#64;cudeso</sub> | **226** | 194 | <sub>Brugge, Belgium</sub> |
+| 175 | [Matthias Moulin](https://github.com/matt77hias) <sub>&#64;matt77hias</sub> | **226** | 92 | <sub>Belgium</sub> |
+| 176 | [Stefan Van Damme](https://github.com/stefanvd) <sub>&#64;stefanvd</sub> | **226** | 10 | <sub>Antwerpen, Belgium</sub> |
+| 177 | [Ruben Vermeersch](https://github.com/rubenv) <sub>&#64;rubenv</sub> | **225** | 199 | <sub>Belgium</sub> |
 | 178 | [Matt Casters](https://github.com/mattcasters) <sub>&#64;mattcasters</sub> | **224** | 76 | <sub>Belgium</sub> |
 | 179 | [Yves Reynhout](https://github.com/yreynhout) <sub>&#64;yreynhout</sub> | **223** | 79 | <sub>Zuienkerke, Belgium</sub> |
 | 180 | [Francesco Pochetti](https://github.com/FraPochetti) <sub>&#64;FraPochetti</sub> | **222** | 41 | <sub>Belgium</sub> |
@@ -1677,9 +1677,9 @@
 | Antwerpen | 6 | ▍ | #99 <a href="https://github.com/willemvb">&#64;willemvb</a> |
 | Hasselt | 6 | ▍ | #120 <a href="https://github.com/gjbex">&#64;gjbex</a> |
 | Bruges | 5 | ▍ | #89 <a href="https://github.com/Felix-Web-Dev">&#64;Felix-Web-Dev</a> |
-| Louvain-la-Neuve | 5 | ▍ | #105 <a href="https://github.com/blegat">&#64;blegat</a> |
+| Louvain-la-Neuve | 5 | ▍ | #106 <a href="https://github.com/blegat">&#64;blegat</a> |
 | Kortrijk | 3 | ▎ | #117 <a href="https://github.com/tmds">&#64;tmds</a> |
-| Brugge | 3 | ▎ | #177 <a href="https://github.com/cudeso">&#64;cudeso</a> |
+| Brugge | 3 | ▎ | #174 <a href="https://github.com/cudeso">&#64;cudeso</a> |
 | Liege | 3 | ▎ | #238 <a href="https://github.com/ibell">&#64;ibell</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

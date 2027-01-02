@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/CodeYourFuture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeYourFuture/curriculum"><b>CodeYourFuture/curriculum</b></a><br><sub>The CYF Curriculum</sub></td>
 <td align="right"><b>83</b></td>
-<td align="right">148</td>
+<td align="right">147</td>
 <td>HTML</td>
 </tr>
 <tr>

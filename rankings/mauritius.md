@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MU.json">JSON</a>
 
 </div>
 
@@ -255,16 +255,16 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/kavishgr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavishgr/xmlrpc-bruteforcer"><b>kavishgr/xmlrpc-bruteforcer</b></a> <sub>archived</sub><br><sub>An XMLRPC brute forcer targeting Wordpress written in Python 3. (DISCONTINUED)</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">28</td>
+<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything"><b>yuvraj108c/ComfyUI-Video-Depth-Anything</b></a><br><sub>Unofficial ComfyUI implementation of Video Depth Anything, for depth estimation on long videos without compromising qua…</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Video-Depth-Anything"><b>yuvraj108c/ComfyUI-Video-Depth-Anything</b></a><br><sub>Unofficial ComfyUI implementation of Video Depth Anything, for depth estimation on long videos without compromising qua…</sub></td>
+<td><img src="https://github.com/kavishgr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavishgr/xmlrpc-bruteforcer"><b>kavishgr/xmlrpc-bruteforcer</b></a> <sub>archived</sub><br><sub>An XMLRPC brute forcer targeting Wordpress written in Python 3. (DISCONTINUED)</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">7</td>
+<td align="right">28</td>
 <td>Python</td>
 </tr>
 <tr>

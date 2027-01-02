@@ -468,8 +468,8 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/salem-baqatyan"><img src="https://avatars.githubusercontent.com/u/181265702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salem-baqatyan"><b>Salem Baqatyan</b></a><br><sub>&#64;salem-baqatyan · 3 followers</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">491</td>
+<td align="right"><b>512</b></td>
+<td align="right">493</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -611,9 +611,9 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/LoayCpp"><img src="https://avatars.githubusercontent.com/u/252481758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LoayCpp"><b>Luai Alarify</b></a><br><sub>&#64;LoayCpp · 58 followers</sub></td>
-<td align="right"><b>416</b></td>
-<td align="right">293</td>
+<td><a href="https://github.com/LoayCpp"><img src="https://avatars.githubusercontent.com/u/252481758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LoayCpp"><b>Luai Alarify</b></a><br><sub>&#64;LoayCpp · 57 followers</sub></td>
+<td align="right"><b>413</b></td>
+<td align="right">292</td>
 <td align="right">61</td>
 <td align="right">16</td>
 <td align="right">23</td>
@@ -1035,9 +1035,9 @@
 | 199 | [Mohammed Mojeep](https://github.com/MohammedMojeep) <sub>&#64;MohammedMojeep</sub> | **149** | 123 | 0 | 0 | 0 |
 | 200 | [Ateeq Ghanam](https://github.com/ateeqdesktop-dot) <sub>&#64;ateeqdesktop-dot</sub> | **149** | 77 | 0 | 0 | 0 |
 | 201 | [Salem Nabeel Salem](https://github.com/SalemNabeelSalem) <sub>&#64;SalemNabeelSalem</sub> | **148** | 142 | 0 | 0 | 0 |
-| 202 | [SAMEH ABDULLAH](https://github.com/sameh-abdullah) <sub>&#64;sameh-abdullah</sub> | **147** | 138 | 0 | 0 | 0 |
-| 203 | [GALAL ALDEEN ABAS](https://github.com/TechsOneAi) <sub>&#64;TechsOneAi</sub> | **146** | 135 | 3 | 0 | 0 |
-| 204 | [Mohammed Nageeb Mubarak](https://github.com/mohammednageebmubarak) <sub>&#64;mohammednageebmubarak</sub> | **145** | 137 | 0 | 0 | 0 |
+| 202 | [Mohammed Nageeb Mubarak](https://github.com/mohammednageebmubarak) <sub>&#64;mohammednageebmubarak</sub> | **148** | 138 | 1 | 0 | 0 |
+| 203 | [SAMEH ABDULLAH](https://github.com/sameh-abdullah) <sub>&#64;sameh-abdullah</sub> | **147** | 138 | 0 | 0 | 0 |
+| 204 | [GALAL ALDEEN ABAS](https://github.com/TechsOneAi) <sub>&#64;TechsOneAi</sub> | **146** | 135 | 3 | 0 | 0 |
 | 205 | [salahaldeen almamari](https://github.com/salahaldeenalmamary) <sub>&#64;salahaldeenalmamary</sub> | **145** | 135 | 0 | 0 | 1 |
 | 206 | [Osama Ahmed &#124; Full-Stack Developer](https://github.com/Osamaahmedy) <sub>&#64;Osamaahmedy</sub> | **144** | 129 | 0 | 0 | 0 |
 | 207 | [Katheri Saleh](https://github.com/katheri0) <sub>&#64;katheri0</sub> | **143** | 132 | 1 | 0 | 0 |

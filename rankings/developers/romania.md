@@ -381,16 +381,16 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/aromanro"><img src="https://avatars.githubusercontent.com/u/16321322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aromanro"><b>Adrian Roman</b></a><br><sub>&#64;aromanro</sub></td>
-<td align="right"><b>361</b></td>
-<td align="right">29</td>
+<td><a href="https://github.com/robertnisipeanu"><img src="https://avatars.githubusercontent.com/u/16354517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertnisipeanu"><b>Robert Nisipeanu</b></a><br><sub>&#64;robertnisipeanu</sub></td>
+<td align="right"><b>362</b></td>
+<td align="right">33</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/robertnisipeanu"><img src="https://avatars.githubusercontent.com/u/16354517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertnisipeanu"><b>Robert Nisipeanu</b></a><br><sub>&#64;robertnisipeanu</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">33</td>
+<td><a href="https://github.com/aromanro"><img src="https://avatars.githubusercontent.com/u/16321322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aromanro"><b>Adrian Roman</b></a><br><sub>&#64;aromanro</sub></td>
+<td align="right"><b>361</b></td>
+<td align="right">29</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/viorelbrisc"><img src="https://avatars.githubusercontent.com/u/57817430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viorelbrisc"><b>Viorel Brisc</b></a><br><sub>&#64;viorelbrisc</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">51</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/razvand"><img src="https://avatars.githubusercontent.com/u/232418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razvand"><b>Razvan Deaconescu</b></a><br><sub>&#64;razvand</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">79</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>

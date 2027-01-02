@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/striderking9"><img src="https://avatars.githubusercontent.com/u/63275356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/striderking9"><b>striderking9</b></a><br><sub>&#64;striderking9</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>

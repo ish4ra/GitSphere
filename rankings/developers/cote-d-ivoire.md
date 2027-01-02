@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Yaya12085"><img src="https://avatars.githubusercontent.com/u/63175231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yaya12085"><b>Yaya Mohamed</b></a><br><sub>&#64;Yaya12085</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">45</td>
 <td><sub>Côte d&#39;Ivoire, Abidjan</sub></td>
 </tr>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/KoffiM10"><img src="https://avatars.githubusercontent.com/u/231720053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KoffiM10"><b>Koffi</b></a><br><sub>&#64;KoffiM10</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">3</td>
-<td><sub>Abidjan, Côte d’Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/soophoo"><img src="https://avatars.githubusercontent.com/u/53824344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soophoo"><b>Sophonie Bouye</b></a><br><sub>&#64;soophoo</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">67</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/bistephane"><img src="https://avatars.githubusercontent.com/u/20889262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bistephane"><b>Stéphane TA Bi</b></a><br><sub>&#64;bistephane</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">31</td>
 <td><sub>Abidjan, Lagunes</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/KoffiM10"><img src="https://avatars.githubusercontent.com/u/231720053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KoffiM10"><b>Koffi</b></a><br><sub>&#64;KoffiM10</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">3</td>
+<td><sub>Abidjan, Côte d’Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/jhouedanou"><img src="https://avatars.githubusercontent.com/u/1837389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhouedanou"><b>Jean Luc Houedanou</b></a><br><sub>&#64;jhouedanou</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">192</td>
+<td align="right">191</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><a href="https://github.com/matthewyoungjr"><img src="https://avatars.githubusercontent.com/u/74780141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthewyoungjr"><b>Matthew Young</b></a><br><sub>&#64;matthewyoungjr</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/samin-ops"><img src="https://avatars.githubusercontent.com/u/83343685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samin-ops"><b>serge samin</b></a><br><sub>&#64;samin-ops</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">30</td>
-<td><sub>Abidjan Ivory Coast</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/baudoliver7"><img src="https://avatars.githubusercontent.com/u/7813046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baudoliver7"><b>Olivier Baudouin OURA</b></a><br><sub>&#64;baudoliver7</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">81</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/juniorbrindou"><img src="https://avatars.githubusercontent.com/u/35270982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juniorbrindou"><b>Junior Brindou</b></a><br><sub>&#64;juniorbrindou</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">63</td>
 <td><sub>Côte d&#39;Ivoire, Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/ikhela-04KK"><img src="https://avatars.githubusercontent.com/u/102194271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikhela-04KK"><b>Marc koffi</b></a><br><sub>&#64;ikhela-04KK</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">46</td>
 <td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/DevDams"><img src="https://avatars.githubusercontent.com/u/63272306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevDams"><b>Adams Aimé-Désiré</b></a><br><sub>&#64;DevDams</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">36</td>
 <td><sub>Abidjan, Cote D&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/GreyCoderK"><img src="https://avatars.githubusercontent.com/u/46757795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GreyCoderK"><b>museigen</b></a><br><sub>&#64;GreyCoderK</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">33</td>
 <td><sub>Abidjan</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/samin-ops"><img src="https://avatars.githubusercontent.com/u/83343685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samin-ops"><b>serge samin</b></a><br><sub>&#64;samin-ops</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">30</td>
+<td><sub>Abidjan Ivory Coast</sub></td>
 </tr>
 </tbody>
 </table>
@@ -736,13 +736,13 @@
 | 102 | [Kone Issa](https://github.com/kone-issa) <sub>&#64;kone-issa</sub> | **21** | 10 | <sub>Abidjan</sub> |
 | 103 | [Eugène YOBOUE](https://github.com/eyoboue) <sub>&#64;eyoboue</sub> | **21** | 5 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 104 | [NevGhost](https://github.com/Nevrit) <sub>&#64;Nevrit</sub> | **21** | 1 | <sub>Ivory Coast</sub> |
-| 105 | [David Christian Agoua](https://github.com/davidagoua) <sub>&#64;davidagoua</sub> | **20** | 159 | <sub>Abidjan</sub> |
-| 106 | [Elisée K. N&#39;Guessan](https://github.com/eliseekn) <sub>&#64;eliseekn</sub> | **20** | 67 | <sub>Côte d&#39;Ivoire, Abidjan</sub> |
-| 107 | [Ouattara Arouna](https://github.com/Ano2225) <sub>&#64;Ano2225</sub> | **20** | 54 | <sub>Abidjan - Ivory Coast</sub> |
-| 108 | [Rauche Acho](https://github.com/raucheacho) <sub>&#64;raucheacho</sub> | **20** | 39 | <sub>Abidjan cote d&#39;ivoire</sub> |
-| 109 | [Massaillon Silue](https://github.com/massaillon) <sub>&#64;massaillon</sub> | **20** | 34 | <sub>Abidjan, Ivory Coast</sub> |
-| 110 | [Murasakibara](https://github.com/Murasakibara22) <sub>&#64;Murasakibara22</sub> | **20** | 16 | <sub>Abidjan</sub> |
-| 111 | [Srdjan Marinovic](https://github.com/a-little-srdjan) <sub>&#64;a-little-srdjan</sub> | **20** | 6 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 105 | [Elisée K. N&#39;Guessan](https://github.com/eliseekn) <sub>&#64;eliseekn</sub> | **20** | 67 | <sub>Côte d&#39;Ivoire, Abidjan</sub> |
+| 106 | [Ouattara Arouna](https://github.com/Ano2225) <sub>&#64;Ano2225</sub> | **20** | 54 | <sub>Abidjan - Ivory Coast</sub> |
+| 107 | [Rauche Acho](https://github.com/raucheacho) <sub>&#64;raucheacho</sub> | **20** | 39 | <sub>Abidjan cote d&#39;ivoire</sub> |
+| 108 | [Massaillon Silue](https://github.com/massaillon) <sub>&#64;massaillon</sub> | **20** | 34 | <sub>Abidjan, Ivory Coast</sub> |
+| 109 | [Murasakibara](https://github.com/Murasakibara22) <sub>&#64;Murasakibara22</sub> | **20** | 16 | <sub>Abidjan</sub> |
+| 110 | [Srdjan Marinovic](https://github.com/a-little-srdjan) <sub>&#64;a-little-srdjan</sub> | **20** | 6 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 111 | [David Christian Agoua](https://github.com/davidagoua) <sub>&#64;davidagoua</sub> | **19** | 159 | <sub>Abidjan</sub> |
 | 112 | [Josué Tchirktema](https://github.com/tchirktema-zz) <sub>&#64;tchirktema-zz</sub> | **19** | 114 | <sub>Abidjan,Cote d&#39;Ivoire</sub> |
 | 113 | [Amos Pascal Amos](https://github.com/201RichK) <sub>&#64;201RichK</sub> | **19** | 54 | <sub>Abidjan ( côte d&#39;ivoire )</sub> |
 | 114 | [Code Scooper](https://github.com/codescooper) <sub>&#64;codescooper</sub> | **19** | 48 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
@@ -793,26 +793,26 @@
 | 159 | [EPHREM KADJA](https://github.com/ephrem-kadja) <sub>&#64;ephrem-kadja</sub> | **14** | 1 | <sub>Côte d&#39;Ivoire</sub> |
 | 160 | [Pierre Alain Kouakou](https://github.com/PierreAlainKouakou) <sub>&#64;PierreAlainKouakou</sub> | **13** | 75 | <sub>Abidjan/Côte d&#39;Ivoire</sub> |
 | 161 | [Jeremie Niondo](https://github.com/jerems225) <sub>&#64;jerems225</sub> | **13** | 57 | <sub>Abidjan, Ivory Coast</sub> |
-| 162 | [Samson MOLOU](https://github.com/samsonmolou) <sub>&#64;samsonmolou</sub> | **13** | 52 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 163 | [Madison Attobra](https://github.com/madison08) <sub>&#64;madison08</sub> | **13** | 51 | <sub>Abidjan Cote d&#39;Ivoire</sub> |
-| 164 | [Code&#95;Oz](https://github.com/Moisekonan) <sub>&#64;Moisekonan</sub> | **13** | 47 | <sub>Marcory, Abidjan CIV</sub> |
-| 165 | [Harvey Konan](https://github.com/desireKonan) <sub>&#64;desireKonan</sub> | **13** | 45 | <sub>Ivory Coast, Abidjan</sub> |
-| 166 | [Kodossou](https://github.com/pmkod) <sub>&#64;pmkod</sub> | **13** | 41 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 167 | [EPHREM KADJA](https://github.com/ephremkadja01-coder) <sub>&#64;ephremkadja01-coder</sub> | **13** | 28 | <sub>ABIDJAN</sub> |
-| 168 | [Hans-Vernier Begou](https://github.com/hverby) <sub>&#64;hverby</sub> | **13** | 28 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
-| 169 | [GAEL SASSAN](https://github.com/ClichyMercury) <sub>&#64;ClichyMercury</sub> | **13** | 26 | <sub>Abidjan</sub> |
-| 170 | [Danmo Ariel Kouadio](https://github.com/by-danmo) <sub>&#64;by-danmo</sub> | **13** | 24 | <sub>Abidjan,Côte d&#39;ivoire</sub> |
-| 171 | [Miessan Emmnanuel](https://github.com/MiessanEmmanuel) <sub>&#64;MiessanEmmanuel</sub> | **13** | 22 | <sub>Abidjan</sub> |
-| 172 | [LaVigne(Kevin Assi)](https://github.com/TseoH) <sub>&#64;TseoH</sub> | **13** | 16 | <sub>Abidjan</sub> |
-| 173 | [slydesin](https://github.com/slydesign1) <sub>&#64;slydesign1</sub> | **13** | 11 | <sub>abidjan</sub> |
-| 174 | [Alexis Pondo](https://github.com/alexispondo) <sub>&#64;alexispondo</sub> | **13** | 10 | <sub>Ivory Coast, Abidjan</sub> |
-| 175 | [Cedric Achi](https://github.com/blay12cedric) <sub>&#64;blay12cedric</sub> | **13** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 176 | [Serge Emmanuel KONAN](https://github.com/sergeemmanuelk) <sub>&#64;sergeemmanuelk</sub> | **13** | 9 | <sub>Abidjan, Ivory Coast</sub> |
-| 177 | [Michael Adebowale](https://github.com/Michael-pixel) <sub>&#64;Michael-pixel</sub> | **13** | 4 | <sub>Abidjan, Cote d&#39;Ivoire</sub> |
-| 178 | [Koua Wilfried elvire](https://github.com/WillElvire) <sub>&#64;WillElvire</sub> | **12** | 288 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 179 | [Williem Babalola](https://github.com/bab55z) <sub>&#64;bab55z</sub> | **12** | 152 | <sub>Abidjan, CI</sub> |
-| 180 | [Boni Christian](https://github.com/Ahnset) <sub>&#64;Ahnset</sub> | **12** | 100 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 181 | [Bakayoko Mohamed](https://github.com/mowamed) <sub>&#64;mowamed</sub> | **12** | 59 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 162 | [Madison Attobra](https://github.com/madison08) <sub>&#64;madison08</sub> | **13** | 51 | <sub>Abidjan Cote d&#39;Ivoire</sub> |
+| 163 | [Code&#95;Oz](https://github.com/Moisekonan) <sub>&#64;Moisekonan</sub> | **13** | 47 | <sub>Marcory, Abidjan CIV</sub> |
+| 164 | [Harvey Konan](https://github.com/desireKonan) <sub>&#64;desireKonan</sub> | **13** | 45 | <sub>Ivory Coast, Abidjan</sub> |
+| 165 | [Kodossou](https://github.com/pmkod) <sub>&#64;pmkod</sub> | **13** | 41 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 166 | [EPHREM KADJA](https://github.com/ephremkadja01-coder) <sub>&#64;ephremkadja01-coder</sub> | **13** | 28 | <sub>ABIDJAN</sub> |
+| 167 | [Hans-Vernier Begou](https://github.com/hverby) <sub>&#64;hverby</sub> | **13** | 28 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
+| 168 | [GAEL SASSAN](https://github.com/ClichyMercury) <sub>&#64;ClichyMercury</sub> | **13** | 26 | <sub>Abidjan</sub> |
+| 169 | [Danmo Ariel Kouadio](https://github.com/by-danmo) <sub>&#64;by-danmo</sub> | **13** | 24 | <sub>Abidjan,Côte d&#39;ivoire</sub> |
+| 170 | [Miessan Emmnanuel](https://github.com/MiessanEmmanuel) <sub>&#64;MiessanEmmanuel</sub> | **13** | 22 | <sub>Abidjan</sub> |
+| 171 | [LaVigne(Kevin Assi)](https://github.com/TseoH) <sub>&#64;TseoH</sub> | **13** | 16 | <sub>Abidjan</sub> |
+| 172 | [slydesin](https://github.com/slydesign1) <sub>&#64;slydesign1</sub> | **13** | 11 | <sub>abidjan</sub> |
+| 173 | [Alexis Pondo](https://github.com/alexispondo) <sub>&#64;alexispondo</sub> | **13** | 10 | <sub>Ivory Coast, Abidjan</sub> |
+| 174 | [Cedric Achi](https://github.com/blay12cedric) <sub>&#64;blay12cedric</sub> | **13** | 9 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 175 | [Serge Emmanuel KONAN](https://github.com/sergeemmanuelk) <sub>&#64;sergeemmanuelk</sub> | **13** | 9 | <sub>Abidjan, Ivory Coast</sub> |
+| 176 | [Michael Adebowale](https://github.com/Michael-pixel) <sub>&#64;Michael-pixel</sub> | **13** | 4 | <sub>Abidjan, Cote d&#39;Ivoire</sub> |
+| 177 | [Koua Wilfried elvire](https://github.com/WillElvire) <sub>&#64;WillElvire</sub> | **12** | 288 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 178 | [Williem Babalola](https://github.com/bab55z) <sub>&#64;bab55z</sub> | **12** | 152 | <sub>Abidjan, CI</sub> |
+| 179 | [Boni Christian](https://github.com/Ahnset) <sub>&#64;Ahnset</sub> | **12** | 100 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 180 | [Bakayoko Mohamed](https://github.com/mowamed) <sub>&#64;mowamed</sub> | **12** | 59 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 181 | [Samson MOLOU](https://github.com/samsonmolou) <sub>&#64;samsonmolou</sub> | **12** | 52 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 182 | [Yann Clovis Assiri](https://github.com/Yann-26) <sub>&#64;Yann-26</sub> | **12** | 39 | <sub>Abidjan/Grand-Bassam</sub> |
 | 183 | [Mamadou Krouma](https://github.com/MKrouma) <sub>&#64;MKrouma</sub> | **12** | 34 | <sub>Ivory Coast</sub> |
 | 184 | [Isaac Emmanuel YAO](https://github.com/IS2aC) <sub>&#64;IS2aC</sub> | **12** | 28 | <sub>Abidjan, Cote d&#39;Ivoire</sub> |
@@ -1045,9 +1045,9 @@
 | 403 | [Emmanuel Dev](https://github.com/emmanueldiom) <sub>&#64;emmanueldiom</sub> | **4** | 29 | <sub>Abidjan</sub> |
 | 404 | [Jordy Ndri](https://github.com/jordyNdri) <sub>&#64;jordyNdri</sub> | **4** | 29 | <sub>Ivory Coast</sub> |
 | 405 | [Lenikpoho Ahmed KONE](https://github.com/koneahmed) <sub>&#64;koneahmed</sub> | **4** | 29 | <sub>Abidjan - Cote d&#39;Ivoire</sub> |
-| 406 | [Dago Yves Roland DEBO](https://github.com/aives81) <sub>&#64;aives81</sub> | **4** | 26 | <sub>Côte d&#39;Ivoire</sub> |
-| 407 | [meledjearmel](https://github.com/meledjearmel) <sub>&#64;meledjearmel</sub> | **4** | 26 | <sub>Abidjan</sub> |
-| 408 | [Ngangoula Jaures](https://github.com/ngangoula-jaures) <sub>&#64;ngangoula-jaures</sub> | **4** | 26 | <sub>Cote d&#39;ivoire, Abidjan.</sub> |
+| 406 | [meledjearmel](https://github.com/meledjearmel) <sub>&#64;meledjearmel</sub> | **4** | 26 | <sub>Abidjan</sub> |
+| 407 | [Ngangoula Jaures](https://github.com/ngangoula-jaures) <sub>&#64;ngangoula-jaures</sub> | **4** | 26 | <sub>Cote d&#39;ivoire, Abidjan.</sub> |
+| 408 | [Dago Yves Roland DEBO](https://github.com/aives81) <sub>&#64;aives81</sub> | **4** | 25 | <sub>Côte d&#39;Ivoire</sub> |
 | 409 | [Richmond FIKO](https://github.com/ly2ly) <sub>&#64;ly2ly</sub> | **4** | 23 | <sub>Cote d&#39;Ivoire (Ivory Coast)</sub> |
 | 410 | [Developpeuse Fullstack](https://github.com/mariamChloe) <sub>&#64;mariamChloe</sub> | **4** | 23 | <sub>Abidjan</sub> |
 | 411 | [Travislicious.](https://github.com/travyyx) <sub>&#64;travyyx</sub> | **4** | 23 | <sub>Ivory Coast</sub> |
@@ -1670,7 +1670,7 @@
 | Abidjan Côte d&#39;Ivoire | 22 | ▎ | #1 <a href="https://github.com/Langageneo">&#64;Langageneo</a> |
 | Yamoussoukro | 16 | ▎ | #157 <a href="https://github.com/iDevo-ll">&#64;iDevo-ll</a> |
 | Abidjan - Côte d&#39;Ivoire | 10 | ▏ | #18 <a href="https://github.com/flavien-hugs">&#64;flavien-hugs</a> |
-| Abidjan Cote d&#39;ivoire | 10 | ▏ | #108 <a href="https://github.com/raucheacho">&#64;raucheacho</a> |
+| Abidjan Cote d&#39;ivoire | 10 | ▏ | #107 <a href="https://github.com/raucheacho">&#64;raucheacho</a> |
 | Cote d&#39;ivoire | 7 | ▏ | #221 <a href="https://github.com/seven-v73">&#64;seven-v73</a> |
 | Abidjan - Cote d&#39;Ivoire | 4 | ▏ | #47 <a href="https://github.com/ysrael-aime-ndri">&#64;ysrael-aime-ndri</a> |
 | Côte d&#39;Ivoire - Abidjan | 4 | ▏ | #72 <a href="https://github.com/ferdikam">&#64;ferdikam</a> |

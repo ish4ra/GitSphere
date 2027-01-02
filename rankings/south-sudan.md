@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SS.json">JSON</a>
 
 </div>
 
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Matuwall"><b>naurissteins/Matuwall</b></a><br><sub>Simple, fast and lightweight wallpaper picker for Wayland (Linux/FreeBSD)</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">6</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/NetworkDiscoveryUnity"><b>in0finite/NetworkDiscoveryUnity</b></a><br><sub>Network discovery for Unity3D.</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">8</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Matuwall"><b>naurissteins/Matuwall</b></a><br><sub>Simple, fast and lightweight wallpaper picker for Wayland (Linux/FreeBSD)</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">6</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 19 | ████████ | 150 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
 | JavaScript | 18 | ███████▋ | 3.7k | #3 <a href="https://github.com/samccone/drool">samccone/drool</a> |
-| C | 10 | ████▎ | 154 | #20 <a href="https://github.com/naurissteins/Matuwall">naurissteins/Matuwall</a> |
+| C | 10 | ████▎ | 155 | #19 <a href="https://github.com/naurissteins/Matuwall">naurissteins/Matuwall</a> |
 | TypeScript | 9 | ███▊ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
 | C# | 7 | ███ | 2.9k | #2 <a href="https://github.com/in0finite/SanAndreasUnity">in0finite/SanAndreasUnity</a> |
 | Python | 7 | ███ | 339 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |
