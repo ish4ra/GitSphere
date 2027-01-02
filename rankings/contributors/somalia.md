@@ -1404,7 +1404,7 @@
 | 552 | [Ismail Ibrahim](https://github.com/ismailsoftdev) <sub>&#64;ismailsoftdev</sub> | **13** | 6 | 5 | 0 | 0 |
 | 553 | [EMIR](https://github.com/ENG-AMIIR-MUSE) <sub>&#64;ENG-AMIIR-MUSE</sub> | **13** | 5 | 0 | 0 | 7 |
 | 554 | [Shuab Ahmed](https://github.com/ShuabDaud) <sub>&#64;ShuabDaud</sub> | **13** | 5 | 4 | 0 | 0 |
-| 555 | [Mohamed Adan Hassan](https://github.com/MohamedAdanHassan) <sub>&#64;MohamedAdanHassan</sub> | **13** | 2 | 0 | 0 | 0 |
+| 555 | [Mohamed Adan Hassan](https://github.com/MohamedAdanHassan) <sub>&#64;MohamedAdanHassan</sub> | **13** | 2 | 0 | 0 | 1 |
 | 556 | [Abdullaziz Mohamed](https://github.com/falconcode95) <sub>&#64;falconcode95</sub> | **12** | 11 | 0 | 0 | 0 |
 | 557 | [Abdifatah Annaati](https://github.com/Annaati) <sub>&#64;Annaati</sub> | **12** | 10 | 0 | 0 | 0 |
 | 558 | [fatema](https://github.com/AnaazaMusse) <sub>&#64;AnaazaMusse</sub> | **12** | 10 | 0 | 0 | 0 |

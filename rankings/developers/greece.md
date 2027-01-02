@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/educ8s"><img src="https://avatars.githubusercontent.com/u/22238360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/educ8s"><b>Nick Koumaris</b></a><br><sub>&#64;educ8s</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">70</td>
 <td><sub>Sparta, Greece</sub></td>
 </tr>
@@ -592,8 +592,8 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skmp"><b>Stefanos Kornilios Mitsis Poiitidis</b></a><br><sub>&#64;skmp</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">85</td>
+<td align="right"><b>255</b></td>
+<td align="right">86</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
@@ -605,16 +605,16 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/sgoudelis"><img src="https://avatars.githubusercontent.com/u/4840328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgoudelis"><b>Efstratios Goudelis</b></a><br><sub>&#64;sgoudelis</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">14</td>
+<td><a href="https://github.com/Noudi03"><img src="https://avatars.githubusercontent.com/u/70983729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noudi03"><b>Eleni Katsimicha</b></a><br><sub>&#64;Noudi03</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">8</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Noudi03"><img src="https://avatars.githubusercontent.com/u/70983729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noudi03"><b>Eleni Katsimicha</b></a><br><sub>&#64;Noudi03</sub></td>
+<td><a href="https://github.com/sgoudelis"><img src="https://avatars.githubusercontent.com/u/4840328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgoudelis"><b>Efstratios Goudelis</b></a><br><sub>&#64;sgoudelis</sub></td>
 <td align="right"><b>250</b></td>
-<td align="right">8</td>
+<td align="right">14</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/artemisln"><img src="https://avatars.githubusercontent.com/u/78040142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemisln"><b>Artemis Leonardou</b></a><br><sub>&#64;artemisln</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">13</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -662,8 +662,8 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/tsevdos"><img src="https://avatars.githubusercontent.com/u/175707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsevdos"><b>John Tsevdos</b></a><br><sub>&#64;tsevdos</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">27</td>
+<td align="right"><b>238</b></td>
+<td align="right">28</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
@@ -1018,11 +1018,11 @@
 | 376 | [Ioannis Zapantis](https://github.com/tech-gian) <sub>&#64;tech-gian</sub> | **71** | 35 | <sub>Athens, Greece</sub> |
 | 377 | [Panagiotis Englezos](https://github.com/penglezos) <sub>&#64;penglezos</sub> | **71** | 26 | <sub>Greece</sub> |
 | 378 | [Dimitris Krestos](https://github.com/vdw) <sub>&#64;vdw</sub> | **71** | 26 | <sub>Athens, Greece</sub> |
-| 379 | [Nik](https://github.com/NikV2) <sub>&#64;NikV2</sub> | **71** | 21 | <sub>Greece</sub> |
-| 380 | [Vasilis](https://github.com/vasloui) <sub>&#64;vasloui</sub> | **71** | 10 | <sub>Greece</sub> |
-| 381 | [Stratos Karafotis](https://github.com/stratosk) <sub>&#64;stratosk</sub> | **71** | 9 | <sub>Thessaloniki, Greece</sub> |
-| 382 | [Dimitris Lamprinos](https://github.com/pkakelas) <sub>&#64;pkakelas</sub> | **70** | 80 | <sub>Athens, Greece</sub> |
-| 383 | [Faidon Liambotis](https://github.com/paravoid) <sub>&#64;paravoid</sub> | **70** | 58 | <sub>Athens, Greece</sub> |
+| 379 | [Vasilis](https://github.com/vasloui) <sub>&#64;vasloui</sub> | **71** | 10 | <sub>Greece</sub> |
+| 380 | [Stratos Karafotis](https://github.com/stratosk) <sub>&#64;stratosk</sub> | **71** | 9 | <sub>Thessaloniki, Greece</sub> |
+| 381 | [Dimitris Lamprinos](https://github.com/pkakelas) <sub>&#64;pkakelas</sub> | **70** | 80 | <sub>Athens, Greece</sub> |
+| 382 | [Faidon Liambotis](https://github.com/paravoid) <sub>&#64;paravoid</sub> | **70** | 58 | <sub>Athens, Greece</sub> |
+| 383 | [Nik](https://github.com/NikV2) <sub>&#64;NikV2</sub> | **70** | 21 | <sub>Greece</sub> |
 | 384 | [Yiannis Tsiouris](https://github.com/yiannist) <sub>&#64;yiannist</sub> | **70** | 21 | <sub>Athens, Greece</sub> |
 | 385 | [Alexis Spiliotopoulos](https://github.com/aspil) <sub>&#64;aspil</sub> | **70** | 13 | <sub>Athens, Greece</sub> |
 | 386 | [Alexander](https://github.com/ac-webdesign) <sub>&#64;ac-webdesign</sub> | **69** | 38 | <sub>Greece</sub> |

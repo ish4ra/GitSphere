@@ -1245,10 +1245,10 @@
 | 595 | [Diego Acevedo](https://github.com/diegitoo13) <sub>&#64;diegitoo13</sub> | **3** | 16 | <sub>Aguadilla, PR</sub> |
 | 596 | [Rikion](https://github.com/Trukitro) <sub>&#64;Trukitro</sub> | **3** | 15 | <sub>Puerto Rico</sub> |
 | 597 | [AldwinPagan](https://github.com/AldwinPagan) <sub>&#64;AldwinPagan</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
-| 598 | [Raymond](https://github.com/legoraystudios) <sub>&#64;legoraystudios</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
-| 599 | [Valeria Santiago Reyes](https://github.com/valeriadatabiz) <sub>&#64;valeriadatabiz</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
-| 600 | [Steven A. Matias Perez](https://github.com/abdiel44) <sub>&#64;abdiel44</sub> | **3** | 13 | <sub>Bayamon, Puerto Rico</sub> |
-| 601 | [Mario Estrada](https://github.com/armio) <sub>&#64;armio</sub> | **3** | 13 | <sub>Puerto Rico</sub> |
+| 598 | [Mario Estrada](https://github.com/armio) <sub>&#64;armio</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
+| 599 | [Raymond](https://github.com/legoraystudios) <sub>&#64;legoraystudios</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
+| 600 | [Valeria Santiago Reyes](https://github.com/valeriadatabiz) <sub>&#64;valeriadatabiz</sub> | **3** | 14 | <sub>Puerto Rico</sub> |
+| 601 | [Steven A. Matias Perez](https://github.com/abdiel44) <sub>&#64;abdiel44</sub> | **3** | 13 | <sub>Bayamon, Puerto Rico</sub> |
 | 602 | [Jesiniel](https://github.com/jesipr) <sub>&#64;jesipr</sub> | **3** | 13 | <sub>Puerto Rico</sub> |
 | 603 | [Gabriel Martínez](https://github.com/Nuaboc) <sub>&#64;Nuaboc</sub> | **3** | 13 | <sub>Puerto Rico</sub> |
 | 604 | [Andres Lugo](https://github.com/andy01pr) <sub>&#64;andy01pr</sub> | **3** | 12 | <sub>Puerto Rico</sub> |

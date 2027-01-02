@@ -1554,21 +1554,21 @@
 | 702 | [Enrique Hernández Carrillo](https://github.com/Enrike-Hdez) <sub>&#64;Enrike-Hdez</sub> | **14** | 10 | 0 | 0 | 0 |
 | 703 | [Roger Durañona](https://github.com/rogerdv) <sub>&#64;rogerdv</sub> | **14** | 10 | 0 | 0 | 1 |
 | 704 | [Marcos RG](https://github.com/marcosrgago) <sub>&#64;marcosrgago</sub> | **14** | 10 | 0 | 0 | 0 |
-| 705 | [NotDroidUser](https://github.com/NotDroidUser) <sub>&#64;NotDroidUser</sub> | **14** | 9 | 0 | 0 | 1 |
-| 706 | [Israel](https://github.com/israelglezdelgado-lang) <sub>&#64;israelglezdelgado-lang</sub> | **14** | 9 | 0 | 0 | 0 |
-| 707 | [Adrian Rodriguez](https://github.com/adrianrp1988) <sub>&#64;adrianrp1988</sub> | **14** | 6 | 4 | 0 | 0 |
-| 708 | [Mark Katze](https://github.com/MarkKatze) <sub>&#64;MarkKatze</sub> | **14** | 6 | 0 | 0 | 1 |
-| 709 | [Luis Guillermo Pérez Rodríguez](https://github.com/GuillermoPerez32) <sub>&#64;GuillermoPerez32</sub> | **14** | 6 | 1 | 0 | 0 |
-| 710 | [Manuel Alejandro Plana Mendez](https://github.com/alejandro-plana) <sub>&#64;alejandro-plana</sub> | **14** | 6 | 3 | 0 | 0 |
-| 711 | [mHedz](https://github.com/mhedz-graphics) <sub>&#64;mhedz-graphics</sub> | **14** | 6 | 6 | 0 | 0 |
-| 712 | [Orlando Grabiel Toledano López](https://github.com/ogtoledano) <sub>&#64;ogtoledano</sub> | **13** | 13 | 0 | 0 | 0 |
-| 713 | [Guido](https://github.com/Gui2258) <sub>&#64;Gui2258</sub> | **13** | 11 | 0 | 0 | 0 |
-| 714 | [yoneljorge](https://github.com/yoneljorge) <sub>&#64;yoneljorge</sub> | **13** | 11 | 0 | 0 | 0 |
-| 715 | [Alain Fernández Deroncere](https://github.com/alainfd82) <sub>&#64;alainfd82</sub> | **13** | 11 | 0 | 1 | 0 |
-| 716 | [Gabo](https://github.com/Gabo990616) <sub>&#64;Gabo990616</sub> | **13** | 11 | 0 | 0 | 0 |
-| 717 | [Miguel Pérez Rodríguez](https://github.com/Miguelpr123) <sub>&#64;Miguelpr123</sub> | **13** | 10 | 0 | 0 | 0 |
-| 718 | [Abraham Rey Sánchez Amador](https://github.com/abraham-sanchez-dev) <sub>&#64;abraham-sanchez-dev</sub> | **13** | 10 | 0 | 0 | 0 |
-| 719 | [JJBatistaP](https://github.com/JJBatistaP) <sub>&#64;JJBatistaP</sub> | **13** | 10 | 0 | 0 | 0 |
+| 705 | [Israel](https://github.com/israelglezdelgado-lang) <sub>&#64;israelglezdelgado-lang</sub> | **14** | 9 | 0 | 0 | 0 |
+| 706 | [Adrian Rodriguez](https://github.com/adrianrp1988) <sub>&#64;adrianrp1988</sub> | **14** | 6 | 4 | 0 | 0 |
+| 707 | [Mark Katze](https://github.com/MarkKatze) <sub>&#64;MarkKatze</sub> | **14** | 6 | 0 | 0 | 1 |
+| 708 | [Luis Guillermo Pérez Rodríguez](https://github.com/GuillermoPerez32) <sub>&#64;GuillermoPerez32</sub> | **14** | 6 | 1 | 0 | 0 |
+| 709 | [Manuel Alejandro Plana Mendez](https://github.com/alejandro-plana) <sub>&#64;alejandro-plana</sub> | **14** | 6 | 3 | 0 | 0 |
+| 710 | [mHedz](https://github.com/mhedz-graphics) <sub>&#64;mhedz-graphics</sub> | **14** | 6 | 6 | 0 | 0 |
+| 711 | [Orlando Grabiel Toledano López](https://github.com/ogtoledano) <sub>&#64;ogtoledano</sub> | **13** | 13 | 0 | 0 | 0 |
+| 712 | [Guido](https://github.com/Gui2258) <sub>&#64;Gui2258</sub> | **13** | 11 | 0 | 0 | 0 |
+| 713 | [yoneljorge](https://github.com/yoneljorge) <sub>&#64;yoneljorge</sub> | **13** | 11 | 0 | 0 | 0 |
+| 714 | [Alain Fernández Deroncere](https://github.com/alainfd82) <sub>&#64;alainfd82</sub> | **13** | 11 | 0 | 1 | 0 |
+| 715 | [Gabo](https://github.com/Gabo990616) <sub>&#64;Gabo990616</sub> | **13** | 11 | 0 | 0 | 0 |
+| 716 | [Miguel Pérez Rodríguez](https://github.com/Miguelpr123) <sub>&#64;Miguelpr123</sub> | **13** | 10 | 0 | 0 | 0 |
+| 717 | [Abraham Rey Sánchez Amador](https://github.com/abraham-sanchez-dev) <sub>&#64;abraham-sanchez-dev</sub> | **13** | 10 | 0 | 0 | 0 |
+| 718 | [JJBatistaP](https://github.com/JJBatistaP) <sub>&#64;JJBatistaP</sub> | **13** | 10 | 0 | 0 | 0 |
+| 719 | [NotDroidUser](https://github.com/NotDroidUser) <sub>&#64;NotDroidUser</sub> | **13** | 9 | 0 | 0 | 1 |
 | 720 | [kirox850](https://github.com/kirox850) <sub>&#64;kirox850</sub> | **13** | 5 | 2 | 0 | 3 |
 | 721 | [Nerfeoz](https://github.com/nerfeoz) <sub>&#64;nerfeoz</sub> | **13** | 0 | 0 | 0 | 0 |
 | 722 | [CJPD00](https://github.com/CJPD00) <sub>&#64;CJPD00</sub> | **12** | 11 | 0 | 0 | 0 |

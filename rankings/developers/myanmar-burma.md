@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/tharhtetsan"><img src="https://avatars.githubusercontent.com/u/25545264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tharhtetsan"><b>Thar Htet San</b></a><br><sub>&#64;tharhtetsan</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">88</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>

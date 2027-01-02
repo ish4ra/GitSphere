@@ -690,14 +690,14 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/jayehernandez"><img src="https://avatars.githubusercontent.com/u/13959651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jayehernandez"><b>Jaye Hernandez</b></a><br><sub>&#64;jayehernandez</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">35</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">68</td>
 <td><sub>Bulacan, Philippines</sub></td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/edrfjk"><img src="https://avatars.githubusercontent.com/u/186201632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edrfjk"><b>Eidref Jake</b></a><br><sub>&#64;edrfjk</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">23</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **254** | 72 | <sub>Philippines</sub> |
-| 102 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **254** | 65 | <sub>Manila, Philippines</sub> |
+| 101 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **254** | 65 | <sub>Manila, Philippines</sub> |
+| 102 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **253** | 73 | <sub>Philippines</sub> |
 | 103 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **253** | 58 | <sub>Baguio City</sub> |
-| 104 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **248** | 195 | <sub>Philippines</sub> |
-| 105 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **239** | 71 | <sub>Philippines</sub> |
-| 106 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **239** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
-| 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **237** | 106 | <sub>Manila, Philippines</sub> |
+| 104 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **251** | 196 | <sub>Philippines</sub> |
+| 105 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **240** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
+| 106 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **239** | 71 | <sub>Philippines</sub> |
+| 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **238** | 106 | <sub>Manila, Philippines</sub> |
 | 108 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **234** | 177 | <sub>Taytay, Philippines</sub> |
 | 109 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **232** | 52 | <sub>Philippines, Cavite</sub> |
 | 110 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |

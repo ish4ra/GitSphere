@@ -981,9 +981,9 @@
 | 145 | [Tats](https://github.com/tatd3v) <sub>&#64;tatd3v</sub> | **772** | 768 | 0 | 0 | 0 |
 | 146 | [Enderson Vizcaino](https://github.com/EndersonPro) <sub>&#64;EndersonPro</sub> | **751** | 661 | 64 | 4 | 8 |
 | 147 | [Jonattan infante v.](https://github.com/jonattan-infante) <sub>&#64;jonattan-infante</sub> | **746** | 495 | 241 | 1 | 3 |
-| 148 | [Kevin Andrey Herrera Silva](https://github.com/KevinAndrey96) <sub>&#64;KevinAndrey96</sub> | **743** | 731 | 1 | 0 | 5 |
-| 149 | [ellis velandia caicedo](https://github.com/Ellisvelandia) <sub>&#64;Ellisvelandia</sub> | **742** | 731 | 2 | 0 | 0 |
-| 150 | [David Sierra Porta](https://github.com/sierraporta) <sub>&#64;sierraporta</sub> | **741** | 714 | 3 | 0 | 2 |
+| 148 | [ellis velandia caicedo](https://github.com/Ellisvelandia) <sub>&#64;Ellisvelandia</sub> | **742** | 731 | 2 | 0 | 0 |
+| 149 | [David Sierra Porta](https://github.com/sierraporta) <sub>&#64;sierraporta</sub> | **741** | 714 | 3 | 0 | 2 |
+| 150 | [Kevin Andrey Herrera Silva](https://github.com/KevinAndrey96) <sub>&#64;KevinAndrey96</sub> | **735** | 722 | 1 | 0 | 5 |
 | 151 | [Juan Morales (Milo)](https://github.com/moralesbang) <sub>&#64;moralesbang</sub> | **735** | 558 | 95 | 2 | 73 |
 | 152 | [Diego Cortés](https://github.com/Diegocortes15) <sub>&#64;Diegocortes15</sub> | **733** | 570 | 153 | 0 | 4 |
 | 153 | [Juan José Gallego Mesa](https://github.com/profejuanjosegallego) <sub>&#64;profejuanjosegallego</sub> | **731** | 614 | 33 | 0 | 0 |
@@ -1114,9 +1114,9 @@
 | 270 | [Kevin Paul Montealegre Melo](https://github.com/Paul9834) <sub>&#64;Paul9834</sub> | **404** | 279 | 51 | 0 | 63 |
 | 271 | [Antonio Pagano](https://github.com/paganotoni) <sub>&#64;paganotoni</sub> | **403** | 296 | 66 | 15 | 19 |
 | 272 | [Carlos Romero](https://github.com/cromero82) <sub>&#64;cromero82</sub> | **402** | 377 | 11 | 0 | 0 |
-| 273 | [Jesus Estrada](https://github.com/jestrade) <sub>&#64;jestrade</sub> | **399** | 376 | 5 | 0 | 0 |
-| 274 | [Jaime Forero-Romero](https://github.com/forero) <sub>&#64;forero</sub> | **399** | 364 | 7 | 0 | 8 |
-| 275 | [Harrison Pinto](https://github.com/HASPIMA) <sub>&#64;HASPIMA</sub> | **399** | 330 | 47 | 3 | 1 |
+| 273 | [Jaime Forero-Romero](https://github.com/forero) <sub>&#64;forero</sub> | **399** | 364 | 7 | 0 | 8 |
+| 274 | [Harrison Pinto](https://github.com/HASPIMA) <sub>&#64;HASPIMA</sub> | **399** | 330 | 47 | 3 | 1 |
+| 275 | [Jesus Estrada](https://github.com/jestrade) <sub>&#64;jestrade</sub> | **398** | 374 | 5 | 0 | 0 |
 | 276 | [Juan Felipe Castillo Gomez](https://github.com/JuanFCast) <sub>&#64;JuanFCast</sub> | **396** | 371 | 19 | 0 | 1 |
 | 277 | [Juan Roa](https://github.com/roadev) <sub>&#64;roadev</sub> | **396** | 324 | 58 | 1 | 1 |
 | 278 | [Augusto Salazar SIlva](https://github.com/augustosalazar) <sub>&#64;augustosalazar</sub> | **394** | 347 | 31 | 0 | 0 |
@@ -1326,13 +1326,13 @@
 | 482 | [Juan Ríos](https://github.com/juandarr) <sub>&#64;juandarr</sub> | **188** | 162 | 24 | 0 | 0 |
 | 483 | [Sergio Torres](https://github.com/sdtorresl) <sub>&#64;sdtorresl</sub> | **188** | 161 | 26 | 0 | 0 |
 | 484 | [Fabián Rivera Restrepo](https://github.com/frakxman) <sub>&#64;frakxman</sub> | **187** | 171 | 6 | 0 | 0 |
-| 485 | [Damian&#95;G](https://github.com/DamianDev0) <sub>&#64;DamianDev0</sub> | **186** | 178 | 0 | 0 | 0 |
-| 486 | [Darío Arrieta](https://github.com/Djarrieta) <sub>&#64;Djarrieta</sub> | **186** | 176 | 0 | 0 | 0 |
-| 487 | [Juan Gutiérrez](https://github.com/jumagu) <sub>&#64;jumagu</sub> | **186** | 175 | 1 | 0 | 0 |
-| 488 | [Luis Cabezas](https://github.com/luiscabezasdev) <sub>&#64;luiscabezasdev</sub> | **186** | 152 | 8 | 0 | 8 |
-| 489 | [Alejandro Estrada](https://github.com/estrada9166) <sub>&#64;estrada9166</sub> | **186** | 66 | 51 | 55 | 12 |
-| 490 | [Andres Olarte](https://github.com/andres-olarte396) <sub>&#64;andres-olarte396</sub> | **185** | 157 | 1 | 0 | 0 |
-| 491 | [Augusto Gonzalez](https://github.com/AugustoAleGon) <sub>&#64;AugustoAleGon</sub> | **185** | 154 | 15 | 0 | 0 |
+| 485 | [Darío Arrieta](https://github.com/Djarrieta) <sub>&#64;Djarrieta</sub> | **186** | 176 | 0 | 0 | 0 |
+| 486 | [Juan Gutiérrez](https://github.com/jumagu) <sub>&#64;jumagu</sub> | **186** | 175 | 1 | 0 | 0 |
+| 487 | [Luis Cabezas](https://github.com/luiscabezasdev) <sub>&#64;luiscabezasdev</sub> | **186** | 152 | 8 | 0 | 8 |
+| 488 | [Alejandro Estrada](https://github.com/estrada9166) <sub>&#64;estrada9166</sub> | **186** | 66 | 51 | 55 | 12 |
+| 489 | [Andres Olarte](https://github.com/andres-olarte396) <sub>&#64;andres-olarte396</sub> | **185** | 157 | 1 | 0 | 0 |
+| 490 | [Augusto Gonzalez](https://github.com/AugustoAleGon) <sub>&#64;AugustoAleGon</sub> | **185** | 154 | 15 | 0 | 0 |
+| 491 | [Damian&#95;G](https://github.com/DamianDev0) <sub>&#64;DamianDev0</sub> | **184** | 178 | 0 | 0 | 0 |
 | 492 | [Juan Camilo González](https://github.com/1cgonza) <sub>&#64;1cgonza</sub> | **184** | 177 | 4 | 0 | 0 |
 | 493 | [guille1999](https://github.com/guille1999utp) <sub>&#64;guille1999utp</sub> | **182** | 173 | 0 | 0 | 0 |
 | 494 | [Oscar Barajas Tavares](https://github.com/gndx) <sub>&#64;gndx</sub> | **182** | 147 | 18 | 1 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,441 of 2,493 discovered developers (1,052 awaiting measurement).
+- **Measured:** 1,441 of 2,500 discovered developers (1,059 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 119 in round 1.

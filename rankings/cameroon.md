@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/psycho237-prog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/psycho237-prog/Psychobot"><b>psycho237-prog/Psychobot</b></a></td>
 <td align="right"><b>53</b></td>
-<td align="right">467</td>
+<td align="right">466</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
-- **Location discovery:** term 112 of 115 in round 1.
+- **Location discovery:** round completed 02 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

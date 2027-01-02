@@ -332,21 +332,21 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/NickiMash17"><img src="https://avatars.githubusercontent.com/u/190922533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickiMash17"><b>Nicolette Mashaba</b></a><br><sub>&#64;NickiMash17 · 407 followers</sub></td>
-<td align="right"><b>2,673</b></td>
-<td align="right">2,557</td>
-<td align="right">37</td>
-<td align="right">0</td>
-<td align="right">53</td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/mistreatedbee"><img src="https://avatars.githubusercontent.com/u/153994875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mistreatedbee"><b>Ashley Mashigo</b></a><br><sub>&#64;mistreatedbee · 3 followers</sub></td>
 <td align="right"><b>2,665</b></td>
 <td align="right">2,538</td>
 <td align="right">81</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/NickiMash17"><img src="https://avatars.githubusercontent.com/u/190922533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickiMash17"><b>Nicolette Mashaba</b></a><br><sub>&#64;NickiMash17 · 407 followers</sub></td>
+<td align="right"><b>2,627</b></td>
+<td align="right">2,512</td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1006,8 +1006,8 @@
 | 170 | [Dave New](https://github.com/davenewza) <sub>&#64;davenewza</sub> | **688** | 393 | 284 | 9 | 0 |
 | 171 | [Matthew Hagemann](https://github.com/matthew-hagemann) <sub>&#64;matthew-hagemann</sub> | **683** | 313 | 51 | 306 | 10 |
 | 172 | [Keagan](https://github.com/toasted226) <sub>&#64;toasted226</sub> | **667** | 516 | 126 | 0 | 22 |
-| 173 | [Jack](https://github.com/Jack-WebDev) <sub>&#64;Jack-WebDev</sub> | **658** | 415 | 225 | 0 | 3 |
-| 174 | [Yusuf Kaka](https://github.com/yusufk) <sub>&#64;yusufk</sub> | **656** | 559 | 43 | 1 | 35 |
+| 173 | [Yusuf Kaka](https://github.com/yusufk) <sub>&#64;yusufk</sub> | **660** | 561 | 45 | 1 | 35 |
+| 174 | [Jack](https://github.com/Jack-WebDev) <sub>&#64;Jack-WebDev</sub> | **658** | 415 | 225 | 0 | 3 |
 | 175 | [Karl Fischer](https://github.com/kmf) <sub>&#64;kmf</sub> | **651** | 501 | 56 | 0 | 45 |
 | 176 | [Richard George Davis](https://github.com/RichardGeorgeDavis) <sub>&#64;RichardGeorgeDavis</sub> | **643** | 520 | 36 | 0 | 43 |
 | 177 | [Sabelo Mkhabela](https://github.com/LaplaceMkhabela) <sub>&#64;LaplaceMkhabela</sub> | **633** | 543 | 15 | 0 | 9 |
@@ -1070,8 +1070,8 @@
 | 234 | [Zinhle Elizabeth Hlongwane](https://github.com/ZinhleHlongwane) <sub>&#64;ZinhleHlongwane</sub> | **459** | 417 | 15 | 0 | 0 |
 | 235 | [Brandon N Nkawu](https://github.com/Brandon-Online01) <sub>&#64;Brandon-Online01</sub> | **458** | 456 | 0 | 0 | 0 |
 | 236 | [Romina 로미나](https://github.com/rominalodolo) <sub>&#64;rominalodolo</sub> | **454** | 448 | 0 | 0 | 0 |
-| 237 | [Vincent Nyanga](https://github.com/vince-nyanga) <sub>&#64;vince-nyanga</sub> | **449** | 353 | 86 | 1 | 0 |
-| 238 | [Luthando Ngombane](https://github.com/LuthandoNgombane) <sub>&#64;LuthandoNgombane</sub> | **449** | 265 | 51 | 27 | 25 |
+| 237 | [Luthando Ngombane](https://github.com/LuthandoNgombane) <sub>&#64;LuthandoNgombane</sub> | **449** | 265 | 51 | 27 | 25 |
+| 238 | [Vincent Nyanga](https://github.com/vince-nyanga) <sub>&#64;vince-nyanga</sub> | **447** | 353 | 86 | 1 | 0 |
 | 239 | [itumeleng](https://github.com/itumeleng-itu) <sub>&#64;itumeleng-itu</sub> | **439** | 394 | 26 | 0 | 0 |
 | 240 | [Walter Smuts](https://github.com/WalterSmuts) <sub>&#64;WalterSmuts</sub> | **434** | 430 | 1 | 0 | 1 |
 | 241 | [David Fraser](https://github.com/davidfraser) <sub>&#64;davidfraser</sub> | **433** | 388 | 38 | 1 | 3 |
@@ -1425,13 +1425,13 @@
 | 573 | [Rockefeller](https://github.com/rock-feller) <sub>&#64;rock-feller</sub> | **107** | 94 | 10 | 0 | 0 |
 | 574 | [Wisdom](https://github.com/wizzidom) <sub>&#64;wizzidom</sub> | **105** | 95 | 2 | 0 | 0 |
 | 575 | [Tshepo Mamabolo Mahudu](https://github.com/MamaboloGtub) <sub>&#64;MamaboloGtub</sub> | **105** | 65 | 15 | 1 | 14 |
-| 576 | [SaneleManyela](https://github.com/SaneleManyela) <sub>&#64;SaneleManyela</sub> | **104** | 80 | 0 | 0 | 0 |
-| 577 | [Mogamad Imtiyaaz Hartley](https://github.com/ImtiHart) <sub>&#64;ImtiHart</sub> | **103** | 100 | 0 | 0 | 0 |
-| 578 | [kruger.joshua](https://github.com/krugerjoshua) <sub>&#64;krugerjoshua</sub> | **103** | 96 | 0 | 0 | 0 |
-| 579 | [MR LWAZI.Z](https://github.com/mrscorpion-2) <sub>&#64;mrscorpion-2</sub> | **103** | 57 | 0 | 0 | 0 |
-| 580 | [Norby Baruani](https://github.com/norbybaru) <sub>&#64;norbybaru</sub> | **103** | 48 | 50 | 4 | 0 |
-| 581 | [Kgotso Koete](https://github.com/Kgotso-Koete) <sub>&#64;Kgotso-Koete</sub> | **103** | 41 | 49 | 0 | 0 |
-| 582 | [Chinemerem .C. Nwaka](https://github.com/Neme88) <sub>&#64;Neme88</sub> | **102** | 101 | 0 | 0 | 0 |
+| 576 | [Mogamad Imtiyaaz Hartley](https://github.com/ImtiHart) <sub>&#64;ImtiHart</sub> | **103** | 100 | 0 | 0 | 0 |
+| 577 | [kruger.joshua](https://github.com/krugerjoshua) <sub>&#64;krugerjoshua</sub> | **103** | 96 | 0 | 0 | 0 |
+| 578 | [MR LWAZI.Z](https://github.com/mrscorpion-2) <sub>&#64;mrscorpion-2</sub> | **103** | 57 | 0 | 0 | 0 |
+| 579 | [Norby Baruani](https://github.com/norbybaru) <sub>&#64;norbybaru</sub> | **103** | 48 | 50 | 4 | 0 |
+| 580 | [Kgotso Koete](https://github.com/Kgotso-Koete) <sub>&#64;Kgotso-Koete</sub> | **103** | 41 | 49 | 0 | 0 |
+| 581 | [Chinemerem .C. Nwaka](https://github.com/Neme88) <sub>&#64;Neme88</sub> | **102** | 101 | 0 | 0 | 0 |
+| 582 | [SaneleManyela](https://github.com/SaneleManyela) <sub>&#64;SaneleManyela</sub> | **102** | 79 | 0 | 0 | 0 |
 | 583 | [Engr. Bethel Amadi](https://github.com/amadibethel) <sub>&#64;amadibethel</sub> | **102** | 51 | 5 | 0 | 0 |
 | 584 | [Nkululeko Abbitrator Gumede](https://github.com/ITvarsity-Nkululeko) <sub>&#64;ITvarsity-Nkululeko</sub> | **102** | 33 | 0 | 0 | 0 |
 | 585 | [Obakeng Kennedy Diphala](https://github.com/Obakeng-Diphala) <sub>&#64;Obakeng-Diphala</sub> | **102** | 33 | 9 | 2 | 8 |

@@ -6,11 +6,11 @@
 "terms": {"count":18,"fingerprint":"18:53f953fa"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Bahrain","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:38:12.805Z","stats":{"splits":24,"leaves":23,"pages":24}},
+"active": {"term":"Bahrain","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:38:12.805Z","stats":{"splits":25,"leaves":24,"pages":29}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T10:51:00.813Z","completedAt":"2026-12-18T02:32:57.558Z","terms":18,"unresolved":0}
 ],
-"stats": {"requests":179,"pages":127,"accounts":2324},
+"stats": {"requests":185,"pages":132,"accounts":2547},
 "updatedAt": "2026-12-18T02:32:57.558Z"
 }

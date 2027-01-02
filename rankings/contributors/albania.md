@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/jurim007"><img src="https://avatars.githubusercontent.com/u/101458698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jurim007"><b>Juri</b></a><br><sub>&#64;jurim007 · 2 followers</sub></td>
-<td align="right"><b>969</b></td>
-<td align="right">945</td>
+<td align="right"><b>1,126</b></td>
+<td align="right">1,100</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/xhiti"><img src="https://avatars.githubusercontent.com/u/51859550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xhiti"><b>Mexhit Kurti</b></a><br><sub>&#64;xhiti · 2 followers</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">292</td>
+<td align="right"><b>312</b></td>
+<td align="right">291</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">1</td>

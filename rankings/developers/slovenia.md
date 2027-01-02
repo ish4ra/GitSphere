@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/dorkamotorka"><img src="https://avatars.githubusercontent.com/u/48418580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorkamotorka"><b>Teodor Janez Podobnik</b></a><br><sub>&#64;dorkamotorka</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">174</td>
+<td><sub>Ljubljana, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/tomaz"><img src="https://avatars.githubusercontent.com/u/77294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomaz"><b>tomaz</b></a><br><sub>&#64;tomaz</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">37</td>
 <td><sub>Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/dorkamotorka"><img src="https://avatars.githubusercontent.com/u/48418580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorkamotorka"><b>Teodor Janez Podobnik</b></a><br><sub>&#64;dorkamotorka</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">174</td>
-<td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

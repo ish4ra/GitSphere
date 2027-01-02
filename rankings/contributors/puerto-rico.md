@@ -557,6 +557,15 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/Gian-MR"><img src="https://avatars.githubusercontent.com/u/180845515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gian-MR"><b>Gian Miranda</b></a><br><sub>&#64;Gian-MR · 6 followers</sub></td>
+<td align="right"><b>556</b></td>
+<td align="right">537</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/gabynevada"><img src="https://avatars.githubusercontent.com/u/20828017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabynevada"><b>Elvis Nieves</b></a><br><sub>&#64;gabynevada · 8 followers</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">227</td>
@@ -565,7 +574,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Spatialgineers"><img src="https://avatars.githubusercontent.com/u/267115993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spatialgineers"><b>Spatialgineers</b></a><br><sub>&#64;Spatialgineers · 0 followers</sub></td>
 <td align="right"><b>545</b></td>
 <td align="right">485</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Kiri23"><img src="https://avatars.githubusercontent.com/u/18028544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiri23"><b>Christian Nogueras</b></a><br><sub>&#64;Kiri23 · 16 followers</sub></td>
 <td align="right"><b>533</b></td>
 <td align="right">344</td>
@@ -583,19 +592,10 @@
 <td align="right">60</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Bryan-tech-coder"><img src="https://avatars.githubusercontent.com/u/210200873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-tech-coder"><b>Bryan Ramos</b></a><br><sub>&#64;Bryan-tech-coder · 4 followers</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">498</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Gian-MR"><img src="https://avatars.githubusercontent.com/u/180845515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gian-MR"><b>Gian Miranda</b></a><br><sub>&#64;Gian-MR · 6 followers</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">491</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1125,12 +1125,12 @@
 | 281 | [Leo I Rivera](https://github.com/leoivan21R) <sub>&#64;leoivan21R</sub> | **54** | 37 | 0 | 0 | 0 |
 | 282 | [Sergio](https://github.com/notbqx) <sub>&#64;notbqx</sub> | **53** | 42 | 0 | 0 | 0 |
 | 283 | [Melvin Rafael Carmona Ortiz](https://github.com/goofz24) <sub>&#64;goofz24</sub> | **53** | 42 | 2 | 0 | 0 |
-| 284 | [Emilia Couret](https://github.com/tiffie1) <sub>&#64;tiffie1</sub> | **52** | 47 | 0 | 0 | 1 |
-| 285 | [Andres Perez Cabezas](https://github.com/andypc93) <sub>&#64;andypc93</sub> | **51** | 48 | 1 | 0 | 0 |
-| 286 | [Josean Vazquez](https://github.com/Mongole) <sub>&#64;Mongole</sub> | **51** | 47 | 0 | 0 | 0 |
-| 287 | [Carlos Bermudez](https://github.com/CarlosBerm) <sub>&#64;CarlosBerm</sub> | **51** | 40 | 8 | 0 | 0 |
-| 288 | [Brian Eduardo Ramirez Zea](https://github.com/Brian-E-Ramirez-Zea) <sub>&#64;Brian-E-Ramirez-Zea</sub> | **51** | 39 | 5 | 1 | 1 |
-| 289 | [WCRI](https://github.com/mcypb24w9k-crypto) <sub>&#64;mcypb24w9k-crypto</sub> | **51** | 15 | 3 | 2 | 10 |
+| 284 | [WCRI](https://github.com/mcypb24w9k-crypto) <sub>&#64;mcypb24w9k-crypto</sub> | **53** | 18 | 3 | 2 | 9 |
+| 285 | [Emilia Couret](https://github.com/tiffie1) <sub>&#64;tiffie1</sub> | **52** | 47 | 0 | 0 | 1 |
+| 286 | [Andres Perez Cabezas](https://github.com/andypc93) <sub>&#64;andypc93</sub> | **51** | 48 | 1 | 0 | 0 |
+| 287 | [Josean Vazquez](https://github.com/Mongole) <sub>&#64;Mongole</sub> | **51** | 47 | 0 | 0 | 0 |
+| 288 | [Carlos Bermudez](https://github.com/CarlosBerm) <sub>&#64;CarlosBerm</sub> | **51** | 40 | 8 | 0 | 0 |
+| 289 | [Brian Eduardo Ramirez Zea](https://github.com/Brian-E-Ramirez-Zea) <sub>&#64;Brian-E-Ramirez-Zea</sub> | **51** | 39 | 5 | 1 | 1 |
 | 290 | [Leonardo Calderón](https://github.com/leodrez) <sub>&#64;leodrez</sub> | **50** | 49 | 0 | 0 | 0 |
 | 291 | [Jeremy Cardona](https://github.com/jeremycardona) <sub>&#64;jeremycardona</sub> | **50** | 45 | 0 | 1 | 0 |
 | 292 | [Jeann Carlos Hernandez Franco](https://github.com/Jeann-Carlos) <sub>&#64;Jeann-Carlos</sub> | **50** | 38 | 0 | 0 | 0 |

@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagmawibabi"><b>Dagmawi Babi</b></a><br><sub>&#64;dagmawibabi</sub></td>
-<td align="right"><b>803</b></td>
+<td align="right"><b>804</b></td>
 <td align="right">153</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/xautiik"><img src="https://avatars.githubusercontent.com/u/185494575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xautiik"><b>Olyad T.</b></a><br><sub>&#64;xautiik</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">77</td>
-<td><sub>Addis Ababa</sub></td>
+<td><a href="https://github.com/Rabo27"><img src="https://avatars.githubusercontent.com/u/248130636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabo27"><b>REBIRA</b></a><br><sub>&#64;Rabo27</sub></td>
+<td align="right"><b>258</b></td>
+<td align="right">4</td>
+<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/Rabo27"><img src="https://avatars.githubusercontent.com/u/248130636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rabo27"><b>REBIRA</b></a><br><sub>&#64;Rabo27</sub></td>
+<td><a href="https://github.com/xautiik"><img src="https://avatars.githubusercontent.com/u/185494575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xautiik"><b>Olyad T.</b></a><br><sub>&#64;xautiik</sub></td>
 <td align="right"><b>257</b></td>
-<td align="right">4</td>
-<td><sub>Ethiopia</sub></td>
+<td align="right">77</td>
+<td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/yeab14"><img src="https://avatars.githubusercontent.com/u/155532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeab14"><b>Yeabsira Dereje</b></a><br><sub>&#64;yeab14</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">38</td>
-<td><sub>Addis Ababa</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/getahunabr"><img src="https://avatars.githubusercontent.com/u/147873183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/getahunabr"><b>Getahun Lakachew</b></a><br><sub>&#64;getahunabr</sub></td>
 <td align="right"><b>250</b></td>
 <td align="right">121</td>
 <td><sub>Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/yeab14"><img src="https://avatars.githubusercontent.com/u/155532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeab14"><b>Yeabsira Dereje</b></a><br><sub>&#64;yeab14</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">38</td>
+<td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/tewa0121"><img src="https://avatars.githubusercontent.com/u/245376859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tewa0121"><b>tewachew melaku</b></a><br><sub>&#64;tewa0121</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">12</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/itsendale"><img src="https://avatars.githubusercontent.com/u/77967123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsendale"><b>Endale</b></a><br><sub>&#64;itsendale</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">10</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Natnael-Yigzaw"><img src="https://avatars.githubusercontent.com/u/127339716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natnael-Yigzaw"><b>Natnaely</b></a><br><sub>&#64;Natnael-Yigzaw</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">22</td>
-<td><sub>Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/nafargi"><img src="https://avatars.githubusercontent.com/u/143782082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafargi"><b>Nafargi Damena</b></a><br><sub>&#64;nafargi</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">79</td>
 <td><sub>Ethiopia,Addis Ababa</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/bonatolasa"><img src="https://avatars.githubusercontent.com/u/146835715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonatolasa"><b>BonaTolasa</b></a><br><sub>&#64;bonatolasa</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">24</td>
 <td><sub>Jimma, Ethiopia</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/Natnael-Yigzaw"><img src="https://avatars.githubusercontent.com/u/127339716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Natnael-Yigzaw"><b>Natnaely</b></a><br><sub>&#64;Natnael-Yigzaw</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">22</td>
+<td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1671,7 +1671,7 @@
 | Adama | 15 | ▎ | #69 <a href="https://github.com/noble-ch">&#64;noble-ch</a> |
 | Addis Ababa Ethiopia | 9 | ▏ | #9 <a href="https://github.com/bayisagit">&#64;bayisagit</a> |
 | Bahir Dar | 9 | ▏ | #105 <a href="https://github.com/jenberu">&#64;jenberu</a> |
-| Jimma | 6 | ▏ | #61 <a href="https://github.com/bonatolasa">&#64;bonatolasa</a> |
+| Jimma | 6 | ▏ | #60 <a href="https://github.com/bonatolasa">&#64;bonatolasa</a> |
 | Dire Dawa | 5 | ▏ | #303 <a href="https://github.com/zdnahom">&#64;zdnahom</a> |
 | Debre Berhan | 4 | ▏ | #71 <a href="https://github.com/Bushra-KB">&#64;Bushra-KB</a> |
 | Addis Abeba Ethiopia | 3 | ▏ | #33 <a href="https://github.com/biruk1122">&#64;biruk1122</a> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟢 884</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 884</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1388,16 +1388,16 @@
 | 738 | [Roqaya Al-Mamari](https://github.com/RoqayaAlmamari) <sub>&#64;RoqayaAlmamari</sub> | **1** | 23 | <sub>Oman &#124; Muscat</sub> |
 | 739 | [taq95266-arch](https://github.com/taq95266-arch) <sub>&#64;taq95266-arch</sub> | **1** | 22 | <sub>Oman</sub> |
 | 740 | [Hussam Hussein](https://github.com/hussampw) <sub>&#64;hussampw</sub> | **1** | 21 | <sub>Oman , Muscat</sub> |
-| 741 | [Numbers Nebula For Digital Solutions](https://github.com/granada-pride-co) <sub>&#64;granada-pride-co</sub> | **1** | 20 | <sub>Muscat,Oman</sub> |
-| 742 | [Yusra Al-Rahbi](https://github.com/Yusra-AlRahbi) <sub>&#64;Yusra-AlRahbi</sub> | **1** | 19 | <sub>Sultanate of Oman</sub> |
-| 743 | [Ahmed Younis](https://github.com/ahmedyounis44) <sub>&#64;ahmedyounis44</sub> | **1** | 18 | <sub>Oman</sub> |
-| 744 | [alghaffri](https://github.com/alghaffri) <sub>&#64;alghaffri</sub> | **1** | 18 | <sub>Oman</sub> |
-| 745 | [israsaif](https://github.com/israsaif) <sub>&#64;israsaif</sub> | **1** | 18 | <sub>Oman</sub> |
-| 746 | [Nasser](https://github.com/NASSER1221) <sub>&#64;NASSER1221</sub> | **1** | 18 | <sub>Oman</sub> |
-| 747 | [Ghassan Mansi](https://github.com/IoTGates) <sub>&#64;IoTGates</sub> | **1** | 17 | <sub>Oman</sub> |
-| 748 | [Jamail](https://github.com/Jamailalfarsi) <sub>&#64;Jamailalfarsi</sub> | **1** | 17 | <sub>Oman</sub> |
-| 749 | [Abdulmajeed Albalushi](https://github.com/abdulmajeedalbalushi) <sub>&#64;abdulmajeedalbalushi</sub> | **1** | 16 | <sub>Muscat, Oman</sub> |
-| 750 | [Ahmed Almalki](https://github.com/almalkydev) <sub>&#64;almalkydev</sub> | **1** | 16 | <sub>Oman</sub> |
+| 741 | [Yusra Al-Rahbi](https://github.com/Yusra-AlRahbi) <sub>&#64;Yusra-AlRahbi</sub> | **1** | 19 | <sub>Sultanate of Oman</sub> |
+| 742 | [Ahmed Younis](https://github.com/ahmedyounis44) <sub>&#64;ahmedyounis44</sub> | **1** | 18 | <sub>Oman</sub> |
+| 743 | [alghaffri](https://github.com/alghaffri) <sub>&#64;alghaffri</sub> | **1** | 18 | <sub>Oman</sub> |
+| 744 | [israsaif](https://github.com/israsaif) <sub>&#64;israsaif</sub> | **1** | 18 | <sub>Oman</sub> |
+| 745 | [Nasser](https://github.com/NASSER1221) <sub>&#64;NASSER1221</sub> | **1** | 18 | <sub>Oman</sub> |
+| 746 | [Ghassan Mansi](https://github.com/IoTGates) <sub>&#64;IoTGates</sub> | **1** | 17 | <sub>Oman</sub> |
+| 747 | [Jamail](https://github.com/Jamailalfarsi) <sub>&#64;Jamailalfarsi</sub> | **1** | 17 | <sub>Oman</sub> |
+| 748 | [Abdulmajeed Albalushi](https://github.com/abdulmajeedalbalushi) <sub>&#64;abdulmajeedalbalushi</sub> | **1** | 16 | <sub>Muscat, Oman</sub> |
+| 749 | [Ahmed Almalki](https://github.com/almalkydev) <sub>&#64;almalkydev</sub> | **1** | 16 | <sub>Oman</sub> |
+| 750 | [The Unknown](https://github.com/DeVxMe) <sub>&#64;DeVxMe</sub> | **1** | 16 | <sub>OMAN</sub> |
 
 </details>
 
@@ -1406,8 +1406,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [The Unknown](https://github.com/DeVxMe) <sub>&#64;DeVxMe</sub> | **1** | 16 | <sub>OMAN</sub> |
-| 752 | [Ghaida02a](https://github.com/Ghaida02a) <sub>&#64;Ghaida02a</sub> | **1** | 16 | <sub>Muscat, Oman</sub> |
+| 751 | [Ghaida02a](https://github.com/Ghaida02a) <sub>&#64;Ghaida02a</sub> | **1** | 16 | <sub>Muscat, Oman</sub> |
+| 752 | [Numbers Nebula For Digital Solutions](https://github.com/granada-pride-co) <sub>&#64;granada-pride-co</sub> | **1** | 16 | <sub>Muscat,Oman</sub> |
 | 753 | [Asif Raza](https://github.com/asif-rabbani) <sub>&#64;asif-rabbani</sub> | **1** | 15 | <sub>Oman</sub> |
 | 754 | [Asma Borghan](https://github.com/Asmaborghan) <sub>&#64;Asmaborghan</sub> | **1** | 15 | <sub>oman</sub> |
 | 755 | [Mohamed Ibrahim](https://github.com/madyzxc) <sub>&#64;madyzxc</sub> | **1** | 15 | <sub>Oman</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,397 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,398 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 22 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

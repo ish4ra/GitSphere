@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/tavallaie"><img src="https://avatars.githubusercontent.com/u/10198108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavallaie"><b>Ali Tavallaie</b></a><br><sub>&#64;tavallaie</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">137</td>
+<td align="right"><b>270</b></td>
+<td align="right">138</td>
 <td><sub>Armenia, Yerevan</sub></td>
 </tr>
 <tr>
@@ -825,7 +825,7 @@
 | 191 | [Mohammad Tavassolian](https://github.com/baradd) <sub>&#64;baradd</sub> | **42** | 24 | <sub>Yerevan</sub> |
 | 192 | [Hossein Hosni](https://github.com/hosni) <sub>&#64;hosni</sub> | **42** | 13 | <sub>Yerevan, Armenia</sub> |
 | 193 | [Gayane Nalbandyan](https://github.com/Gayashes) <sub>&#64;Gayashes</sub> | **42** | 3 | <sub>Yerevan</sub> |
-| 194 | [Aram Zhamkochyan](https://github.com/aramzham) <sub>&#64;aramzham</sub> | **41** | 30 | <sub>Yerevan, Armenia</sub> |
+| 194 | [Aram Zhamkochyan](https://github.com/aramzham) <sub>&#64;aramzham</sub> | **41** | 31 | <sub>Yerevan, Armenia</sub> |
 | 195 | [Evgeny Boger](https://github.com/evgeny-boger) <sub>&#64;evgeny-boger</sub> | **41** | 29 | <sub>Yerevan, Armenia</sub> |
 | 196 | [Yervand Aghababyan](https://github.com/dnavre) <sub>&#64;dnavre</sub> | **41** | 27 | <sub>Yerevan, Armenia</sub> |
 | 197 | [Davit Petrosyan](https://github.com/dpetrosy) <sub>&#64;dpetrosy</sub> | **41** | 26 | <sub>Yerevan, Armenia</sub> |

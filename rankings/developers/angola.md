@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/braulio94"><img src="https://avatars.githubusercontent.com/u/20057010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/braulio94"><b>Braulio Cassule</b></a><br><sub>&#64;braulio94</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">55</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>

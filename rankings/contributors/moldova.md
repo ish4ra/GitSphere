@@ -1460,12 +1460,12 @@
 | 608 | [Andrew Kornev](https://github.com/Really-true-dude) <sub>&#64;Really-true-dude</sub> | **23** | 21 | 0 | 0 | 0 |
 | 609 | [Diana](https://github.com/dianaarsenii) <sub>&#64;dianaarsenii</sub> | **23** | 21 | 0 | 0 | 0 |
 | 610 | [Alexandr](https://github.com/3JlblgEHb) <sub>&#64;3JlblgEHb</sub> | **23** | 20 | 0 | 0 | 0 |
-| 611 | [Vlada Gavriliuc](https://github.com/GavriliucVlada) <sub>&#64;GavriliucVlada</sub> | **23** | 17 | 2 | 0 | 0 |
-| 612 | [Oleg Artene](https://github.com/01e9) <sub>&#64;01e9</sub> | **23** | 11 | 3 | 0 | 8 |
-| 613 | [Meow.Radio Studio](https://github.com/catsplus) <sub>&#64;catsplus</sub> | **23** | 0 | 0 | 0 | 0 |
-| 614 | [Dan](https://github.com/igafshell) <sub>&#64;igafshell</sub> | **22** | 21 | 0 | 0 | 0 |
-| 615 | [Andrei Bardier](https://github.com/Ricigeroi) <sub>&#64;Ricigeroi</sub> | **22** | 20 | 0 | 0 | 0 |
-| 616 | [Sergiu Popov](https://github.com/Hvunt) <sub>&#64;Hvunt</sub> | **22** | 20 | 0 | 0 | 0 |
+| 611 | [Sergiu Popov](https://github.com/Hvunt) <sub>&#64;Hvunt</sub> | **23** | 20 | 1 | 0 | 0 |
+| 612 | [Vlada Gavriliuc](https://github.com/GavriliucVlada) <sub>&#64;GavriliucVlada</sub> | **23** | 17 | 2 | 0 | 0 |
+| 613 | [Oleg Artene](https://github.com/01e9) <sub>&#64;01e9</sub> | **23** | 11 | 3 | 0 | 8 |
+| 614 | [Meow.Radio Studio](https://github.com/catsplus) <sub>&#64;catsplus</sub> | **23** | 0 | 0 | 0 | 0 |
+| 615 | [Dan](https://github.com/igafshell) <sub>&#64;igafshell</sub> | **22** | 21 | 0 | 0 | 0 |
+| 616 | [Andrei Bardier](https://github.com/Ricigeroi) <sub>&#64;Ricigeroi</sub> | **22** | 20 | 0 | 0 | 0 |
 | 617 | [Valentin Plamadeala](https://github.com/omuleanu) <sub>&#64;omuleanu</sub> | **22** | 19 | 0 | 0 | 0 |
 | 618 | [Ion Batîr](https://github.com/IonBatir) <sub>&#64;IonBatir</sub> | **22** | 18 | 3 | 0 | 0 |
 | 619 | [Vladimir Avdeev](https://github.com/Av007) <sub>&#64;Av007</sub> | **22** | 18 | 0 | 0 | 2 |

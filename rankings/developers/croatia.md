@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,601</b></td>
+<td align="right"><b>37,605</b></td>
 <td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -201,13 +201,13 @@
 <td align="right">26</td>
 <td><a href="https://github.com/diomed"><img src="https://avatars.githubusercontent.com/u/72777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diomed"><b>May Kittens Devour Your Soul</b></a><br><sub>&#64;diomed</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">115</td>
+<td align="right">114</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/BeardedTinker"><img src="https://avatars.githubusercontent.com/u/47822612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeardedTinker"><b>BeardedTinker</b></a><br><sub>&#64;BeardedTinker</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">33</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>

@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/danialtrehan"><img src="https://avatars.githubusercontent.com/u/107317392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danialtrehan"><b>DANIIL</b></a><br><sub>&#64;danialtrehan</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">2</td>
 <td><sub>Astana</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Saveliy113"><img src="https://avatars.githubusercontent.com/u/114129917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saveliy113"><b>Saveliy Dmitriyev</b></a><br><sub>&#64;Saveliy113</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">29</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>

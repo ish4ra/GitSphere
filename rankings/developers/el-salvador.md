@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Androz2091"><img src="https://avatars.githubusercontent.com/u/42497995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Androz2091"><b>Simon</b></a><br><sub>&#64;Androz2091</sub></td>
-<td align="right"><b>1,256</b></td>
+<td align="right"><b>1,255</b></td>
 <td align="right">262</td>
 <td><sub>San Francisco, US</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/WindySha"><img src="https://avatars.githubusercontent.com/u/5637479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindySha"><b>Jake</b></a><br><sub>&#64;WindySha</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">79</td>
 <td><sub>US，San Jose</sub></td>
 </tr>

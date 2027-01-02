@@ -5,7 +5,7 @@
 "country": {"code":"BZ","name":"Belize","slug":"belize"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":112,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":36,"terms":48,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":112,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":39,"terms":48,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJEgDVA","name":"Astri","nameWithOwner":"astros3x/Astri","url":"https://github.com/astros3x/Astri","description":"Astri is a multitool written in python, it contains tools with different applications and is an excellent resource to find reliable sites of different types.","stars":134,"forks":21,"primaryLanguage":null,"license":{"spdxId":"NOASSERTION"},"createdAt":"2023-03-02T15:01:02Z","pushedAt":"2025-06-18T16:16:35Z","archived":false,"owner":{"login":"astros3x","name":"astros3x","type":"User","url":"https://github.com/astros3x","location":"High","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-31"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMjE5MDMwOTY=","name":"wagerr","nameWithOwner":"wagerr/wagerr","url":"https://github.com/wagerr/wagerr","description":"Wagerr Core","stars":69,"forks":72,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2018-02-18T00:01:09Z","pushedAt":"2021-12-09T10:04:38Z","archived":false,"owner":{"login":"wagerr","name":"Wagerr Ltd","type":"Organization","url":"https://github.com/wagerr","location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-28"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJwJJmg","name":"CSS","nameWithOwner":"Deaf-Web-Admin/CSS","url":"https://github.com/Deaf-Web-Admin/CSS","description":"para ejercicios CSS","stars":2,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2023-06-16T07:20:17Z","pushedAt":"2023-06-23T11:30:47Z","archived":false,"owner":{"login":"Deaf-Web-Admin","name":"Deaf Developer","type":"User","url":"https://github.com/Deaf-Web-Admin","location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2027-01-01"},
   {"rank":100,"id":"R_kgDOJuUEjQ","name":"Deaf-Web-Admin","nameWithOwner":"Deaf-Web-Admin/Deaf-Web-Admin","url":"https://github.com/Deaf-Web-Admin/Deaf-Web-Admin","description":null,"stars":2,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-06-12T09:33:27Z","pushedAt":"2023-06-19T06:42:31Z","archived":false,"owner":{"login":"Deaf-Web-Admin","name":"Deaf Developer","type":"User","url":"https://github.com/Deaf-Web-Admin","location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "ab7003350413e387",
-"updatedAt": "2027-01-02T06:12:13.258Z",
+"contentHash": "786ecc883280771d",
+"updatedAt": "2027-01-02T19:01:43.736Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-02T06:12:13.258Z"
+"generatedAt": "2027-01-02T19:01:43.736Z"
 }

@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/IronOnet"><img src="https://avatars.githubusercontent.com/u/17996611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IronOnet"><b>Arnaud Wanet</b></a><br><sub>&#64;IronOnet</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">456</td>
 <td><sub>Kinshasa</sub></td>
 </tr>

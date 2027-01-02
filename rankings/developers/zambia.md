@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">36</td>
 <td><sub>Ndola, Zambia</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/akebu6"><img src="https://avatars.githubusercontent.com/u/74776297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akebu6"><b>Akebu</b></a><br><sub>&#64;akebu6</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">80</td>
 <td><sub>Zambia</sub></td>
 </tr>
@@ -737,9 +737,9 @@
 | 103 | [Kayonga Chiteta](https://github.com/Kayonga99) <sub>&#64;Kayonga99</sub> | **41** | 47 | <sub>Ndola zambia</sub> |
 | 104 | [Desire Irankunda](https://github.com/Deewiliams) <sub>&#64;Deewiliams</sub> | **41** | 37 | <sub>Africa,Zambia</sub> |
 | 105 | [Kelvin Nyambe](https://github.com/knyambee) <sub>&#64;knyambee</sub> | **41** | 2 | <sub>Lusaka, Zambia</sub> |
-| 106 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **40** | 246 | <sub>Zambia</sub> |
-| 107 | [Bwalya Nonde](https://github.com/lazyCode-404) <sub>&#64;lazyCode-404</sub> | **40** | 40 | <sub>Zambia</sub> |
-| 108 | [Aaron Simumba](https://github.com/asimumba) <sub>&#64;asimumba</sub> | **40** | 25 | <sub>Lusaka, Zambia</sub> |
+| 106 | [Bwalya Nonde](https://github.com/lazyCode-404) <sub>&#64;lazyCode-404</sub> | **40** | 40 | <sub>Zambia</sub> |
+| 107 | [Aaron Simumba](https://github.com/asimumba) <sub>&#64;asimumba</sub> | **40** | 25 | <sub>Lusaka, Zambia</sub> |
+| 108 | [Mark Munyaka](https://github.com/Marktawa) <sub>&#64;Marktawa</sub> | **39** | 246 | <sub>Zambia</sub> |
 | 109 | [Isiteketo Mutau](https://github.com/teke85) <sub>&#64;teke85</sub> | **39** | 119 | <sub>Zambia</sub> |
 | 110 | [Dalitso Kasonde](https://github.com/DalitsoKasonde) <sub>&#64;DalitsoKasonde</sub> | **39** | 22 | <sub>Lusaka, Zambia</sub> |
 | 111 | [Mwiinga Cheelo](https://github.com/mwiingac) <sub>&#64;mwiingac</sub> | **39** | 12 | <sub>Lusaka</sub> |

@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Yassin522.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yassin522/SchoolMate-App"><b>Yassin522/SchoolMate-App</b></a><br><sub>School Management System, The project is an Flutter application for the student, teacher and parents and also admin pan…</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Dart</td>
 </tr>
 <tr>

@@ -1690,29 +1690,29 @@
 | 830 | [Fabian Andres](https://github.com/F4bian-pacheco) <sub>&#64;F4bian-pacheco</sub> | **43** | 32 | 10 | 0 | 0 |
 | 831 | [Reynaldo J Blanco M](https://github.com/NanoBlanco) <sub>&#64;NanoBlanco</sub> | **43** | 32 | 7 | 0 | 0 |
 | 832 | [Karl](https://github.com/KarlHeitmann) <sub>&#64;KarlHeitmann</sub> | **43** | 17 | 11 | 9 | 2 |
-| 833 | [Matias Fuenzalida](https://github.com/indexask) <sub>&#64;indexask</sub> | **42** | 39 | 1 | 0 | 0 |
-| 834 | [Rodrigo Flores](https://github.com/Rodrigo-Flores) <sub>&#64;Rodrigo-Flores</sub> | **42** | 38 | 1 | 0 | 0 |
-| 835 | [Sebastian Antonio Jimenez Olguin](https://github.com/sbstn-jmnz) <sub>&#64;sbstn-jmnz</sub> | **42** | 36 | 1 | 0 | 0 |
-| 836 | [Juan Jose Aranda](https://github.com/juanjosearanda) <sub>&#64;juanjosearanda</sub> | **42** | 36 | 0 | 0 | 0 |
-| 837 | [David Gomez](https://github.com/row-d) <sub>&#64;row-d</sub> | **42** | 35 | 0 | 0 | 0 |
-| 838 | [Khristian Rojas](https://github.com/karmaester) <sub>&#64;karmaester</sub> | **42** | 34 | 3 | 0 | 0 |
-| 839 | [Johhan Urrutia](https://github.com/JohhanUrrutia) <sub>&#64;JohhanUrrutia</sub> | **42** | 26 | 0 | 0 | 0 |
-| 840 | [Víctor Felipe Álvarez Rojas](https://github.com/victorfelipealvarezrojas) <sub>&#64;victorfelipealvarezrojas</sub> | **42** | 15 | 13 | 0 | 0 |
-| 841 | [Javier Grau](https://github.com/grauJavier) <sub>&#64;grauJavier</sub> | **41** | 38 | 1 | 0 | 0 |
-| 842 | [Manuel Escalera](https://github.com/Manuel-JH-Escalera) <sub>&#64;Manuel-JH-Escalera</sub> | **41** | 37 | 1 | 0 | 0 |
-| 843 | [Luis Ramírez Queupul](https://github.com/lramirezq) <sub>&#64;lramirezq</sub> | **41** | 35 | 1 | 0 | 0 |
-| 844 | [Angelo Alejandro Calvo Alfaro](https://github.com/acalvoa) <sub>&#64;acalvoa</sub> | **41** | 30 | 3 | 0 | 3 |
-| 845 | [Nelson Acosta](https://github.com/nelsonacos) <sub>&#64;nelsonacos</sub> | **41** | 27 | 11 | 0 | 0 |
-| 846 | [Christopher Riquelme](https://github.com/criquelmes) <sub>&#64;criquelmes</sub> | **41** | 20 | 15 | 0 | 3 |
-| 847 | [Arturo Alfaro R](https://github.com/satjeet) <sub>&#64;satjeet</sub> | **41** | 13 | 11 | 2 | 4 |
-| 848 | [Diego Perez](https://github.com/diegoperezm) <sub>&#64;diegoperezm</sub> | **40** | 38 | 0 | 0 | 0 |
-| 849 | [Sebastian I. Navarro](https://github.com/Navarroseb) <sub>&#64;Navarroseb</sub> | **40** | 36 | 0 | 0 | 0 |
-| 850 | [John Zúñiga](https://github.com/JFelixZuniga) <sub>&#64;JFelixZuniga</sub> | **40** | 35 | 0 | 0 | 0 |
-| 851 | [Oscar Espinoza](https://github.com/oscar-soto) <sub>&#64;oscar-soto</sub> | **40** | 34 | 0 | 0 | 0 |
-| 852 | [Claudio Lillo Vilches](https://github.com/ClaudioLillo) <sub>&#64;ClaudioLillo</sub> | **40** | 29 | 0 | 0 | 0 |
-| 853 | [Francisco Uribe](https://github.com/fjuribe) <sub>&#64;fjuribe</sub> | **40** | 25 | 7 | 1 | 1 |
-| 854 | [Jose Espinoza Cruz](https://github.com/jespinoz) <sub>&#64;jespinoz</sub> | **40** | 1 | 0 | 0 | 0 |
-| 855 | [Fubenow](https://github.com/fubenow) <sub>&#64;fubenow</sub> | **40** | 0 | 0 | 0 | 0 |
+| 833 | [Fubenow](https://github.com/fubenow) <sub>&#64;fubenow</sub> | **43** | 0 | 0 | 0 | 0 |
+| 834 | [Matias Fuenzalida](https://github.com/indexask) <sub>&#64;indexask</sub> | **42** | 39 | 1 | 0 | 0 |
+| 835 | [Rodrigo Flores](https://github.com/Rodrigo-Flores) <sub>&#64;Rodrigo-Flores</sub> | **42** | 38 | 1 | 0 | 0 |
+| 836 | [Sebastian Antonio Jimenez Olguin](https://github.com/sbstn-jmnz) <sub>&#64;sbstn-jmnz</sub> | **42** | 36 | 1 | 0 | 0 |
+| 837 | [Juan Jose Aranda](https://github.com/juanjosearanda) <sub>&#64;juanjosearanda</sub> | **42** | 36 | 0 | 0 | 0 |
+| 838 | [David Gomez](https://github.com/row-d) <sub>&#64;row-d</sub> | **42** | 35 | 0 | 0 | 0 |
+| 839 | [Khristian Rojas](https://github.com/karmaester) <sub>&#64;karmaester</sub> | **42** | 34 | 3 | 0 | 0 |
+| 840 | [Johhan Urrutia](https://github.com/JohhanUrrutia) <sub>&#64;JohhanUrrutia</sub> | **42** | 26 | 0 | 0 | 0 |
+| 841 | [Víctor Felipe Álvarez Rojas](https://github.com/victorfelipealvarezrojas) <sub>&#64;victorfelipealvarezrojas</sub> | **42** | 15 | 13 | 0 | 0 |
+| 842 | [Javier Grau](https://github.com/grauJavier) <sub>&#64;grauJavier</sub> | **41** | 38 | 1 | 0 | 0 |
+| 843 | [Manuel Escalera](https://github.com/Manuel-JH-Escalera) <sub>&#64;Manuel-JH-Escalera</sub> | **41** | 37 | 1 | 0 | 0 |
+| 844 | [Luis Ramírez Queupul](https://github.com/lramirezq) <sub>&#64;lramirezq</sub> | **41** | 35 | 1 | 0 | 0 |
+| 845 | [Angelo Alejandro Calvo Alfaro](https://github.com/acalvoa) <sub>&#64;acalvoa</sub> | **41** | 30 | 3 | 0 | 3 |
+| 846 | [Nelson Acosta](https://github.com/nelsonacos) <sub>&#64;nelsonacos</sub> | **41** | 27 | 11 | 0 | 0 |
+| 847 | [Christopher Riquelme](https://github.com/criquelmes) <sub>&#64;criquelmes</sub> | **41** | 20 | 15 | 0 | 3 |
+| 848 | [Arturo Alfaro R](https://github.com/satjeet) <sub>&#64;satjeet</sub> | **41** | 13 | 11 | 2 | 4 |
+| 849 | [Diego Perez](https://github.com/diegoperezm) <sub>&#64;diegoperezm</sub> | **40** | 38 | 0 | 0 | 0 |
+| 850 | [Sebastian I. Navarro](https://github.com/Navarroseb) <sub>&#64;Navarroseb</sub> | **40** | 36 | 0 | 0 | 0 |
+| 851 | [John Zúñiga](https://github.com/JFelixZuniga) <sub>&#64;JFelixZuniga</sub> | **40** | 35 | 0 | 0 | 0 |
+| 852 | [Oscar Espinoza](https://github.com/oscar-soto) <sub>&#64;oscar-soto</sub> | **40** | 34 | 0 | 0 | 0 |
+| 853 | [Claudio Lillo Vilches](https://github.com/ClaudioLillo) <sub>&#64;ClaudioLillo</sub> | **40** | 29 | 0 | 0 | 0 |
+| 854 | [Francisco Uribe](https://github.com/fjuribe) <sub>&#64;fjuribe</sub> | **40** | 25 | 7 | 1 | 1 |
+| 855 | [Jose Espinoza Cruz](https://github.com/jespinoz) <sub>&#64;jespinoz</sub> | **40** | 1 | 0 | 0 | 0 |
 | 856 | [Franco Catrin](https://github.com/fcatrin) <sub>&#64;fcatrin</sub> | **39** | 36 | 0 | 0 | 2 |
 | 857 | [Pedro Burón](https://github.com/pedroburon) <sub>&#64;pedroburon</sub> | **39** | 35 | 1 | 0 | 0 |
 | 858 | [Sara Rioseco](https://github.com/sara-rioseco) <sub>&#64;sara-rioseco</sub> | **39** | 34 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,405 of 2,494 discovered developers (1,089 awaiting measurement).
+- **Measured:** 1,405 of 2,500 discovered developers (1,095 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 113 in round 1.

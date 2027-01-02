@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/zoteus"><b>oscardvs/zoteus</b></a><br><sub>Zotero MCP server: search, citations, add by DOI, safe writes, semantic search and PDF page images for Claude, ChatGPT…</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>

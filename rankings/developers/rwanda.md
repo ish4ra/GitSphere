@@ -802,9 +802,9 @@
 | 168 | [VALENTIN](https://github.com/val-dio) <sub>&#64;val-dio</sub> | **62** | 14 | <sub>KIGALI</sub> |
 | 169 | [zinilla-uwimpuhwe](https://github.com/nasiira) <sub>&#64;nasiira</sub> | **62** | 6 | <sub>kigali</sub> |
 | 170 | [Ivad Yves HABIMANA](https://github.com/Yvad60) <sub>&#64;Yvad60</sub> | **61** | 94 | <sub>Kigali, Rwanda</sub> |
-| 171 | [Major vargas](https://github.com/Uwihanganyeobed) <sub>&#64;Uwihanganyeobed</sub> | **60** | 148 | <sub>Rwanda</sub> |
-| 172 | [Ghis8](https://github.com/Ghis8) <sub>&#64;Ghis8</sub> | **60** | 77 | <sub>Rwanda</sub> |
-| 173 | [Victor KARANGWA](https://github.com/victkarangwa) <sub>&#64;victkarangwa</sub> | **60** | 67 | <sub>Kigali</sub> |
+| 171 | [Victor KARANGWA](https://github.com/victkarangwa) <sub>&#64;victkarangwa</sub> | **61** | 67 | <sub>Kigali</sub> |
+| 172 | [Major vargas](https://github.com/Uwihanganyeobed) <sub>&#64;Uwihanganyeobed</sub> | **60** | 148 | <sub>Rwanda</sub> |
+| 173 | [Ghis8](https://github.com/Ghis8) <sub>&#64;Ghis8</sub> | **60** | 77 | <sub>Rwanda</sub> |
 | 174 | [Nancy teta kwizera (ZERA)](https://github.com/nancyzera) <sub>&#64;nancyzera</sub> | **60** | 45 | <sub>Rwanda</sub> |
 | 175 | [Felix DUSENGIMANA](https://github.com/felixdusengimana) <sub>&#64;felixdusengimana</sub> | **60** | 13 | <sub>Kigali</sub> |
 | 176 | [Mutoni Denyse](https://github.com/dmutoni) <sub>&#64;dmutoni</sub> | **59** | 109 | <sub>Kigali</sub> |

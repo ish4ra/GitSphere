@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,696</b></td>
+<td align="right"><b>24,698</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -768,14 +768,14 @@
 | 134 | [Nate Gentile](https://github.com/nachogentile) <sub>&#64;nachogentile</sub> | **267** | 7 | <sub>Kolding, Denmark</sub> |
 | 135 | [Luke Page](https://github.com/lukeapage) <sub>&#64;lukeapage</sub> | **264** | 129 | <sub>Copenhagen, Denmark</sub> |
 | 136 | [Karl Krukow](https://github.com/krukow) <sub>&#64;krukow</sub> | **262** | 86 | <sub>Denmark</sub> |
-| 137 | [Kenneth Rohde Christiansen](https://github.com/kenchris) <sub>&#64;kenchris</sub> | **260** | 97 | <sub>Denmark</sub> |
+| 137 | [Kenneth Rohde Christiansen](https://github.com/kenchris) <sub>&#64;kenchris</sub> | **260** | 98 | <sub>Denmark</sub> |
 | 138 | [Casper Rogild Storm](https://github.com/casperstorm) <sub>&#64;casperstorm</sub> | **260** | 84 | <sub>Denmark</sub> |
 | 139 | [Jonas Lindeløv](https://github.com/lindeloev) <sub>&#64;lindeloev</sub> | **259** | 31 | <sub>Denmark</sub> |
-| 140 | [Rasmus Mikkelsen](https://github.com/rasmus) <sub>&#64;rasmus</sub> | **258** | 15 | <sub>Denmark, Aarhus</sub> |
-| 141 | [Jens Axel Søgaard](https://github.com/soegaard) <sub>&#64;soegaard</sub> | **257** | 157 | <sub>Denmark</sub> |
+| 140 | [Jens Axel Søgaard](https://github.com/soegaard) <sub>&#64;soegaard</sub> | **258** | 157 | <sub>Denmark</sub> |
+| 141 | [Rasmus Mikkelsen](https://github.com/rasmus) <sub>&#64;rasmus</sub> | **258** | 15 | <sub>Denmark, Aarhus</sub> |
 | 142 | [Erik Ernst](https://github.com/eernstg) <sub>&#64;eernstg</sub> | **257** | 13 | <sub>Aarhus, Denmark</sub> |
-| 143 | [Lorenzo Setale](https://github.com/koalalorenzo) <sub>&#64;koalalorenzo</sub> | **251** | 69 | <sub>Copenhagen, Denmark</sub> |
-| 144 | [Søren Louv-Jansen](https://github.com/sorenlouv) <sub>&#64;sorenlouv</sub> | **249** | 127 | <sub>Copenhagen, Denmark</sub> |
+| 143 | [Lorenzo Setale](https://github.com/koalalorenzo) <sub>&#64;koalalorenzo</sub> | **252** | 69 | <sub>Copenhagen, Denmark</sub> |
+| 144 | [Søren Louv-Jansen](https://github.com/sorenlouv) <sub>&#64;sorenlouv</sub> | **250** | 127 | <sub>Copenhagen, Denmark</sub> |
 | 145 | [Søren Kaae Sønderby](https://github.com/skaae) <sub>&#64;skaae</sub> | **249** | 38 | <sub>Copenhagen</sub> |
 | 146 | [Jakob Hoeg Mørk](https://github.com/jakobhoeg) <sub>&#64;jakobhoeg</sub> | **248** | 36 | <sub>Denmark</sub> |
 | 147 | [Mike Møller Nielsen](https://github.com/ekim197711) <sub>&#64;ekim197711</sub> | **247** | 282 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

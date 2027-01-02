@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">1</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/kurokykun"><img src="https://avatars.githubusercontent.com/u/54726872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurokykun"><b>Miguel Angel Nápoles Molina</b></a><br><sub>&#64;kurokykun</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">14</td>
+<td><sub>Habana,Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/markospy"><img src="https://avatars.githubusercontent.com/u/106089823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markospy"><b>Marcos Avila</b></a><br><sub>&#64;markospy</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">38</td>
 <td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/kurokykun"><img src="https://avatars.githubusercontent.com/u/54726872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurokykun"><b>Miguel Angel Nápoles Molina</b></a><br><sub>&#64;kurokykun</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">14</td>
-<td><sub>Habana,Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

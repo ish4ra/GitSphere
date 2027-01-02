@@ -1649,13 +1649,13 @@
 | 991 | [Miirindra](https://github.com/Miirindra) <sub>&#64;Miirindra</sub> | **4** | 23 | <sub>Antananarivo, Madagascar</sub> |
 | 992 | [Rehareha Ranaivo](https://github.com/rehareha261) <sub>&#64;rehareha261</sub> | **4** | 23 | <sub>Antananarivo, Madagascar</sub> |
 | 993 | [TSIALONINA Herin&#39;Iavo Fitahiana](https://github.com/Tsialone) <sub>&#64;Tsialone</sub> | **4** | 23 | <sub>Madagascar</sub> |
-| 994 | [Idealy Mamin&#39;ny Aina](https://github.com/idealy-ma) <sub>&#64;idealy-ma</sub> | **4** | 21 | <sub>Madagascar</sub> |
-| 995 | [RATSIMBAZAFY Andrinirina Mamisoa](https://github.com/MamyAndry) <sub>&#64;MamyAndry</sub> | **4** | 21 | <sub>Madagasikara</sub> |
-| 996 | [Mampionona Rinasoa Ramarosandratana](https://github.com/Ramarosandratan) <sub>&#64;Ramarosandratan</sub> | **4** | 20 | <sub>Antananarivo, Madagascar</sub> |
-| 997 | [Tifanioh Randrianoelina](https://github.com/TifaniohMF) <sub>&#64;TifaniohMF</sub> | **4** | 20 | <sub>Madagascar, Antananarivo</sub> |
-| 998 | [Andrin&#39;Ny Aina RAZAFINJATO](https://github.com/AinaRazafinjato) <sub>&#64;AinaRazafinjato</sub> | **4** | 19 | <sub>Madagascar</sub> |
-| 999 | [LeonnitDev](https://github.com/Leonnit) <sub>&#64;Leonnit</sub> | **4** | 19 | <sub>Antsirabe 110, Madagascar</sub> |
-| 1000 | [Andrianina Manda Arolala](https://github.com/MandaArolala3118) <sub>&#64;MandaArolala3118</sub> | **4** | 19 | <sub>Madagascar</sub> |
+| 994 | [Nasoavina](https://github.com/nassoa) <sub>&#64;nassoa</sub> | **4** | 22 | <sub>Tananarive - Madagascar</sub> |
+| 995 | [Idealy Mamin&#39;ny Aina](https://github.com/idealy-ma) <sub>&#64;idealy-ma</sub> | **4** | 21 | <sub>Madagascar</sub> |
+| 996 | [RATSIMBAZAFY Andrinirina Mamisoa](https://github.com/MamyAndry) <sub>&#64;MamyAndry</sub> | **4** | 21 | <sub>Madagasikara</sub> |
+| 997 | [Mampionona Rinasoa Ramarosandratana](https://github.com/Ramarosandratan) <sub>&#64;Ramarosandratan</sub> | **4** | 20 | <sub>Antananarivo, Madagascar</sub> |
+| 998 | [Tifanioh Randrianoelina](https://github.com/TifaniohMF) <sub>&#64;TifaniohMF</sub> | **4** | 20 | <sub>Madagascar, Antananarivo</sub> |
+| 999 | [Andrin&#39;Ny Aina RAZAFINJATO](https://github.com/AinaRazafinjato) <sub>&#64;AinaRazafinjato</sub> | **4** | 19 | <sub>Madagascar</sub> |
+| 1000 | [LeonnitDev](https://github.com/Leonnit) <sub>&#64;Leonnit</sub> | **4** | 19 | <sub>Antsirabe 110, Madagascar</sub> |
 
 </details>
 

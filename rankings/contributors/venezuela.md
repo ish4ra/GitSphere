@@ -314,21 +314,21 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/Gus2708"><img src="https://avatars.githubusercontent.com/u/59888502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gus2708"><b>Gustavo Reyes</b></a><br><sub>&#64;Gus2708 · 2 followers</sub></td>
+<td align="right"><b>1,561</b></td>
+<td align="right">1,423</td>
+<td align="right">109</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/loldlm1"><img src="https://avatars.githubusercontent.com/u/19172129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loldlm1"><b>Moises Torres</b></a><br><sub>&#64;loldlm1 · 7 followers</sub></td>
 <td align="right"><b>1,551</b></td>
 <td align="right">1,147</td>
 <td align="right">104</td>
 <td align="right">1</td>
 <td align="right">289</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/Gus2708"><img src="https://avatars.githubusercontent.com/u/59888502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gus2708"><b>Gustavo Reyes</b></a><br><sub>&#64;Gus2708 · 2 followers</sub></td>
-<td align="right"><b>1,549</b></td>
-<td align="right">1,412</td>
-<td align="right">109</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -1424,21 +1424,21 @@
 | 572 | [Jorge Rossell](https://github.com/jorge3040) <sub>&#64;jorge3040</sub> | **68** | 43 | 0 | 0 | 0 |
 | 573 | [Ricardo Valdez](https://github.com/driconrikus) <sub>&#64;driconrikus</sub> | **67** | 64 | 1 | 0 | 0 |
 | 574 | [Carlos Paparoni](https://github.com/kenshin23) <sub>&#64;kenshin23</sub> | **67** | 62 | 0 | 0 | 0 |
-| 575 | [Javier Martínez](https://github.com/Javierjmc) <sub>&#64;Javierjmc</sub> | **67** | 59 | 1 | 1 | 0 |
-| 576 | [Nel Rondón](https://github.com/nelrondon) <sub>&#64;nelrondon</sub> | **67** | 51 | 8 | 0 | 0 |
-| 577 | [Yadiel Arias](https://github.com/ydaco7) <sub>&#64;ydaco7</sub> | **67** | 47 | 2 | 0 | 0 |
-| 578 | [Carlo Carpentieri](https://github.com/carluchocp) <sub>&#64;carluchocp</sub> | **67** | 44 | 22 | 0 | 0 |
-| 579 | [Erick Lopez](https://github.com/erick83) <sub>&#64;erick83</sub> | **66** | 55 | 8 | 0 | 0 |
-| 580 | [Francisco Herrera](https://github.com/franciscoghp) <sub>&#64;franciscoghp</sub> | **65** | 62 | 0 | 0 | 0 |
-| 581 | [Jose Frómeta](https://github.com/josefrometa) <sub>&#64;josefrometa</sub> | **65** | 49 | 9 | 0 | 0 |
-| 582 | [Carlos Gallardo](https://github.com/Rexpeto) <sub>&#64;Rexpeto</sub> | **65** | 49 | 4 | 6 | 0 |
-| 583 | [Eduardo Mejias](https://github.com/AvilaPro) <sub>&#64;AvilaPro</sub> | **64** | 57 | 1 | 0 | 0 |
-| 584 | [Jose Rojas](https://github.com/rocnail23) <sub>&#64;rocnail23</sub> | **64** | 56 | 0 | 0 | 0 |
-| 585 | [Jaime Irazabal](https://github.com/jaimeirazabal1) <sub>&#64;jaimeirazabal1</sub> | **64** | 49 | 0 | 0 | 1 |
-| 586 | [Alexanyer Naranjo](https://github.com/alexanyernas) <sub>&#64;alexanyernas</sub> | **63** | 56 | 0 | 0 | 0 |
-| 587 | [Alexis Eduardo Mata](https://github.com/Alexis79Bck) <sub>&#64;Alexis79Bck</sub> | **63** | 39 | 18 | 0 | 0 |
-| 588 | [Alvaro Avila](https://github.com/almiavicas) <sub>&#64;almiavicas</sub> | **63** | 38 | 6 | 5 | 7 |
-| 589 | [Leonardo Albornoz](https://github.com/Leboroz) <sub>&#64;Leboroz</sub> | **62** | 56 | 2 | 0 | 0 |
+| 575 | [Leonardo Albornoz](https://github.com/Leboroz) <sub>&#64;Leboroz</sub> | **67** | 61 | 2 | 0 | 0 |
+| 576 | [Javier Martínez](https://github.com/Javierjmc) <sub>&#64;Javierjmc</sub> | **67** | 59 | 1 | 1 | 0 |
+| 577 | [Nel Rondón](https://github.com/nelrondon) <sub>&#64;nelrondon</sub> | **67** | 51 | 8 | 0 | 0 |
+| 578 | [Yadiel Arias](https://github.com/ydaco7) <sub>&#64;ydaco7</sub> | **67** | 47 | 2 | 0 | 0 |
+| 579 | [Carlo Carpentieri](https://github.com/carluchocp) <sub>&#64;carluchocp</sub> | **67** | 44 | 22 | 0 | 0 |
+| 580 | [Erick Lopez](https://github.com/erick83) <sub>&#64;erick83</sub> | **66** | 55 | 8 | 0 | 0 |
+| 581 | [Francisco Herrera](https://github.com/franciscoghp) <sub>&#64;franciscoghp</sub> | **65** | 62 | 0 | 0 | 0 |
+| 582 | [Jose Frómeta](https://github.com/josefrometa) <sub>&#64;josefrometa</sub> | **65** | 49 | 9 | 0 | 0 |
+| 583 | [Carlos Gallardo](https://github.com/Rexpeto) <sub>&#64;Rexpeto</sub> | **65** | 49 | 4 | 6 | 0 |
+| 584 | [Eduardo Mejias](https://github.com/AvilaPro) <sub>&#64;AvilaPro</sub> | **64** | 57 | 1 | 0 | 0 |
+| 585 | [Jose Rojas](https://github.com/rocnail23) <sub>&#64;rocnail23</sub> | **64** | 56 | 0 | 0 | 0 |
+| 586 | [Jaime Irazabal](https://github.com/jaimeirazabal1) <sub>&#64;jaimeirazabal1</sub> | **64** | 49 | 0 | 0 | 1 |
+| 587 | [Alexanyer Naranjo](https://github.com/alexanyernas) <sub>&#64;alexanyernas</sub> | **63** | 56 | 0 | 0 | 0 |
+| 588 | [Alexis Eduardo Mata](https://github.com/Alexis79Bck) <sub>&#64;Alexis79Bck</sub> | **63** | 39 | 18 | 0 | 0 |
+| 589 | [Alvaro Avila](https://github.com/almiavicas) <sub>&#64;almiavicas</sub> | **63** | 38 | 6 | 5 | 7 |
 | 590 | [Javier Díaz](https://github.com/javierd79) <sub>&#64;javierd79</sub> | **62** | 50 | 7 | 0 | 1 |
 | 591 | [David E Lares S](https://github.com/davidlares) <sub>&#64;davidlares</sub> | **62** | 50 | 0 | 0 | 1 |
 | 592 | [Ricardo Capuz](https://github.com/CapuzR) <sub>&#64;CapuzR</sub> | **62** | 48 | 5 | 0 | 0 |
@@ -1906,7 +1906,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Luis Miguel Del Valle](https://github.com/lumi-tip) <sub>&#64;lumi-tip</sub> | **318** | #21 |
 | 🥈 | [Gerardo Castillo](https://github.com/gerrcass) <sub>&#64;gerrcass</sub> | **294** | #55 |
-| 🥉 | [Moises Torres](https://github.com/loldlm1) <sub>&#64;loldlm1</sub> | **289** | #33 |
+| 🥉 | [Moises Torres](https://github.com/loldlm1) <sub>&#64;loldlm1</sub> | **289** | #34 |
 | 4 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **240** | #2 |
 | 5 | [Carlos Maita](https://github.com/CarlosMaita) <sub>&#64;CarlosMaita</sub> | **216** | #56 |
 | 6 | [Randy Gil](https://github.com/randygil) <sub>&#64;randygil</sub> | **209** | #71 |

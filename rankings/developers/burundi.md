@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gatarelib"><img src="https://avatars.githubusercontent.com/u/29035759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatarelib"><b>Gatare Libère</b></a><br><sub>&#64;gatarelib</sub></td>
-<td align="right"><b>149</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">555</td>
 <td><sub>Burundi</sub></td>
 </tr>

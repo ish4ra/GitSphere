@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/crisnsz"><img src="https://avatars.githubusercontent.com/u/51567822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crisnsz"><b>crisnsz</b></a><br><sub>&#64;crisnsz</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>San Pedro Sula, Cortes, Honduras</sub></td>
 </tr>
 <tr>
@@ -754,17 +754,17 @@
 | 120 | [Denzell Griffith](https://github.com/EnriqueDll) <sub>&#64;EnriqueDll</sub> | **17** | 0 | <sub>Tegucigalpa, Honduras</sub> |
 | 121 | [Walter Velasquez](https://github.com/Sirvelasque) <sub>&#64;Sirvelasque</sub> | **16** | 41 | <sub>Honduras, Francisco Morazan, Te…</sub> |
 | 122 | [Francisco Pagoaga](https://github.com/FranciscoPagoaga) <sub>&#64;FranciscoPagoaga</sub> | **16** | 22 | <sub>Honduras</sub> |
-| 123 | [Daniel Carias](https://github.com/danic95) <sub>&#64;danic95</sub> | **16** | 18 | <sub>Honduras</sub> |
-| 124 | [Denzell Griffith](https://github.com/denzellgh) <sub>&#64;denzellgh</sub> | **16** | 9 | <sub>Tegucigalpa, Honduras</sub> |
-| 125 | [Cindy Euceda](https://github.com/ciloeweb) <sub>&#64;ciloeweb</sub> | **16** | 7 | <sub>Tegucigalpa, Honduras</sub> |
-| 126 | [Jacob Escoto](https://github.com/JacobEscoto) <sub>&#64;JacobEscoto</sub> | **16** | 7 | <sub>Honduras</sub> |
-| 127 | [Martín Fernández](https://github.com/martinbfhn) <sub>&#64;martinbfhn</sub> | **16** | 5 | <sub>San Pedro Sula, Honduras, C.A.</sub> |
-| 128 | [Alejandro Brizo](https://github.com/brizoalejandro) <sub>&#64;brizoalejandro</sub> | **16** | 3 | <sub>Tegucigalpa</sub> |
-| 129 | [Gabriel S. L](https://github.com/gaboelnuevo) <sub>&#64;gaboelnuevo</sub> | **15** | 55 | <sub>Honduras</sub> |
-| 130 | [Cesar Fernando Bonilla](https://github.com/cefeboru) <sub>&#64;cefeboru</sub> | **15** | 41 | <sub>Tegucigalpa, Honduras</sub> |
-| 131 | [Ángel René Álvarez](https://github.com/aalvarezb9) <sub>&#64;aalvarezb9</sub> | **15** | 38 | <sub>Tegucigalpa, Honduras</sub> |
-| 132 | [sarah](https://github.com/sarahcastelar) <sub>&#64;sarahcastelar</sub> | **15** | 34 | <sub>Honduras</sub> |
-| 133 | [Franklin Castellanos](https://github.com/CastellarFrank) <sub>&#64;CastellarFrank</sub> | **15** | 27 | <sub>San Pedro Sula</sub> |
+| 123 | [Denzell Griffith](https://github.com/denzellgh) <sub>&#64;denzellgh</sub> | **16** | 9 | <sub>Tegucigalpa, Honduras</sub> |
+| 124 | [Cindy Euceda](https://github.com/ciloeweb) <sub>&#64;ciloeweb</sub> | **16** | 7 | <sub>Tegucigalpa, Honduras</sub> |
+| 125 | [Jacob Escoto](https://github.com/JacobEscoto) <sub>&#64;JacobEscoto</sub> | **16** | 7 | <sub>Honduras</sub> |
+| 126 | [Martín Fernández](https://github.com/martinbfhn) <sub>&#64;martinbfhn</sub> | **16** | 5 | <sub>San Pedro Sula, Honduras, C.A.</sub> |
+| 127 | [Alejandro Brizo](https://github.com/brizoalejandro) <sub>&#64;brizoalejandro</sub> | **16** | 3 | <sub>Tegucigalpa</sub> |
+| 128 | [Gabriel S. L](https://github.com/gaboelnuevo) <sub>&#64;gaboelnuevo</sub> | **15** | 55 | <sub>Honduras</sub> |
+| 129 | [Cesar Fernando Bonilla](https://github.com/cefeboru) <sub>&#64;cefeboru</sub> | **15** | 41 | <sub>Tegucigalpa, Honduras</sub> |
+| 130 | [Ángel René Álvarez](https://github.com/aalvarezb9) <sub>&#64;aalvarezb9</sub> | **15** | 38 | <sub>Tegucigalpa, Honduras</sub> |
+| 131 | [sarah](https://github.com/sarahcastelar) <sub>&#64;sarahcastelar</sub> | **15** | 34 | <sub>Honduras</sub> |
+| 132 | [Franklin Castellanos](https://github.com/CastellarFrank) <sub>&#64;CastellarFrank</sub> | **15** | 27 | <sub>San Pedro Sula</sub> |
+| 133 | [Daniel Carias](https://github.com/danic95) <sub>&#64;danic95</sub> | **15** | 18 | <sub>Honduras</sub> |
 | 134 | [deylin&#95;eliac](https://github.com/eliac-d) <sub>&#64;eliac-d</sub> | **15** | 9 | <sub>Honduras</sub> |
 | 135 | [Mauricio J Flores](https://github.com/majoflosa) <sub>&#64;majoflosa</sub> | **14** | 87 | <sub>Tegucigalpa, Honduras</sub> |
 | 136 | [Jimmy Ramos](https://github.com/jimmybanegas) <sub>&#64;jimmybanegas</sub> | **14** | 69 | <sub>San Pedro Sula</sub> |

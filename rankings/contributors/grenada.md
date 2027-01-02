@@ -1379,31 +1379,31 @@
 | 527 | [Álvaro Ruiz Luzón](https://github.com/alvruluz) <sub>&#64;alvruluz</sub> | **5** | 2 | 0 | 0 | 0 |
 | 528 | [Guillermo Cano Soto](https://github.com/guillecs) <sub>&#64;guillecs</sub> | **5** | 2 | 0 | 0 | 1 |
 | 529 | [Juan Antonio Fernández](https://github.com/juanAFernandez) <sub>&#64;juanAFernandez</sub> | **5** | 1 | 0 | 0 | 0 |
-| 530 | [Carolina](https://github.com/robledo0295-design) <sub>&#64;robledo0295-design</sub> | **5** | 0 | 4 | 0 | 0 |
-| 531 | [Salvador Jesús Megías Andreu](https://github.com/salvadorJMA) <sub>&#64;salvadorJMA</sub> | **4** | 4 | 0 | 0 | 0 |
-| 532 | [Enrique Hidalgo](https://github.com/ehdlg) <sub>&#64;ehdlg</sub> | **4** | 4 | 0 | 0 | 0 |
-| 533 | [Luis Serrano](https://github.com/crisrex) <sub>&#64;crisrex</sub> | **4** | 3 | 0 | 0 | 0 |
-| 534 | [Mario Ortega](https://github.com/Mariortega83) <sub>&#64;Mariortega83</sub> | **4** | 3 | 0 | 0 | 0 |
-| 535 | [Antonio Castillo Lora](https://github.com/kamuisaeba) <sub>&#64;kamuisaeba</sub> | **4** | 3 | 0 | 0 | 0 |
-| 536 | [SeHarrys](https://github.com/SeHarrys) <sub>&#64;SeHarrys</sub> | **4** | 3 | 0 | 0 | 0 |
-| 537 | [Antonio Fdez. Alabarce](https://github.com/afernandezalabarce-hiberuscom) <sub>&#64;afernandezalabarce-hiberuscom</sub> | **4** | 3 | 0 | 0 | 0 |
-| 538 | [Pablo Barranco Torres](https://github.com/PabloBarTo) <sub>&#64;PabloBarTo</sub> | **4** | 3 | 0 | 0 | 0 |
-| 539 | [Juan Miguel Hernández Gómez](https://github.com/juanmihdz) <sub>&#64;juanmihdz</sub> | **4** | 3 | 0 | 0 | 0 |
-| 540 | [Abelardo Fernández Campo](https://github.com/abefc) <sub>&#64;abefc</sub> | **4** | 3 | 0 | 0 | 0 |
-| 541 | [Jose Almirón López](https://github.com/jose-016al) <sub>&#64;jose-016al</sub> | **4** | 2 | 0 | 0 | 0 |
-| 542 | [Luis Ángel Curiel Sanz](https://github.com/luiscuriel) <sub>&#64;luiscuriel</sub> | **4** | 2 | 0 | 0 | 2 |
-| 543 | [Carlos Ibáñez Lucena](https://github.com/Carlosibnz97) <sub>&#64;Carlosibnz97</sub> | **4** | 2 | 0 | 0 | 0 |
-| 544 | [ROBERTO LOPEZ MERINO](https://github.com/robertlm6) <sub>&#64;robertlm6</sub> | **4** | 2 | 0 | 0 | 0 |
-| 545 | [Alex](https://github.com/AlexLow11) <sub>&#64;AlexLow11</sub> | **4** | 2 | 0 | 0 | 0 |
-| 546 | [Andrea](https://github.com/Driu72) <sub>&#64;Driu72</sub> | **4** | 2 | 0 | 0 | 0 |
-| 547 | [Evan Gil Cortés](https://github.com/evaanngiil) <sub>&#64;evaanngiil</sub> | **4** | 2 | 1 | 0 | 0 |
-| 548 | [Jairo](https://github.com/jairocidg92) <sub>&#64;jairocidg92</sub> | **4** | 2 | 0 | 0 | 0 |
-| 549 | [Eufrasio Cabrera](https://github.com/jajulca) <sub>&#64;jajulca</sub> | **4** | 1 | 0 | 0 | 0 |
-| 550 | [Carlos Bernal](https://github.com/Caberbar) <sub>&#64;Caberbar</sub> | **4** | 1 | 2 | 0 | 0 |
-| 551 | [slvkel](https://github.com/skvkel) <sub>&#64;skvkel</sub> | **4** | 1 | 3 | 0 | 0 |
-| 552 | [Carlos](https://github.com/CarlosGiil97) <sub>&#64;CarlosGiil97</sub> | **4** | 1 | 0 | 0 | 2 |
-| 553 | [Jesus Estevez](https://github.com/jEstevezRod) <sub>&#64;jEstevezRod</sub> | **4** | 0 | 0 | 0 | 4 |
-| 554 | [Patricia Maldonado](https://github.com/patriciamaldonado) <sub>&#64;patriciamaldonado</sub> | **4** | 0 | 4 | 0 | 0 |
+| 530 | [Salvador Jesús Megías Andreu](https://github.com/salvadorJMA) <sub>&#64;salvadorJMA</sub> | **4** | 4 | 0 | 0 | 0 |
+| 531 | [Enrique Hidalgo](https://github.com/ehdlg) <sub>&#64;ehdlg</sub> | **4** | 4 | 0 | 0 | 0 |
+| 532 | [Luis Serrano](https://github.com/crisrex) <sub>&#64;crisrex</sub> | **4** | 3 | 0 | 0 | 0 |
+| 533 | [Mario Ortega](https://github.com/Mariortega83) <sub>&#64;Mariortega83</sub> | **4** | 3 | 0 | 0 | 0 |
+| 534 | [Antonio Castillo Lora](https://github.com/kamuisaeba) <sub>&#64;kamuisaeba</sub> | **4** | 3 | 0 | 0 | 0 |
+| 535 | [SeHarrys](https://github.com/SeHarrys) <sub>&#64;SeHarrys</sub> | **4** | 3 | 0 | 0 | 0 |
+| 536 | [Antonio Fdez. Alabarce](https://github.com/afernandezalabarce-hiberuscom) <sub>&#64;afernandezalabarce-hiberuscom</sub> | **4** | 3 | 0 | 0 | 0 |
+| 537 | [Pablo Barranco Torres](https://github.com/PabloBarTo) <sub>&#64;PabloBarTo</sub> | **4** | 3 | 0 | 0 | 0 |
+| 538 | [Juan Miguel Hernández Gómez](https://github.com/juanmihdz) <sub>&#64;juanmihdz</sub> | **4** | 3 | 0 | 0 | 0 |
+| 539 | [Abelardo Fernández Campo](https://github.com/abefc) <sub>&#64;abefc</sub> | **4** | 3 | 0 | 0 | 0 |
+| 540 | [Jose Almirón López](https://github.com/jose-016al) <sub>&#64;jose-016al</sub> | **4** | 2 | 0 | 0 | 0 |
+| 541 | [Luis Ángel Curiel Sanz](https://github.com/luiscuriel) <sub>&#64;luiscuriel</sub> | **4** | 2 | 0 | 0 | 2 |
+| 542 | [Carlos Ibáñez Lucena](https://github.com/Carlosibnz97) <sub>&#64;Carlosibnz97</sub> | **4** | 2 | 0 | 0 | 0 |
+| 543 | [ROBERTO LOPEZ MERINO](https://github.com/robertlm6) <sub>&#64;robertlm6</sub> | **4** | 2 | 0 | 0 | 0 |
+| 544 | [Alex](https://github.com/AlexLow11) <sub>&#64;AlexLow11</sub> | **4** | 2 | 0 | 0 | 0 |
+| 545 | [Andrea](https://github.com/Driu72) <sub>&#64;Driu72</sub> | **4** | 2 | 0 | 0 | 0 |
+| 546 | [Evan Gil Cortés](https://github.com/evaanngiil) <sub>&#64;evaanngiil</sub> | **4** | 2 | 1 | 0 | 0 |
+| 547 | [Jairo](https://github.com/jairocidg92) <sub>&#64;jairocidg92</sub> | **4** | 2 | 0 | 0 | 0 |
+| 548 | [Eufrasio Cabrera](https://github.com/jajulca) <sub>&#64;jajulca</sub> | **4** | 1 | 0 | 0 | 0 |
+| 549 | [Carlos Bernal](https://github.com/Caberbar) <sub>&#64;Caberbar</sub> | **4** | 1 | 2 | 0 | 0 |
+| 550 | [slvkel](https://github.com/skvkel) <sub>&#64;skvkel</sub> | **4** | 1 | 3 | 0 | 0 |
+| 551 | [Carlos](https://github.com/CarlosGiil97) <sub>&#64;CarlosGiil97</sub> | **4** | 1 | 0 | 0 | 2 |
+| 552 | [Jesus Estevez](https://github.com/jEstevezRod) <sub>&#64;jEstevezRod</sub> | **4** | 0 | 0 | 0 | 4 |
+| 553 | [Patricia Maldonado](https://github.com/patriciamaldonado) <sub>&#64;patriciamaldonado</sub> | **4** | 0 | 4 | 0 | 0 |
+| 554 | [Carolina](https://github.com/robledo0295-design) <sub>&#64;robledo0295-design</sub> | **4** | 0 | 3 | 0 | 0 |
 | 555 | [Rubén Marín Asunción](https://github.com/Rumaas) <sub>&#64;Rumaas</sub> | **3** | 3 | 0 | 0 | 0 |
 | 556 | [Amador](https://github.com/Amadorcm) <sub>&#64;Amadorcm</sub> | **3** | 3 | 0 | 0 | 0 |
 | 557 | [mvictoria1997](https://github.com/mvictoria1997) <sub>&#64;mvictoria1997</sub> | **3** | 3 | 0 | 0 | 0 |

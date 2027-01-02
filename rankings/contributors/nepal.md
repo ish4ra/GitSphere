@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/nightmaregaurav"><img src="https://avatars.githubusercontent.com/u/84658229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nightmaregaurav"><b>Gaurav Nyaupane</b></a><br><sub>&#64;nightmaregaurav · 42 followers</sub></td>
-<td align="right"><b>4,183</b></td>
-<td align="right">4,110</td>
+<td align="right"><b>4,117</b></td>
+<td align="right">4,044</td>
 <td align="right">69</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -189,9 +189,9 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Manish-Tamang"><img src="https://avatars.githubusercontent.com/u/126256480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manish-Tamang"><b>Manish Tamang</b></a><br><sub>&#64;Manish-Tamang · 116 followers</sub></td>
-<td align="right"><b>3,469</b></td>
-<td align="right">3,384</td>
-<td align="right">66</td>
+<td align="right"><b>3,514</b></td>
+<td align="right">3,421</td>
+<td align="right">74</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -539,6 +539,15 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/bibekjoshi01"><img src="https://avatars.githubusercontent.com/u/107404712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibekjoshi01"><b>Bibek Joshi</b></a><br><sub>&#64;bibekjoshi01 · 42 followers</sub></td>
+<td align="right"><b>1,504</b></td>
+<td align="right">1,439</td>
+<td align="right">10</td>
+<td align="right">13</td>
+<td align="right">21</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/Bibek1604"><img src="https://avatars.githubusercontent.com/u/145880788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bibek1604"><b>Bibek Pandey</b></a><br><sub>&#64;Bibek1604 · 32 followers</sub></td>
 <td align="right"><b>1,504</b></td>
 <td align="right">1,425</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Roshan-Metrix"><img src="https://avatars.githubusercontent.com/u/79070796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roshan-Metrix"><b>Roshan Patel</b></a><br><sub>&#64;Roshan-Metrix · 223 followers</sub></td>
 <td align="right"><b>1,448</b></td>
 <td align="right">1,217</td>
@@ -556,7 +565,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Prarambha369"><img src="https://avatars.githubusercontent.com/u/98906077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prarambha369"><b>MrBashyal</b></a><br><sub>&#64;Prarambha369 · 38 followers</sub></td>
 <td align="right"><b>1,415</b></td>
 <td align="right">1,141</td>
@@ -565,7 +574,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/1shanpanta"><img src="https://avatars.githubusercontent.com/u/82878132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1shanpanta"><b>Ishan Panta</b></a><br><sub>&#64;1shanpanta · 32 followers</sub></td>
 <td align="right"><b>1,396</b></td>
 <td align="right">1,211</td>
@@ -574,7 +583,7 @@
 <td align="right">100</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/sumdahl"><img src="https://avatars.githubusercontent.com/u/50270034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sumdahl"><b>Sumiran Dahal</b></a><br><sub>&#64;sumdahl · 47 followers</sub></td>
 <td align="right"><b>1,390</b></td>
 <td align="right">824</td>
@@ -583,7 +592,7 @@
 <td align="right">233</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/cdrrazan"><img src="https://avatars.githubusercontent.com/u/12929901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdrrazan"><b>Rajan Bhattarai</b></a><br><sub>&#64;cdrrazan · 113 followers</sub></td>
 <td align="right"><b>1,389</b></td>
 <td align="right">1,219</td>
@@ -592,22 +601,13 @@
 <td align="right">62</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/abhiyandhakal"><img src="https://avatars.githubusercontent.com/u/96732471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhiyandhakal"><b>Abhiyan Dhakal</b></a><br><sub>&#64;abhiyandhakal · 71 followers</sub></td>
 <td align="right"><b>1,371</b></td>
 <td align="right">1,017</td>
 <td align="right">327</td>
 <td align="right">11</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/bibekjoshi01"><img src="https://avatars.githubusercontent.com/u/107404712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibekjoshi01"><b>Bibek Joshi</b></a><br><sub>&#64;bibekjoshi01 · 42 followers</sub></td>
-<td align="right"><b>1,363</b></td>
-<td align="right">1,300</td>
-<td align="right">11</td>
-<td align="right">11</td>
-<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -1907,7 +1907,7 @@
 | 🥇 | [Ajam](https://github.com/Azathothas) <sub>&#64;Azathothas</sub> | **1,546** | #1 |
 | 🥈 | [Basanta](https://github.com/springmusk026) <sub>&#64;springmusk026</sub> | **363** | #42 |
 | 🥉 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **358** | #13 |
-| 4 | [Sumiran Dahal](https://github.com/sumdahl) <sub>&#64;sumdahl</sub> | **233** | #62 |
+| 4 | [Sumiran Dahal](https://github.com/sumdahl) <sub>&#64;sumdahl</sub> | **233** | #63 |
 | 5 | [Sailesh Dahal](https://github.com/saileshbro) <sub>&#64;saileshbro</sub> | **220** | #174 |
 | 6 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **218** | #271 |
 | 7 | [Lusan Sapkota](https://github.com/Lusan-sapkota) <sub>&#64;Lusan-sapkota</sub> | **208** | #45 |

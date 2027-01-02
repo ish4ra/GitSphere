@@ -220,24 +220,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/arditbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arditbe/UltronAI"><b>arditbe/UltronAI</b></a><br><sub>ULTRON: an AI that lives in your Mac. It hears you, watches through your webcam, takes over your apps and unlocks your…</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/altinthaqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/altinthaqi/next-elysia-template"><b>altinthaqi/next-elysia-template</b></a><br><sub>Next.js &amp; ElysiaJS (Bun) pre-configured template with eden connector, lucia authentication, prisma &amp; postgresql db inte…</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/ledjon-behluli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledjon-behluli/DurableStateMachines"><b>ledjon-behluli/DurableStateMachines</b></a><br><sub>Powerful, high-performance, durable state machine implementations for Orleans</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">2</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/arditbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arditbe/UltronAI"><b>arditbe/UltronAI</b></a><br><sub>ULTRON: an AI that lives in your Mac. It hears you, watches through your webcam, takes over your apps and unlocks your…</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">6</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -735,7 +735,7 @@
 | Python | 19 | ████████ | 1.3k | #6 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
 | TypeScript | 12 | █████ | 595 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
 | PHP | 9 | ███▊ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
-| JavaScript | 9 | ███▊ | 497 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| JavaScript | 9 | ███▊ | 498 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
 | C# | 7 | ███ | 284 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | Swift | 6 | ██▌ | 196 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | CSS | 6 | ██▌ | 150 | #27 <a href="https://github.com/gentritabazi/vuejs-soft-ui-starter">gentritabazi/vuejs-soft-ui-starter</a> |

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,369</b></td>
+<td align="right"><b>1,377</b></td>
 <td align="right">243</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -1365,8 +1365,8 @@
 | 715 | [Andres Käver](https://github.com/akaver) <sub>&#64;akaver</sub> | **18** | 44 | <sub>Tallinn, Estonia</sub> |
 | 716 | [Hassan Raza](https://github.com/hassanRsiddiqi) <sub>&#64;hassanRsiddiqi</sub> | **18** | 43 | <sub>Tallinn Estonia</sub> |
 | 717 | [Angel Larangeira](https://github.com/angelorange) <sub>&#64;angelorange</sub> | **18** | 42 | <sub>Tallinn, Estonia</sub> |
-| 718 | [Andres Toomsalu](https://github.com/mainframe) <sub>&#64;mainframe</sub> | **18** | 42 | <sub>Estonia</sub> |
-| 719 | [Arsalan Ahmad](https://github.com/ArsalanDotMe) <sub>&#64;ArsalanDotMe</sub> | **18** | 41 | <sub>Estonia</sub> |
+| 718 | [Arsalan Ahmad](https://github.com/ArsalanDotMe) <sub>&#64;ArsalanDotMe</sub> | **18** | 42 | <sub>Estonia</sub> |
+| 719 | [Andres Toomsalu](https://github.com/mainframe) <sub>&#64;mainframe</sub> | **18** | 42 | <sub>Estonia</sub> |
 | 720 | [Sergei Toroshchin](https://github.com/Nimdis) <sub>&#64;Nimdis</sub> | **18** | 41 | <sub>Tallinn</sub> |
 | 721 | [Matvei](https://github.com/Sqrilizz) <sub>&#64;Sqrilizz</sub> | **18** | 41 | <sub>Tallinn, Estonia</sub> |
 | 722 | [Mihhail S](https://github.com/uzzer) <sub>&#64;uzzer</sub> | **18** | 41 | <sub>Tallinn, Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

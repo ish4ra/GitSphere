@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/face-hh"><img src="https://avatars.githubusercontent.com/u/69168154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/face-hh"><b>Face</b></a><br><sub>&#64;face-hh</sub></td>
-<td align="right"><b>2,308</b></td>
+<td align="right"><b>2,309</b></td>
 <td align="right">40</td>
 <td><sub>Moldova</sub></td>
 </tr>
@@ -747,10 +747,10 @@
 | 113 | [Maxim](https://github.com/MaxNoragami) <sub>&#64;MaxNoragami</sub> | **25** | 41 | <sub>Moldova</sub> |
 | 114 | [Peter Radilov](https://github.com/Nemo-Illusionist) <sub>&#64;Nemo-Illusionist</sub> | **25** | 35 | <sub>Moldova</sub> |
 | 115 | [Gabi](https://github.com/whos-gabi) <sub>&#64;whos-gabi</sub> | **25** | 34 | <sub>Balti, Moldova</sub> |
-| 116 | [Stratulat Alexandru](https://github.com/sandulat) <sub>&#64;sandulat</sub> | **25** | 17 | <sub>Moldova, Republic Of</sub> |
-| 117 | [Calin](https://github.com/cdiacon) <sub>&#64;cdiacon</sub> | **25** | 16 | <sub>Moldova</sub> |
-| 118 | [Vladislav Siumbeli](https://github.com/WhoSV) <sub>&#64;WhoSV</sub> | **25** | 1 | <sub>Chisinau, Moldova</sub> |
-| 119 | [BlackBaroness](https://github.com/BlackBaroness) <sub>&#64;BlackBaroness</sub> | **24** | 62 | <sub>Moldova</sub> |
+| 116 | [Calin](https://github.com/cdiacon) <sub>&#64;cdiacon</sub> | **25** | 16 | <sub>Moldova</sub> |
+| 117 | [Vladislav Siumbeli](https://github.com/WhoSV) <sub>&#64;WhoSV</sub> | **25** | 1 | <sub>Chisinau, Moldova</sub> |
+| 118 | [BlackBaroness](https://github.com/BlackBaroness) <sub>&#64;BlackBaroness</sub> | **24** | 62 | <sub>Moldova</sub> |
+| 119 | [Stratulat Alexandru](https://github.com/sandulat) <sub>&#64;sandulat</sub> | **24** | 17 | <sub>Moldova, Republic Of</sub> |
 | 120 | [Badarau Petru](https://github.com/smart--petea) <sub>&#64;smart--petea</sub> | **23** | 137 | <sub>Republic of Moldova, Balti</sub> |
 | 121 | [Constantin Lungu](https://github.com/nemesis) <sub>&#64;nemesis</sub> | **23** | 51 | <sub>Moldova, Republic Of</sub> |
 | 122 | [Stojoc Vladimir](https://github.com/tokyo-s) <sub>&#64;tokyo-s</sub> | **23** | 43 | <sub>Chisinau, Moldova</sub> |
@@ -762,12 +762,12 @@
 | 128 | [Galina](https://github.com/galinapush) <sub>&#64;galinapush</sub> | **23** | 1 | <sub>Moldova</sub> |
 | 129 | [Alex Metreniuc](https://github.com/metreniuk) <sub>&#64;metreniuk</sub> | **22** | 66 | <sub>Republic of Moldova</sub> |
 | 130 | [Dmitri Suvorov](https://github.com/suvjunmd) <sub>&#64;suvjunmd</sub> | **22** | 60 | <sub>Moldova</sub> |
-| 131 | [Sergiu Postolachi](https://github.com/psergicv) <sub>&#64;psergicv</sub> | **22** | 22 | <sub>Moldova</sub> |
-| 132 | [Ecaterina Popa](https://github.com/KatiaDev) <sub>&#64;KatiaDev</sub> | **22** | 20 | <sub>Moldova</sub> |
-| 133 | [Dumitru](https://github.com/dimadeveatii) <sub>&#64;dimadeveatii</sub> | **22** | 7 | <sub>Moldova, Chisinau</sub> |
-| 134 | [Gabriel Cozma](https://github.com/GabsEdits) <sub>&#64;GabsEdits</sub> | **21** | 138 | <sub>Chisinau, Moldova</sub> |
-| 135 | [Ion Pascari](https://github.com/theFaustus) <sub>&#64;theFaustus</sub> | **21** | 68 | <sub>Moldova</sub> |
-| 136 | [Mihail Maxacov](https://github.com/0xF013) <sub>&#64;0xF013</sub> | **21** | 40 | <sub>Balti, Moldova</sub> |
+| 131 | [Ecaterina Popa](https://github.com/KatiaDev) <sub>&#64;KatiaDev</sub> | **22** | 20 | <sub>Moldova</sub> |
+| 132 | [Dumitru](https://github.com/dimadeveatii) <sub>&#64;dimadeveatii</sub> | **22** | 7 | <sub>Moldova, Chisinau</sub> |
+| 133 | [Gabriel Cozma](https://github.com/GabsEdits) <sub>&#64;GabsEdits</sub> | **21** | 138 | <sub>Chisinau, Moldova</sub> |
+| 134 | [Ion Pascari](https://github.com/theFaustus) <sub>&#64;theFaustus</sub> | **21** | 68 | <sub>Moldova</sub> |
+| 135 | [Mihail Maxacov](https://github.com/0xF013) <sub>&#64;0xF013</sub> | **21** | 40 | <sub>Balti, Moldova</sub> |
+| 136 | [Sergiu Postolachi](https://github.com/psergicv) <sub>&#64;psergicv</sub> | **21** | 22 | <sub>Moldova</sub> |
 | 137 | [Osoian Marcel](https://github.com/OsoianMarcel) <sub>&#64;OsoianMarcel</sub> | **21** | 19 | <sub>Chisinau, Republic of Moldova</sub> |
 | 138 | [Eduard Chitoraga](https://github.com/eduard13) <sub>&#64;eduard13</sub> | **21** | 18 | <sub>Republic of Moldova</sub> |
 | 139 | [Stefan](https://github.com/stefanyilmaz) <sub>&#64;stefanyilmaz</sub> | **21** | 11 | <sub>Chișinău</sub> |

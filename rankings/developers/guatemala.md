@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bryan967132"><img src="https://avatars.githubusercontent.com/u/81400332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan967132"><b>Bryan Tejaxún</b></a><br><sub>&#64;bryan967132</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">72</td>
 <td><sub>Guatemala</sub></td>
 </tr>

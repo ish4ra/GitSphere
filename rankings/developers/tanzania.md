@@ -798,9 +798,9 @@
 | 164 | [Kelvin Mayeye](https://github.com/kelvinmayeye) <sub>&#64;kelvinmayeye</sub> | **46** | 30 | <sub>Dar es Salaam - Tanzania</sub> |
 | 165 | [Bryce](https://github.com/bryceandy) <sub>&#64;bryceandy</sub> | **46** | 25 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 166 | [Yohana Samile](https://github.com/yohana-samile) <sub>&#64;yohana-samile</sub> | **46** | 23 | <sub>Dar Es Salaam Tanzania</sub> |
-| 167 | [Mudathir R. Abdallah](https://github.com/MuuFarsy) <sub>&#64;MuuFarsy</sub> | **46** | 8 | <sub>Tanzania</sub> |
-| 168 | [kelvin mbwilo](https://github.com/kelvinmbwilo) <sub>&#64;kelvinmbwilo</sub> | **45** | 67 | <sub>dar es saalam tanzania</sub> |
-| 169 | [RONALD HENRY CHAULA](https://github.com/ronaldchaula) <sub>&#64;ronaldchaula</sub> | **45** | 16 | <sub>Dar es Salaam, Tanzania</sub> |
+| 167 | [RONALD HENRY CHAULA](https://github.com/ronaldchaula) <sub>&#64;ronaldchaula</sub> | **46** | 16 | <sub>Dar es Salaam, Tanzania</sub> |
+| 168 | [Mudathir R. Abdallah](https://github.com/MuuFarsy) <sub>&#64;MuuFarsy</sub> | **46** | 8 | <sub>Tanzania</sub> |
+| 169 | [kelvin mbwilo](https://github.com/kelvinmbwilo) <sub>&#64;kelvinmbwilo</sub> | **45** | 67 | <sub>dar es saalam tanzania</sub> |
 | 170 | [Brightius Kalokola](https://github.com/kalokola) <sub>&#64;kalokola</sub> | **45** | 8 | <sub>Dar Es Salaam</sub> |
 | 171 | [Gabriel D Minzemalulu](https://github.com/Gabriel-Dee) <sub>&#64;Gabriel-Dee</sub> | **44** | 89 | <sub>Dar Es Salaam ,Tanzania</sub> |
 | 172 | [Japhari Mbaru](https://github.com/japhari) <sub>&#64;japhari</sub> | **44** | 85 | <sub>Dodoma Tanzania</sub> |

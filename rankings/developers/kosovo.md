@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><a href="https://github.com/engjellavdiu"><img src="https://avatars.githubusercontent.com/u/23200749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engjellavdiu"><b>Engjell Avdiu</b></a><br><sub>&#64;engjellavdiu</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
@@ -787,8 +787,8 @@
 | 153 | [Gravitas LLC](https://github.com/gravitasllc) <sub>&#64;gravitasllc</sub> | **13** | 12 | <sub>Pristina, Kosovo</sub> |
 | 154 | [Shuajb Mema](https://github.com/shuajbmemaa) <sub>&#64;shuajbmemaa</sub> | **13** | 12 | <sub>Kosovo</sub> |
 | 155 | [Driton Gashi](https://github.com/Driton-Gashi) <sub>&#64;Driton-Gashi</sub> | **13** | 11 | <sub>Prishtina, Kosovo</sub> |
-| 156 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **13** | 6 | <sub>Kosovo</sub> |
-| 157 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **13** | 6 | <sub>Pristina, Kosovo</sub> |
+| 156 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **13** | 8 | <sub>Pristina, Kosovo</sub> |
+| 157 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **13** | 6 | <sub>Kosovo</sub> |
 | 158 | [Bleona Jashari](https://github.com/bleonajashari) <sub>&#64;bleonajashari</sub> | **13** | 5 | <sub>Kosovo</sub> |
 | 159 | [Driton Jasiqi](https://github.com/dritonjasiqi) <sub>&#64;dritonjasiqi</sub> | **13** | 4 | <sub>Kosovo</sub> |
 | 160 | [Rijad Bivolaku](https://github.com/rijadbivolaku) <sub>&#64;rijadbivolaku</sub> | **13** | 4 | <sub>Kosovo</sub> |
@@ -1015,7 +1015,7 @@
 | 373 | [Enis Zekiqi](https://github.com/EnisZekiqi) <sub>&#64;EnisZekiqi</sub> | **5** | 24 | <sub>Vushtrri Kosovo</sub> |
 | 374 | [Orgest Pasha](https://github.com/OrgestPasha) <sub>&#64;OrgestPasha</sub> | **5** | 23 | <sub>Pristina Kosovo</sub> |
 | 375 | [Rrezon Pllana](https://github.com/RrezonPllana) <sub>&#64;RrezonPllana</sub> | **5** | 20 | <sub>Kosovo</sub> |
-| 376 | [albanasllani](https://github.com/albanasllani) <sub>&#64;albanasllani</sub> | **5** | 18 | <sub>Kosovo</sub> |
+| 376 | [albanasllani](https://github.com/albanasllani) <sub>&#64;albanasllani</sub> | **5** | 19 | <sub>Kosovo</sub> |
 | 377 | [Donat Gosalci](https://github.com/donatgosalci) <sub>&#64;donatgosalci</sub> | **5** | 17 | <sub>Kosovo</sub> |
 | 378 | [Erion](https://github.com/Erion14) <sub>&#64;Erion14</sub> | **5** | 15 | <sub>Prishtina, Kosovo</sub> |
 | 379 | [Durim Jusaj](https://github.com/durimjusaj) <sub>&#64;durimjusaj</sub> | **5** | 14 | <sub>Prishtine, Kosovo</sub> |
@@ -1079,9 +1079,9 @@
 | 437 | [Albi Zeka](https://github.com/albizeka) <sub>&#64;albizeka</sub> | **4** | 33 | <sub>Republic of Kosovo</sub> |
 | 438 | [Valton Gara](https://github.com/valtonngara) <sub>&#64;valtonngara</sub> | **4** | 24 | <sub>Pristina, Kosovo</sub> |
 | 439 | [Lindrit](https://github.com/Lindrit-Sulaj) <sub>&#64;Lindrit-Sulaj</sub> | **4** | 23 | <sub>Kosovo</sub> |
-| 440 | [Gjergj Çuni](https://github.com/gjergjquni) <sub>&#64;gjergjquni</sub> | **4** | 21 | <sub>Klinë, Kosovo</sub> |
-| 441 | [Sabri Hakuli](https://github.com/SabriHakuli) <sub>&#64;SabriHakuli</sub> | **4** | 18 | <sub>Gjilan, Kosovo</sub> |
-| 442 | [Ardit Vezaj](https://github.com/arditvezaj) <sub>&#64;arditvezaj</sub> | **4** | 17 | <sub>Pristina, Kosova</sub> |
+| 440 | [Gjergj Çuni](https://github.com/gjergjquni) <sub>&#64;gjergjquni</sub> | **4** | 22 | <sub>Klinë, Kosovo</sub> |
+| 441 | [Ardit Vezaj](https://github.com/arditvezaj) <sub>&#64;arditvezaj</sub> | **4** | 20 | <sub>Pristina, Kosova</sub> |
+| 442 | [Sabri Hakuli](https://github.com/SabriHakuli) <sub>&#64;SabriHakuli</sub> | **4** | 18 | <sub>Gjilan, Kosovo</sub> |
 | 443 | [Ervin Shehu](https://github.com/ervinshehu1) <sub>&#64;ervinshehu1</sub> | **4** | 17 | <sub>Prishtine, Kosovo</sub> |
 | 444 | [Etnik Beqiri](https://github.com/etnikbeqiri1) <sub>&#64;etnikbeqiri1</sub> | **4** | 16 | <sub>Pristina, Kosovo</sub> |
 | 445 | [Kujtim Gjokaj](https://github.com/KujtimGj) <sub>&#64;KujtimGj</sub> | **4** | 16 | <sub>Prishtina, Kosovo</sub> |

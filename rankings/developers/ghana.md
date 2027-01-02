@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/Randynot"><img src="https://avatars.githubusercontent.com/u/201289103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Randynot"><b>Caleb Agyemang Prempeh</b></a><br><sub>&#64;Randynot</sub></td>
+<td align="right"><b>277</b></td>
+<td align="right">20</td>
+<td><sub>Kumasi,Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/abudusamad"><img src="https://avatars.githubusercontent.com/u/82134715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abudusamad"><b>Mastech</b></a><br><sub>&#64;abudusamad</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">35</td>
 <td><sub>Accra- Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/Randynot"><img src="https://avatars.githubusercontent.com/u/201289103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Randynot"><b>Caleb Agyemang Prempeh</b></a><br><sub>&#64;Randynot</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">20</td>
-<td><sub>Kumasi,Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -201,28 +201,28 @@
 <td align="right">26</td>
 <td><a href="https://github.com/Mushud"><img src="https://avatars.githubusercontent.com/u/30238304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mushud"><b>Mushud Kofi</b></a><br><sub>&#64;Mushud</sub></td>
 <td align="right"><b>265</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/doetotime"><img src="https://avatars.githubusercontent.com/u/43518001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doetotime"><b>Eden</b></a><br><sub>&#64;doetotime</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">19</td>
+<td><sub>Accra</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/eyedol"><img src="https://avatars.githubusercontent.com/u/73175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyedol"><b>Henry Addo</b></a><br><sub>&#64;eyedol</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">74</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><a href="https://github.com/doetotime"><img src="https://avatars.githubusercontent.com/u/43518001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doetotime"><b>Eden</b></a><br><sub>&#64;doetotime</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">19</td>
-<td><sub>Accra</sub></td>
-</tr>
-<tr>
 <td align="right">29</td>
 <td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">27</td>
+<td align="right"><b>250</b></td>
+<td align="right">28</td>
 <td><sub>Accra,Ghana</sub></td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/abena07"><img src="https://avatars.githubusercontent.com/u/62352130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abena07"><b>Phillipa Bennett-Eghan</b></a><br><sub>&#64;abena07</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">35</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/wesoamo"><img src="https://avatars.githubusercontent.com/u/159663475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesoamo"><b>agah enoch wesoamo</b></a><br><sub>&#64;wesoamo</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">1</td>
 <td><sub>Ghana, Kumasi</sub></td>
 </tr>
@@ -584,24 +584,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/dowusuabeyie"><img src="https://avatars.githubusercontent.com/u/83135226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dowusuabeyie"><b>Dominic Owusu Abeyie</b></a><br><sub>&#64;dowusuabeyie</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">19</td>
+<td><sub>Kumasi, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/Adjanour"><img src="https://avatars.githubusercontent.com/u/67477333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adjanour"><b>YOUNG KIRK</b></a><br><sub>&#64;Adjanour</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">28</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/aquashie14"><img src="https://avatars.githubusercontent.com/u/113648017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquashie14"><b>Ama D. Quashie</b></a><br><sub>&#64;aquashie14</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">28</td>
 <td><sub>Accra</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/dowusuabeyie"><img src="https://avatars.githubusercontent.com/u/83135226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dowusuabeyie"><b>Dominic Owusu Abeyie</b></a><br><sub>&#64;dowusuabeyie</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">19</td>
-<td><sub>Kumasi, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -797,8 +797,8 @@
 | 163 | [Samuel Dwomoh](https://github.com/Samuel-Dwomoh) <sub>&#64;Samuel-Dwomoh</sub> | **96** | 5 | <sub>Accra, Ghana</sub> |
 | 164 | [Kennedy Owusu](https://github.com/kennedyowusu) <sub>&#64;kennedyowusu</sub> | **95** | 147 | <sub>Accra, Ghana</sub> |
 | 165 | [Stephen Annor](https://github.com/braincee) <sub>&#64;braincee</sub> | **95** | 59 | <sub>Accra, Ghana</sub> |
-| 166 | [cirlorm](https://github.com/champ3oy) <sub>&#64;champ3oy</sub> | **95** | 33 | <sub>Ghana</sub> |
-| 167 | [Barnabas Nomo](https://github.com/Kowus) <sub>&#64;Kowus</sub> | **94** | 172 | <sub>Ghana</sub> |
+| 166 | [Barnabas Nomo](https://github.com/Kowus) <sub>&#64;Kowus</sub> | **94** | 172 | <sub>Ghana</sub> |
+| 167 | [cirlorm](https://github.com/champ3oy) <sub>&#64;champ3oy</sub> | **94** | 33 | <sub>Ghana</sub> |
 | 168 | [Apungu Raymond](https://github.com/Raymond-ap) <sub>&#64;Raymond-ap</sub> | **93** | 84 | <sub>Ghana, Accra</sub> |
 | 169 | [Kofi Asare-Amankwah](https://github.com/KAsare1) <sub>&#64;KAsare1</sub> | **92** | 55 | <sub>Tema, Ghana</sub> |
 | 170 | [Lloyd Theophilus Osabutey-Anikon](https://github.com/lloyd-theophilus) <sub>&#64;lloyd-theophilus</sub> | **92** | 37 | <sub>Accra, Ghana</sub> |

@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaypal5"><b>Shay Palachy-Affek</b></a><br><sub>&#64;shaypal5</sub></td>
 <td align="right"><b>252</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/igalklebanov"><img src="https://avatars.githubusercontent.com/u/14938291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalklebanov"><b>Igal Klebanov</b></a><br><sub>&#64;igalklebanov</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">54</td>
+<td><sub>Tel Aviv, Israel</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/oranagra"><img src="https://avatars.githubusercontent.com/u/7045099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oranagra"><b>Oran Agra</b></a><br><sub>&#64;oranagra</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">12</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/hassonor"><img src="https://avatars.githubusercontent.com/u/70104184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassonor"><b>Or Hasson</b></a><br><sub>&#64;hassonor</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">56</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/igalklebanov"><img src="https://avatars.githubusercontent.com/u/14938291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalklebanov"><b>Igal Klebanov</b></a><br><sub>&#64;igalklebanov</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">54</td>
-<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

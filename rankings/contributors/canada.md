@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/rich-iannone"><img src="https://avatars.githubusercontent.com/u/5612024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rich-iannone"><b>Richard Iannone</b></a><br><sub>&#64;rich-iannone · 3,065 followers</sub></td>
+<td><a href="https://github.com/rich-iannone"><img src="https://avatars.githubusercontent.com/u/5612024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rich-iannone"><b>Richard Iannone</b></a><br><sub>&#64;rich-iannone · 3,064 followers</sub></td>
 <td align="right"><b>35,508</b></td>
 <td align="right">33,775</td>
 <td align="right">1,175</td>
@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/dearlordylord"><img src="https://avatars.githubusercontent.com/u/947595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dearlordylord"><b>Igor Loskutov</b></a><br><sub>&#64;dearlordylord · 101 followers</sub></td>
+<td align="right"><b>31,038</b></td>
+<td align="right">27,804</td>
+<td align="right">811</td>
+<td align="right">8</td>
+<td align="right">2,364</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic · 35,275 followers</sub></td>
 <td align="right"><b>29,574</b></td>
 <td align="right">29,393</td>
@@ -124,22 +133,13 @@
 <td align="right">43</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/kmalakoff"><img src="https://avatars.githubusercontent.com/u/756520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmalakoff"><b>Kevin Malakoff</b></a><br><sub>&#64;kmalakoff · 148 followers</sub></td>
 <td align="right"><b>28,046</b></td>
 <td align="right">28,036</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/dearlordylord"><img src="https://avatars.githubusercontent.com/u/947595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dearlordylord"><b>Igor Loskutov</b></a><br><sub>&#64;dearlordylord · 101 followers</sub></td>
-<td align="right"><b>27,066</b></td>
-<td align="right">24,549</td>
-<td align="right">523</td>
-<td align="right">8</td>
-<td align="right">1,934</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1021,15 +1021,15 @@
 | 185 | [Jean-Philippe Sirois](https://github.com/veksen) <sub>&#64;veksen</sub> | **2,219** | 1,460 | 619 | 31 | 66 |
 | 186 | [Jennifer (Jenny) Bryan](https://github.com/jennybc) <sub>&#64;jennybc</sub> | **2,206** | 1,866 | 113 | 104 | 96 |
 | 187 | [Jack Hsu](https://github.com/jaysoo) <sub>&#64;jaysoo</sub> | **2,206** | 942 | 693 | 486 | 2 |
-| 188 | [Arthur Silva](https://github.com/arxdsilva) <sub>&#64;arxdsilva</sub> | **2,183** | 1,469 | 92 | 31 | 581 |
-| 189 | [Aries](https://github.com/ariesclark) <sub>&#64;ariesclark</sub> | **2,179** | 2,062 | 47 | 30 | 8 |
-| 190 | [Markus Stange](https://github.com/mstange) <sub>&#64;mstange</sub> | **2,178** | 1,707 | 238 | 166 | 48 |
+| 188 | [Markus Stange](https://github.com/mstange) <sub>&#64;mstange</sub> | **2,196** | 1,728 | 239 | 164 | 47 |
+| 189 | [Arthur Silva](https://github.com/arxdsilva) <sub>&#64;arxdsilva</sub> | **2,183** | 1,469 | 92 | 31 | 581 |
+| 190 | [Aries](https://github.com/ariesclark) <sub>&#64;ariesclark</sub> | **2,179** | 2,062 | 47 | 30 | 8 |
 | 191 | [Ashwini Chaudhary](https://github.com/ashwch) <sub>&#64;ashwch</sub> | **2,157** | 1,741 | 339 | 9 | 56 |
 | 192 | [Deluan Quintão](https://github.com/deluan) <sub>&#64;deluan</sub> | **2,152** | 1,328 | 720 | 57 | 11 |
 | 193 | [Dewey Dunnington](https://github.com/paleolimbot) <sub>&#64;paleolimbot</sub> | **2,147** | 694 | 483 | 737 | 215 |
-| 194 | [Ben Bolker](https://github.com/bbolker) <sub>&#64;bbolker</sub> | **2,139** | 1,898 | 60 | 21 | 116 |
-| 195 | [Ivan Josipovic](https://github.com/IvanJosipovic) <sub>&#64;IvanJosipovic</sub> | **2,132** | 1,040 | 1,017 | 7 | 32 |
-| 196 | [Andras Lasso](https://github.com/lassoan) <sub>&#64;lassoan</sub> | **2,130** | 1,374 | 365 | 271 | 96 |
+| 194 | [Ivan Josipovic](https://github.com/IvanJosipovic) <sub>&#64;IvanJosipovic</sub> | **2,132** | 1,040 | 1,017 | 7 | 32 |
+| 195 | [Andras Lasso](https://github.com/lassoan) <sub>&#64;lassoan</sub> | **2,130** | 1,374 | 365 | 271 | 96 |
+| 196 | [Ben Bolker](https://github.com/bbolker) <sub>&#64;bbolker</sub> | **2,128** | 1,889 | 59 | 22 | 116 |
 | 197 | [Francis Lavoie](https://github.com/francislavoie) <sub>&#64;francislavoie</sub> | **2,091** | 1,409 | 338 | 304 | 20 |
 | 198 | [Mathieu Benoit](https://github.com/mathieu-benoit) <sub>&#64;mathieu-benoit</sub> | **2,089** | 1,439 | 397 | 153 | 68 |
 | 199 | [Kinn Coelho Juliao](https://github.com/kinncj) <sub>&#64;kinncj</sub> | **2,053** | 1,669 | 172 | 6 | 179 |
@@ -1738,7 +1738,7 @@
 | 878 | [Jason Etcovitch](https://github.com/JasonEtco) <sub>&#64;JasonEtco</sub> | **64** | 33 | 15 | 6 | 4 |
 | 879 | [Ihor Klimov](https://github.com/IhorKlimov) <sub>&#64;IhorKlimov</sub> | **63** | 59 | 3 | 0 | 0 |
 | 880 | [Manassé K](https://github.com/behouba) <sub>&#64;behouba</sub> | **63** | 50 | 0 | 7 | 0 |
-| 881 | [Tristan Glatard](https://github.com/glatard) <sub>&#64;glatard</sub> | **62** | 55 | 2 | 0 | 3 |
+| 881 | [Tristan Glatard](https://github.com/glatard) <sub>&#64;glatard</sub> | **61** | 54 | 2 | 0 | 3 |
 | 882 | [Yogesh Patel](https://github.com/YogeshPateliOS) <sub>&#64;YogeshPateliOS</sub> | **61** | 46 | 9 | 0 | 0 |
 | 883 | [Dylan Meeus](https://github.com/DylanMeeus) <sub>&#64;DylanMeeus</sub> | **60** | 57 | 0 | 0 | 0 |
 | 884 | [Camilo E. Hidalgo Estevez](https://github.com/camilohe) <sub>&#64;camilohe</sub> | **60** | 28 | 21 | 0 | 0 |
@@ -1906,8 +1906,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Janic Duplessis](https://github.com/janicduplessis) <sub>&#64;janicduplessis</sub> | **3,822** | #22 |
 | 🥈 | [Gérald Barré](https://github.com/meziantou) <sub>&#64;meziantou</sub> | **3,351** | #14 |
-| 🥉 | [Quinntyne Brown](https://github.com/QuinntyneBrown) <sub>&#64;QuinntyneBrown</sub> | **2,150** | #5 |
-| 4 | [Igor Loskutov](https://github.com/dearlordylord) <sub>&#64;dearlordylord</sub> | **1,934** | #13 |
+| 🥉 | [Igor Loskutov](https://github.com/dearlordylord) <sub>&#64;dearlordylord</sub> | **2,364** | #11 |
+| 4 | [Quinntyne Brown](https://github.com/QuinntyneBrown) <sub>&#64;QuinntyneBrown</sub> | **2,150** | #5 |
 | 5 | [Ben Houston](https://github.com/bhouston) <sub>&#64;bhouston</sub> | **1,841** | #29 |
 | 6 | [Kevin Barabash](https://github.com/k4b7) <sub>&#64;k4b7</sub> | **1,832** | #62 |
 | 7 | [Airyland](https://github.com/airyland) <sub>&#64;airyland</sub> | **1,718** | #28 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,266 of 2,499 discovered developers (1,233 awaiting measurement).
+- **Measured:** 1,265 of 2,500 discovered developers (1,235 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 102 in round 2.

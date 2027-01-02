@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/saif01jo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saif01jo/kalidroid-"><b>saif01jo/kalidroid-</b></a><br><sub>Run full Kali Linux in a virtual machine on Android without root, using AVF/pKVM or QEMU. Unofficial Podroid fork.</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">10</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/orpc-shield"><b>omar-dulaimi/orpc-shield</b></a><br><sub>🛡 An oRPC tool to ease the creation of permission layer</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/AgriEmpower"><b>samertall/AgriEmpower</b></a><br><sub>A platform to educate female farmers in Rwanda to fight food insecurity and child malnutrition.</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/MKColorPicker"><b>malkouz/MKColorPicker</b></a><br><sub>ColorPicker is a fantastic color picker 🎨 written in Swift. Developers can use our color picker as is or they can cust…</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">24</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/SwiftTransition"><b>malkouz/SwiftTransition</b></a><br><sub>Beautiful transition animation like bubbles.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">5</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Natshah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Natshah/bootstrap-print"><b>Natshah/bootstrap-print</b></a><br><sub>To manage print media for Twitter Bootstrap v3.</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">23</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -737,13 +737,13 @@
 | TypeScript | 11 | █████▌ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | JavaScript | 10 | █████ | 1.8k | #13 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
-| No language detected | 6 | ███ | 930 | #21 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Rust | 5 | ██▌ | 3.4k | #3 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | Java | 5 | ██▌ | 1.4k | #19 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
+| No language detected | 5 | ██▌ | 870 | #21 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #65 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 457 | #34 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
+| Kotlin | 3 | █▌ | 329 | #49 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | C++ | 2 | █ | 273 | #52 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
-| Kotlin | 2 | █ | 267 | #49 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #57 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 167 | #73 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | Assembly | 1 | ▌ | 481 | #15 <a href="https://github.com/abedelez/assemblium">abedelez/assemblium</a> |
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 60 stars; 148 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 61 stars; 148 attributed candidates are tracked.
 - 76 multi-repository owners are queued for expansion.
 - **Location discovery:** term 76 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

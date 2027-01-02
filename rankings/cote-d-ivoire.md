@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/Thecoolsim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thecoolsim/French-Scrabble-ODS8"><b>Thecoolsim/French-Scrabble-ODS8</b></a><br><sub>List of all 411430 words released by ODS8. Officiel du scrabble 2021.</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/bowphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bowphp/tintin"><b>bowphp/tintin</b></a><br><sub>The very small php Template</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">9</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/Thecoolsim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thecoolsim/French-Scrabble-ODS8"><b>Thecoolsim/French-Scrabble-ODS8</b></a><br><sub>List of all 411430 words released by ODS8. Officiel du scrabble 2021.</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">5</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | PHP | 13 | ████████ | 397 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
 | TypeScript | 13 | ████████ | 232 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| No language detected | 9 | █████▌ | 687 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| No language detected | 9 | █████▌ | 688 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | Java | 8 | ████▉ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | JavaScript | 7 | ████▎ | 479 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | CSS | 6 | ███▊ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |

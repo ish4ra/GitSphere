@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/DavidXanatos"><img src="https://avatars.githubusercontent.com/u/3890945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidXanatos"><b>DavidXanatos</b></a><br><sub>&#64;DavidXanatos</sub></td>
-<td align="right"><b>988</b></td>
+<td align="right"><b>989</b></td>
 <td align="right">44</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -785,27 +785,27 @@
 | 151 | [stamp / Fabian](https://github.com/stampFabian) <sub>&#64;stampFabian</sub> | **274** | 13 | <sub>Austria</sub> |
 | 152 | [Nik Sumeiko](https://github.com/niksumeiko) <sub>&#64;niksumeiko</sub> | **273** | 37 | <sub>Vienna, Austria</sub> |
 | 153 | [Dennis Daume](https://github.com/flagbug) <sub>&#64;flagbug</sub> | **271** | 62 | <sub>Vienna, Austria</sub> |
-| 154 | [İlker Demir](https://github.com/ilker0) <sub>&#64;ilker0</sub> | **271** | 7 | <sub>Austria</sub> |
-| 155 | [Sohaib Mohamed](https://github.com/smalinux) <sub>&#64;smalinux</sub> | **270** | 4 | <sub>Austria</sub> |
-| 156 | [Can Berk Ocalir](https://github.com/canocalir) <sub>&#64;canocalir</sub> | **269** | 78 | <sub>Austria, Wien</sub> |
-| 157 | [Carmen Huidobro](https://github.com/hola-soy-milk) <sub>&#64;hola-soy-milk</sub> | **267** | 186 | <sub>Vienna, Austria</sub> |
-| 158 | [Yi Zhe Ang](https://github.com/yizhe-ang) <sub>&#64;yizhe-ang</sub> | **265** | 48 | <sub>Vienna, Austria</sub> |
+| 154 | [Can Berk Ocalir](https://github.com/canocalir) <sub>&#64;canocalir</sub> | **270** | 78 | <sub>Austria, Wien</sub> |
+| 155 | [İlker Demir](https://github.com/ilker0) <sub>&#64;ilker0</sub> | **270** | 7 | <sub>Austria</sub> |
+| 156 | [Sohaib Mohamed](https://github.com/smalinux) <sub>&#64;smalinux</sub> | **269** | 4 | <sub>Austria</sub> |
+| 157 | [Carmen Huidobro](https://github.com/hola-soy-milk) <sub>&#64;hola-soy-milk</sub> | **268** | 186 | <sub>Vienna, Austria</sub> |
+| 158 | [Yi Zhe Ang](https://github.com/yizhe-ang) <sub>&#64;yizhe-ang</sub> | **266** | 48 | <sub>Vienna, Austria</sub> |
 | 159 | [Franz Josef Kaiser](https://github.com/franz-josef-kaiser) <sub>&#64;franz-josef-kaiser</sub> | **259** | 103 | <sub>Vienna</sub> |
 | 160 | [pi](https://github.com/PiMaker) <sub>&#64;PiMaker</sub> | **259** | 67 | <sub>Vienna, Austria</sub> |
 | 161 | [Patrick Kranzlmueller](https://github.com/sehmaschine) <sub>&#64;sehmaschine</sub> | **259** | 24 | <sub>Vienna, Austria</sub> |
-| 162 | [Lorena Abad Crespo](https://github.com/loreabad6) <sub>&#64;loreabad6</sub> | **258** | 54 | <sub>Salzburg, Austria</sub> |
-| 163 | [Alexander Schranz](https://github.com/alexander-schranz) <sub>&#64;alexander-schranz</sub> | **257** | 385 | <sub>Schwarzenberg (Vorarlberg), Aus…</sub> |
+| 162 | [Alexander Schranz](https://github.com/alexander-schranz) <sub>&#64;alexander-schranz</sub> | **258** | 385 | <sub>Schwarzenberg (Vorarlberg), Aus…</sub> |
+| 163 | [Lorena Abad Crespo](https://github.com/loreabad6) <sub>&#64;loreabad6</sub> | **258** | 54 | <sub>Salzburg, Austria</sub> |
 | 164 | [Marais Devis](https://github.com/Draikth) <sub>&#64;Draikth</sub> | **257** | 19 | <sub>Vienna, Austria</sub> |
 | 165 | [Priscila Oliveira](https://github.com/priscilawebdev) <sub>&#64;priscilawebdev</sub> | **255** | 6 | <sub>Vienna, Austria</sub> |
 | 166 | [Mehmet Akif Cifci](https://github.com/themanoftalent) <sub>&#64;themanoftalent</sub> | **254** | 46 | <sub>Wien</sub> |
-| 167 | [Miklós Koren](https://github.com/korenmiklos) <sub>&#64;korenmiklos</sub> | **252** | 151 | <sub>Vienna</sub> |
-| 168 | [Benjamin Hackl](https://github.com/behackl) <sub>&#64;behackl</sub> | **252** | 36 | <sub>Graz, Austria</sub> |
-| 169 | [Anto Subash](https://github.com/antosubash) <sub>&#64;antosubash</sub> | **250** | 138 | <sub>Vienna, Austria</sub> |
-| 170 | [Markus Wein](https://github.com/cypher) <sub>&#64;cypher</sub> | **250** | 34 | <sub>Austria</sub> |
+| 167 | [Benjamin Hackl](https://github.com/behackl) <sub>&#64;behackl</sub> | **254** | 37 | <sub>Graz, Austria</sub> |
+| 168 | [Miklós Koren](https://github.com/korenmiklos) <sub>&#64;korenmiklos</sub> | **252** | 151 | <sub>Vienna</sub> |
+| 169 | [Anto Subash](https://github.com/antosubash) <sub>&#64;antosubash</sub> | **251** | 140 | <sub>Vienna, Austria</sub> |
+| 170 | [Markus Wein](https://github.com/cypher) <sub>&#64;cypher</sub> | **251** | 34 | <sub>Austria</sub> |
 | 171 | [Oskar Lang](https://github.com/rxsto) <sub>&#64;rxsto</sub> | **249** | 16 | <sub>Kufstein</sub> |
 | 172 | [Senior Full Stack Engineer](https://github.com/ericlewis966) <sub>&#64;ericlewis966</sub> | **248** | 69 | <sub>Viallch, Carinthia</sub> |
-| 173 | [Christoph Falta](https://github.com/cfalta) <sub>&#64;cfalta</sub> | **247** | 16 | <sub>Austria</sub> |
-| 174 | [Harald Pretl](https://github.com/hpretl) <sub>&#64;hpretl</sub> | **246** | 10 | <sub>Linz, Austria</sub> |
+| 173 | [Harald Pretl](https://github.com/hpretl) <sub>&#64;hpretl</sub> | **248** | 11 | <sub>Linz, Austria</sub> |
+| 174 | [Christoph Falta](https://github.com/cfalta) <sub>&#64;cfalta</sub> | **247** | 16 | <sub>Austria</sub> |
 | 175 | [Manuel Matuzovic](https://github.com/matuzo) <sub>&#64;matuzo</sub> | **244** | 70 | <sub>Vienna</sub> |
 | 176 | [Christian Nagel](https://github.com/christiannagel) <sub>&#64;christiannagel</sub> | **243** | 93 | <sub>Austria</sub> |
 | 177 | [Florian Gavilanes](https://github.com/r0f1) <sub>&#64;r0f1</sub> | **243** | 21 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

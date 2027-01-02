@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:50:50.311Z",
 "terms": {"count":140,"fingerprint":"140:eeb2d722"},
-"termIndex": 8,
-"specIndex": 0,
-"active": {"term":"България","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-02T05:50:34.850Z","stats":{"pages":1}},
+"termIndex": 10,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":616,"pages":536,"accounts":23285},
-"updatedAt": "2027-01-02T05:50:34.850Z"
+"stats": {"requests":622,"pages":542,"accounts":23371},
+"updatedAt": "2027-01-02T18:33:54.361Z"
 }

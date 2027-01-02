@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams · 1,481 followers</sub></td>
+<td><a href="https://github.com/trevoirwilliams"><img src="https://avatars.githubusercontent.com/u/4762283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevoirwilliams"><b>Trevoir Williams</b></a><br><sub>&#64;trevoirwilliams · 1,482 followers</sub></td>
 <td align="right"><b>470</b></td>
 <td align="right">373</td>
 <td align="right">69</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/IceDragon200"><img src="https://avatars.githubusercontent.com/u/1649873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IceDragon200"><b>Corey Powell</b></a><br><sub>&#64;IceDragon200 · 52 followers</sub></td>
+<td><a href="https://github.com/IceDragon200"><img src="https://avatars.githubusercontent.com/u/1649873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IceDragon200"><b>Corey Powell</b></a><br><sub>&#64;IceDragon200 · 51 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">139</td>
 <td align="right">12</td>
@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/israelandrewbrown"><img src="https://avatars.githubusercontent.com/u/177260866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israelandrewbrown"><b>Israel Andrew Brown</b></a><br><sub>&#64;israelandrewbrown · 9 followers</sub></td>
+<td><a href="https://github.com/israelandrewbrown"><img src="https://avatars.githubusercontent.com/u/177260866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israelandrewbrown"><b>Israel Andrew Brown</b></a><br><sub>&#64;israelandrewbrown · 7 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">17</td>
 <td align="right">0</td>

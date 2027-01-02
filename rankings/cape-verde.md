@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Rikinshah787.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rikinshah787/open-skydive"><b>Rikinshah787/open-skydive</b></a><br><sub>🪂 Talk to your computer and watch it work, from your phone too. Open-source, real-time computer-use agent for macOS (L…</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 14 | █████▏ | 549 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
 | No language detected | 8 | ██▉ | 98 | #38 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
 | Go | 6 | ██▏ | 513 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
-| Rust | 5 | █▉ | 293 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
+| Rust | 5 | █▉ | 294 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
 | HTML | 4 | █▌ | 24 | #64 <a href="https://github.com/Brocy/sgit">Brocy/sgit</a> |
 | Java | 4 | █▌ | 12 | #93 <a href="https://github.com/kaffonso/MindelPharma">kaffonso/MindelPharma</a> |
 | Clojure | 2 | ▊ | 783 | #3 <a href="https://github.com/Gonzih/cljs-electron">Gonzih/cljs-electron</a> |

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56</sub></td>
-<td align="right"><b>2,119</b></td>
+<td align="right"><b>2,123</b></td>
 <td align="right">134</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/ramintaghizada"><img src="https://avatars.githubusercontent.com/u/231239809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramintaghizada"><b>Ramin Taghizada</b></a><br><sub>&#64;ramintaghizada</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">14</td>
+<td><sub>Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/Jeyhun1227"><img src="https://avatars.githubusercontent.com/u/141687490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeyhun1227"><b>Jeyhun Malikli</b></a><br><sub>&#64;Jeyhun1227</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">16</td>
 <td><sub>Baku</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/ramintaghizada"><img src="https://avatars.githubusercontent.com/u/231239809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramintaghizada"><b>Ramin Taghizada</b></a><br><sub>&#64;ramintaghizada</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">14</td>
-<td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -1682,7 +1682,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 16 followers.
-- **Location discovery:** term 101 of 185 in round 1.
+- **Location discovery:** term 104 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

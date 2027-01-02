@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/PisethMao"><img src="https://avatars.githubusercontent.com/u/126128991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PisethMao"><b>PisethMao</b></a><br><sub>&#64;PisethMao</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">99</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/nouenthary"><img src="https://avatars.githubusercontent.com/u/54056498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nouenthary"><b>Nouen Thary</b></a><br><sub>&#64;nouenthary</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">34</td>
 <td><sub>phnom penh</sub></td>
 </tr>

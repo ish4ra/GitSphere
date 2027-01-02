@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/xbaysal11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbaysal11/phish-js"><b>xbaysal11/phish-js</b></a><br><sub>:tropical&#95;fish: Phish JS - Universal phishing script with Telegram bot notification</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-airports"><b>bashu/django-airports</b></a><br><sub>✈️ It&#39;s like django-cities, but django-airports</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">14</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/xbaysal11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbaysal11/phish-js"><b>xbaysal11/phish-js</b></a><br><sub>:tropical&#95;fish: Phish JS - Universal phishing script with Telegram bot notification</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">21</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -493,38 +493,38 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/Arclud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arclud/my-wallet"><b>Arclud/my-wallet</b></a></td>
-<td align="right"><b>25</b></td>
-<td align="right">8</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-birthday"><b>bashu/django-birthday</b></a><br><sub>🎂 django-birthday is a helper library to work with birthdays in models</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/zhumagulovt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhumagulovt/social"><b>zhumagulovt/social</b></a><br><sub>Backend for social network app or website</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/zhukeev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhukeev/spoiler_widget"><b>zhukeev/spoiler&#95;widget</b></a><br><sub>A Flutter package to create spoiler animations similar to the one used in Telegram, allowing you to hide sensitive or s…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">12</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/delletenebre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delletenebre/SerialManager2"><b>delletenebre/SerialManager2</b></a><br><sub>Control an Android device from Arduino or vice versa</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">9</td>
 <td>Java</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Arclud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arclud/my-wallet"><b>Arclud/my-wallet</b></a></td>
+<td align="right"><b>24</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -734,11 +734,11 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 31 | ████████ | 3.0k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
 | No language detected | 13 | ███▍ | 354 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
-| JavaScript | 9 | ██▍ | 605 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
+| JavaScript | 9 | ██▍ | 606 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
 | PHP | 6 | █▌ | 479 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Dart | 5 | █▎ | 166 | #33 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |
 | Pascal | 4 | █ | 368 | #16 <a href="https://github.com/AlexanderBagel/ProcessMemoryMap">AlexanderBagel/ProcessMemoryMap</a> |
-| Kotlin | 4 | █ | 148 | #26 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
+| Kotlin | 4 | █ | 147 | #26 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
 | Java | 3 | ▊ | 1.2k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
 | C++ | 3 | ▊ | 416 | #5 <a href="https://github.com/buzzySmile/qBreakpad">buzzySmile/qBreakpad</a> |
 | Objective-C | 3 | ▊ | 328 | #18 <a href="https://github.com/Antol/APPaginalTableView">Antol/APPaginalTableView</a> |

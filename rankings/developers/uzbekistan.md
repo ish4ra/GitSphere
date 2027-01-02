@@ -264,22 +264,22 @@
 <td align="right">35</td>
 <td><a href="https://github.com/Azizbek432"><img src="https://avatars.githubusercontent.com/u/217930423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azizbek432"><b>Azizbek Abdullayev</b></a><br><sub>&#64;Azizbek432</sub></td>
 <td align="right"><b>265</b></td>
-<td align="right">52</td>
+<td align="right">49</td>
 <td><sub>Uzbekistan, Khorezm, Khanka</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/kurbanovxurshidbek"><img src="https://avatars.githubusercontent.com/u/10227536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurbanovxurshidbek"><b>Xurshidbek Kurbanov</b></a><br><sub>&#64;kurbanovxurshidbek</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">138</td>
-<td><sub>Tashkent, Uzbekistan</sub></td>
+<td><a href="https://github.com/akbariin"><img src="https://avatars.githubusercontent.com/u/122404466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akbariin"><b>Akbar Fayzen</b></a><br><sub>&#64;akbariin</sub></td>
+<td align="right"><b>261</b></td>
+<td align="right">9</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/akbariin"><img src="https://avatars.githubusercontent.com/u/122404466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akbariin"><b>Akbar Fayzen</b></a><br><sub>&#64;akbariin</sub></td>
+<td><a href="https://github.com/kurbanovxurshidbek"><img src="https://avatars.githubusercontent.com/u/10227536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurbanovxurshidbek"><b>Xurshidbek Kurbanov</b></a><br><sub>&#64;kurbanovxurshidbek</sub></td>
 <td align="right"><b>260</b></td>
-<td align="right">9</td>
-<td><sub>Uzbekistan</sub></td>
+<td align="right">129</td>
+<td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

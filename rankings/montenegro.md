@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/stemmer"><b>dchest/stemmer</b></a><br><sub>Stemmer packages for Go programming language. Includes English, German and Dutch stemmers.</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">7</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/ComLightInterop"><b>Const-me/ComLightInterop</b></a><br><sub>Cross-platform COM interop library for .NET Core 2.1 or newer</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">4</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/stemmer"><b>dchest/stemmer</b></a><br><sub>Stemmer packages for Go programming language. Includes English, German and Dutch stemmers.</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">7</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">69</td>

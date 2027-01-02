@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/TraftG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TraftG/opencode-game-studio"><b>TraftG/opencode-game-studio</b></a></td>
+<td align="right"><b>60</b></td>
+<td align="right">9</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/dash"><b>theahmadov/dash</b></a><br><sub>DASH is deep osint Scanner. You just need username to start osint scan.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">10</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/TraftG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TraftG/opencode-game-studio"><b>TraftG/opencode-game-studio</b></a></td>
-<td align="right"><b>59</b></td>
-<td align="right">9</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -578,37 +578,37 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/lumnicode"><b>martian56/lumnicode</b></a><br><sub>Free to use web based AI code editor and generator. BYOK (Bring your own keys)</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/chatops"><b>martian56/chatops</b></a><br><sub>Monitor and manage all your servers from a single, intuitive web dashboard. Real-time metrics, Docker container control…</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/huseynovvusal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseynovvusal/spring-blog-api"><b>huseynovvusal/spring-blog-api</b></a><br><sub>🤓 A RESTful blog API built with Java Spring Boot including features like JWTs, Spring Security, and more. 🌱 Perfect f…</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">76</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/NigarMovsumova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NigarMovsumova/algorithms-for-everybody"><b>NigarMovsumova/algorithms-for-everybody</b></a></td>
 <td align="right"><b>53</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mr-ruhid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-ruhid/metro_core"><b>mr-ruhid/metro&#95;core</b></a><br><sub>Independent mobile OS shell inspired by Metro UI built using Flutter and mobile Linux with zero Android dependency</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">6</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/chatops"><b>martian56/chatops</b></a><br><sub>Monitor and manage all your servers from a single, intuitive web dashboard. Real-time metrics, Docker container control…</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -749,7 +749,7 @@
 | HTML | 1 | ▍ | 301 | #20 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
 | QML | 1 | ▍ | 165 | #30 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #67 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
-| Shell | 1 | ▍ | 59 | #73 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
+| Shell | 1 | ▍ | 60 | #72 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
 | EJS | 1 | ▍ | 52 | #86 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
 
 </details>
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
 - 87 multi-repository owners are queued for expansion.
-- **Location discovery:** term 101 of 185 in round 1.
+- **Location discovery:** term 104 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

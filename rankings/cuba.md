@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Walkercito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walkercito/CopyClip"><b>Walkercito/CopyClip</b></a><br><sub>A native, open-source clipboard manager for Linux, inspired by the Windows clipboard. Fast, lightweight, and keyboard-f…</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">4</td>
+<td align="right"><b>60</b></td>
+<td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | No language detected | 6 | █▉ | 432 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Dart | 6 | █▉ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
 | JavaScript | 6 | █▉ | 158 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
-| C++ | 5 | █▌ | 791 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
+| C++ | 5 | █▌ | 792 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | C# | 5 | █▌ | 183 | #12 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Java | 5 | █▌ | 139 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
 | HTML | 3 | ▉ | 404 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |

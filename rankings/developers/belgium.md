@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/yorikvanhavre"><img src="https://avatars.githubusercontent.com/u/1136856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yorikvanhavre"><b>Yorik van Havre</b></a><br><sub>&#64;yorikvanhavre</sub></td>
-<td align="right"><b>640</b></td>
+<td align="right"><b>641</b></td>
 <td align="right">68</td>
 <td><sub>Brussels, Belgium</sub></td>
 </tr>
@@ -772,16 +772,16 @@
 | 138 | [Glen De Cauwsemaecker](https://github.com/GlenDC) <sub>&#64;GlenDC</sub> | **266** | 312 | <sub>Ghent, Belgium</sub> |
 | 139 | [Dzhelianchyk](https://github.com/9elmaz9) <sub>&#64;9elmaz9</sub> | **265** | 114 | <sub>Belgium</sub> |
 | 140 | [Tim Van Damme](https://github.com/maxvoltar) <sub>&#64;maxvoltar</sub> | **265** | 8 | <sub>Belgium</sub> |
-| 141 | [kasper](https://github.com/azumarilled) <sub>&#64;azumarilled</sub> | **264** | 0 | <sub>spa / port servers - safe serve…</sub> |
-| 142 | [Erdem Özgen](https://github.com/ErdemOzgen) <sub>&#64;ErdemOzgen</sub> | **263** | 163 | <sub>Belgium</sub> |
-| 143 | [Casper Iversen](https://github.com/casperiv0) <sub>&#64;casperiv0</sub> | **263** | 100 | <sub>Belgium</sub> |
-| 144 | [Meredith L. Patterson](https://github.com/abiggerhammer) <sub>&#64;abiggerhammer</sub> | **263** | 43 | <sub>Belgium</sub> |
+| 141 | [Erdem Özgen](https://github.com/ErdemOzgen) <sub>&#64;ErdemOzgen</sub> | **263** | 163 | <sub>Belgium</sub> |
+| 142 | [Casper Iversen](https://github.com/casperiv0) <sub>&#64;casperiv0</sub> | **263** | 100 | <sub>Belgium</sub> |
+| 143 | [Meredith L. Patterson](https://github.com/abiggerhammer) <sub>&#64;abiggerhammer</sub> | **263** | 43 | <sub>Belgium</sub> |
+| 144 | [kasper](https://github.com/azumarilled) <sub>&#64;azumarilled</sub> | **263** | 0 | <sub>spa / port servers - safe serve…</sub> |
 | 145 | [Frédéric Descamps](https://github.com/lefred) <sub>&#64;lefred</sub> | **257** | 193 | <sub>Belgium</sub> |
 | 146 | [Jeroen Desloovere](https://github.com/jeroendesloovere) <sub>&#64;jeroendesloovere</sub> | **257** | 142 | <sub>Belgium / Waregem</sub> |
 | 147 | [Bert Jansen](https://github.com/jansenbe) <sub>&#64;jansenbe</sub> | **256** | 12 | <sub>Belgium</sub> |
 | 148 | [Plancke](https://github.com/Plancke) <sub>&#64;Plancke</sub> | **255** | 9 | <sub>Belgium</sub> |
-| 149 | [Xander Steenbrugge](https://github.com/aiXander) <sub>&#64;aiXander</sub> | **251** | 49 | <sub>Ghent, Belgium</sub> |
-| 150 | [Sebastien Dubois](https://github.com/dsebastien) <sub>&#64;dsebastien</sub> | **250** | 212 | <sub>Belgium</sub> |
+| 149 | [Sebastien Dubois](https://github.com/dsebastien) <sub>&#64;dsebastien</sub> | **251** | 212 | <sub>Belgium</sub> |
+| 150 | [Xander Steenbrugge](https://github.com/aiXander) <sub>&#64;aiXander</sub> | **251** | 49 | <sub>Ghent, Belgium</sub> |
 | 151 | [norswap](https://github.com/norswap) <sub>&#64;norswap</sub> | **249** | 48 | <sub>Belgium</sub> |
 | 152 | [Igor K](https://github.com/Laymer) <sub>&#64;Laymer</sub> | **248** | 515 | <sub>Belgium</sub> |
 | 153 | [Steffest](https://github.com/steffest) <sub>&#64;steffest</sub> | **248** | 45 | <sub>Antwerp - Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -941,8 +941,8 @@
 | 105 | [Henry Taby](https://github.com/henrytaby) <sub>&#64;henrytaby</sub> | **529** | 502 | 3 | 0 | 0 |
 | 106 | [DJ ARKY](https://github.com/djarky) <sub>&#64;djarky</sub> | **528** | 506 | 8 | 0 | 0 |
 | 107 | [Anahí Sanabria Ugarte](https://github.com/AnahiSU) <sub>&#64;AnahiSU</sub> | **528** | 364 | 66 | 72 | 18 |
-| 108 | [Steven Joel Ramos Salazar](https://github.com/Stevenjoelrs) <sub>&#64;Stevenjoelrs</sub> | **513** | 344 | 52 | 6 | 98 |
-| 109 | [Aliz](https://github.com/AndreaQuelali) <sub>&#64;AndreaQuelali</sub> | **512** | 414 | 81 | 0 | 0 |
+| 108 | [Aliz](https://github.com/AndreaQuelali) <sub>&#64;AndreaQuelali</sub> | **513** | 415 | 81 | 0 | 0 |
+| 109 | [Steven Joel Ramos Salazar](https://github.com/Stevenjoelrs) <sub>&#64;Stevenjoelrs</sub> | **513** | 344 | 52 | 6 | 98 |
 | 110 | [Fernando Angulo](https://github.com/luisfernandoAngulo28) <sub>&#64;luisfernandoAngulo28</sub> | **507** | 428 | 31 | 0 | 3 |
 | 111 | [Ricardo Ramirez](https://github.com/Richixs) <sub>&#64;Richixs</sub> | **504** | 415 | 49 | 10 | 8 |
 | 112 | [Ariel Edmilzon Luna Tudela](https://github.com/Edmilzon) <sub>&#64;Edmilzon</sub> | **495** | 471 | 12 | 0 | 0 |

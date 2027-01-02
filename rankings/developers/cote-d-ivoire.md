@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><a href="https://github.com/elysee15"><img src="https://avatars.githubusercontent.com/u/54010836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elysee15"><b>Elysee Bleu</b></a><br><sub>&#64;elysee15</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>

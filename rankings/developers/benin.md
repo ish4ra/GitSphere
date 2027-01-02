@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/fidele-zogbe"><img src="https://avatars.githubusercontent.com/u/196988566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fidele-zogbe"><b>Fidèle Togbédji ZOGBE</b></a><br><sub>&#64;fidele-zogbe</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">12</td>
 <td><sub>Abomey-Calavi</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/AdiyoFouad"><img src="https://avatars.githubusercontent.com/u/109107244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdiyoFouad"><b>ODJOUOYE Adiyo Fouad</b></a><br><sub>&#64;AdiyoFouad</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">38</td>
 <td><sub>Cotonou, Bénin</sub></td>
 </tr>
@@ -1018,7 +1018,7 @@
 | 376 | [Vidimi Précieux Dêfodji Seth DJENONTIN](https://github.com/SE7H-D) <sub>&#64;SE7H-D</sub> | **5** | 2 | <sub>Cotonou, Bénin</sub> |
 | 377 | [Développeur web](https://github.com/Noforcingabdev) <sub>&#64;Noforcingabdev</sub> | **5** | 1 | <sub>Benin (Africa)</sub> |
 | 378 | [Tertius Adjaoke](https://github.com/Suitret) <sub>&#64;Suitret</sub> | **4** | 99 | <sub>Benin</sub> |
-| 379 | [OGisidore](https://github.com/OGisidore) <sub>&#64;OGisidore</sub> | **4** | 63 | <sub>Cotonou</sub> |
+| 379 | [OGisidore](https://github.com/OGisidore) <sub>&#64;OGisidore</sub> | **4** | 62 | <sub>Cotonou</sub> |
 | 380 | [Cédric HAZOUME](https://github.com/cedric-hazoume) <sub>&#64;cedric-hazoume</sub> | **4** | 60 | <sub>Benin</sub> |
 | 381 | [Obed AGBOHOUN](https://github.com/Obed67) <sub>&#64;Obed67</sub> | **4** | 60 | <sub>BENIN</sub> |
 | 382 | [GEORGEO AGBAHUNGBA](https://github.com/TripleCrownDiamond) <sub>&#64;TripleCrownDiamond</sub> | **4** | 60 | <sub>Cotonou</sub> |
@@ -1077,7 +1077,7 @@
 | 435 | [Pricilia Kouton](https://github.com/Pricilia-nyx) <sub>&#64;Pricilia-nyx</sub> | **4** | 1 | <sub>Cotonou</sub> |
 | 436 | [Abd-Schahid TOGOU](https://github.com/abdschahid) <sub>&#64;abdschahid</sub> | **4** | 0 | <sub>Cotonou, Benin</sub> |
 | 437 | [Internet Society Benin](https://github.com/isocbenin) <sub>&#64;isocbenin</sub> | **4** | 0 | <sub>Benin</sub> |
-| 438 | [Amour Akowakou](https://github.com/devakowakou) <sub>&#64;devakowakou</sub> | **3** | 161 | <sub>Cotonou</sub> |
+| 438 | [Amour Akowakou](https://github.com/devakowakou) <sub>&#64;devakowakou</sub> | **3** | 162 | <sub>Cotonou</sub> |
 | 439 | [Wilfrid Nas](https://github.com/nastib) <sub>&#64;nastib</sub> | **3** | 77 | <sub>Cotonou, Bénin</sub> |
 | 440 | [AngeAugustin](https://github.com/AngeAugustin) <sub>&#64;AngeAugustin</sub> | **3** | 62 | <sub>Cotonou, Bénin</sub> |
 | 441 | [David AÏDASSO](https://github.com/adavidj) <sub>&#64;adavidj</sub> | **3** | 58 | <sub>Cotonou, Benin</sub> |

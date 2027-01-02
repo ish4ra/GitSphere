@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ET.json">JSON</a>
 
 </div>
 
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/balewgize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balewgize/background-remover"><b>balewgize/background-remover</b></a><br><sub>Remove background from images using pre-trained ML models.</sub></td>
+<td><img src="https://github.com/birukbr7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/birukbr7/Telebirr-clone-by-biruk"><b>birukbr7/Telebirr-clone-by-biruk</b></a></td>
 <td align="right"><b>57</b></td>
-<td align="right">21</td>
-<td>Python</td>
+<td align="right">76</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/birukbr7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/birukbr7/Telebirr-clone-by-biruk"><b>birukbr7/Telebirr-clone-by-biruk</b></a></td>
-<td align="right"><b>56</b></td>
-<td align="right">73</td>
-<td>C++</td>
+<td><img src="https://github.com/balewgize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balewgize/background-remover"><b>balewgize/background-remover</b></a><br><sub>Remove background from images using pre-trained ML models.</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">20</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -739,7 +739,7 @@
 | Rust | 9 | ████▊ | 6.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | TypeScript | 9 | ████▊ | 1.0k | #12 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████▎ | 739 | #15 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
-| C++ | 6 | ███▎ | 377 | #65 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
+| C++ | 6 | ███▎ | 378 | #65 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 374 | #22 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 953 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #36 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
@@ -759,7 +759,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 56 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 57 stars; 150 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

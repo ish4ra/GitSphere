@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/izzetfurkancari"><img src="https://avatars.githubusercontent.com/u/99566878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izzetfurkancari"><b>izzetfurkancari</b></a><br><sub>&#64;izzetfurkancari</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">55</td>
 <td><sub>Bosnia</sub></td>
 </tr>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/a-sehic-dev"><img src="https://avatars.githubusercontent.com/u/258094647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-sehic-dev"><b>Sedin Šehić</b></a><br><sub>&#64;a-sehic-dev</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">28</td>
+<td align="right"><b>80</b></td>
+<td align="right">31</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/kaizerpwn"><img src="https://avatars.githubusercontent.com/u/70588174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaizerpwn"><b>Ibrahim Okić</b></a><br><sub>&#64;kaizerpwn</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>

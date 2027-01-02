@@ -38,7 +38,7 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/3613449?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Washi1337"><b>Washi</b></a> <sub>&#64;Washi1337</sub> | <b>623</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/3613449?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Washi1337"><b>Washi</b></a> <sub>&#64;Washi1337</sub> | <b>624</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/797193?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nvk"><b>nvk</b></a> <sub>&#64;nvk</sub> | <b>535</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/35402248?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh"><b>r-lyeh</b></a> <sub>&#64;r-lyeh</sub> | <b>461</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/13424781?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/josephpoon"><b>Joseph Poon</b></a> <sub>&#64;josephpoon</sub> | <b>342</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |

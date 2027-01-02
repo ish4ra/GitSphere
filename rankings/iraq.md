@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/AliHaider704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliHaider704/wgplus"><b>AliHaider704/wgplus</b></a><br><sub>WireGuard &amp; AmneziaWG 1.5 tunnel for Telegram only on Windows (Zero Admin, Portable, no Wintun/Tailscale conflict) and…</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/kurdi-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurdi-dev/fib-sdk"><b>kurdi-dev/fib-sdk</b></a><br><sub>A Node.js SDK for First Iraqi Bank&#39;s online payment.</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/AliHaider704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliHaider704/wgplus"><b>AliHaider704/wgplus</b></a><br><sub>WireGuard &amp; AmneziaWG 1.5 tunnel for Telegram only on Windows (Zero Admin, Portable, no Wintun/Tailscale conflict) and…</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">3</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -742,7 +742,7 @@
 | PHP | 5 | █▉ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | █▉ | 461 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 5 | █▉ | 397 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
-| Java | 4 | █▌ | 267 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
+| Java | 4 | █▌ | 269 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▏ | 301 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Svelte | 2 | ▊ | 110 | #43 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |

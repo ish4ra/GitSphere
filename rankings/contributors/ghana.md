@@ -964,7 +964,7 @@
 | 128 | [Joshua Adjei](https://github.com/joenash156) <sub>&#64;joenash156</sub> | **698** | 616 | 40 | 8 | 0 |
 | 129 | [Joshua Ansah](https://github.com/teebhagg) <sub>&#64;teebhagg</sub> | **698** | 578 | 105 | 2 | 11 |
 | 130 | [Prince (Kofi Frimpong) Amissah](https://github.com/MrrAmissah) <sub>&#64;MrrAmissah</sub> | **696** | 548 | 115 | 1 | 16 |
-| 131 | [Phillipa Bennett-Eghan](https://github.com/abena07) <sub>&#64;abena07</sub> | **684** | 400 | 163 | 0 | 105 |
+| 131 | [Phillipa Bennett-Eghan](https://github.com/abena07) <sub>&#64;abena07</sub> | **692** | 404 | 163 | 0 | 109 |
 | 132 | [Johanan Oppong Amoateng](https://github.com/JohananOppongAmoateng) <sub>&#64;JohananOppongAmoateng</sub> | **683** | 457 | 94 | 61 | 25 |
 | 133 | [William Ofosu Parwar](https://github.com/1253William) <sub>&#64;1253William</sub> | **680** | 666 | 4 | 0 | 0 |
 | 134 | [Philemon Osei Kusi](https://github.com/Philemon12421) <sub>&#64;Philemon12421</sub> | **664** | 612 | 5 | 0 | 0 |

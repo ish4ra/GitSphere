@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Jones-6199"><img src="https://avatars.githubusercontent.com/u/225714054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jones-6199"><b>𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄</b></a><br><sub>&#64;Jones-6199</sub></td>
-<td align="right"><b>5,481</b></td>
+<td align="right"><b>5,483</b></td>
 <td align="right">132</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asciimoo"><b>Adam Tauber</b></a><br><sub>&#64;asciimoo</sub></td>
-<td align="right"><b>1,549</b></td>
+<td align="right"><b>1,550</b></td>
 <td align="right">79</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/nomiveritas"><img src="https://avatars.githubusercontent.com/u/217231639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomiveritas"><b>MI-ÖNTUDAT: Meta Cognitive Supervisory Architecture</b></a><br><sub>&#64;nomiveritas</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">6</td>
 <td><sub>Hungary-Budapest</sub></td>
 </tr>
@@ -1020,7 +1020,7 @@
 | 378 | [nitedani](https://github.com/nitedani) <sub>&#64;nitedani</sub> | **43** | 102 | <sub>Hungary</sub> |
 | 379 | [Norbert Varga](https://github.com/nonoo) <sub>&#64;nonoo</sub> | **43** | 78 | <sub>Budakeszi, Hungary</sub> |
 | 380 | [Thomas Nagy](https://github.com/bkil) <sub>&#64;bkil</sub> | **43** | 74 | <sub>Budapest, Hungary</sub> |
-| 381 | [Sátán Ádám](https://github.com/iasatan) <sub>&#64;iasatan</sub> | **43** | 56 | <sub>Miskolc, Hungary</sub> |
+| 381 | [Sátán Ádám](https://github.com/iasatan) <sub>&#64;iasatan</sub> | **43** | 58 | <sub>Miskolc, Hungary</sub> |
 | 382 | [Gabor Marton](https://github.com/martong) <sub>&#64;martong</sub> | **43** | 47 | <sub>Budapest</sub> |
 | 383 | [Máté Őry](https://github.com/orymate) <sub>&#64;orymate</sub> | **43** | 47 | <sub>Budapest, Hungary</sub> |
 | 384 | [Balázs Gerlei](https://github.com/balazsgerlei) <sub>&#64;balazsgerlei</sub> | **43** | 29 | <sub>Budapest</sub> |

@@ -639,8 +639,8 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/AntaresMugisho"><img src="https://avatars.githubusercontent.com/u/95776501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntaresMugisho"><b>Antares</b></a><br><sub>&#64;AntaresMugisho · 18 followers</sub></td>
-<td align="right"><b>411</b></td>
-<td align="right">406</td>
+<td align="right"><b>409</b></td>
+<td align="right">404</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -954,8 +954,8 @@
 | 118 | [Omeonga](https://github.com/Andre07-omeo) <sub>&#64;Andre07-omeo</sub> | **268** | 262 | 0 | 0 | 1 |
 | 119 | [Augustin&#95;Kalonji](https://github.com/paisible7) <sub>&#64;paisible7</sub> | **268** | 256 | 0 | 0 | 2 |
 | 120 | [Guelord Mwenderwa](https://github.com/GUELORD-MWENDERWA) <sub>&#64;GUELORD-MWENDERWA</sub> | **268** | 219 | 19 | 0 | 0 |
-| 121 | [josmidz007](https://github.com/josmidz) <sub>&#64;josmidz</sub> | **268** | 196 | 67 | 0 | 0 |
-| 122 | [AndrixNg1](https://github.com/AndrixNg1) <sub>&#64;AndrixNg1</sub> | **267** | 212 | 44 | 0 | 0 |
+| 121 | [AndrixNg1](https://github.com/AndrixNg1) <sub>&#64;AndrixNg1</sub> | **267** | 212 | 44 | 0 | 0 |
+| 122 | [josmidz007](https://github.com/josmidz) <sub>&#64;josmidz</sub> | **267** | 197 | 65 | 0 | 0 |
 | 123 | [Ir Punga Ng](https://github.com/nikongng) <sub>&#64;nikongng</sub> | **261** | 253 | 0 | 0 | 1 |
 | 124 | [KGermando](https://github.com/Kgermando) <sub>&#64;Kgermando</sub> | **257** | 235 | 0 | 0 | 0 |
 | 125 | [Winner Luyeye](https://github.com/WinLuyeye) <sub>&#64;WinLuyeye</sub> | **256** | 244 | 3 | 0 | 0 |

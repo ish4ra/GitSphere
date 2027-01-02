@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/HafiziRuslan"><img src="https://avatars.githubusercontent.com/u/30207509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HafiziRuslan"><b>mdpizi ~ 9M2FZY</b></a><br><sub>&#64;HafiziRuslan</sub></td>
+<td align="right"><b>261</b></td>
+<td align="right">15</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/data-gov-my"><img src="https://avatars.githubusercontent.com/u/127065101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/data-gov-my"><b>data.gov.my</b></a><br><sub>&#64;data-gov-my</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">6</td>
 <td><sub>Putrajaya, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/HafiziRuslan"><img src="https://avatars.githubusercontent.com/u/30207509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HafiziRuslan"><b>mdpizi ~ 9M2FZY</b></a><br><sub>&#64;HafiziRuslan</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">15</td>
-<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>AnuarRazii</b></a><br><sub>&#64;AnuarRazii</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">200</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/joscha"><img src="https://avatars.githubusercontent.com/u/188038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joscha"><b>Joscha Feth</b></a><br><sub>&#64;joscha</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">344</td>
 <td><sub>Kuala Lumpur, MY</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>AnuarRazii</b></a><br><sub>&#64;AnuarRazii</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">200</td>
-<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>

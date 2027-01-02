@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/gsmadjaa05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN"><b>gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN</b></a><br><sub>BASH SCRIPT FOR GENERATE ACTIVATION AND ACTIVATE NO NEED CHANGE SERIAL</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">21</td>
 <td>Shell</td>
 </tr>
@@ -746,7 +746,7 @@
 | PHP | 3 | █▍ | 28 | #57 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | CSS | 3 | █▍ | 27 | #69 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | C | 2 | █ | 249 | #2 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
-| Shell | 2 | █ | 92 | #8 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
+| Shell | 2 | █ | 93 | #8 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
 | GDScript | 1 | ▌ | 186 | #3 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
 | QML | 1 | ▌ | 73 | #5 <a href="https://github.com/Einswilli/KivymdStudio">Einswilli/KivymdStudio</a> |
 | R | 1 | ▌ | 13 | #46 <a href="https://github.com/gsmadjaa05/APPLE-A12-INJECTION">gsmadjaa05/APPLE-A12-INJECTION</a> |

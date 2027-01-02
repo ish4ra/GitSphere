@@ -1429,17 +1429,17 @@
 | 577 | [Ng Tze Kean](https://github.com/HiIAmTzeKean) <sub>&#64;HiIAmTzeKean</sub> | **207** | 162 | 33 | 3 | 0 |
 | 578 | [psychon07](https://github.com/psychon7) <sub>&#64;psychon7</sub> | **206** | 185 | 0 | 0 | 19 |
 | 579 | [Ashwin Narayan](https://github.com/RationalAsh) <sub>&#64;RationalAsh</sub> | **206** | 180 | 21 | 0 | 0 |
-| 580 | [Nalongsak Luangkhot](https://github.com/loongluangkhot) <sub>&#64;loongluangkhot</sub> | **203** | 174 | 22 | 5 | 0 |
-| 581 | [Jotham Wong](https://github.com/JothamWong) <sub>&#64;JothamWong</sub> | **203** | 167 | 8 | 0 | 0 |
-| 582 | [Vincent Kok](https://github.com/VincentK16) <sub>&#64;VincentK16</sub> | **201** | 171 | 0 | 0 | 0 |
-| 583 | [Hariharan Srinath](https://github.com/srinathh) <sub>&#64;srinathh</sub> | **200** | 160 | 11 | 1 | 12 |
-| 584 | [Abhishek Parolkar](https://github.com/parolkar) <sub>&#64;parolkar</sub> | **198** | 176 | 4 | 0 | 1 |
-| 585 | [GianM](https://github.com/gianalarcon) <sub>&#64;gianalarcon</sub> | **198** | 86 | 35 | 71 | 3 |
-| 586 | [Adarsh Srivastava](https://github.com/adarshsrivastava11) <sub>&#64;adarshsrivastava11</sub> | **197** | 152 | 33 | 6 | 6 |
-| 587 | [Raymond Yeh](https://github.com/yehjxraymond) <sub>&#64;yehjxraymond</sub> | **196** | 164 | 26 | 0 | 1 |
-| 588 | [prometheus](https://github.com/NLGithubWP) <sub>&#64;NLGithubWP</sub> | **196** | 158 | 19 | 2 | 9 |
-| 589 | [Juliano Lazzarotto](https://github.com/stackchain) <sub>&#64;stackchain</sub> | **196** | 118 | 44 | 29 | 0 |
-| 590 | [Mark Huang](https://github.com/MarkHershey) <sub>&#64;MarkHershey</sub> | **195** | 194 | 0 | 0 | 0 |
+| 580 | [Jotham Wong](https://github.com/JothamWong) <sub>&#64;JothamWong</sub> | **203** | 167 | 8 | 0 | 0 |
+| 581 | [Vincent Kok](https://github.com/VincentK16) <sub>&#64;VincentK16</sub> | **201** | 171 | 0 | 0 | 0 |
+| 582 | [Hariharan Srinath](https://github.com/srinathh) <sub>&#64;srinathh</sub> | **200** | 160 | 11 | 1 | 12 |
+| 583 | [Abhishek Parolkar](https://github.com/parolkar) <sub>&#64;parolkar</sub> | **198** | 176 | 4 | 0 | 1 |
+| 584 | [GianM](https://github.com/gianalarcon) <sub>&#64;gianalarcon</sub> | **198** | 86 | 35 | 71 | 3 |
+| 585 | [Adarsh Srivastava](https://github.com/adarshsrivastava11) <sub>&#64;adarshsrivastava11</sub> | **197** | 152 | 33 | 6 | 6 |
+| 586 | [Raymond Yeh](https://github.com/yehjxraymond) <sub>&#64;yehjxraymond</sub> | **196** | 164 | 26 | 0 | 1 |
+| 587 | [prometheus](https://github.com/NLGithubWP) <sub>&#64;NLGithubWP</sub> | **196** | 158 | 19 | 2 | 9 |
+| 588 | [Juliano Lazzarotto](https://github.com/stackchain) <sub>&#64;stackchain</sub> | **196** | 118 | 44 | 29 | 0 |
+| 589 | [Mark Huang](https://github.com/MarkHershey) <sub>&#64;MarkHershey</sub> | **195** | 194 | 0 | 0 | 0 |
+| 590 | [Nalongsak Luangkhot](https://github.com/loongluangkhot) <sub>&#64;loongluangkhot</sub> | **195** | 169 | 19 | 5 | 0 |
 | 591 | [Asankhaya Sharma](https://github.com/codelion) <sub>&#64;codelion</sub> | **195** | 150 | 37 | 0 | 3 |
 | 592 | [Kondal Kolipaka](https://github.com/kolipakakondal) <sub>&#64;kolipakakondal</sub> | **195** | 49 | 42 | 97 | 3 |
 | 593 | [Kaihua Tang](https://github.com/KaihuaTang) <sub>&#64;KaihuaTang</sub> | **193** | 171 | 2 | 0 | 2 |
@@ -1566,10 +1566,10 @@
 | 714 | [Aleksandr Baryshnikov](https://github.com/reddec) <sub>&#64;reddec</sub> | **111** | 95 | 5 | 1 | 0 |
 | 715 | [Ong Yong Xin](https://github.com/ongyx) <sub>&#64;ongyx</sub> | **111** | 94 | 3 | 0 | 4 |
 | 716 | [Zhu Ming](https://github.com/blackpuppy) <sub>&#64;blackpuppy</sub> | **110** | 110 | 0 | 0 | 0 |
-| 717 | [Purelind](https://github.com/purelind) <sub>&#64;purelind</sub> | **110** | 82 | 6 | 8 | 1 |
-| 718 | [Gerald Yeo](https://github.com/geraldyeo) <sub>&#64;geraldyeo</sub> | **110** | 79 | 20 | 2 | 5 |
-| 719 | [Tamas Piros](https://github.com/tpiros) <sub>&#64;tpiros</sub> | **110** | 71 | 6 | 0 | 5 |
-| 720 | [Sudharsan Kesavanarayanan](https://github.com/sudharsank) <sub>&#64;sudharsank</sub> | **109** | 93 | 0 | 0 | 1 |
+| 717 | [Gerald Yeo](https://github.com/geraldyeo) <sub>&#64;geraldyeo</sub> | **110** | 79 | 20 | 2 | 5 |
+| 718 | [Tamas Piros](https://github.com/tpiros) <sub>&#64;tpiros</sub> | **110** | 71 | 6 | 0 | 5 |
+| 719 | [Sudharsan Kesavanarayanan](https://github.com/sudharsank) <sub>&#64;sudharsank</sub> | **109** | 93 | 0 | 0 | 1 |
+| 720 | [Purelind](https://github.com/purelind) <sub>&#64;purelind</sub> | **109** | 85 | 6 | 5 | 0 |
 | 721 | [0xBuooy](https://github.com/Buooy) <sub>&#64;Buooy</sub> | **109** | 75 | 21 | 0 | 1 |
 | 722 | [AngrySean](https://github.com/xujihui1985) <sub>&#64;xujihui1985</sub> | **109** | 66 | 20 | 1 | 8 |
 | 723 | [Nainish Shafi](https://github.com/nainishshafi) <sub>&#64;nainishshafi</sub> | **109** | 27 | 0 | 0 | 0 |
@@ -1645,12 +1645,12 @@
 | 785 | [Zhu Liang](https://github.com/paradite) <sub>&#64;paradite</sub> | **87** | 72 | 9 | 0 | 1 |
 | 786 | [Kevin](https://github.com/232136813) <sub>&#64;232136813</sub> | **87** | 68 | 0 | 0 | 0 |
 | 787 | [Raymond Tay](https://github.com/raymondtay) <sub>&#64;raymondtay</sub> | **87** | 67 | 2 | 0 | 0 |
-| 788 | [asl97](https://github.com/asl97) <sub>&#64;asl97</sub> | **87** | 57 | 5 | 1 | 19 |
-| 789 | [Box Core](https://github.com/boxcore) <sub>&#64;boxcore</sub> | **86** | 83 | 0 | 0 | 0 |
-| 790 | [Clayton Miller](https://github.com/cmiller8) <sub>&#64;cmiller8</sub> | **86** | 82 | 1 | 0 | 0 |
-| 791 | [Takaaki Gordon Mizuno](https://github.com/takaaki-mizuno) <sub>&#64;takaaki-mizuno</sub> | **86** | 81 | 2 | 0 | 0 |
-| 792 | [Souvik Datta](https://github.com/souvik0306) <sub>&#64;souvik0306</sub> | **86** | 75 | 1 | 0 | 2 |
-| 793 | [Sicris Rey Embay](https://github.com/sicrisembay) <sub>&#64;sicrisembay</sub> | **86** | 73 | 5 | 0 | 1 |
+| 788 | [Box Core](https://github.com/boxcore) <sub>&#64;boxcore</sub> | **86** | 83 | 0 | 0 | 0 |
+| 789 | [Clayton Miller](https://github.com/cmiller8) <sub>&#64;cmiller8</sub> | **86** | 82 | 1 | 0 | 0 |
+| 790 | [Takaaki Gordon Mizuno](https://github.com/takaaki-mizuno) <sub>&#64;takaaki-mizuno</sub> | **86** | 81 | 2 | 0 | 0 |
+| 791 | [Souvik Datta](https://github.com/souvik0306) <sub>&#64;souvik0306</sub> | **86** | 75 | 1 | 0 | 2 |
+| 792 | [Sicris Rey Embay](https://github.com/sicrisembay) <sub>&#64;sicrisembay</sub> | **86** | 73 | 5 | 0 | 1 |
+| 793 | [asl97](https://github.com/asl97) <sub>&#64;asl97</sub> | **86** | 58 | 5 | 1 | 17 |
 | 794 | [JH Chew](https://github.com/chew01) <sub>&#64;chew01</sub> | **85** | 76 | 0 | 0 | 7 |
 | 795 | [Abhishek Dujari](https://github.com/abshkd) <sub>&#64;abshkd</sub> | **85** | 65 | 10 | 0 | 1 |
 | 796 | [Cheng Yao](https://github.com/kukat) <sub>&#64;kukat</sub> | **85** | 61 | 8 | 0 | 4 |

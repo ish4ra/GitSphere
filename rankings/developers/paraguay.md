@@ -736,14 +736,14 @@
 | 102 | [Augusto Ruibal](https://github.com/Shinta) <sub>&#64;Shinta</sub> | **41** | 5 | <sub>Paraguay</sub> |
 | 103 | [Jorge Rodrigo Torrez Aramayo](https://github.com/JrogeT) <sub>&#64;JrogeT</sub> | **41** | 2 | <sub>Asunción, Paraguay</sub> |
 | 104 | [Ramiro Estigarribia Canese](https://github.com/ramiroec) <sub>&#64;ramiroec</sub> | **40** | 210 | <sub>Paraguay</sub> |
-| 105 | [Jaz Gamarra](https://github.com/jazgamarra) <sub>&#64;jazgamarra</sub> | **40** | 35 | <sub>Asuncion, Paraguay</sub> |
-| 106 | [Cecilia Reyes Mancuello](https://github.com/PyCeciliaReyes) <sub>&#64;PyCeciliaReyes</sub> | **40** | 31 | <sub>Asuncion - Paraguay</sub> |
-| 107 | [Jonathan Vicesar](https://github.com/JonaVicesar) <sub>&#64;JonaVicesar</sub> | **40** | 26 | <sub>Paraguay</sub> |
-| 108 | [Giovanni](https://github.com/learntheropes) <sub>&#64;learntheropes</sub> | **40** | 14 | <sub>Paraguay</sub> |
-| 109 | [ARYA MGC](https://github.com/ARYA-mgc) <sub>&#64;ARYA-mgc</sub> | **40** | 0 | <sub>cosmos</sub> |
-| 110 | [Sebastian Gonzalez Aseretto](https://github.com/sgaseretto) <sub>&#64;sgaseretto</sub> | **39** | 133 | <sub>Paraguay</sub> |
-| 111 | [mahjong&#95;cat](https://github.com/ScriptHound) <sub>&#64;ScriptHound</sub> | **39** | 73 | <sub>Paraguay</sub> |
-| 112 | [Agustin Arce](https://github.com/aarcex3) <sub>&#64;aarcex3</sub> | **39** | 70 | <sub>Asuncion, Paraguay</sub> |
+| 105 | [Agustin Arce](https://github.com/aarcex3) <sub>&#64;aarcex3</sub> | **40** | 70 | <sub>Asuncion, Paraguay</sub> |
+| 106 | [Jaz Gamarra](https://github.com/jazgamarra) <sub>&#64;jazgamarra</sub> | **40** | 36 | <sub>Asuncion, Paraguay</sub> |
+| 107 | [Cecilia Reyes Mancuello](https://github.com/PyCeciliaReyes) <sub>&#64;PyCeciliaReyes</sub> | **40** | 31 | <sub>Asuncion - Paraguay</sub> |
+| 108 | [Jonathan Vicesar](https://github.com/JonaVicesar) <sub>&#64;JonaVicesar</sub> | **40** | 26 | <sub>Paraguay</sub> |
+| 109 | [Giovanni](https://github.com/learntheropes) <sub>&#64;learntheropes</sub> | **40** | 14 | <sub>Paraguay</sub> |
+| 110 | [ARYA MGC](https://github.com/ARYA-mgc) <sub>&#64;ARYA-mgc</sub> | **40** | 0 | <sub>cosmos</sub> |
+| 111 | [Sebastian Gonzalez Aseretto](https://github.com/sgaseretto) <sub>&#64;sgaseretto</sub> | **39** | 133 | <sub>Paraguay</sub> |
+| 112 | [mahjong&#95;cat](https://github.com/ScriptHound) <sub>&#64;ScriptHound</sub> | **39** | 73 | <sub>Paraguay</sub> |
 | 113 | [Mathías Wismann](https://github.com/mwismann) <sub>&#64;mwismann</sub> | **39** | 36 | <sub>Paraguay</sub> |
 | 114 | [Alfredo Re](https://github.com/alfredoreduarte) <sub>&#64;alfredoreduarte</sub> | **39** | 28 | <sub>Asunción, Paraguay</sub> |
 | 115 | [Rafael Benegas](https://github.com/raphapy) <sub>&#64;raphapy</sub> | **39** | 10 | <sub>Asunción - Paraguay</sub> |
@@ -1673,7 +1673,7 @@
 | Encarnación | 16 | ▉ | #48 <a href="https://github.com/carloslugoo">&#64;carloslugoo</a> |
 | Cosmos | 11 | ▋ | #2 <a href="https://github.com/PavelDoGreat">&#64;PavelDoGreat</a> |
 | Luque | 11 | ▋ | #150 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |
-| Asuncion - Paraguay | 10 | ▌ | #106 <a href="https://github.com/PyCeciliaReyes">&#64;PyCeciliaReyes</a> |
+| Asuncion - Paraguay | 10 | ▌ | #107 <a href="https://github.com/PyCeciliaReyes">&#64;PyCeciliaReyes</a> |
 | Encarnación - Paraguay | 9 | ▌ | #26 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
 | Ciudad del Este - Paraguay | 9 | ▌ | #60 <a href="https://github.com/rorogarcete">&#64;rorogarcete</a> |
 | Asunción-Paraguay | 8 | ▍ | #36 <a href="https://github.com/deniswou">&#64;deniswou</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,644 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,645 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 27 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

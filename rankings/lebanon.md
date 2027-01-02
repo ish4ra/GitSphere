@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/aub-mind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aub-mind/Arabic-Empathetic-Chatbot"><b>aub-mind/Arabic-Empathetic-Chatbot</b></a><br><sub>Seq2Seq-based open domain empathetic conversational model for Arabic: Dataset &amp; Model</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">13</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/OmarBalita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmarBalita/HudMod-Public"><b>OmarBalita/HudMod-Public</b></a><br><sub>Open source, fast, lightweight video editor with advanced tools.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">3</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/munchy-bytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munchy-bytes/SchemaMapper"><b>munchy-bytes/SchemaMapper</b></a><br><sub>A .NET class library that allows you to import data from different sources into a unified destination</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">16</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/aub-mind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aub-mind/Arabic-Empathetic-Chatbot"><b>aub-mind/Arabic-Empathetic-Chatbot</b></a><br><sub>Seq2Seq-based open domain empathetic conversational model for Arabic: Dataset &amp; Model</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">13</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -743,7 +743,7 @@
 | Rust | 4 | ██▏ | 431 | #13 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▏ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Swift | 3 | █▋ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
-| Jupyter Notebook | 3 | █▋ | 177 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
+| Jupyter Notebook | 3 | █▋ | 178 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
 | PowerShell | 2 | █▏ | 464 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
 | Java | 2 | █▏ | 311 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
 | Objective-C | 2 | █▏ | 292 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
@@ -754,7 +754,7 @@
 | Hack | 1 | ▌ | 72 | #48 <a href="https://github.com/NFSHubster/PS-Vita-Data-Files">NFSHubster/PS-Vita-Data-Files</a> |
 | RouterOS Script | 1 | ▌ | 70 | #50 <a href="https://github.com/mhdhaidarah/RouterOS-Library">mhdhaidarah/RouterOS-Library</a> |
 | Gleam | 1 | ▌ | 64 | #55 <a href="https://github.com/MAHcodes/gleez">MAHcodes/gleez</a> |
-| GDScript | 1 | ▌ | 61 | #59 <a href="https://github.com/OmarBalita/HudMod-Public">OmarBalita/HudMod-Public</a> |
+| GDScript | 1 | ▌ | 61 | #60 <a href="https://github.com/OmarBalita/HudMod-Public">OmarBalita/HudMod-Public</a> |
 | Lua | 1 | ▌ | 52 | #70 <a href="https://github.com/MarcHamamji/runner.nvim">MarcHamamji/runner.nvim</a> |
 
 </details>

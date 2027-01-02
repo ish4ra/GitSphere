@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/alinaduca"><img src="https://avatars.githubusercontent.com/u/94075775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinaduca"><b>Alina Duca</b></a><br><sub>&#64;alinaduca</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">32</td>
 <td><sub>Iași, România</sub></td>
 </tr>

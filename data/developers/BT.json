@@ -5,7 +5,7 @@
 "country": {"code":"BT","name":"Bhutan","slug":"bhutan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":798,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":32,"terms":38,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":798,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":35,"terms":38,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOB6_cfA","login":"kinleyrabgay","name":"Kinley Rabgay","url":"https://github.com/kinleyrabgay","avatarUrl":"https://avatars.githubusercontent.com/u/128965756?s=80&v=4","followers":139,"publicRepos":112,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjE5OTMw","login":"Joi","name":"Joi Ito","url":"https://github.com/Joi","avatarUrl":"https://avatars.githubusercontent.com/u/19930?s=80&v=4","followers":133,"publicRepos":49,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -806,8 +806,8 @@
   {"rank":797,"id":"U_kgDOCZ0RvA","login":"younten-dk","name":"Younten Jamtsho","url":"https://github.com/younten-dk","avatarUrl":"https://avatars.githubusercontent.com/u/161288636?s=80&v=4","followers":0,"publicRepos":0,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":798,"id":"U_kgDODqasBA","login":"zeendeen1992","name":"Ugyen Tenzin","url":"https://github.com/zeendeen1992","avatarUrl":"https://avatars.githubusercontent.com/u/245804036?s=80&v=4","followers":0,"publicRepos":0,"location":"Samtse Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "228dc0688661f547",
-"updatedAt": "2027-01-02T06:12:13.258Z",
+"contentHash": "bca00953b1dc6ff3",
+"updatedAt": "2027-01-02T19:01:43.736Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-02T06:12:13.258Z"
+"generatedAt": "2027-01-02T19:01:43.736Z"
 }

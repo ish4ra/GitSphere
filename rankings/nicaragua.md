@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/Izanami1618.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Izanami1618/AdultChannels"><b>Izanami1618/AdultChannels</b></a><br><sub>Free IPTV</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">18</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/narencastellon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/narencastellon/Serie-de-tiempo-con-Machine-Learning"><b>narencastellon/Serie-de-tiempo-con-Machine-Learning</b></a></td>
 <td align="right"><b>58</b></td>
 <td align="right">17</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/Izanami1618.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Izanami1618/AdultChannels"><b>Izanami1618/AdultChannels</b></a><br><sub>Free IPTV</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">18</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -157,17 +157,17 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/Omar-Obando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar-Obando/qwen-orchestrator"><b>Omar-Obando/qwen-orchestrator</b></a><br><sub>🚀 Multi-agent orchestration for Qwen Code CLI. 24 specialized AI agents and 82+ skills working as a professional dev d…</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/NoScopeDevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoScopeDevs/flutter_jokes"><b>NoScopeDevs/flutter&#95;jokes</b></a><br><sub>A Flutter application to be the life of the party.</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">20</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/Omar-Obando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar-Obando/qwen-orchestrator"><b>Omar-Obando/qwen-orchestrator</b></a><br><sub>🚀 Multi-agent orchestration for Qwen Code CLI. 24 specialized AI agents and 82+ skills working as a professional dev d…</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">13</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -735,16 +735,16 @@
 | HTML | 16 | ████████ | 648 | #4 <a href="https://github.com/gdgmanagua/jekyll-mdl">gdgmanagua/jekyll-mdl</a> |
 | JavaScript | 13 | ██████▌ | 332 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
 | Python | 10 | █████ | 1.4k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
-| TypeScript | 10 | █████ | 559 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
-| No language detected | 9 | ████▌ | 168 | #18 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
+| TypeScript | 10 | █████ | 560 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
+| No language detected | 9 | ████▌ | 169 | #17 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
 | GDScript | 7 | ███▌ | 380 | #8 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
-| Dart | 4 | ██ | 144 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
+| Dart | 4 | ██ | 144 | #21 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
 | C# | 4 | ██ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
 | Lua | 3 | █▌ | 99 | #23 <a href="https://github.com/JezerM/oil-lsp-diagnostics.nvim">JezerM/oil-lsp-diagnostics.nvim</a> |
 | C++ | 3 | █▌ | 79 | #24 <a href="https://github.com/Crdzbird/flowder">Crdzbird/flowder</a> |
 | Java | 3 | █▌ | 75 | #34 <a href="https://github.com/FSSRepo/cleo-editor-android">FSSRepo/cleo-editor-android</a> |
 | CSS | 2 | █ | 76 | #16 <a href="https://github.com/nerdify/db-schema-diagram">nerdify/db-schema-diagram</a> |
-| Jupyter Notebook | 2 | █ | 71 | #17 <a href="https://github.com/narencastellon/Serie-de-tiempo-con-Machine-Learning">narencastellon/Serie-de-tiempo-con-Mach…</a> |
+| Jupyter Notebook | 2 | █ | 71 | #18 <a href="https://github.com/narencastellon/Serie-de-tiempo-con-Machine-Learning">narencastellon/Serie-de-tiempo-con-Mach…</a> |
 | Vue | 2 | █ | 55 | #33 <a href="https://github.com/LuisHCK/adm2">LuisHCK/adm2</a> |
 | Astro | 2 | █ | 33 | #55 <a href="https://github.com/felixicaza/codepen-concept">felixicaza/codepen-concept</a> |
 | PHP | 2 | █ | 28 | #68 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |

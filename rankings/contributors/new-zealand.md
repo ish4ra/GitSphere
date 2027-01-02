@@ -647,6 +647,15 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/tmolteno"><img src="https://avatars.githubusercontent.com/u/85630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmolteno"><b>Tim Molteno</b></a><br><sub>&#64;tmolteno · 84 followers</sub></td>
+<td align="right"><b>2,310</b></td>
+<td align="right">2,127</td>
+<td align="right">71</td>
+<td align="right">6</td>
+<td align="right">89</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/ShinChven"><img src="https://avatars.githubusercontent.com/u/3351486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShinChven"><b>ShinChven ✨</b></a><br><sub>&#64;ShinChven · 218 followers</sub></td>
 <td align="right"><b>2,288</b></td>
 <td align="right">1,815</td>
@@ -655,7 +664,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/CameronCodesStuff"><img src="https://avatars.githubusercontent.com/u/151978475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CameronCodesStuff"><b>Cameron</b></a><br><sub>&#64;CameronCodesStuff · 20 followers</sub></td>
 <td align="right"><b>2,281</b></td>
 <td align="right">2,144</td>
@@ -664,7 +673,7 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Chalwk"><img src="https://avatars.githubusercontent.com/u/9863304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chalwk"><b>Chalwk</b></a><br><sub>&#64;Chalwk · 28 followers</sub></td>
 <td align="right"><b>2,274</b></td>
 <td align="right">2,264</td>
@@ -673,22 +682,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/holloway"><img src="https://avatars.githubusercontent.com/u/620580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holloway"><b>Matthew Holloway</b></a><br><sub>&#64;holloway · 107 followers</sub></td>
 <td align="right"><b>2,268</b></td>
 <td align="right">1,879</td>
 <td align="right">187</td>
 <td align="right">168</td>
 <td align="right">30</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/tmolteno"><img src="https://avatars.githubusercontent.com/u/85630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmolteno"><b>Tim Molteno</b></a><br><sub>&#64;tmolteno · 84 followers</sub></td>
-<td align="right"><b>2,255</b></td>
-<td align="right">2,075</td>
-<td align="right">70</td>
-<td align="right">5</td>
-<td align="right">88</td>
 </tr>
 <tr>
 <td align="right">75</td>

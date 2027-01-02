@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/ttytok"><b>PirateTok/ttytok</b></a><br><sub>TikTok Live in your terminal. tmux + fzf + pure shell.</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>

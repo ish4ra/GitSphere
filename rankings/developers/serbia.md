@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-jovanovic"><b>Milan Jovanović</b></a><br><sub>&#64;m-jovanovic</sub></td>
-<td align="right"><b>5,184</b></td>
+<td align="right"><b>5,185</b></td>
 <td align="right">46</td>
 <td><sub>Niš, Serbia</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/OfeigrTenebris"><img src="https://avatars.githubusercontent.com/u/41381682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OfeigrTenebris"><b>OfeigrTenebris</b></a><br><sub>&#64;OfeigrTenebris</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">6</td>
 <td><sub>Belgrade</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/ivan-kleshnin"><img src="https://avatars.githubusercontent.com/u/2128182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-kleshnin"><b>Ivan Kleshnin</b></a><br><sub>&#64;ivan-kleshnin</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">114</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>

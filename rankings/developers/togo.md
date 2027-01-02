@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/morrisdukuly"><img src="https://avatars.githubusercontent.com/u/73035357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morrisdukuly"><b>Blest DUKULY</b></a><br><sub>&#64;morrisdukuly</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">9</td>
+<td><sub>lome togo</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/Just2sire"><img src="https://avatars.githubusercontent.com/u/117124134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Just2sire"><b>desire&#95;kossi</b></a><br><sub>&#64;Just2sire</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">161</td>
 <td><sub>Lomé / Togo</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Ionfinisher"><img src="https://avatars.githubusercontent.com/u/110066080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ionfinisher"><b>Teddy ASSIH</b></a><br><sub>&#64;Ionfinisher</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">73</td>
 <td><sub>Lomé</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/ahjoel"><img src="https://avatars.githubusercontent.com/u/73472987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahjoel"><b>Joel</b></a><br><sub>&#64;ahjoel</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">67</td>
 <td><sub>Togo - Remote</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/tchabana"><img src="https://avatars.githubusercontent.com/u/122261458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchabana"><b>tchabana</b></a><br><sub>&#64;tchabana</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">42</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Marshall-IronSide"><img src="https://avatars.githubusercontent.com/u/105242762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marshall-IronSide"><b>IronSide</b></a><br><sub>&#64;Marshall-IronSide</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">40</td>
 <td><sub>Lomé-TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/YvesleCurseur"><img src="https://avatars.githubusercontent.com/u/88373470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YvesleCurseur"><b>Fulbert Pognon</b></a><br><sub>&#64;YvesleCurseur</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">18</td>
 <td><sub>Lomé, TOGO</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/tchagau"><img src="https://avatars.githubusercontent.com/u/55589138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchagau"><b>Anges-Gauthier TCHALIM</b></a><br><sub>&#64;tchagau</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">10</td>
-<td><sub>Lomé-Togo</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Blest DUKULY](https://github.com/morrisdukuly) <sub>&#64;morrisdukuly</sub> | **16** | 9 | <sub>lome togo</sub> |
+| 101 | [Anges-Gauthier TCHALIM](https://github.com/tchagau) <sub>&#64;tchagau</sub> | **16** | 10 | <sub>Lomé-Togo</sub> |
 | 102 | [bibouh](https://github.com/bibouh) <sub>&#64;bibouh</sub> | **16** | 3 | <sub>lome togo</sub> |
 | 103 | [Selom Yawovi KOUGBAHOUE](https://github.com/TechBySelom) <sub>&#64;TechBySelom</sub> | **16** | 1 | <sub>Lomé Togo</sub> |
 | 104 | [Gounténi Dambé TCHIMBIANDJA](https://github.com/syk1k) <sub>&#64;syk1k</sub> | **15** | 104 | <sub>Lomé, TOGO</sub> |
@@ -759,7 +759,7 @@
 | 125 | [Sammuel Kodzogan LEKPOR](https://github.com/Samuellekpor) <sub>&#64;Samuellekpor</sub> | **13** | 70 | <sub>Lomé, TOGO</sub> |
 | 126 | [ADZOHONOU K. Apelete](https://github.com/apelete21) <sub>&#64;apelete21</sub> | **13** | 68 | <sub>Lomé-TOGO</sub> |
 | 127 | [KOUTSAVA Epiphane](https://github.com/kkepiphane) <sub>&#64;kkepiphane</sub> | **13** | 54 | <sub>Lomé, Togo</sub> |
-| 128 | [ALADE Kodjo Bernard Trésor](https://github.com/TresorAlad) <sub>&#64;TresorAlad</sub> | **13** | 50 | <sub>TOGO, Lome</sub> |
+| 128 | [ALADE Kodjo Bernard Trésor](https://github.com/TresorAlad) <sub>&#64;TresorAlad</sub> | **13** | 51 | <sub>TOGO, Lome</sub> |
 | 129 | [IDRISSOU Djabir](https://github.com/djabiridrissou) <sub>&#64;djabiridrissou</sub> | **13** | 34 | <sub>Togo</sub> |
 | 130 | [David KALIPE](https://github.com/davidkalipe) <sub>&#64;davidkalipe</sub> | **13** | 30 | <sub>Togo, Lomé</sub> |
 | 131 | [Ekoue LOGOSU-TEKO](https://github.com/patricetg) <sub>&#64;patricetg</sub> | **13** | 25 | <sub>Lome - TOGO - West Africa</sub> |
@@ -1673,7 +1673,7 @@
 | Lomé - Togo | 41 | █ | #56 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
 | Lomé Togo | 30 | ▊ | #33 <a href="https://github.com/adaniy">&#64;adaniy</a> |
 | Kara | 16 | ▍ | #75 <a href="https://github.com/henocn">&#64;henocn</a> |
-| Lome Togo | 14 | ▍ | #101 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |
+| Lome Togo | 14 | ▍ | #94 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |
 | Togo-Lomé | 11 | ▎ | #209 <a href="https://github.com/horacioskrp">&#64;horacioskrp</a> |
 | Sokodé | 5 | ▏ | #363 <a href="https://github.com/mbaroland">&#64;mbaroland</a> |
 | Tsévié | 4 | ▏ | #339 <a href="https://github.com/urbainBalogou">&#64;urbainBalogou</a> |

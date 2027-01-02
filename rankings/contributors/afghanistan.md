@@ -674,6 +674,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/shafaqatullah"><img src="https://avatars.githubusercontent.com/u/144873626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shafaqatullah"><b>shafaqatullah zaheer</b></a><br><sub>&#64;shafaqatullah · 6 followers</sub></td>
+<td align="right"><b>366</b></td>
+<td align="right">352</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/Mahdia-Hassani"><img src="https://avatars.githubusercontent.com/u/221473604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahdia-Hassani"><b>Mahdia Hassani</b></a><br><sub>&#64;Mahdia-Hassani · 72 followers</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">327</td>
@@ -682,22 +691,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/RafeKhatebi"><img src="https://avatars.githubusercontent.com/u/198719507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RafeKhatebi"><b>Rafe Ahmad Khatebi</b></a><br><sub>&#64;RafeKhatebi · 19 followers</sub></td>
 <td align="right"><b>343</b></td>
 <td align="right">288</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">37</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/shafaqatullah"><img src="https://avatars.githubusercontent.com/u/144873626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shafaqatullah"><b>shafaqatullah zaheer</b></a><br><sub>&#64;shafaqatullah · 6 followers</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">329</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1911,7 +1911,7 @@
 | 5 | [Forkoz](https://github.com/Ph0rk0z) <sub>&#64;Ph0rk0z</sub> | **62** | #232 |
 | 6 | [Hedayatullah Bakhshi](https://github.com/Hedayatbakhshi) <sub>&#64;Hedayatbakhshi</sub> | **45** | #34 |
 | 7 | [Abdurrahman Noori](https://github.com/abdurrahmanoori) <sub>&#64;abdurrahmanoori</sub> | **42** | #12 |
-| 8 | [Rafe Ahmad Khatebi](https://github.com/RafeKhatebi) <sub>&#64;RafeKhatebi</sub> | **37** | #74 |
+| 8 | [Rafe Ahmad Khatebi](https://github.com/RafeKhatebi) <sub>&#64;RafeKhatebi</sub> | **37** | #75 |
 | 9 | [Abulfazl Amiri](https://github.com/abulfazl-amiri) <sub>&#64;abulfazl-amiri</sub> | **35** | #60 |
 | 10 | [Ehsanullah Akbari](https://github.com/Ehsanullah946) <sub>&#64;Ehsanullah946</sub> | **30** | #160 |
 

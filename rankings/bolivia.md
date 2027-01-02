@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/IA-Programming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IA-Programming/Youtube-MCP"><b>IA-Programming/Youtube-MCP</b></a><br><sub>YouTube MCP Server is an AI-powered solution designed to revolutionize your YouTube experience. It empowers users to se…</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/jassielof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jassielof/typst-templates"><b>jassielof/typst-templates</b></a><br><sub>Collection of my Typst templates</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">14</td>
 <td>Typst</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/IA-Programming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IA-Programming/Youtube-MCP"><b>IA-Programming/Youtube-MCP</b></a><br><sub>YouTube MCP Server is an AI-powered solution designed to revolutionize your YouTube experience. It empowers users to se…</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">22</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -751,7 +751,7 @@
 | HTML | 2 | ▋ | 60 | #48 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
 | Java | 2 | ▋ | 60 | #49 <a href="https://github.com/fundacionjala/enforce-sonarqube-plugin">fundacionjala/enforce-sonarqube-plugin</a> |
 | Smali | 1 | ▍ | 156 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
-| Typst | 1 | ▍ | 54 | #33 <a href="https://github.com/jassielof/typst-templates">jassielof/typst-templates</a> |
+| Typst | 1 | ▍ | 54 | #34 <a href="https://github.com/jassielof/typst-templates">jassielof/typst-templates</a> |
 | Jupyter Notebook | 1 | ▍ | 48 | #37 <a href="https://github.com/gmendozah/AWS-Machine-Learning-Scholarship-Program">gmendozah/AWS-Machine-Learning-Scholars…</a> |
 | TeX | 1 | ▍ | 41 | #45 <a href="https://github.com/cr0wg4n/plantilla-latex-tesis-proyecto-de-grado">cr0wg4n/plantilla-latex-tesis-proyecto-…</a> |
 | Haskell | 1 | ▍ | 38 | #53 <a href="https://github.com/carliros/Simple-San-Simon-Functional-Web-Browser">carliros/Simple-San-Simon-Functional-We…</a> |

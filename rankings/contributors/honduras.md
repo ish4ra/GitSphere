@@ -755,6 +755,15 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/AmehdFM"><img src="https://avatars.githubusercontent.com/u/94817400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmehdFM"><b>Megmin</b></a><br><sub>&#64;AmehdFM · 2 followers</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">319</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1lander"><b>ethdax</b></a><br><sub>&#64;f1lander · 39 followers</sub></td>
 <td align="right"><b>332</b></td>
 <td align="right">138</td>
@@ -763,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/AzaliaFlores19"><img src="https://avatars.githubusercontent.com/u/124184069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzaliaFlores19"><b>Azalia Flores</b></a><br><sub>&#64;AzaliaFlores19 · 8 followers</sub></td>
 <td align="right"><b>330</b></td>
 <td align="right">163</td>
@@ -772,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/senquevila"><img src="https://avatars.githubusercontent.com/u/828078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senquevila"><b>Enrique Avila</b></a><br><sub>&#64;senquevila · 20 followers</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">319</td>
@@ -781,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/EwaME"><img src="https://avatars.githubusercontent.com/u/197312766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EwaME"><b>Edward Espinal</b></a><br><sub>&#64;EwaME · 0 followers</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">262</td>
@@ -790,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/GDriem"><img src="https://avatars.githubusercontent.com/u/34953083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GDriem"><b>Gadi Orellana</b></a><br><sub>&#64;GDriem · 21 followers</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">259</td>
@@ -799,22 +808,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/sovilleda07"><img src="https://avatars.githubusercontent.com/u/38294832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sovilleda07"><b>Sonia D. Villeda</b></a><br><sub>&#64;sovilleda07 · 9 followers</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">293</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/AmehdFM"><img src="https://avatars.githubusercontent.com/u/94817400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmehdFM"><b>Megmin</b></a><br><sub>&#64;AmehdFM · 2 followers</sub></td>
-<td align="right"><b>314</b></td>
-<td align="right">296</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1214,10 +1214,10 @@
 | 370 | [Juan Calderon Santamaria](https://github.com/FisikMedik) <sub>&#64;FisikMedik</sub> | **49** | 48 | 0 | 0 | 0 |
 | 371 | [Víctor López](https://github.com/VictorTrab) <sub>&#64;VictorTrab</sub> | **49** | 46 | 1 | 0 | 0 |
 | 372 | [Anner Henriquez](https://github.com/annerh3) <sub>&#64;annerh3</sub> | **49** | 45 | 0 | 0 | 0 |
-| 373 | [Ruben Quiroz Zuniga](https://github.com/Quiroz-Zuniga) <sub>&#64;Quiroz-Zuniga</sub> | **49** | 40 | 0 | 0 | 1 |
-| 374 | [Ricardo Reyes](https://github.com/rich23rl) <sub>&#64;rich23rl</sub> | **48** | 43 | 3 | 0 | 1 |
-| 375 | [Marcela](https://github.com/MarcelaTovar) <sub>&#64;MarcelaTovar</sub> | **48** | 42 | 0 | 0 | 0 |
-| 376 | [Javier Midence](https://github.com/jamthebest) <sub>&#64;jamthebest</sub> | **48** | 40 | 1 | 0 | 2 |
+| 373 | [Ricardo Reyes](https://github.com/rich23rl) <sub>&#64;rich23rl</sub> | **48** | 43 | 3 | 0 | 1 |
+| 374 | [Marcela](https://github.com/MarcelaTovar) <sub>&#64;MarcelaTovar</sub> | **48** | 42 | 0 | 0 | 0 |
+| 375 | [Javier Midence](https://github.com/jamthebest) <sub>&#64;jamthebest</sub> | **48** | 40 | 1 | 0 | 2 |
+| 376 | [Ruben Quiroz Zuniga](https://github.com/Quiroz-Zuniga) <sub>&#64;Quiroz-Zuniga</sub> | **48** | 40 | 0 | 0 | 1 |
 | 377 | [Victor Corea](https://github.com/vico19912) <sub>&#64;vico19912</sub> | **48** | 30 | 12 | 1 | 3 |
 | 378 | [Clent Ebanks](https://github.com/clentebanks) <sub>&#64;clentebanks</sub> | **47** | 44 | 0 | 0 | 0 |
 | 379 | [OrbnMorls2124](https://github.com/OrbnMorls2124) <sub>&#64;OrbnMorls2124</sub> | **47** | 44 | 0 | 0 | 0 |
@@ -1849,8 +1849,8 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mauricio Siu](https://github.com/Siumauricio) <sub>&#64;Siumauricio</sub> | **464** | #3 |
-| 🥈 | [Azalia Flores](https://github.com/AzaliaFlores19) <sub>&#64;AzaliaFlores19</sub> | **89** | #83 |
-| 🥉 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **69** | #82 |
+| 🥈 | [Azalia Flores](https://github.com/AzaliaFlores19) <sub>&#64;AzaliaFlores19</sub> | **89** | #84 |
+| 🥉 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **69** | #83 |
 | 4 | [Narjell Ebanks](https://github.com/INDIGOAZUL) <sub>&#64;INDIGOAZUL</sub> | **47** | #66 |
 | 5 | [Roy Umaña](https://github.com/RoyGeova07) <sub>&#64;RoyGeova07</sub> | **47** | #113 |
 | 6 | [Anthony Miranda](https://github.com/AnthonyEMF) <sub>&#64;AnthonyEMF</sub> | **45** | #123 |

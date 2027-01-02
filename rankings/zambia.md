@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/akebu6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akebu6/Android-Beginner-Projects"><b>akebu6/Android-Beginner-Projects</b></a><br><sub>This repo contains projects that are absolute beginner friendly for anyone looking to get started developing android ap…</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">19</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/phone-number-info"><b>ritchiemwewa/phone-number-info</b></a> <sub>archived</sub><br><sub>Simple python script to get phone number information from any country.</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">11</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/akebu6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akebu6/Android-Beginner-Projects"><b>akebu6/Android-Beginner-Projects</b></a><br><sub>This repo contains projects that are absolute beginner friendly for anyone looking to get started developing android ap…</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">19</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/SubiyaCryolite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubiyaCryolite/jds"><b>SubiyaCryolite/jds</b></a><br><sub>Jenesis Data Store: a dynamic, cross platform, high performance, ORM data-mapper. Designed to assist in rapid developme…</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">3</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><img src="https://github.com/Emment-Yamikani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Emment-Yamikani/gingerOs"><b>Emment-Yamikani/gingerOs</b></a> <sub>archived</sub><br><sub>Minimal Unix-like hobby OS</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/SubiyaCryolite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubiyaCryolite/jds"><b>SubiyaCryolite/jds</b></a><br><sub>Jenesis Data Store: a dynamic, cross platform, high performance, ORM data-mapper. Designed to assist in rapid developme…</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">3</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -739,8 +739,8 @@
 | Dart | 5 | █▋ | 174 | #9 <a href="https://github.com/dhmgroup/dart-wp">dhmgroup/dart-wp</a> |
 | CSS | 5 | █▋ | 60 | #63 <a href="https://github.com/Mwapsam/portifolio">Mwapsam/portifolio</a> |
 | PHP | 4 | █▍ | 69 | #35 <a href="https://github.com/Musanza/Poultry-farming-management-system">Musanza/Poultry-farming-management-syst…</a> |
-| Kotlin | 3 | █ | 96 | #15 <a href="https://github.com/akebu6/Android-Beginner-Projects">akebu6/Android-Beginner-Projects</a> |
-| C | 3 | █ | 58 | #40 <a href="https://github.com/Emment-Yamikani/gingerOs">Emment-Yamikani/gingerOs</a> |
+| Kotlin | 3 | █ | 94 | #16 <a href="https://github.com/akebu6/Android-Beginner-Projects">akebu6/Android-Beginner-Projects</a> |
+| C | 3 | █ | 58 | #39 <a href="https://github.com/Emment-Yamikani/gingerOs">Emment-Yamikani/gingerOs</a> |
 | Shell | 2 | ▋ | 46 | #29 <a href="https://github.com/noirlinux/main">noirlinux/main</a> |
 | Vue | 2 | ▋ | 30 | #59 <a href="https://github.com/malgamves/strapi-dynamic-zones-company-site">malgamves/strapi-dynamic-zones-company-…</a> |
 | HTML | 2 | ▋ | 22 | #78 <a href="https://github.com/chaw-bot/TipCalculator">chaw-bot/TipCalculator</a> |

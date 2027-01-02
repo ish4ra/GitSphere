@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/roryp"><img src="https://avatars.githubusercontent.com/u/6388864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roryp"><b>Rory Preddy</b></a><br><sub>&#64;roryp</sub></td>
 <td align="right"><b>255</b></td>
-<td align="right">294</td>
+<td align="right">296</td>
 <td><sub>Johannesburg</sub></td>
 </tr>
 <tr>

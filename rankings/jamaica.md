@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/marlonajgayle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marlonajgayle/Net6WebApiTemplate"><b>marlonajgayle/Net6WebApiTemplate</b></a><br><sub>This is a multi-project solution dotnet template for creating an enterprise-level Web API using .NET 6 ASP.NET Core usi…</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>C#</td>
 </tr>
 <tr>

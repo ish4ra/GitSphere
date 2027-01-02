@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/instagram-publisher"><b>yuvraj108c/instagram-publisher</b></a><br><sub>Publish Instagram Images, Slideshows, Video Reels &amp; Stories via NodeJS (No API key required)</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Grep-Cheatsheet"><b>thatstraw/Grep-Cheatsheet</b></a><br><sub>Global Search Regular Expression Print (Grep) Cheatsheet</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">3</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/instagram-publisher"><b>yuvraj108c/instagram-publisher</b></a><br><sub>Publish Instagram Images, Slideshows, Video Reels &amp; Stories via NodeJS (No API key required)</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -740,7 +740,7 @@
 | Rust | 7 | █▊ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
 | PHP | 6 | █▌ | 662 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
 | Go | 4 | █ | 420 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |
-| TypeScript | 3 | ▊ | 97 | #40 <a href="https://github.com/yuvraj108c/instagram-publisher">yuvraj108c/instagram-publisher</a> |
+| TypeScript | 3 | ▊ | 98 | #39 <a href="https://github.com/yuvraj108c/instagram-publisher">yuvraj108c/instagram-publisher</a> |
 | Swift | 2 | ▌ | 389 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |
 | HTML | 1 | ▎ | 277 | #8 <a href="https://github.com/Abdur-rahmaanJ/shopcube">Abdur-rahmaanJ/shopcube</a> |
 | Jupyter Notebook | 1 | ▎ | 231 | #14 <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab">yuvraj108c/4k-video-upscaler-colab</a> |

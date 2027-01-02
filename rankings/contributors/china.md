@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,267 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,266 followers</sub></td>
 <td align="right"><b>9,983</b></td>
 <td align="right">7,643</td>
 <td align="right">1,792</td>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/TUARAN"><img src="https://avatars.githubusercontent.com/u/25968749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TUARAN"><b>TUARAN</b></a><br><sub>&#64;TUARAN · 255 followers</sub></td>
+<td><a href="https://github.com/TUARAN"><img src="https://avatars.githubusercontent.com/u/25968749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TUARAN"><b>TUARAN</b></a><br><sub>&#64;TUARAN · 254 followers</sub></td>
 <td align="right"><b>8,536</b></td>
 <td align="right">7,044</td>
 <td align="right">735</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/fanlusky"><img src="https://avatars.githubusercontent.com/u/69321395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fanlusky"><b>Lu Fan(苏小凡Channel)</b></a><br><sub>&#64;fanlusky · 249 followers</sub></td>
+<td><a href="https://github.com/fanlusky"><img src="https://avatars.githubusercontent.com/u/69321395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fanlusky"><b>Lu Fan(苏小凡Channel)</b></a><br><sub>&#64;fanlusky · 250 followers</sub></td>
 <td align="right"><b>3,737</b></td>
 <td align="right">3,173</td>
 <td align="right">413</td>

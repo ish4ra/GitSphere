@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ivaylokenov"><img src="https://avatars.githubusercontent.com/u/3391906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivaylokenov"><b>Ivaylo Kenov</b></a><br><sub>&#64;ivaylokenov</sub></td>
-<td align="right"><b>3,763</b></td>
+<td align="right"><b>3,764</b></td>
 <td align="right">67</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/miglen"><img src="https://avatars.githubusercontent.com/u/1589883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miglen"><b>Miglen Evlogiev</b></a><br><sub>&#64;miglen</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">57</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -480,8 +480,8 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/Stradivario"><img src="https://avatars.githubusercontent.com/u/19847933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stradivario"><b>Kristiqn Tachev</b></a><br><sub>&#64;Stradivario</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">153</td>
+<td align="right"><b>248</b></td>
+<td align="right">156</td>
 <td><sub>Sofia/Bulgaria</sub></td>
 </tr>
 <tr>
@@ -1352,7 +1352,7 @@
 | 702 | [Nikita Koynov](https://github.com/nkoynov) <sub>&#64;nkoynov</sub> | **33** | 66 | <sub>Bulgaria</sub> |
 | 703 | [Alex](https://github.com/aon4o) <sub>&#64;aon4o</sub> | **33** | 56 | <sub>Bulgaria</sub> |
 | 704 | [Petur Subev](https://github.com/subev) <sub>&#64;subev</sub> | **33** | 52 | <sub>Sofia, Bulgaria</sub> |
-| 705 | [Atanas Minev](https://github.com/atmin) <sub>&#64;atmin</sub> | **33** | 48 | <sub>Sofia, Bulgaria</sub> |
+| 705 | [Atanas Minev](https://github.com/atmin) <sub>&#64;atmin</sub> | **33** | 49 | <sub>Sofia, Bulgaria</sub> |
 | 706 | [Vasyl Zakharchenko](https://github.com/vzakharchenko) <sub>&#64;vzakharchenko</sub> | **33** | 48 | <sub>Bulgaria</sub> |
 | 707 | [Nikolay.Kostadinov](https://github.com/NikolayKostadinov) <sub>&#64;NikolayKostadinov</sub> | **33** | 45 | <sub>Burgas; Bulgaria</sub> |
 | 708 | [Stefan Gogov](https://github.com/stekatag) <sub>&#64;stekatag</sub> | **33** | 45 | <sub>Bulgaria</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,458 attributed developers are tracked; the cutoff is 25 followers.
-- **Location discovery:** term 8 of 140 in round 1.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 25 followers.
+- **Location discovery:** term 10 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
